@@ -106,7 +106,9 @@ A few related settings live under each tool instead:
 - **Convert coins** (default **on**), **Coin decimal places** (Auto to 12, default **Auto**), **Refresh coin prices every** (1–60 minutes, default **5**) and the **Coins** chip grid, under **Tools / Currency converter / Cryptocurrency**. The same screen picks which source each kind of rate is fetched from.
 - **Detect codes, numbers and links** (default **on**), under **Tools / Clipboard**, governs the Clipboard panel's entity strip. The fresh-copy code chip is a separate pair of switches on that same screen: **Suggest the last copy** (default **on**), since the code chip is a variant of that chip, and **Suggest copied codes in code boxes** (also default **on**), which is what allows a copied code onto the strip at all.
 
-<img src="assets/screens/smart/options.webp" alt="Smart chips settings under Typing: master switch and the per-family toggles." width="350">
+<img src="assets/screens/smart/options.webp" alt="Smart chips settings under Typing: master switch and the per-family toggles." width="200">
+
+
 
 ## Details & edge cases
 

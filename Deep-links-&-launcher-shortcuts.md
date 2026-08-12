@@ -17,7 +17,9 @@ time, and no runtime code is involved. They only exist on Android 7.1
 (API 24), where the platform ignores the shortcuts file entirely and
 long-pressing the icon does nothing extra.
 
-<img src="assets/screens/reference/settings-deep-link-destination.webp" alt="A settings screen reached from a launcher shortcut. This one opened straight to Themes." width="350">
+<img src="assets/screens/reference/settings-deep-link-destination.webp" alt="A settings screen reached from a launcher shortcut. This one opened straight to Themes." width="200">
+
+
 
 ## Opening a settings screen with a link
 

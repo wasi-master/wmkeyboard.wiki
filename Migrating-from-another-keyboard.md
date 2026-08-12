@@ -62,7 +62,9 @@ The first-run wizard covers most of this already (see [Enable the keyboard](/was
 - **Check your spacebar swipe directions**, if cursor-on-a-quick-swipe is what you're used to. Untouched, a quick swipe switches language and a hold-and-swipe moves the cursor. The wizard's gesture page offers four pairings and puts a "Recommended" badge on whichever one matches your persona answer: say you type several languages and it marks Language on both slots, say you type one and it marks Cursor on both. That answer has already written the pairing by the time you reach the page, so the badge is a description rather than an offer. Set it to what your thumbs expect. See [Gestures](/wasi-master/wmkeyboard/wiki/Gestures).
 - **Revisit autocorrect strength** if your old keyboard's felt looser or tighter. WM Keyboard's confidence multiplier defaults to ×4 out of a ×1.5–×10 range. That sits nearer the eager end than the conservative one, but well short of the most aggressive setting.
 
-<img src="assets/screens/start/migrating-tools-recommended.webp" alt="Settings → Tools: one switch per tool, grouped, with no bulk shortcut." width="350">
+<img src="assets/screens/start/migrating-tools-recommended.webp" alt="Settings → Tools: one switch per tool, grouped, with no bulk shortcut." width="200">
+
+
 
 ## What WM Keyboard does differently
 

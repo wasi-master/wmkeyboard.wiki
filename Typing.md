@@ -1,7 +1,9 @@
 
 The Typing screen is the largest single screen in Settings. Nine groups cover everything from autocorrect confidence to physical-keyboard shortcuts, plus one sub-screen a tap deeper (the tool-shortcuts letter list). Most of what's here has its own task-focused guide too, linked from each group below. This page is the field-by-field reference, for checking a default or finding a setting by name.
 
-<img src="assets/screens/reference/settings/typing-overview.webp" alt="The Typing settings screen, scrolled to the Automatic corrections group." width="350">
+<img src="assets/screens/reference/settings/typing-overview.webp" alt="The Typing settings screen, scrolled to the Automatic corrections group." width="200">
+
+
 
 ## Automatic corrections
 
@@ -72,7 +74,9 @@ Full writeup: [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) covers the
 
 The three navigation rows at the bottom open their own screens rather than an inline setting. The subtitle on **Suggestion blacklist** starts as "Words to never suggest or autocorrect to" and becomes a running count ("3 words never suggested") once you've added something. All three are documented in full on [Dictionaries & words](/wasi-master/wmkeyboard/wiki/Dictionaries-&-words).
 
-<img src="assets/screens/reference/settings/typing-suggestions-group.webp" alt="The Suggestions group, including the three dictionary and blacklist navigation rows." width="350">
+<img src="assets/screens/reference/settings/typing-suggestions-group.webp" alt="The Suggestions group, including the three dictionary and blacklist navigation rows." width="200">
+
+
 
 Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction) for the strip itself, [Contact-aware typing](/wasi-master/wmkeyboard/wiki/Contact‐aware-typing) for the three permission-gated toggles, [Password manager chips & smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies) for the two Android-11 toggles, and [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#reducing-typos-before-they-happen) for smart key-hit detection.
 
@@ -95,7 +99,9 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 
 **Convert currencies**' own subtitle ends with your live target currency code instead of describing the setting, so out of the box it reads "…offers the amount in BDT". It updates the moment you change that currency inside the Currency converter tool. The same three calculate/currency/unit toggles are mirrored inside each tool's own Options screen. See [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips#options) for where. The bottom five rows are the phrase-triggered chips: "next friday" offers a date, "will it rain" the forecast, "define serendipity" a dictionary lookup, "in spanish" the translator, and "happy birthday" a GIF search.
 
-<img src="assets/screens/reference/settings/typing-smart-chips-group.webp" alt="The Smart chips group: the master switch and its per-family toggles." width="350">
+<img src="assets/screens/reference/settings/typing-smart-chips-group.webp" alt="The Smart chips group: the master switch and its per-family toggles." width="200">
+
+
 
 Full writeup: [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips).
 
@@ -155,7 +161,9 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 
 **Ask when a glide is unclear** covers the strokes that have no single right answer. Hold your finger still at the end of one and the closest words appear under your fingertip. Slide onto one and lift to take it. Lift without choosing and you get the best guess, as before. It matters most on a fixed Bangla layout, where ক and খ share a key, so a word and its aspirated twin are drawn identically.
 
-<img src="assets/screens/reference/settings/typing-gestures-group.webp" alt="The Gestures group: the spacebar's Quick swipe and Hold + swipe pickers." width="350">
+<img src="assets/screens/reference/settings/typing-gestures-group.webp" alt="The Gestures group: the spacebar's Quick swipe and Hold + swipe pickers." width="200">
+
+
 
 Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) for the spacebar/backspace/volume-key drags, [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) for the glide sub-settings, and [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting#handwriting-without-opening-the-panel) for handwrite mode.
 
@@ -191,7 +199,9 @@ With this on, holding Shift (or pressing it first on a physical keyboard) makes 
 
 With **Volume keys move the cursor** on, volume down/up step the text cursor left/right instead of changing the volume while the keyboard is showing. **Release the keys while audio plays** hands the keys back to normal volume control the instant something is actually playing, re-checked on every keypress.
 
-<img src="assets/screens/reference/settings/typing-volume-keys-group.webp" alt="Volume cursor control and its media-aware release toggle." width="350">
+<img src="assets/screens/reference/settings/typing-volume-keys-group.webp" alt="Volume cursor control and its media-aware release toggle." width="200">
+
+
 
 Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#volume-keys-as-a-cursor-control).
 
@@ -221,7 +231,9 @@ Three rows decide how much the keyboard takes from your apps. Check them first i
 
 **Number keys select suggestions** ships on **Alt + number**, so a digit picks a strip candidate with no shortcut key first. **Show the suggestion numbers** only appears in that mode. It puts the key under each suggestion for as long as a physical keyboard is attached, and on "After the shortcut key" the numbers already show at the moment they work. **Time to press a key** is how long the badges stay up after the shortcut key. Nothing else happens until they clear or you press one.
 
-<img src="assets/screens/reference/settings/typing-physical-keyboard-group.webp" alt="The Physical keyboard group, with Tool shortcuts list showing the current shortcut key." width="350">
+<img src="assets/screens/reference/settings/typing-physical-keyboard-group.webp" alt="The Physical keyboard group, with Tool shortcuts list showing the current shortcut key." width="200">
+
+
 
 Full writeup: [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards).
 
@@ -234,7 +246,9 @@ Tapping **Tool shortcuts list** opens a dedicated screen (route `hwshortcuts`) w
 
 A **Reset to defaults** button at the bottom restores every letter and the shortcut key itself, behind a confirmation dialog.
 
-<img src="assets/screens/reference/settings/typing-hwshortcuts-screen.webp" alt="The Tool shortcuts list screen: every tool with its assigned letter." width="350">
+<img src="assets/screens/reference/settings/typing-hwshortcuts-screen.webp" alt="The Tool shortcuts list screen: every tool with its assigned letter." width="200">
+
+
 
 T (toolbox) and ? (cheat sheet) are reserved and can never be bound to a tool. Every one of the other 25 letters ships bound to something, close to each tool's own initial. This page only covers the settings screen. The full binding table lives on [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards#opening-tools-with-the-leader-key), and the printable cheat sheet on [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).
 

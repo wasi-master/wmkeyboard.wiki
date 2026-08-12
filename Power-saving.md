@@ -22,7 +22,9 @@ Beyond the manual switch, **Turn on by itself** decides whether power saving als
 
 Two things temper the automatic triggers. **Off while charging** (on by default) suppresses them entirely while the charger is in, since there's nothing to save with power flowing in, and a phone sitting at 100% on the charger counts as charging too. An unread battery level, before the keyboard has taken a reading, is always treated as "not low", so it can never falsely trigger on startup. Neither of these touches the manual switch: turning it on by hand means it, charger or no charger.
 
-<img src="assets/screens/typing/power-saving-settings-triggers.webp" alt="The Power saving group: the switch, the automatic trigger picker, and the battery slider." width="350">
+<img src="assets/screens/typing/power-saving-settings-triggers.webp" alt="The Power saving group: the switch, the automatic trigger picker, and the battery slider." width="200">
+
+
 
 <details>
 <summary><b>Note</b></summary>
@@ -37,7 +39,9 @@ The keyboard watches a handful of coarse system broadcasts (battery low, battery
 
 Power saving is twelve independent switches rather than one bundle of "reduce everything". Each defaults to whatever gives up the least for the most battery back. Turn any of them back on individually if that trade-off doesn't suit you.
 
-<img src="assets/screens/typing/power-saving-what-to-drop.webp" alt="The What to drop group, twelve independent switches." width="350">
+<img src="assets/screens/typing/power-saving-what-to-drop.webp" alt="The What to drop group, twelve independent switches." width="200">
+
+
 
 | Switch | Default | What it drops |
 |---|---|---|

@@ -78,7 +78,9 @@ The clipboard is already out of reach while the lock screen is showing, and no s
 
 **Tools / Clipboard**
 
-<img src="assets/screens/tools/clipboard-settings.webp" alt="Clipboard settings: the History group and, below it, Passwords and codes." width="350">
+<img src="assets/screens/tools/clipboard-settings.webp" alt="Clipboard settings: the History group and, below it, Passwords and codes." width="200">
+
+
 
 **History**, in the order the rows appear:
 

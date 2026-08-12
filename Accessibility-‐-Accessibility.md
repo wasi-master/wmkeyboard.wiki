@@ -1,7 +1,9 @@
 
 The Accessibility screen gathers the options into four groups: vision, motion, screen reader and touch. Turn on only what you need, whether that's a colour filter, a screen-reader mode or a slower press-and-hold delay. Two related settings live on their own screens, key size on **Layout & size** and feedback on **Key press**, and this screen has a link straight to each.
 
-<img src="assets/screens/accessibility/vision-group.webp" alt="The Vision group at the top of the Accessibility screen." width="350">
+<img src="assets/screens/accessibility/vision-group.webp" alt="The Vision group at the top of the Accessibility screen." width="200">
+
+
 
 ## Typing with a screen reader
 
@@ -14,7 +16,9 @@ The Accessibility screen gathers the options into four groups: vision, motion, s
 - **Explore.** The standard screen-reader keyboard pattern. Slide your finger across the keys to hear each one, then double-tap to type it (or lift, depending on your screen reader). This changes behavior only while a screen reader is running touch exploration. With none running, the keyboard types normally either way.
 - **Gestures.** Keeps the keyboard's own touch handling active even while a screen reader runs, so the Space cursor slide, the ⌫ word-swipe, glide typing and handwriting all keep working. Each key still announces itself when you touch it, and types only when you lift your finger. This mode needs the pass-through service described below. Without that service it behaves exactly like Explore.
 
-<img src="assets/screens/accessibility/screen-reader-modes.webp" alt="TalkBack support set to Gestures, with the four modes shown in the picker." width="350">
+<img src="assets/screens/accessibility/screen-reader-modes.webp" alt="TalkBack support set to Gestures, with the four modes shown in the picker." width="200">
+
+
 
 <details>
 <summary><b>Note</b></summary>
@@ -49,9 +53,13 @@ Tap that row. A disclosure sheet explains what the service does and what it can'
 
 **Text size** scales the labels on the keys from 70% to 200% of normal, defaulting to 100%. It affects the glyphs only. To make the keys themselves bigger, use [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use) instead.
 
-<img src="assets/screens/accessibility/high-contrast-live.webp" alt="High contrast keys turned on: a flat board with maximum-contrast labels." width="350">
+<img src="assets/screens/accessibility/high-contrast-live.webp" alt="High contrast keys turned on: a flat board with maximum-contrast labels." width="200">
 
-<img src="assets/screens/accessibility/color-vision-live.webp" alt="The Deutan colour vision filter applied to a keyboard theme." width="350">
+
+
+<img src="assets/screens/accessibility/color-vision-live.webp" alt="The Deutan colour vision filter applied to a keyboard theme." width="200">
+
+
 
 <details>
 <summary><b>Note</b></summary>
@@ -82,7 +90,9 @@ The keyboard also follows the device's own **Remove animations** (Android's Acce
 
 Two links round out the group. **Key size and spacing** opens [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use) for taller keys and wider gaps. **Haptics and sound** opens the Key press screen, covered on [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration), for feedback on every press.
 
-<img src="assets/screens/accessibility/touch-group.webp" alt="The Touch group: ignore repeated presses and press and hold delay." width="350">
+<img src="assets/screens/accessibility/touch-group.webp" alt="The Touch group: ignore repeated presses and press and hold delay." width="200">
+
+
 
 ## One-handed and floating keyboards
 

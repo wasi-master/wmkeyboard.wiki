@@ -108,7 +108,9 @@ One more shift-related detail: only the **first** word of a multi-word glide hon
 
 **Typing / Gestures**
 
-<img src="assets/screens/typing/glide-settings-gestures.webp" alt="The Gestures group on the Typing settings screen." width="350">
+<img src="assets/screens/typing/glide-settings-gestures.webp" alt="The Gestures group on the Typing settings screen." width="200">
+
+
 
 | Setting | Default | Notes |
 |---|---|---|

@@ -98,7 +98,9 @@ password boxes, visible-password fields and PIN-style number fields alike.
 Detection needs no permission and no guessing, because it reads straight off
 the field's declared input type.
 
-<img src="assets/screens/privacy/secure-field-no-suggestions.webp" alt="A password field: no suggestion strip, no smart chips." width="350">
+<img src="assets/screens/privacy/secure-field-no-suggestions.webp" alt="A password field: no suggestion strip, no smart chips." width="200">
+
+
 
 A secure field switches off, for as long as it has focus:
 
@@ -159,7 +161,9 @@ controlled by **Forget after you paste a password**, on by default, under
 the rest of clipboard history rather than beside the sensitive-clip options
 below.
 
-<img src="assets/screens/privacy/clipboard-settings-passwords.webp" alt="Passwords & codes: sensitive-clip handling and the paste-time purge, both on by default." width="350">
+<img src="assets/screens/privacy/clipboard-settings-passwords.webp" alt="Passwords & codes: sensitive-clip handling and the paste-time purge, both on by default." width="200">
+
+
 
 Neither of these depends on incognito being on. They run any time the
 clipboard tool is enabled. And regardless of all of the above, nothing is

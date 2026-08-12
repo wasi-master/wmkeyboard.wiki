@@ -1,13 +1,4 @@
 
-
-
-<a href="/wasi-master/wmkeyboard/wiki/Languages-overview"><strong>352</strong> languages</a>
-<a href="/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor"><strong>1,274</strong> layouts</a>
-<a href="/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries"><strong>333</strong> wordlists</a>
-<a href="/wasi-master/wmkeyboard/wiki/The-toolbar"><strong>63</strong> toolbar tools</a>
-<a href="/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)"><strong>29</strong> Whisper models</a>
-<a href="/wasi-master/wmkeyboard/wiki/AI-tools"><strong>8</strong> local LLMs</a>
-
 The short version
 
 
@@ -41,7 +32,9 @@ Trace a path over the letters and lift your finger. The glide engine runs on the
 same dictionaries as prediction, so it works in every language, Bangla included.
 Cursor swipes, long-press popups and spacebar gestures ride along.
 
-<img src="assets/screens/tools/whisper-catalog.webp" alt="The Whisper model catalog inside WM Keyboard settings" width="350">
+<img src="assets/screens/tools/whisper-catalog.webp" alt="The Whisper model catalog inside WM Keyboard settings" width="200">
+
+
 Dictate with Whisper running entirely on device. Pick from 29 models, tiny ones
 for older phones up to big multilingual ones, and nothing you say leaves the
 device. There is a lighter online engine too, if you want it.
@@ -52,7 +45,9 @@ data the app ships. Hover any key to peek at its long-press alternates, or tap
 shift for the second layer. Avro phonetic typing, custom layouts and per-field
 language detection are all part of the same system.
 
-<img src="assets/screens/privacy/on-device-learning-toggles.webp" alt="The on-device learning toggles in settings" width="350">
+<img src="assets/screens/privacy/on-device-learning-toggles.webp" alt="The on-device learning toggles in settings" width="200">
+
+
 Prediction, autocorrect and learning all happen offline. Every tool that touches
 the network says so up front and stays off until you switch it on. Learned words
 can be inspected, exported or cleared at any time.

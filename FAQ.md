@@ -40,7 +40,9 @@ In a plain JSON file in the app's private storage, and nowhere else. It's `user_
 
 Two different screens manage it, depending on whether you want to edit individual words or wipe everything:
 
-<img src="assets/screens/start/faq-personal-dictionary.webp" alt="Personal dictionary: every learned word, with per-word delete and an Add word button." width="350">
+<img src="assets/screens/start/faq-personal-dictionary.webp" alt="Personal dictionary: every learned word, with per-word delete and an Add word button." width="200">
+
+
 
 **Typing / Personal dictionary**
 
