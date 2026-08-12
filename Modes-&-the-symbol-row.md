@@ -1,9 +1,9 @@
 
 "Mode" means two different things on this page: the letters/symbols layer under your thumb, and the keyboard-wide profile (theme, tools, symbol row) that switches itself on for a given app or field. Both are covered here, along with the symbol row that sits between them.
 
-<PhoneFrame caption="The symbol page open over a message field, with the second symbol page one tap away.">
+
   ![The symbol page open over a message field, with the second symbol page one tap away.](assets/screens/typing/symbols-page-open.webp)
-</PhoneFrame>
+
 
 ## Switching between letters and symbols
 
@@ -36,9 +36,9 @@ The emoji panel has had the same setting for a while, under Emoji → Return to 
 
 The **symbol row** is a strip of one-tap characters and snippets that sits above the key grid, independent of the ?123 pages below it. It's for the character you reach for constantly without wanting to leave the letters layout. It's off by default.
 
-<PhoneFrame caption="The symbol row above the key grid, with its set picker open.">
+
   
-</PhoneFrame>
+
 
 Five built-in sets ship with it, and every one is enabled by default: **Email** (`@`, common domain endings), **Web** (`https://`, `www.`, path characters), **Coding** (brackets, operators, `->`, `=>`, a tab key), **Math** (±, ×, ÷, fractions, Greek letters) and **Punctuation** (the set the row opens on by default). A chip at the row's left edge opens a dropdown of whichever sets you've enabled, but only when more than one is enabled. With just one, there's nothing to switch between.
 
@@ -60,9 +60,9 @@ This is a global setting. A keyboard mode (below) can turn the symbol row on or 
 
 Beyond the global settings above, WM Keyboard can carry a different profile into different apps and fields, with its own theme, its own pinned toolbar tools and its own symbol row setup, switching automatically as you move between them.
 
-<PhoneFrame caption="The Modes tool: Automatic at the top, then one row per mode with its auto-activation summary.">
+
   
-</PhoneFrame>
+
 
 **Keyboard modes**
 
@@ -103,9 +103,9 @@ When more than one mode's bindings match, the one that names a field type wins o
 
 You can also override the automatic pick from the keyboard itself. Open the **Modes** tool, from the toolbar or the toolbox, for a list starting with **Automatic** and its "Follow the app and field bindings of each mode" subtitle, then one row per mode. Tapping a mode pins it by hand. How long that pin lasts is **A mode you pick by hand**, under Keyboard modes: **Until you change app**, the default, or **Until you change it**, which keeps the mode on until you pick another or turn it off.
 
-<PhoneFrame caption="The Modes tool open, showing the manual override list.">
+
   
-</PhoneFrame>
+
 
 ## Rearranging tools inside a mode
 

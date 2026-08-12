@@ -1,9 +1,9 @@
 
 Once more than one layout is enabled, there are four ways to move between them on the touchscreen: swipe the spacebar, hold the spacebar and drag through a list, use a dedicated key, or reach for Android's own input-method switcher. All four call the same underlying switch. Pick whichever suits your hands, because nothing about what a switch *does* changes. A physical keyboard adds a fifth: its own language key, or <KeyCap>Ctrl</KeyCap>+<KeyCap>Space</KeyCap>. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for those.
 
-<PhoneFrame caption="The resting spacebar shows the current language's name, with switch-direction arrows on either side.">
+
   
-</PhoneFrame>
+
 
 ## Swiping the spacebar
 
@@ -20,9 +20,9 @@ With exactly two layouts enabled, a swipe toggles to the other one. Dragging fur
 
 While a language swipe is in progress, a preview pops up above the spacebar showing every enabled layout as a row of chips: the current selection bold and highlighted, the rest dimmed. With more than five layouts enabled it shows a five-chip window centered on your selection instead of the whole list. Release to commit the highlighted layout. A tap with no movement always types a space.
 
-<PhoneFrame caption="Mid-swipe: the language preview shows every enabled layout, current selection highlighted.">
+
   
-</PhoneFrame>
+
 
 The resting spacebar label follows **The spacebar shows** (also under Typing → Gestures), which offers Language (the default), Layout, or Both. Whenever two enabled layouts share a language, the label adds the layout name alongside it so you can tell them apart. The ◀▶ hint arrows need three things at once: **Arrows on the spacebar** on (the default), one of the two swipe slots set to Language, and more than one layout enabled.
 
@@ -39,9 +39,9 @@ Once the list is open, drag vertically to walk it one row at a time. The first b
 
 The last row, **Other keyboards…**, isn't a layout. It opens Android's own "Choose input method" sheet, which is how you hand the field to a different keyboard app entirely. It sits below the scrolling part of the list so it's always in reach however many layouts you have on, and the hold-drag walk skips it: it's a tap-only row.
 
-<PhoneFrame caption="More than four layouts enabled: holding the spacebar opens a scrollable list instead of the inline preview.">
+
   
-</PhoneFrame>
+
 
 ## Using the globe key
 
@@ -59,9 +59,9 @@ Turn this toggle off in **Layout & size / Bottom row keys** to get the language 
 - **Tap** cycles to the next enabled *layout* (not language) in your switch order, wrapping from the last back to the first. Three layouts of the same language still count as three separate stops.
 - **Long-press** opens the same picker list used by the spacebar hold-drag, regardless of how many languages you have enabled.
 
-<PhoneFrame caption="Layout & size → Bottom row keys: turning off Emoji key instead of 🌐 restores the language-switch key.">
+
   
-</PhoneFrame>
+
 
 <details>
 <summary><b>Note</b></summary>
@@ -84,9 +84,9 @@ On the **Languages** screen:
 
 There's no separate "recent languages" or "maximum visible" setting. The ring is exactly as long as your enabled-layout list, so reordering or removing is the only way to shorten it. Ring length changes behavior on its own at three thresholds: two layouts swipe as a toggle rather than a cycle, more than four turn the hold-drag gesture from an inline preview into a full list, and more than five shrink the swipe preview to a sliding five-chip window.
 
-<PhoneFrame caption="The Languages screen: Your languages, Add language, and Switch order.">
+
   
-</PhoneFrame>
+
 
 ## Switching from Android's system menu
 
@@ -107,9 +107,9 @@ Android 14 added an API that lets a keyboard enable its own subtypes. On Android
 
 </details>
 
-<PhoneFrame caption="Languages → System language switcher: register every enabled layout as an Android input-method subtype.">
+
   
-</PhoneFrame>
+
 
 A separate, unrelated toggle, **Remember language per app** (under Per-app language, off by default), has the keyboard remember whichever layout you last explicitly switched to in a given app and restore it the next time you type there. Apps you haven't switched languages in yet follow whatever you last used globally, and a field that demands Latin input or advertises its own language still overrides the memory either way.
 

@@ -1,9 +1,9 @@
 
 The Calendar tool opens a full month grid inside the keyboard rather than a today list. Browse any month, and up to two non-Gregorian calendars ride alongside the Gregorian dates in the header and inside each day cell. Tap a day to see its date across every calendar you've picked, plus whatever's on your device calendar for that day.
 
-<PhoneFrame caption="The Calendar panel: month grid with Bengali day numbers, today's events listed below.">
+
   
-</PhoneFrame>
+
 
 ## Browsing the month
 
@@ -21,9 +21,9 @@ The bottom of the panel reads events straight from your device calendar for whic
 
 Each event card shows a colored stripe down the left edge (the calendar's own display color, or the accent color if the calendar doesn't provide one), followed by the title, then the time. All-day events show "All day" instead of a clock time, and an event with a location appends it after the time. Recurring events are expanded per occurrence, so a weekly meeting shows up on every day it actually lands on rather than only its first occurrence.
 
-<PhoneFrame caption="A day with events: colored stripe per calendar, time, and location.">
+
   
-</PhoneFrame>
+
 
 ## Calendar permission
 
@@ -51,9 +51,9 @@ Accuracy varies by calendar: Chinese dates are computed astronomically (real new
 
 The same First calendar / Second calendar / Weekend pickers also appear on the first-run setup page during onboarding, if you've kept Calendar enabled: anything you set there is the same setting, just asked up front. All three already open on the region's guess, so that page is where you see it and correct it.
 
-<PhoneFrame caption="Calendar options: the two calendar pickers, the weekend picker, and the Hijri day adjustment slider.">
+
   ![Calendar options: the two calendar pickers, the weekend picker, and the Hijri day adjustment slider.](assets/screens/tools/calendar-options.webp)
-</PhoneFrame>
+
 
 ## Details & edge cases
 

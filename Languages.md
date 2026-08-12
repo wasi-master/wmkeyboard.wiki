@@ -1,9 +1,9 @@
 
 The Languages screen is where you enable languages and layouts, reorder the switch ring, and open each language's own screen for its numeral system, secondary suggestions, dictionary, and (for a few) CJK options. This page walks every group and row on it in order. For how switching and adding actually feel to use, see [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview) and [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages); this page cross-links to both throughout instead of repeating them.
 
-<PhoneFrame caption="The Languages screen: Your languages, Add language, and (once more than one layout is enabled) Switch order.">
+
   
-</PhoneFrame>
+
 
 ## Your languages and adding one
 
@@ -27,9 +27,9 @@ Adding a language, from anywhere (the search list, Suggested for you, or the set
 
 Tapping **Add language** opens a full-screen search:
 
-<PhoneFrame caption="Add language: search matches endonym, English name, id, and locale tag.">
+
   
-</PhoneFrame>
+
 
 - The search box matches (case-insensitively, as a substring) against a language's endonym, English name, id, and locale tag, so "german", "deutsch", "de", and "de-DE" all find German. It also matches the names and ids of the layouts that language ships, so "avro" finds Bangla and "bepo" finds French even if you don't know which language the app files them under.
 - **An empty query lists the catalogue in registry order, not alphabetically:** English first, then Bangla, then French, and so on. Don't assume the unfiltered list is A-to-Z. Search to jump to a specific language instead of scrolling. A **Suggested for you** group appears here too, above the catalogue (which then gets an **All languages** heading of its own), and only while the query is empty, so it gets out of the way as soon as you start typing. This one runs to six rows rather than the four on the Languages screen.
@@ -56,17 +56,17 @@ Two more groups sit below Your layouts:
 
 Conjunct-aware backspace used to sit here too, as a single **Complex scripts** switch across every cluster-forming script at once. It is per language now, on each language's own screen (below). An install that had the old switch on keeps cluster deletion in whichever cluster-forming languages it had enabled at the time.
 
-<PhoneFrame caption="Further down the screen: Per-app language and System language switcher.">
+
   
-</PhoneFrame>
+
 
 ## Each language's own screen
 
 Tapping a language (from Your languages or straight after adding one) opens a screen titled with that language's own name, built from up to eleven sections depending on what it supports (ten named groups plus the Remove button at the foot). They're listed below in the order the screen draws them.
 
-<PhoneFrame caption="Bangla's own screen: Layouts, Numerals, Also suggest from, Dictionary, and Emoji.">
+
   
-</PhoneFrame>
+
 
 **Layouts**: one toggle per layout the language ships, no subtitle. Turning off the last enabled layout anywhere is a no-op rather than an error, so you can never empty the switch ring from here.
 
@@ -116,9 +116,9 @@ A link you switch off by hand stays off until the next time you add a language, 
 
 Three languages, `zh`, `ja`, and `yue`, get an extra group named after themselves (for example "Chinese options"), holding a downloadable conversion dictionary plus, for Chinese and Cantonese, extra input-scheme settings. It's the only part of a language's screen that isn't identical in shape across every language, so it's covered separately here and in full on [Chinese, Japanese & Korean](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean).
 
-<PhoneFrame caption="Chinese options: the conversion-dictionary packs, Traditional characters, Fuzzy Pinyin, and Double Pinyin.">
+
   
-</PhoneFrame>
+
 
 - One download/delete row per conversion-dictionary pack for that language: Chinese gets Pinyin, Stroke, and Cangjie tables; Japanese gets a kana→kanji table; Cantonese gets a Jyutping table. All five packs are hosted and available to download today.
 - **Traditional characters** (**Languages / (a CJK language) / (language) options / Traditional characters**, default **off**) converts candidates to Traditional script. This toggle renders on all three languages' screens, including Japanese's, even though it only has an effect on Chinese and Cantonese.

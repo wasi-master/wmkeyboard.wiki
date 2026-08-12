@@ -1,9 +1,9 @@
 
 Most languages ship with no word list at all: suggestions come only from what you type. A downloadable dictionary adds instant completions in your chosen size, and protects its own words from autocorrect, entirely offline once it's on the device.
 
-<PhoneFrame caption="A language's Dictionary section: the built-in note, a size tier, and the Download button.">
+
   
-</PhoneFrame>
+
 
 ## What a dictionary changes
 
@@ -55,9 +55,9 @@ Tap **Download** on a wordlist row to start it. Progress shows as an indetermina
 
 Once a dictionary is downloaded, the row's only action is delete. Deleting removes the file for that language. English and Bangla fall back to their built-in list, and every other language falls back to learned words plus any imported custom list.
 
-<PhoneFrame caption="A dictionary mid-download, with the indeterminate progress bar and cancel action.">
+
   
-</PhoneFrame>
+
 
 You don't need to restart the keyboard for a download to take effect. It goes live the next time you focus a text field after the download finishes.
 

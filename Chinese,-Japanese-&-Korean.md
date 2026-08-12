@@ -1,9 +1,9 @@
 
 Chinese and Japanese aren't typed directly: you type a *reading* (pinyin, bopomofo, a radical code, romaji) and pick the character it means from a candidate bar. Korean is different: Hangul jamo assemble into syllable blocks on their own, so it types and suggests like any other language. This page covers both.
 
-<PhoneFrame caption="Chinese Pinyin: the candidate strip replaces the usual word-suggestion row while you're composing a reading.">
+
   
-</PhoneFrame>
+
 
 ## Two different input flows
 
@@ -28,9 +28,9 @@ Pinyin, T9 Pinyin, and Zhuyin are all **prefix-commit**: type `nihao` and the st
 
 Zhuyin and T9 Pinyin don't need their own dictionary. They reuse the Pinyin pack and translate each segmented syllable to its pinyin spelling. Cangjie and Cangjie Quick share one radical-code table. Stroke and Jyutping (below) each have their own pack.
 
-<PhoneFrame caption="Cangjie: radical keys build a shape code; the strip fills in once the code is complete.">
+
   
-</PhoneFrame>
+
 
 ### Cantonese: Jyutping
 
@@ -65,9 +65,9 @@ Japanese ships three layouts, all feeding the same composer:
 - **Flick**: a 12-key pad with kana glyphs directly on the keys. Flick a key in a direction to reach its row-mates (あ flicks left/up/right/down to い/う/え/お).
 - **Kana JIS**: each key emits a kana glyph directly, matching the physical JIS Japanese keyboard layout.
 
-<PhoneFrame caption="Japanese Flick: kana glyphs sit on the keys themselves, with directional flicks for the rest of the row.">
+
   
-</PhoneFrame>
+
 
 All three read the same kana or romaji into `JapaneseComposer`, which converts kana readings to kanji/word candidates using a Mozc-derived dictionary. If nothing in the dictionary matches (or before you've downloaded the pack at all), the reading still commits as plain hiragana, katakana, or half-width katakana, so every Japanese layout works as a bare kana keyboard with zero setup.
 
@@ -79,9 +79,9 @@ Tapping a candidate (in the strip or the grid) resolves by its position in the r
 
 If a reading has no dictionary match at all, it always falls back to committing what you typed as-is (raw pinyin letters, kana, or a stroke code) rather than trapping you in an empty buffer.
 
-<PhoneFrame caption="The expanded candidate grid: every ranked candidate, wrapped to fit, covering the key rows while it's open.">
+
   
-</PhoneFrame>
+
 
 ## Learning from your picks
 

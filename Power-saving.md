@@ -1,9 +1,9 @@
 
 Power saving drops the parts of WM Keyboard that cost the most battery: vibration, key sounds, animations, the glide trail, background network fetches. It goes on with one tap, or by itself once Android's own battery saver kicks in or your battery gets low. It's a view laid over your settings rather than a rewrite of them. Turn it off and everything comes back exactly as you had it, because nothing was ever changed.
 
-<PhoneFrame caption="Tapping the Power saving toolbar tile: the toast confirms it switched on.">
+
   
-</PhoneFrame>
+
 
 ## Turning it on
 
@@ -24,9 +24,9 @@ Beyond the manual switch, **Turn on by itself** decides whether power saving als
 
 Two things temper the automatic triggers. **Off while charging** (on by default) suppresses them entirely while the charger is in, since there's nothing to save with power flowing in, and a phone sitting at 100% on the charger counts as charging too. An unread battery level, before the keyboard has taken a reading, is always treated as "not low", so it can never falsely trigger on startup. Neither of these touches the manual switch: turning it on by hand means it, charger or no charger.
 
-<PhoneFrame caption="The Power saving group: the switch, the automatic trigger picker, and the battery slider.">
+
   ![The Power saving group: the switch, the automatic trigger picker, and the battery slider.](assets/screens/typing/power-saving-settings-triggers.webp)
-</PhoneFrame>
+
 
 <details>
 <summary><b>Note</b></summary>
@@ -41,9 +41,9 @@ The keyboard watches a handful of coarse system broadcasts (battery low, battery
 
 Power saving is twelve independent switches rather than one bundle of "reduce everything". Each defaults to whatever gives up the least for the most battery back. Turn any of them back on individually if that trade-off doesn't suit you.
 
-<PhoneFrame caption="The What to drop group, twelve independent switches.">
+
   ![The What to drop group, twelve independent switches.](assets/screens/typing/power-saving-what-to-drop.webp)
-</PhoneFrame>
+
 
 | Switch | Default | What it drops |
 |---|---|---|

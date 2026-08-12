@@ -1,7 +1,7 @@
 
 Besides picking a picture from your gallery, a theme can take its background from Unsplash or Pexels. Photos you keep go into a **photo collection** that any theme can draw on, and the keyboard can work through that collection on a schedule so the background changes on its own.
 
-<PhoneFrame caption="Searching Unsplash and Pexels for a keyboard background." />
+
 
 ## Where it lives
 

@@ -1,9 +1,9 @@
 
 Every glyph the keyboard draws around your keys (toolbar tools, the <KeyCap>Shift</KeyCap> and <KeyCap>Enter</KeyCap> keys, the emoji tab strip) is a named icon slot you can replace. Change one icon at a time, or install a pack that redraws the whole set.
 
-<PhoneFrame caption="The Icons screen: the active pack, and every replaceable slot grouped by where it appears.">
+
   ![The Icons screen: the active pack, and every replaceable slot grouped by where it appears.](assets/screens/themes/icons-screen-overview.webp)
-</PhoneFrame>
+
 
 ## What you can replace
 
@@ -30,9 +30,9 @@ These are ordinary SVGs, read by a small built-in parser rather than a full SVG 
 
 Tap any slot in the list to open its picker. Choose an icon from the built-in Material Symbols set, or tap **Use my own SVG…** to import a file of your own (under 256 KB).
 
-<PhoneFrame caption="Picking a replacement for the Shift icon: built-in alternatives, or an SVG of your own.">
+
   ![Picking a replacement for the Shift icon: built-in alternatives, or an SVG of your own.](assets/screens/themes/icons-slot-picker.webp)
-</PhoneFrame>
+
 
 A single icon you import this way goes into a reserved pack called **My icons**, and that slot is pinned to pull from it. Pick custom SVGs for a few more slots and they land in the same pack, so "My icons" quietly becomes a real, exportable pack as you go. See [Making your own pack](#making-your-own-pack) below.
 
@@ -44,9 +44,9 @@ A pack can come from two places, and both end up in the same list of installed p
 
 **From an addon repository.** Icon packs are one of the addon types a repository can host. They're capped at 8 MB and, unlike dictionaries or sticker packs, can't be previewed before you install. A set of glyphs is hard to judge from a text description, so it's install-and-look. Installing is a two-step handoff. The pack lands on the device first, then a dialog asks **"Use its icons on the keyboard now?"** with a **Switch to it** button. Declining leaves the pack installed but inactive, so you can come back to it later from the Icons screen without reinstalling.
 
-<PhoneFrame caption="After installing an icon pack from an addon repository, the app asks whether to switch to it.">
+
   
-</PhoneFrame>
+
 
 **Importing a file directly.** You don't need a repository at all: **Import an icon pack** on the Icons screen opens a file picker for any `.wmicons` file, the same format a repository ships. This is the flow for a pack a friend sent you directly rather than one hosted anywhere. Importing switches to the pack immediately, since installing one and not using it isn't usually what you wanted.
 

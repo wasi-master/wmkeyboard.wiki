@@ -1,9 +1,9 @@
 
 Snippets are reusable pieces of text (a mailing address, a canned reply, a sign-off) that you save once and reuse everywhere you type. Insert one with a tap from the panel, or type its trigger word and let it expand on its own as you finish typing.
 
-<PhoneFrame caption="The snippets panel: saved snippets as two-column cards, ready to insert with a tap.">
+
   
-</PhoneFrame>
+
 
 ## Opening the panel
 
@@ -98,9 +98,9 @@ A snippet's text can include any of these tokens. They're substituted the moment
 
 Find the list under Settings → Tools → Snippets (see [Options](#options) below for the exact path).
 
-<PhoneFrame caption="Snippets settings: the variable reference card, saved snippets with live insert previews, and Add / Import / Export.">
+
   ![Snippets settings: the variable reference card, saved snippets with live insert previews, and Add / Import / Export.](assets/screens/tools/snippets-settings.webp)
-</PhoneFrame>
+
 
 The settings screen opens with a reference card listing all 18 variables plus `{date:pattern}`, each with a live example. Below it:
 
@@ -111,9 +111,9 @@ The settings screen opens with a reference card listing all 18 variables plus `{
 - The trash icon **deletes** it immediately: no confirmation prompt, no undo. It sits right next to the pencil at the end of every row, a thumb's width away, which is where nearly every accidental deletion comes from. Aim before you tap, and keep an [export](#import-and-export) around if a snippet took you a while to write.
 - Every row also shows a live "Inserts as: …" preview whenever the expanded text would differ from what you typed, and "Expands by itself from: …" if you've set a trigger (or the pattern itself, if you set one of those). A snippet set to ask first says "Offers itself after: …" instead.
 
-<PhoneFrame caption="Adding a snippet: label, text with variables, and an optional trigger word.">
+
   ![Adding a snippet: label, text with variables, and an optional trigger word.](assets/screens/tools/snippets-add-dialog.webp)
-</PhoneFrame>
+
 
 Snippets have a stored order. New ones append to the end, and the **Snippet order** row that sits above the saved list lifts the ones you use daily back to the top. That matters because the snippets panel draws in the same order and has no search of its own.
 

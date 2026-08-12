@@ -3,9 +3,9 @@ Glide typing lets you write a word by sliding one finger from letter to letter w
 
 <GestureDemo type="glide" caption="Slide from letter to letter; lift to commit the word." />
 
-<PhoneFrame caption="A glide in progress: the comet-style trail follows the stroke and fades behind it.">
+
   
-</PhoneFrame>
+
 
 ## Turning it on
 
@@ -48,17 +48,17 @@ Power Saving mode drops the trail's opacity to zero to save battery while leavin
 
 You don't have to wait until you lift your finger to see what WM Keyboard thinks you're writing. Partway through a swipe, the suggestion strip already fills in with the current best guesses, and it updates as you keep moving. Those guesses are decoded against the same word list used for the final commit, so the word you see mid-swipe is never a preview of something different from what lands when you lift.
 
-<PhoneFrame caption="Mid-swipe: the suggestion strip already shows the leading candidate before the finger lifts.">
+
   
-</PhoneFrame>
+
 
 ## Alternates, and fixing a wrong guess
 
 The moment you lift your finger, the best-scoring word commits to the field. The decoder hands back up to four candidates, and the suggestion strip fills its slots from that list. The word that just committed is bolded in the center slot by default, following the same "best suggestion in the middle" layout that autocorrect and normal typing use, with its next-best rival to the left and a third option to the right. Tap any of them to swap it in for the word that just landed. Widen the strip (**Typing / Suggestions**, **Number of suggestions**, three by default and up to six) and the fourth candidate gets a slot too.
 
-<PhoneFrame caption="After the swipe lands, alternates sit either side of the committed word in the suggestion strip.">
+
   
-</PhoneFrame>
+
 
 Tap-to-replace only works while your cursor is still sitting exactly where the glide left it. Move the caret away, or type something else first, and the alternates for that word retire. The same guard governs a plain backspace: press it right after a glide and it deletes the **whole swiped word** in one go rather than a character at a time, since a wrong swipe shouldn't cost a letter-by-letter cleanup. That takes the trailing space with it, so one press puts the cursor back where the swipe found it.
 
@@ -86,9 +86,9 @@ Turn this off with **Space after a glided word** (see [Options](#options)) and a
 
 You don't have to lift your finger between words. Start a glide, cross the spacebar without pausing, and keep gliding straight into the next word. Each crossing commits the word so far plus a space and starts decoding the next one, so a whole short phrase can land from a single unbroken stroke.
 
-<PhoneFrame caption="One continuous stroke crossing the spacebar mid-glide, committing a full phrase.">
+
   
-</PhoneFrame>
+
 
 Only the final word of a multi-word glide gets alternates in the suggestion strip and the backspace-whole-word undo. The earlier words in the phrase have already committed and moved on. This behavior has its own toggle, **Glide across spacebar**: turn it off and a swipe that crosses the spacebar is read as a single word instead (see [Options](#options)).
 
@@ -116,9 +116,9 @@ One more shift-related detail: only the **first** word of a multi-word glide hon
 
 **Typing / Gestures**
 
-<PhoneFrame caption="The Gestures group on the Typing settings screen.">
+
   ![The Gestures group on the Typing settings screen.](assets/screens/typing/glide-settings-gestures.webp)
-</PhoneFrame>
+
 
 | Setting | Default | Notes |
 |---|---|---|

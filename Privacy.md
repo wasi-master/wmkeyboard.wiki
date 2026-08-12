@@ -1,9 +1,9 @@
 
 The Privacy screen is four groups, in this order: the way into the permissions inventory, learning on this device and incognito, Android's own backup opt-in, and the one button that clears learned data. Nothing else. This page is the field reference. For the reasoning and the rest of the privacy story, start at [Privacy at a glance](/wasi-master/wmkeyboard/wiki/Privacy-at-a-glance).
 
-<PhoneFrame caption="The Privacy screen: the Permissions row, then the Learning on this device, Android backup and Your data groups.">
+
   
-</PhoneFrame>
+
 
 ## Options
 
@@ -63,9 +63,9 @@ Worth knowing before you turn it on: the lock hides screens inside the settings 
 
 **Back up with Android** folds the keyboard into Android's own backup and phone-to-phone transfer system. It's off by default, so nothing this keyboard stores is copied anywhere until you turn it on. Once on, it includes settings, themes, layouts, snippets, learned words, sticker and icon packs, plugins, imported fonts and the word lists you imported yourself, plus any saved API keys (Translate, AI tools, and the rest). Voice and AI models, downloaded dictionaries, and emoji-keyword packs are left out, because the keyboard can fetch them again on its own. So are four smaller things, all for size: the camera and document-scanner scratch folders, the images behind clipboard entries (the clipboard's text history stays), and the uncropped originals behind your stickers (the stickers themselves stay). A cloud backup is only made on devices that can encrypt it with your screen lock.
 
-<PhoneFrame caption="The info dialog for Back up with Android, listing what's included and excluded.">
+
   
-</PhoneFrame>
+
 
 This is a different screen from the sibling **Backup & restore** item on the Settings home screen (route `backup`), which exports and imports a settings file by hand and never touches Google at all. See [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore) for both paths side by side, and the [Backup & restore reference](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore) for that screen's own fields.
 
@@ -77,9 +77,9 @@ A single row, **Learned words**, with a **Delete the learned words** button that
 
 Your personal dictionary really does go. The [Personal dictionary](/wasi-master/wmkeyboard/wiki/Dictionaries-&-words) screen edits the same word and word-pair lexicon file the keyboard learns into, so a word you added by hand and a word the keyboard picked up sit side by side, and this button takes both.
 
-<PhoneFrame caption="Learned words, the only control in the Your data group.">
+
   
-</PhoneFrame>
+
 
 This is the only bulk clear on this screen. Personal dictionary entries, clipboard history, and downloads each have their own per-item controls elsewhere. See [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device) for the complete map of where every other category's clear control actually lives.
 

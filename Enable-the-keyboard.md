@@ -1,9 +1,9 @@
 
 Installing WM Keyboard doesn't make it your keyboard. Android keeps every installed input method switched off until you enable it and then pick it as the active one. The app's Home screen has a card that walks you through both steps, and it disappears the moment you're done.
 
-<PhoneFrame caption="The setup card before WM Keyboard is enabled: 'Turn on keyboard' opens system settings, 'Switch keyboard' waits its turn.">
+
   
-</PhoneFrame>
+
 
 ## Using the setup card
 
@@ -57,9 +57,9 @@ The wizard tailors itself to a short quiz on its second page, so not everyone se
 
 </Steps>
 
-<PhoneFrame caption="The Spacebar & keys page, where one choice sets both swipe directions at once.">
+
   
-</PhoneFrame>
+
 
 ## What the quiz changes
 

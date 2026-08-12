@@ -1,9 +1,9 @@
 
 Autocorrect fixes typos as you finish typing a word, but only when one candidate is clearly the right fix. A fat-fingered slip that's obviously "world" gets corrected. A word that sits genuinely between two real words is left alone for the suggestion strip to offer instead. This page is about that confidence gate, and about everything built around it: reverting a correction, the words autocorrect never touches, and the auto-space rules that ride along with it.
 
-<PhoneFrame caption="A mistyped word corrected inline as the next word begins.">
+
   
-</PhoneFrame>
+
 
 ## How a correction is chosen
 
@@ -28,9 +28,9 @@ A word is never a correction target, whatever the confidence factor is set to, i
 - **The active language isn't English and has no bundled dictionary of its own.** The bundled English dictionary feeds autocorrect only while your active language is English, or has English configured as a secondary language. Type in French, German, or another language and corrections come from that language's own dictionary and whatever you've personally taught the keyboard.
 - **The field is a password field, or any structured field**: email, web address, number pad, phone pad. Autocorrect, like the rest of typing intelligence, is off in all of them.
 
-<PhoneFrame caption="ALL-CAPS words pass through untouched next to a corrected lowercase one.">
+
   
-</PhoneFrame>
+
 
 <details>
 <summary><b>Note</b></summary>
@@ -43,9 +43,9 @@ Missing apostrophes ("dont" &rarr; "don't") are fixed by a separate, fixed looku
 
 <KeyCap>⌫</KeyCap> right after an autocorrected word undoes it, as long as nothing else has touched the text since. The cursor has to be sitting exactly where the correction left it, and the text right before it has to still read as the corrected word plus a space. Backspace then deletes both and retypes what you originally typed instead. Move the cursor, tap elsewhere, or keep typing first and the undo is gone. Only the immediate next backspace can trigger it.
 
-<PhoneFrame caption="Backspace right after a correction restores what you originally typed.">
+
   
-</PhoneFrame>
+
 
 Reverting a correction also teaches the original word to your personal dictionary with a strong boost. Deleting a fix is the clearest possible signal that you meant what you typed, so the same word won't be "corrected" again next time. This follow-on teaching only happens if [learning from typing](/wasi-master/wmkeyboard/wiki/Personal-dictionary) is on, which it is by default. It's skipped in [incognito mode](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields) (when incognito is set to pause learning) and in a secure field.
 
@@ -70,9 +70,9 @@ Smart key-hit detection nudges which key a *borderline* tap resolves to, biasing
 
 **Typing / Automatic corrections**
 
-<PhoneFrame caption="The Automatic corrections group in Typing settings, including the confidence slider.">
+
   ![The Automatic corrections group in Typing settings, including the confidence slider.](assets/screens/smart/autocorrect-options.webp)
-</PhoneFrame>
+
 
 | Setting | Default | Shown when |
 | --- | --- | --- |

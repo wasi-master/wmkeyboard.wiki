@@ -1,9 +1,9 @@
 
 The Backup & restore screen is where you write your keyboard to a file and read one back in. This page is the field reference for every switch, button, and message on it. For the reasoning behind the merge-vs-replace split and a walkthrough of moving to a new phone, see [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore) instead.
 
-<PhoneFrame caption="The Backup & restore screen: what to include, plus the export and import buttons.">
+
   ![The Backup & restore screen: what to include, plus the export and import buttons.](assets/screens/reference/settings/backup-screen.webp)
-</PhoneFrame>
+
 
 ## Options
 
@@ -99,9 +99,9 @@ Sticker packs and icon packs default off because their images make the file larg
 | File can't be read from disk | "The app could not read that file." |
 | File doesn't decode as either format | "That file is not a WM Keyboard backup." |
 
-<PhoneFrame caption="The import confirmation dialog, listing what a backup file contains before anything is applied.">
+
   
-</PhoneFrame>
+
 
 Confirming a current-format import applies each section independently and merges or replaces depending on which one it is:
 

@@ -4,9 +4,9 @@ a switch that you, or a private-browsing tab, control. Secure fields are
 declared outright by the app you're typing into. They pause different things,
 so it's worth keeping them apart.
 
-<PhoneFrame caption="The incognito badge next to the toolbar, and the toolbox tool that turns it on.">
+
   
-</PhoneFrame>
+
 
 ## Turning incognito on
 
@@ -100,9 +100,9 @@ password boxes, visible-password fields and PIN-style number fields alike.
 Detection needs no permission and no guessing, because it reads straight off
 the field's declared input type.
 
-<PhoneFrame caption="A password field: no suggestion strip, no smart chips.">
+
   ![A password field: no suggestion strip, no smart chips.](assets/screens/privacy/secure-field-no-suggestions.webp)
-</PhoneFrame>
+
 
 A secure field switches off, for as long as it has focus:
 
@@ -148,9 +148,9 @@ it pastes straight into the field, the same as any other clip, so there's no
 reveal-in-place. Pinning one overrides all of that, because pinning is an
 explicit "keep this."
 
-<PhoneFrame caption="A sensitive clip, masked in the clipboard panel.">
+
   
-</PhoneFrame>
+
 
 **Pasting** is the other half, and it ignores the sensitivity detection
 above entirely. Paste anything into a password field (from the clipboard
@@ -165,9 +165,9 @@ controlled by **Forget after you paste a password**, on by default, under
 the rest of clipboard history rather than beside the sensitive-clip options
 below.
 
-<PhoneFrame caption="Sensitive-clip handling under Passwords & codes, both on by default.">
+
   ![Passwords & codes: sensitive-clip handling and the paste-time purge, both on by default.](assets/screens/privacy/clipboard-settings-passwords.webp)
-</PhoneFrame>
+
 
 Neither of these depends on incognito being on. They run any time the
 clipboard tool is enabled. And regardless of all of the above, nothing is

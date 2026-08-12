@@ -17,9 +17,9 @@ time, and no runtime code is involved. They only exist on Android 7.1
 (API 24), where the platform ignores the shortcuts file entirely and
 long-pressing the icon does nothing extra.
 
-<PhoneFrame caption="A settings screen reached from a launcher shortcut. This one opened straight to Themes.">
+
   ![A settings screen reached from a launcher shortcut. This one opened straight to Themes.](assets/screens/reference/settings-deep-link-destination.webp)
-</PhoneFrame>
+
 
 ## Opening a settings screen with a link
 
@@ -83,9 +83,9 @@ resolution table rather than duplicating it here. If the address doesn't
 resolve, or an `addon` link is missing its `repo` or `id` parameter, the link
 goes nowhere rather than opening a broken screen.
 
-<PhoneFrame caption="Following a wmkeyboard://repo?url=… link pre-fills the add-repository dialog, but nothing is fetched until you tap Add.">
+
   
-</PhoneFrame>
+
 
 Unlike settings links, these **are** reachable from the web: the manifest
 declares a browsable `VIEW` filter for the `addons`, `repo`, and `addon`
@@ -164,9 +164,9 @@ dialog tells you what happens next:
   theme, or that uses the older Snygg v1 syntax, is refused with a reason.
 - **Plugin** (`.wmplugin`). This one has an extra gate. See below.
 
-<PhoneFrame caption="The one-time confirm dialog shown before any file import goes through.">
+
   
-</PhoneFrame>
+
 
 A `.wmtheme.json` file has no internal tag: any JSON object decodes
 successfully to an all-defaults theme, so the file's name is the only signal
@@ -179,9 +179,9 @@ failing.
 Opening a `.wmplugin` file doesn't install it the way the other formats do;
 it's gated twice:
 
-<PhoneFrame caption="Opening a plugin file while the Plugins subsystem is off: nothing installs or runs.">
+
   
-</PhoneFrame>
+
 
 1. If the Plugins subsystem is off, the dialog just says plugins are turned
    off and how to enable them. It doesn't show the plugin's name or

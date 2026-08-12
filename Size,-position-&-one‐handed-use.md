@@ -1,9 +1,9 @@
 
 Every height, width and gap on WM Keyboard is a slider rather than a fixed number. Shrink the keyboard toward one thumb, split it down the middle for a wide screen, or detach it into a floating panel. Sizing you set for portrait carries everywhere by default, and landscape and unfolded screens can each override it, right down to scaling the whole keyboard at once.
 
-<PhoneFrame caption="The Size & position group: key height, key spacing, width and position sliders.">
+
   ![The Size & position group: key height, key spacing, width and position sliders.](assets/screens/typing/size-position-settings-overview.webp)
-</PhoneFrame>
+
 
 ## Sizing the keys
 
@@ -46,9 +46,9 @@ Tap a shape's row to expand its editor:
 - **Number row**, the one override that isn't a number at all. Landscape is what it's there for: it has the least room for a sixth row and the most need for the keys underneath it, so plenty of people run the digits in portrait and turn them off sideways.
 - **Follow portrait again**, which appears only once a shape has at least one override set. It clears every override for that shape in one tap.
 
-<PhoneFrame caption="Per-screen sizing: Landscape expanded, showing the Keyboard scale slider.">
+
   
-</PhoneFrame>
+
 
 Everything in [one-handed, split and floating](#one-handed-mode) below is global instead. It applies the same whichever screen shape you're on.
 
@@ -92,9 +92,9 @@ Each orientation gets its own three controls:
 - **Height** scales the key height down for reach, 60% to 100%, default **100%** in both orientations.
 - **Side** is which edge it docks to, Left or Right, default **Right** in both orientations.
 
-<PhoneFrame caption="One-handed mode docked to the right edge, with the flip and exit rail.">
+
   ![One-handed mode docked to the right edge, with the flip and exit rail.](assets/screens/typing/size-position-one-handed.webp)
-</PhoneFrame>
+
 
 On the keyboard itself, a narrow rail fills the space one-handed mode leaves behind. It carries two buttons: an arrow that flips the keyboard to the other edge (live, and remembered as that orientation's new default side) and a fullscreen icon that exits one-handed mode entirely.
 
@@ -108,9 +108,9 @@ Pin the **One-handed** tool to your toolbar and tapping it toggles one-handed on
 
 **Split only on wide screens** is the second one, off by default. Split is a single global switch, so turning it on in landscape leaves the keyboard split after you rotate back, where half a phone-width keyboard is close to unusable. Turn this on and the split only happens in landscape or on an unfolded screen. Portrait on an ordinary phone stays whole.
 
-<PhoneFrame caption="Split keyboard: each row divided into left and right halves with a center gap.">
+
   ![Split keyboard: each row divided into left and right halves with a center gap.](assets/screens/typing/size-position-split.webp)
-</PhoneFrame>
+
 
 ## Floating the keyboard
 
@@ -124,9 +124,9 @@ The panel's handle bar carries three controls, left to right:
 - **Drag pill**. Dragging anywhere across the middle of the handle bar moves the panel, not just the small pill drawn there. Its position is saved as a fraction of the free space around it rather than as a pixel coordinate, so it survives rotation. By default that's centered horizontally and pinned to the bottom of the available space.
 - **Resize grip**, drawn as two short diagonal lines rather than a diagonal-arrows icon, deliberately, so it doesn't read as another fullscreen button. Dragging it resizes width and height together: width tracks your finger directly, height tracks it inverted, because the grip sits on the panel's *top* bar. Drag up to grow the panel and down to shrink it.
 
-<PhoneFrame caption="The floating panel's handle bar: dock button, drag pill, and resize grip.">
+
   ![The floating panel's handle bar: dock button, drag pill, and resize grip.](assets/screens/typing/size-position-floating.webp)
-</PhoneFrame>
+
 
 Floating mode replaces the normal layout logic rather than combining with it. While it's on:
 

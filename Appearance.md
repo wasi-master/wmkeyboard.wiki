@@ -1,9 +1,9 @@
 
 The Appearance screen is where the keyboard's look comes together. It's the hub for the theme, font, and icon pickers, and it holds the sliders that shape the keys themselves and the toolbar above them.
 
-<PhoneFrame caption="The Appearance settings screen, showing Style, Keys, and Toolbar.">
 
-</PhoneFrame>
+
+
 
 ## Style
 
@@ -35,9 +35,9 @@ Three sliders that apply to every key, whatever layout is active. All three are 
 
 **Key hint font size** scales the small corner hint on a key: the character or symbol a long-press on that key types. This slider only controls their size once they're showing. The "Press and hold hints" toggle that turns the hints on or off in the first place lives on the [Key press](/wasi-master/wmkeyboard/wiki/Key-press) screen, not here. See [Key basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics) for how long-press hints work.
 
-<PhoneFrame caption="The Keys sliders: corner radius, label size, and hint size.">
 
-</PhoneFrame>
+
+
 
 ## Toolbar
 
@@ -72,9 +72,9 @@ The toolbar is the strip above the keys that carries word suggestions while you 
 | Toolbox label size | Slider, 0–16 sp (0 = follow the toolbar labels) | Follow toolbar | Sizes the captions in the toolbox on their own. At 0 the readout reads "Follow toolbar" and the captions take the toolbar's label size instead. |
 | Reset appearance *(shown only once something on this screen has moved)* | Button (confirms first) | n/a | Puts every slider and switch on this screen back to its default. Theme, font and icons are left alone: they lead to their own screens. |
 
-<PhoneFrame caption="The Toolbar group, with the confirmation dialog for turning the toolbar off.">
 
-</PhoneFrame>
+
+
 
 For the toolbox itself (pinning, reordering, and which tools work before you unlock your phone), see [Tools](/wasi-master/wmkeyboard/wiki/The-toolbar).
 

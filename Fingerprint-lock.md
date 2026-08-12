@@ -3,9 +3,9 @@ The Fingerprint lock puts a system fingerprint prompt in front of the settings s
 
 This page is the field reference. For what the keyboard stores and where, see [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device).
 
-<PhoneFrame caption="The Fingerprint lock screen: the master switch, then the screens, the delete buttons and the behaviour groups.">
+
   
-</PhoneFrame>
+
 
 ## What the lock does and does not do
 

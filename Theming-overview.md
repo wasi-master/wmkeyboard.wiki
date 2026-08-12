@@ -11,9 +11,9 @@ The theme gallery is a two-column grid: the **Default (system)** card first, the
 
 The toolbox also has a **Themes** tool that draws live mini-previews right over the keys. It carries a shortlist rather than the whole gallery. Your custom and downloaded themes always show up in it, along with whichever built-ins you pin: each built-in card in the settings gallery carries a pin that adds it to the tool or takes it out, and a fresh install starts with a spread of six. That makes the tool a quick mood switch, with a handful of favourites to flip between mid-typing and the full collection one tap away in Settings (the tool's caption says so too). The tool runs full-bleed. The toolbar row hides while it's open and its space becomes a header, with a back button on the left and the **Themes** / **Icons** tabs beside it, so the cards get the reclaimed rows. It is read-only while Auto theme is on, and equally while the active keyboard mode carries a theme of its own. The caption at the top says which of the two is holding it.
 
-<PhoneFrame caption="The theme gallery: Default (system) first, then custom themes, then built-ins.">
+
   ![The theme gallery: custom themes on top, built-in themes below.](assets/screens/themes/gallery-grid.webp)
-</PhoneFrame>
+
 
 There are 28 built-in themes. Nineteen are original WM Keyboard designs: plain colours like Ocean and Forest, gradient showcases like Nebula and the animated Sunset drift and Aurora, two shape showcases (Bubble for pill keys, Facet for cut corners), and Cyberpunk, which puts the whole feature set on screen at once. The other nine (Dracula, Nord, Solarized Dark, Solarized Light, Catppuccin Mocha, Catppuccin Latte, Catppuccin Frappé, Catppuccin Macchiato and Tokyo Night) are ports of well-known editor colour schemes. Cyberpunk is filed beside them in the source because it is written in that style, but the palette is ours. The MIT notices for the ones with upstream licences ship in the app's About screen.
 
@@ -29,9 +29,9 @@ Turn on **Material You colors** and the **Default (system)** theme pulls its pal
 
 **Mode** is a four-way switch: System, Light, Dark, or AMOLED. Like Material You colors, it controls both the settings app and the Default theme. AMOLED always renders dark, and unlike System it doesn't wait on the phone's own light/dark setting. It forces the Default theme's board to pure black. Keys and other surfaces stay near-black blended tones rather than literal black, so key edges are still visible against that board. Built-in and custom themes ignore Mode entirely. If you want an AMOLED look on a fixed palette, the built-in **Pitch black** theme gets you there with its own true-black board.
 
-<PhoneFrame caption="Mode set to AMOLED: a true-black board under the Default theme.">
+
   ![Mode set to AMOLED: a true-black board under the Default theme.](assets/screens/themes/amoled-default-theme.webp)
-</PhoneFrame>
+
 
 ## Switching automatically
 
@@ -43,9 +43,9 @@ Turn on **Material You colors** and the **Default (system)** theme pulls its pal
 
 While Auto is on, it owns the active theme completely. Tapping a card in the keyboard's own Themes tool does nothing at all, and a card tapped in the settings gallery is stored for later rather than applied, so the board keeps whichever half of the pair is due. A caption on each surface says so. Turn Auto off to pick themes manually again.
 
-<PhoneFrame caption="Auto theme on, with Sunrise and sunset chosen as the trigger.">
+
   ![Auto theme on, with Sunrise and sunset chosen as the trigger.](assets/screens/themes/auto-theme-sun.webp)
-</PhoneFrame>
+
 
 ### One theme, or a set
 
@@ -55,8 +55,8 @@ Switching to Random ticks the theme that half already showed, and the last ticke
 
 A **Change the theme** row appears once either half is random, and it decides how often a new theme comes up: every time the keyboard opens, every hour, every 6 hours, every day, every week, or only when you press Change. The theme never changes while you are typing. A new one is selected as the keyboard comes up for a new field, and the same theme stays for the whole session, so nothing moves under your hands mid-sentence. The next theme is never the one already showing, which is what makes the change worth having on a set of two or three.
 
-<PhoneFrame caption="The light theme picker in Random mode, with four themes ticked.">
-</PhoneFrame>
+
+
 
 ## Options
 

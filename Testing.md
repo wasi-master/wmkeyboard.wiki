@@ -56,9 +56,9 @@ Even the modules that look closest to framework-free aren't. `core/icons`, `core
 
 ## Testing on a device
 
-<PhoneFrame caption="Settings → About → Diagnostics: filterable app log, crash records, and a one-tap report export.">
 
-</PhoneFrame>
+
+
 
 Once you've [built and installed](/wasi-master/wmkeyboard/wiki/Building-from-source) a flavor, set WM Keyboard as your active input method before you test gesture or layout changes. To check which IME is currently active, run `adb shell dumpsys input_method | grep mCurId`.
 

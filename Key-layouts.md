@@ -8,9 +8,9 @@ Don't confuse this with [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-si
 
 </details>
 
-<PhoneFrame caption="The Key layouts screen: your own layouts, the two import rows, and the enabled built-ins.">
+
   
-</PhoneFrame>
+
 
 ## Managing your layouts
 
@@ -44,9 +44,9 @@ Tapping the row itself (not a button) opens the visual editor.
 - On a layout under **Your layouts**, the button is always Delete: `Delete <name>?`, which reads "The app deletes this layout. If the layout is on under Languages, the app turns it off and the keyboard goes back to QWERTY."
 - On a **Built in** row, editing a shipped layout doesn't fork a new one, since your changes are stored as an override under that same built-in id. So the button only appears once there's an override to drop, and it reads Reset instead of Delete: `Reset <name>?`, which reads "The app discards your changes to this built-in layout. The original grid comes back. Nothing else changes." An untouched built-in row has no button here at all.
 
-<PhoneFrame caption="Confirming a reset on an edited built-in layout.">
+
   
-</PhoneFrame>
+
 
 WM Keyboard ships **412 layouts** in total: 18 compiled built-ins and 394 JSON asset layouts covering the long tail of languages and scripts. The built-ins are QWERTY plus its English alternates like Dvorak and Colemak, Avro/Probhat/Jatiya for Bangla, and one-off grids for languages like French, Korean, Russian, Arabic, Greek, Hebrew and Hindi. Only a handful show up here at once, so see [Options](#options) for which ones a fresh install enables.
 
@@ -54,9 +54,9 @@ WM Keyboard ships **412 layouts** in total: 18 compiled built-ins and 394 JSON a
 
 Tap any enabled layout's row to open **Edit layout**. The grid is rendered with your actual theme, key shape and font, so what you edit is what you'll type on. It's always drawn left-to-right whatever your locale, since a key's serialized row order has to match "move right" and "move left" consistently. Keys whose action is "switch layout" or "emoji panel" draw the same monochrome icon the keyboard draws rather than the emoji stored as their label, in the grid and in the reorder dialog alike.
 
-<PhoneFrame caption="The visual layout editor: the Letters layer, a key selected, and its row action bar.">
+
   
-</PhoneFrame>
+
 
 ### The layout's identity
 
@@ -91,9 +91,9 @@ A closing caption sits under the whole screen, and which one you get depends on 
 
 ### The key edit sheet
 
-<PhoneFrame caption="The key edit sheet: label, output, action, width, and long-press alternates.">
+
   
-</PhoneFrame>
+
 
 Tapping a key opens a bottom sheet headed "Row *N*, key *M*", with, in order:
 
@@ -135,9 +135,9 @@ Behind that sits a second, separate pass that repairs rather than reports. It fo
 
 ## The raw JSON editor
 
-<PhoneFrame caption="The Layout JSON screen: the stored layout as text, with syntax highlighting.">
+
   
-</PhoneFrame>
+
 
 **Layout JSON** opens from the editor's "Edit as JSON" row, and it covers anything the grid editor has no control for. It's a single text field, syntax-highlighted, between 240dp and 420dp tall and scrolling inside itself, pre-filled with the layout exactly as it's stored.
 

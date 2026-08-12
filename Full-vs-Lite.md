@@ -1,9 +1,9 @@
 
 WM Keyboard builds as two APKs from the same source. <Flavor edition="full" /> bundles on-device machine learning for handwriting, scanning, grammar checking, offline voice, and a local AI model. <Flavor edition="lite" /> drops all of it for a much smaller download. Everything else (typing, prediction, themes, languages, privacy) is identical between them.
 
-<PhoneFrame caption="The Tools panel on a Full build: Handwriting, Text scan, QR & barcode, Document scanner and Grammar check all appear.">
+
   
-</PhoneFrame>
+
 
 ## What Lite leaves out
 
@@ -23,9 +23,9 @@ The document scanner has a second condition on top of the flavor. It's an activi
 
 Handwriting carries one nuance of its own. Even on Full, its "Handwrite with swipes" option (draw letters instead of gliding) appears only once you've turned on gesture typing, because handwriting a swipe needs the same recognition model.
 
-<PhoneFrame caption="The same panel on a Lite build: those five tiles are gone, not grayed out.">
+
   
-</PhoneFrame>
+
 
 See [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting), [Scanner](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)), and [Grammar check](/wasi-master/wmkeyboard/wiki/Grammar-check) for what each tool does in detail.
 
@@ -54,9 +54,9 @@ Lite is a smaller build, not a more private one. Every Full-only feature already
 
 **About / App / Version**
 
-<PhoneFrame caption="Settings → About → Version names the flavor, build type, and version code.">
+
   
-</PhoneFrame>
+
 
 The Version row reads the build's own flavor name, so it shows "Full build (release) · code …" or "Lite build (release) · code …" alongside the version number. There's a quicker visual check, though. Open the toolbox. If Handwriting, Text scan, QR & barcode scanner, Document scanner and Grammar check are all there, you're on Full. If they're missing, you're on Lite.
 

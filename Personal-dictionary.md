@@ -1,9 +1,9 @@
 
 WM Keyboard quietly builds a private, on-device vocabulary out of what you actually type: names, slang, abbreviations, anything the bundled dictionary doesn't know. Every word in it becomes safe from autocorrect, out of the box from the very first time you type it. You can review that vocabulary, add to it or remove from it by hand, and wipe it entirely, all from Settings.
 
-<PhoneFrame caption="The Personal dictionary screen: learned and manually-added words, most-used first.">
+
   ![The Personal dictionary screen: learned and manually-added words, most-used first.](assets/screens/smart/personal-dictionary-list.webp)
-</PhoneFrame>
+
 
 ## What gets learned, and how strongly
 
@@ -40,9 +40,9 @@ Every word you've typed or added sits in one list, sorted by how often it's been
 
 Words are capped at 32 characters, counted after the word is lowercased. Anything longer is dropped on the floor by both paths: typing it teaches nothing, and **Add word** closes the dialog as though it worked while the list stays exactly as it was. There's no error and no warning, so if a long entry never turns up in the list, count the characters.
 
-<PhoneFrame caption="Adding a word by hand from the Add word dialog.">
+
   ![Adding a word by hand from the Add word dialog.](assets/screens/smart/personal-dictionary-add.webp)
-</PhoneFrame>
+
 
 Every add or remove here updates a version marker the running keyboard watches. If the keyboard is open in another app while you edit the list, it reloads your change instead of silently overwriting it the next time it saves. Before you've typed or added anything, the screen reads "Nothing here yet. Words appear as you type, if 'Learn from typing' is on in Privacy. You can also add a word above."
 
@@ -58,9 +58,9 @@ It reaches wider than this word list. Five files are cleared together, because e
 
 Like an add or a remove, the delete bumps the version marker a running keyboard watches, so a session open in another app re-reads your vocabulary from disk instead of saving the old copy back over the wipe. Typing statistics live under their own folder and aren't touched. Clear those from the Statistics screen instead.
 
-<PhoneFrame caption="The 'Your data' group on the Privacy screen, with the delete button and its confirmation.">
+
   
-</PhoneFrame>
+
 
 <details>
 <summary><b>This does empty the list on this page</b></summary>
@@ -78,9 +78,9 @@ Your personal dictionary is a single JSON file in the app's private storage, nev
 - **Android's own backup is opt-in.** Turning on "Back up with Android" includes your whole keyboard, learned words included, in Android's standard app-data backup and phone-to-phone transfer.
 - **A manual export leaves it out by default.** The Backup & restore screen's "Dictionary" section covers your personal vocabulary and next-word patterns, and it starts unchecked. A settings file you export and share out of habit carries no typing data along unless you deliberately opt in. Restoring that section does signal a running keyboard to reload, the same as adding or removing a word does.
 
-<PhoneFrame caption="The Dictionary section of a manual export, off by default.">
+
   
-</PhoneFrame>
+
 
 See [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields) for the rest of how incognito and secure fields work, and [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore) for the full export/restore and Android-backup picture.
 

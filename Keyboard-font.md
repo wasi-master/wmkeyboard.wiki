@@ -1,9 +1,9 @@
 
 The keyboard font screen picks the typeface for key labels, the suggestion strip, and the keyboard's own panels. You pick one per script: English, Bengali, and every other script your enabled languages write in.
 
-<PhoneFrame caption="The Keyboard font screen: English font section with Google Fonts, each row previewed in its own face.">
+
   
-</PhoneFrame>
+
 
 ## Options
 

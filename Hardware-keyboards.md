@@ -1,9 +1,9 @@
 
 Plug in a Bluetooth or USB keyboard and WM Keyboard keeps running underneath rather than getting out of the way. Autocorrect, suggestions and transliteration all work on physical keystrokes exactly as they do on the soft keys. A leader key opens any tool without your hand leaving the keys.
 
-<PhoneFrame caption="Typing on a physical keyboard: a word underlined mid-correction in the field.">
+
   
-</PhoneFrame>
+
 
 ## Typing on a physical keyboard
 
@@ -40,9 +40,9 @@ The badges spell their modifier out, `Ctrl+2` and `Shift+Q`, because those are t
 
 **Typing / Physical keyboard / Time to press a key** sets how long they stay up: eight seconds by default, anywhere from one to thirty. Keep it long while you're learning them and short once you aren't. The keyboard does nothing else until the time runs out or you press a key.
 
-<PhoneFrame caption="Hotkey badges under the toolbar icons after double-tapping Ctrl.">
+
   
-</PhoneFrame>
+
 
 <KeyCap>T</KeyCap> still opens the full toolbox from anywhere, and <KeyCap>?</KeyCap> opens the cheat sheet: a complete legend of every key, including the tools that aren't on screen to wear a badge. While the badges are up, a small `? for all keys` pill in the bottom-right corner points at it. The legend has a close button of its own, so you're never stuck in it without a keyboard.
 
@@ -77,9 +77,9 @@ The default letter for each tool is close to its own initial, wherever that lett
 
 Open **Tool shortcuts list** to change any of it. (The screen is reachable only while Tool shortcuts is on.) Tap the shortcut key row to pick a different double-tapped modifier, <KeyCap>Ctrl</KeyCap>, <KeyCap>Alt</KeyCap> or <KeyCap>Shift</KeyCap>, or to capture an arbitrary chord live from an attached keyboard. Tap any tool's row to type a new single letter or digit for it. **Reset to defaults** puts every letter and the shortcut key itself back the way they started.
 
-<PhoneFrame caption="The Tool shortcuts list screen: every tool with the letter that opens it.">
+
   ![The Tool shortcuts list screen: every tool with the letter that opens it.](assets/screens/typing/hardware-shortcuts-list.webp)
-</PhoneFrame>
+
 
 <KeyCap>T</KeyCap> and <KeyCap>?</KeyCap> are reserved and can never be bound to a tool: they always open the toolbox and the cheat sheet, respectively. The full binding table and cheat sheet also live in [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).
 
@@ -135,9 +135,9 @@ The grammar strip is navigable too, with one difference. You're usually mid-sent
 
 A few tools work by typing rather than highlighting. The calculator and the unit and currency converters take digits and operators straight from the physical keys (type `2*3` and the display shows `2×3`), and in the calculator <KeyCap>Enter</KeyCap> is the <KeyCap>=</KeyCap> key. The text-editing and numpad panels stay touch-only on purpose, since a physical keyboard already does everything they offer. The compass, level and moon phase have no buttons at all, and the handwriting canvas is for fingers and pens.
 
-<PhoneFrame caption="The focus ring highlighting a result inside an open panel after an arrow-key press.">
+
   
-</PhoneFrame>
+
 
 **Typing / Physical keyboard / Esc closes the tool**
 

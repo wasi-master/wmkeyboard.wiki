@@ -3,9 +3,9 @@ The Permissions screen is an inventory, not a setup wizard. Every feature that n
 
 This page is the field reference. For what each permission is actually used for, and what refusing costs you, see [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Permissions).
 
-<PhoneFrame caption="The Permissions screen: runtime permissions, special access, and the ones that come with the install.">
+
   
-</PhoneFrame>
+
 
 ## Options
 

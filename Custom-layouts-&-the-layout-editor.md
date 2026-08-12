@@ -1,9 +1,9 @@
 
 A layout is the key grid itself: which key sits where, what it types, what its long-press alternates are. WM Keyboard ships 1,274 of them, and every one is editable: rearrange a few keys, add a Ctrl key for a terminal app, or build a language layout from scratch, then share the result as a file.
 
-<PhoneFrame caption="The Key layouts screen: your own layouts, the shipped set, and the two import rows.">
+
   
-</PhoneFrame>
+
 
 ## Editing a layout
 
@@ -11,9 +11,9 @@ Layouts of your own are always listed, on or off. Shipped ones appear once you'v
 
 **Start a new layout** is the first row under Your layouts, for a grid that isn't a rearranged anything. It builds an empty four-row skeleton and opens it. Only the plain character keys are cleared, so enter, shift, space and delete keep the grid usable while you fill it in.
 
-<PhoneFrame caption="The visual layout editor, showing the Letters layer with a key selected.">
+
   
-</PhoneFrame>
+
 
 A layout has up to nine layers (Letters, Symbols, Symbols 2, Number, Phone, Date, Time, Date & time, and Fn), switchable with tabs across the top. None of them has to be defined. Any layer you leave untouched falls back to the built-in grid for it, the shipped QWERTY's, so a layout that only rearranges letters still gets a working number pad and symbol page without you drawing three hundred keys yourself. Letters gets one extra guarantee the others don't, though. See [Details & edge cases](#details--edge-cases). A pencil icon on a tab marks a layer this layout has authored its own copy of. An unauthored tab shows the built-in grid live, with a note that editing it will fork a copy just for this layout.
 
@@ -25,9 +25,9 @@ Keys set to "switch layout" or "emoji panel" draw an icon in the grid rather tha
 
 Tap any key to open its edit sheet:
 
-<PhoneFrame caption="The key edit sheet: label, output, action, width, and long-press alternates.">
+
   
-</PhoneFrame>
+
 
 - **Label**: what's drawn on the key.
 - **Output**: what it actually types; leave it blank and it types the label.
@@ -62,9 +62,9 @@ Your phone grid is what the editor shows and what you're editing. The tablet key
 
 The layout's **name**, its **language** and its **typing method** used to live here too. All three are rows in the grid editor now, so a duplicate can be renamed and re-languaged without touching the JSON. The language picker is the same searchable registry dialog the foreign-layout import uses, and the language is what picks the dictionary, autocorrect, script rules, dictation and shift behaviour for the grid. Typing method defaults to *follow the language*, which is right for almost every layout. Override it only when one language has both a phonetic and a direct grid.
 
-<PhoneFrame caption="The raw JSON editor, with syntax highlighting and an Apply button.">
+
   
-</PhoneFrame>
+
 
 This screen works differently from the grid editor. It's a draft with an explicit **Apply** button rather than autosave, because half-typed JSON isn't a valid layout and there's nothing sensible to save as you type. The text starts as your layout, JSON-encoded. Applying it parses the text, and invalid JSON shows "That is not valid layout JSON." and stops there. A valid parse always keeps the id you were already editing, so pasting a different layout's id in is deliberately ignored and you can't overwrite a different layout by accident. It then runs the result through the same repair pass used on import (see below) and shows what got fixed. If nothing needed fixing, the screen closes for you. If something did, it stays open so you can see the changes before leaving.
 

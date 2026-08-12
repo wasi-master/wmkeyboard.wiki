@@ -3,9 +3,9 @@ WM Keyboard looks like a normal keyboard until you need more. Then a toolbar, a 
 
 ## The anatomy
 
-<PhoneFrame caption="Fresh install: the top bar shows pinned tools, not an empty suggestion strip, until you type something.">
+
   
-</PhoneFrame>
+
 
 The keyboard is built from a small set of stacked bars, plus the key area itself:
 
@@ -18,9 +18,9 @@ Don't confuse this opt-in symbol *row* with the `?123` key, which cycles the who
 
 ## Using the toolbar
 
-<PhoneFrame caption="The toolbar: back-to-keyboard chevron, the Toolbox launcher, then your pinned tools.">
+
   
-</PhoneFrame>
+
 
 Reading left to right, the toolbar has:
 
@@ -32,9 +32,9 @@ Out of the box a phone pins three tools: **Emoji**, **Clipboard**, and **Setting
 
 Everything else (GIFs, translation, the calculator, sensors, scanners, and dozens more) lives one tap away in the Toolbox grid, four columns wide and ordered roughly by how often people reach for each tool. The Toolbox's first-run hint explains the gesture. Hold a tool in the grid and drag it onto the toolbar to pin it. Drag a tool inside the grid to reorder it. Drag a pinned tool back down into the grid to unpin it.
 
-<PhoneFrame caption="The Toolbox grid: every enabled tool, four to a row, drag to pin or reorder.">
+
   
-</PhoneFrame>
+
 
 During onboarding you can widen this from a "Recommended" starter set to everything. That only changes which tools are *available* in the Toolbox. It adds nothing to the pinned bar. To keep more tools within one tap, drag them up yourself. See [Tools overview](/wasi-master/wmkeyboard/wiki/The-toolbar) for what each one does, and **Tools** to manage the enabled set later.
 
@@ -44,9 +44,9 @@ Tap a tool and the key area almost always becomes that tool's panel. The keyboar
 
 ## Long-press for more
 
-<PhoneFrame caption="Long-pressing a key with alternates pops up the accented and symbol variants.">
+
   
-</PhoneFrame>
+
 
 Long-press is the keyboard's "there's more here" gesture in a few different places:
 
@@ -59,9 +59,9 @@ Two more long-press behaviors have switches of their own, both under **Key press
 
 ## Getting to settings
 
-<PhoneFrame caption="The Settings tool opens the full settings app to its home screen.">
+
   ![The Settings tool opens the full settings app to its home screen.](assets/screens/start/settings-entry.webp)
-</PhoneFrame>
+
 
 There are three ways to reach the settings app from the keyboard itself:
 

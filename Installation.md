@@ -55,9 +55,9 @@ These are the sizes GitHub shows on the release page, so they match what you see
 
 The build produces one APK per CPU architecture only when `wmkb.splitApks` is on, which is how the release APKs above are made. With the flag off, a release build packs all three architectures into one APK, and a debug build carries `arm64-v8a` alone. See [Building from source](/wasi-master/wmkeyboard/wiki/Building-from-source) for the full set of build flags.
 
-<PhoneFrame caption="First launch after install, before the setup wizard starts.">
+
   
-</PhoneFrame>
+
 
 ## Choosing an edition
 

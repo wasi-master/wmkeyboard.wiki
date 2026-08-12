@@ -295,10 +295,12 @@ repository fills it in for you, and `tools/validate.py` checks it.
 
 ## Where to next
 
-<CardGrid>
-	[API reference](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/Plugin-API-reference) - Every widget, event and function.
-	[Permissions](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions) - How to ask for storage, and why that is the only thing to ask for.
-</CardGrid>
+
+	- [**API reference**](/wasi-master/wmkeyboard/wiki/Plugin-API-reference)
+  Every widget, event and function.
+	- [**Permissions**](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions)
+  How to ask for storage, and why that is the only thing to ask for.
+
 
 Also worth a look: the **UI Kitchen Sink** demo. It puts every widget on screen
 at once, with a live log of the events they produce.

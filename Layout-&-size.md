@@ -1,9 +1,9 @@
 
 The Layout & size screen collects every physical dimension WM Keyboard's keys can take: a digit row, key and row heights, per-screen-shape overrides, and one-handed, split and floating modes. The groups below appear in the same order they do on screen. This page is the field reference. The linked guides carry the reasoning and walk through each group in more depth.
 
-<PhoneFrame caption="The Layout & size screen, opening on the Number row and Symbols layer groups.">
+
   
-</PhoneFrame>
+
 
 You can reach this screen from the home screen's **Layout & size** tile, from Accessibility → Touch → **Key size & spacing**, or from the **Split**, **Floating**, and **One-handed** toolbar tools' own Options panels, each of which has an **All layout & size settings** row.
 
@@ -93,9 +93,9 @@ The Size & position values above are your portrait sizes, and the in-app caption
 
 A **Follow portrait again** row appears at the bottom of the editor once any field is set, clearing the whole override back to "Follows portrait" in one tap.
 
-<PhoneFrame caption="A Per-screen sizing row expanded, with Keyboard scale and the other override sliders.">
+
   
-</PhoneFrame>
+
 
 **Keyboard scale** has no portrait equivalent. It's a whole-keyboard multiplier that only exists on these three override shapes. It earns its keep on a foldable, whose roomy inner display often wants a smaller keyboard than the cover screen. **Font size** here is the same field as **Key label font size** under [Appearance settings](/wasi-master/wmkeyboard/wiki/Appearance). This screen doesn't own it, but you can still give it a different value per screen shape from here. **Number row** is the one override that isn't a number, and landscape is what it's for: least room for a sixth row, most need for the keys under it.
 
@@ -121,9 +121,9 @@ A **Follow portrait again** row appears at the bottom of the editor once any fie
 
 One-handed mode tunes separately per orientation. The rail's arrow inside the keyboard flips the side, and it remembers the answer here for whichever orientation you're in. Split divides every row into left and right halves with a gap between them, and **Split only on wide screens** holds that back until you're in landscape or on an unfolded screen, so rotating out of landscape doesn't leave a portrait phone split in two. Floating detaches the keyboard into a movable, resizable panel. While it's active it replaces the width, position and bottom-padding logic above, though split still works alongside it.
 
-<PhoneFrame caption="One-handed mode set to Right, with the Portrait width, height, and side sliders below it.">
+
   
-</PhoneFrame>
+
 
 Full detail on all three (plus the floating panel's drag pill and resize grip) is on [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use).
 
@@ -141,9 +141,9 @@ Full detail on all three (plus the floating panel's drag pill and resize grip) i
 
 **Swap the comma and 🌐 keys** is on by default. Without it the bottom row reads `?123` · `,` · 🌐 · space · `.` · ⏎; with it the two keys either side of the spacebar trade places, so it reads `?123` · 🌐 · `,` · space · `.` · ⏎. It's a straight positional swap and it runs after the emoji rewrites, so whichever of the two you turned into an emoji key travels with its slot. On the default settings that puts the emoji key in the outer position and the comma next to the spacebar. It applies to every layout, imported and custom ones included, and to the symbol layers too, so the row doesn't reshuffle on the way into `?123`.
 
-<PhoneFrame caption="The Bottom-row keys group: Comma key opens emoji and Emoji key instead of the globe key.">
+
   
-</PhoneFrame>
+
 
 See [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) and [Opening the emoji panel](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search) for what each toggle changes in daily use.
 

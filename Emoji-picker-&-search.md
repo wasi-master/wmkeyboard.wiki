@@ -1,9 +1,9 @@
 
 The emoji panel does more than lay emoji out in a grid. Search understands synonyms and typos in English and Bangla, every toned emoji remembers the variant you last picked for it, and your favourites and recents ride at the front of their own tab.
 
-<PhoneFrame caption="The emoji panel open over a text field, with the search icon, tab strip, and category grid.">
+
   
-</PhoneFrame>
+
 
 ## Opening the panel
 
@@ -32,9 +32,9 @@ Tap the magnifying-glass tab at the start of the tab strip. The panel switches i
 
 The pill is not a text field you type into directly. Tap it, and the letter keys underneath become a query editor: what you type appends to the pill instead of going to your document, and the keyboard's own backspace key deletes from the pill. A small backspace icon inside the pill deletes from your actual text field instead, without leaving search. Tapping the pill again unlatches typing, and the tab strip returns once the query is empty, so backspacing your query away is the way back to browsing.
 
-<PhoneFrame caption="Typing 'cat' and 'বিড়াল' in the panel's search field, both surfacing the same cat emoji.">
+
   
-</PhoneFrame>
+
 
 Search understands more than an exact keyword match, layered in this order, where matches on more than one query word add up:
 
@@ -53,15 +53,15 @@ English and Bangla keywords are merged into the same index, so a query never nee
 
 Long-press any emoji in the panel grid (search results included) to open its variant popup. If **Emoji / Emoji panel / Emoji descriptions** is on (the default), the popup opens with the emoji's name at the top, so near-identical faces are easy to tell apart.
 
-<PhoneFrame caption="Long-pressing a toned emoji opens six variants: the neutral base plus five Fitzpatrick tones.">
+
   
-</PhoneFrame>
+
 
 Most toned emoji offer a single row of six choices: the neutral base plus five Fitzpatrick skin tones. Tap any one to insert it. A small number of two-person emoji, like 🤝 and 👫, open a dual-tone picker instead. It has two independent swatch rows, one per person, so each side of a handshake or hug can carry its own tone.
 
-<PhoneFrame caption="The dual-tone picker for 🤝, with independent skin tones for each hand.">
+
   
-</PhoneFrame>
+
 
 Whichever variant you tap becomes that emoji's new default. The picker remembers your last choice per emoji and shows it from then on, in the grid and in your recents. Two settings shape how tones work everywhere else:
 
@@ -77,15 +77,15 @@ Emoji with gender or role variants (a runner shown as 🏃‍♀️ or 🏃‍�
 
 The first tab in the panel shows your history, once you have at least one recent or favourited emoji. **History tab** chooses what fills it. **Recent** orders by when you last used an emoji, and **Most used** ranks by frequency. Favourited emoji are pinned to the front either way.
 
-<PhoneFrame caption="The history tab with favourites pinned first, and the long-press options for a starred emoji.">
+
   
-</PhoneFrame>
+
 
 Long-press any emoji to star it as a favourite from the same popup used for skin tones: the star toggle sits right above the variant grid. Once you have two or more favourites, a **Reorder favourites** row appears in that popup too, opening a drag-to-reorder list so you can put your most-used ones first.
 
-<PhoneFrame caption="Dragging a favourite into a new position in the reorder list.">
+
   
-</PhoneFrame>
+
 
 Long-pressing a cell on the history tab specifically also offers **Remove from recents**, for pulling a one-off emoji back out without waiting for it to age off the list. For clearing the whole list at once:
 
@@ -101,9 +101,9 @@ Around 880 emoji have an animated version published by Google as part of [Noto A
 
 The button only appears once the animation has loaded, so no control ever offers to send something you haven't seen. The popup stays open afterward, preview and all, so you can fire off two in a row or pick a skin tone next.
 
-<PhoneFrame caption="Long-pressing 😀 shows its animation looping, over the send button.">
+
   
-</PhoneFrame>
+
 
 Two files exist for every animation, and the popup uses them for different jobs. Opening it fetches the WebP (around 350 KB) to loop in the preview. Pressing the button fetches the GIF (around 800 KB) and sends that. Long-press is also how you reach skin tones and favourites, so most long-presses send nothing and shouldn't cost the larger file. The GIF is what goes out because an app that accepts `image/webp` may still draw only its first frame, which would make a "send animated emoji" button a liar.
 

@@ -1,9 +1,9 @@
 
 The suggestion blacklist is a list of words you never want offered back to you. A nickname you don't want autocompleted for a stranger, a correction you're tired of seeing, anything at all. Add a word to it and the keyboard keeps it out of the suggestion strip and out of autocorrect for good, while still letting you type and send it yourself whenever you choose to.
 
-<PhoneFrame caption="The suggestion blacklist editor, reached from Typing settings.">
+
   ![The suggestion blacklist editor, reached from Typing settings.](assets/screens/smart/blacklist-editor.webp)
-</PhoneFrame>
+
 
 ## Adding and removing words
 
@@ -13,9 +13,9 @@ Tap **Add word** at the top of the editor. A dialog opens with a single **Word**
 
 The list itself is sorted alphabetically, with a plain trash icon on each row to remove one. Once the list has at least one word in it, a **Clear the blacklist** row appears above it, which empties the whole list after a confirmation. There's no long-press-to-blacklist gesture on the suggestion strip. The editor screen is the only way in or out.
 
-<PhoneFrame caption="Adding a word to the blacklist from the Add word dialog.">
+
   ![Adding a word to the blacklist from the Add word dialog.](assets/screens/smart/blacklist-add-dialog.webp)
-</PhoneFrame>
+
 
 Before you add anything, the screen shows "No words in this list yet. Add a word above." The row back on the Typing screen reads "Words to never suggest or autocorrect to." Once the list has entries, that row's subtitle switches to a running count instead, like "3 words never suggested."
 

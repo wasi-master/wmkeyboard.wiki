@@ -1,9 +1,9 @@
 
 The Rows & bars screen controls the strip of rows that can stack above the key grid. You turn the symbol row on here, reorder the rows, and edit which characters each symbol set offers. This page is the field reference. For the reasoning behind each option, read [Modes & the symbol row](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) instead.
 
-<PhoneFrame caption="The Rows & bars screen: Symbol row, Row order, and Symbol sets groups.">
+
   
-</PhoneFrame>
+
 
 ## Options
 
@@ -54,9 +54,9 @@ One row per set, built-in sets first in their shipped order, then any custom set
 
 All five ship enabled, and Punctuation is the set the row's picker opens on the first time you use it. Unchecking a set's box removes it from the row's picker; the app won't let the last checked box go to zero, so at least one set always stays available. There are no custom sets by default. **New symbol set** at the bottom of the group adds one from scratch.
 
-<PhoneFrame caption="The Symbol sets group, with the edit icon open on Coding.">
+
   
-</PhoneFrame>
+
 
 #### Editing a symbol set
 

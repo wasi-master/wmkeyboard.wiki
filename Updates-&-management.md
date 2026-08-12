@@ -1,9 +1,9 @@
 
 Installing an addon isn't the end of the story. Repositories publish new versions, get removed, or occasionally disappear out from under you. This page covers how WM Keyboard notices any of that, and exactly what an update or an uninstall does and doesn't touch.
 
-<PhoneFrame caption="A repository's catalogue, with an Update chip on a card that has a newer version available.">
+
   
-</PhoneFrame>
+
 
 ## Checking for updates
 
@@ -23,9 +23,9 @@ There's no separate "update" action. Installing an addon you already have *is* t
 
 Because each install gets a freshly generated local ID, an update is really delete-old-then-install-new rather than a patch. If the addon you're updating was the one currently in use (your active theme, your selected icon pack, an enabled layout, and so on), the update re-applies it automatically under its new ID with no prompt, since you never asked to stop using it. If it wasn't already in use, updating doesn't prompt you to start using it either. That "installed, use it now?" prompt only ever appears the first time you install something new.
 
-<PhoneFrame caption="An addon's detail page: Update, Uninstall, and a button to jump to where it's used.">
+
   
-</PhoneFrame>
+
 
 Checksums (`sha256`) are optional for every addon type but one. A [plugin](/wasi-master/wmkeyboard/wiki/WM-Keyboard-plugins) is executable code, so its manifest entry must carry a checksum or the install is refused outright. "Unverified" isn't a state code gets to be in the way a theme or a word list can.
 

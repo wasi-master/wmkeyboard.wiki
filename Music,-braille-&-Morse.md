@@ -1,9 +1,9 @@
 
 Four entries in the language catalogue are notation systems rather than spoken languages: musical notation, chorded braille, Morse code, and the International Phonetic Alphabet. Each behaves exactly like a language (its own layout, its own switch-ring slot, its own settings screen), but what you're typing is notation, not prose. [Fancy text](/wasi-master/wmkeyboard/wiki/Fancy-text) is the one other entry that isn't a language, and it gets its own page.
 
-<PhoneFrame caption="Musical notation active in a text field: note durations, rests, and clefs on the key grid.">
+
   
-</PhoneFrame>
+
 
 ## Musical notation
 
@@ -27,9 +27,9 @@ Music notation is uncased, so there's no shift key, and it doesn't compose. Ever
 
 Press a dot key and it fires immediately. Braille dots have no long-press timer, unlike every other key in the app: the press itself is gathered into the chord, with no wait to see whether it turns into a hold. As you hold more dots down, they accumulate into a pending cell. The cell commits the instant your last finger lifts, however many dots you pressed and in whatever order.
 
-<PhoneFrame caption="Braille active: chording dots 1 and 4 together commits the letter c.">
+
   
-</PhoneFrame>
+
 
 Decoding follows uncontracted Grade-1 English braille: the standard a–z cells, a punctuation set (comma, semicolon, colon, period, exclamation and question marks, apostrophe, hyphen), dot 6 alone as a capitalize-next-letter indicator, and dots 3-4-5-6 together as a number-mode indicator that turns the following cells into digits until a non-digit cell ends it. A cell that doesn't match any of those falls back to committing the raw Unicode braille pattern itself, so no chord you type is ever silently dropped. It's also a way to enter Braille Patterns block characters that Grade-1 doesn't otherwise cover.
 
@@ -45,9 +45,9 @@ If you switch fields, switch layouts, or open a panel mid-chord, the half-finish
 
 Tap dots and dashes to build up a sequence. Stop for a moment and it decodes and commits on its own. Tables cover the letters, digits, and common punctuation from the ITU-R M.1677-1 international Morse standard.
 
-<PhoneFrame caption="Typing morse: the strip shows the sequence so far and, live, the letter it currently spells.">
+
   
-</PhoneFrame>
+
 
 While a sequence is pending, it takes over the suggestion strip: a centered readout of the sequence in ·/− glyphs, with the letter it currently decodes to spelled out alongside it whenever the sequence so far is itself a valid code (for example `··   i`, one dot short of `s`). It's the same idea as the accent hint that appears above a dead-key in progress on other layouts, just for Morse. Pressing any key other than dot, dash, backspace, or shift flushes whatever's pending first, so the timer never races your next keystroke.
 
@@ -96,9 +96,9 @@ None of the four are enabled on a fresh install. What you start with is read off
 
 None of the four gets a **Numerals** group. That group only appears for a language whose own digits aren't `0-9`, and all four use plain Latin digits, so there is nothing to choose and the group isn't drawn.
 
-<PhoneFrame caption="Add language: searching “morse” finds Morse code in the full catalogue.">
+
   
-</PhoneFrame>
+
 
 Once enabled, a notation layout takes a slot in the normal switch ring exactly like any language: cycle to it with the <KeyCap>🌐</KeyCap> key or a spacebar swipe. See [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) for how the cycle itself works. Nothing about it changes for a notation layout. For the language catalogue in general (search, numerals, "also suggest from," and everything else every language screen shares), see [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview).
 

@@ -1,9 +1,9 @@
 
 Translate opens a small typing window right above the keys. Type a sentence, watch the translation appear as you go, then send it to your field with a tap. It never reads what's already in the field. It translates whatever you type into the panel itself, so it works the same in a chat app, a note, or a search bar.
 
-<PhoneFrame caption="The Translate panel mid-translation, target-language chip and the Insert/Replace actions below it.">
 
-</PhoneFrame>
+
+
 
 ## Using it
 

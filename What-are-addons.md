@@ -1,9 +1,9 @@
 
 Addons are how the keyboard grows past what ships in the app. Themes, layouts, dictionaries, fonts and sounds can all come from anyone who can host a JSON file. You add a repository by its URL, browse what it lists, and install straight from the phone. No app store, no build step, no account.
 
-<PhoneFrame caption="The Addons screen: repositories you've added, plus everything you've installed from them.">
+
   
-</PhoneFrame>
+
 
 ## What you can install
 
@@ -52,9 +52,9 @@ A few rules keep that trust model intact even before an addon reaches your devic
 - **Checksums, verified when present.** A repository can publish a `sha256` for any file. If it does, the app verifies it after download and refuses the install on a mismatch.
 - **Size caps are enforced mid-download.** A download that exceeds its type's limit (the table above) is aborted in flight rather than flagged after the fact.
 
-<PhoneFrame caption="A plugin's detail page shows what it can do before you install it. This is the one addon type that isn't pure data.">
+
   
-</PhoneFrame>
+
 
 Plugins are the sole exception: they carry Lua that actually runs. That code is sandboxed with no way to read what you type and no access to the text field, the clipboard, or the network. The sandbox has no such API to withhold in the first place. A plugin can ask for local on-device storage and nothing else, and because nothing in the sandbox can reach the network, whatever it stores can't leave the device either.
 

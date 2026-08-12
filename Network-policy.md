@@ -5,9 +5,9 @@ off. A set of optional tools do reach the internet, each one only while
 you're actively using it. Automatic backup runs on a timer too, if you set
 one up. This page is the complete list of what goes where.
 
-<PhoneFrame caption="The Tools screen: every tool has its own Enabled switch, on by default.">
+
   ![The Tools screen: every tool has its own Enabled switch, on by default.](assets/screens/privacy/tools-enabled-switches.webp)
-</PhoneFrame>
+
 
 ## What each tool sends, and when
 
@@ -79,9 +79,9 @@ confirmations of that.
 
 ## The services behind them
 
-<PhoneFrame caption="AI tool settings: a self-hosted Ollama or LM Studio server address, with the plain-HTTP disclosure below it.">
+
   ![AI tool settings: a self-hosted Ollama or LM Studio server address, with the plain-HTTP disclosure below it.](assets/screens/privacy/ai-ollama-plain-http.webp)
-</PhoneFrame>
+
 
 "Google Translate" is really two different endpoints, and it's worth being
 precise about which one you're using. With no key, WM Keyboard calls

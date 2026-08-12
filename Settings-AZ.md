@@ -1,9 +1,9 @@
 
 WM Keyboard's settings app opens on a Home screen: fifteen rows, sorted into six groups. Tap a row to open its screen. Tap the magnifier at the top to search across almost everything in one field.
 
-<PhoneFrame caption="The Home screen: Typing, Keyboard, Features, Accessibility, Data and About, each its own card.">
+
   ![The Home screen: Typing, Keyboard, Features, Accessibility, Data and About, each its own card.](assets/screens/reference/settings/home-screen.webp)
-</PhoneFrame>
+
 
 ## Browsing the six groups
 
@@ -50,9 +50,9 @@ That's 23 screens in total: the 16 Home rows, plus seven sub-screens (Dictionari
 
 Tap the magnifier on Home. A full-screen search field opens and takes focus, so you can type straight away. Before you type, the field shows a hint: search every setting by name (like "haptic", "number row" or "incognito"), or by the tool it belongs to.
 
-<PhoneFrame caption="Typing a query in Settings search. Each result carries a breadcrumb to the screen it lives on.">
+
   ![Typing a query in Settings search. Each result carries a breadcrumb to the screen it lives on.](assets/screens/reference/settings/search-results.webp)
-</PhoneFrame>
+
 
 Rows that carry every word of your query win outright. When nothing carries all of them, the rows carrying the most words answer instead, as long as that's at least half the query, so "emoji row" still finds the emoji rows rather than emptying the screen. Results rank exact and prefix title matches above description-only matches, and each result carries a breadcrumb under its title (like "Tools › Camera") so you know where a row lives before you tap it.
 

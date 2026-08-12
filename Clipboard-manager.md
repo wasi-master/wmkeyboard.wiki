@@ -1,9 +1,9 @@
 
 The clipboard tool keeps a running history of what you copy: text, images, files and more. A paste from ten minutes ago is still one tap away instead of gone the moment you copy something new. On a phone it's one of only three tools pinned to the toolbar out of the box, alongside Emoji and Settings. A tablet starts wider, because three icons across a twelve-inch bar is mostly empty space. A small tablet pins five (Emoji, GIF, Clipboard, Voice, Settings) and a large one pins seven, those five plus Translate and Text edit. Clipboard is in all three sets.
 
-<PhoneFrame caption="The clipboard panel: staggered two-column cards, entity chips for a fresh code or link, and a search pill.">
+
   
-</PhoneFrame>
+
 
 ## Opening the panel
 
@@ -15,9 +15,9 @@ Every card carries two small circles along its bottom edge: a pin and a delete. 
 
 To see a clip's info popup instead, press and hold its card. The popup gives the time it was copied, its type and size, and (if [source tracking](#options) is on) the app it came from. An image clip gets one extra line there: **Send as sticker**, which runs the picture through the sticker processor before it goes.
 
-<PhoneFrame caption="Long-pressing a clip: the info popup shows when it was copied, its type, size, and source app.">
+
   
-</PhoneFrame>
+
 
 ## What gets captured
 
@@ -31,9 +31,9 @@ Clips are stored under seven kinds. The panel groups them like this:
 - **Files and videos**: not copied. Only the file's URI, name, MIME type and size are kept, so copying a multi-gigabyte video costs nothing. A video card even shows a frame grabbed from the very start of the clip instead of a blank icon. Copying several files or a whole folder at once keeps up to 20 items from that one copy.
 - **Folders**: a reference, same as files. A folder can't be attached to anything, so tapping its card types the folder's name into the field and hands the folder's URI back to the system clipboard for a file manager to use.
 
-<PhoneFrame caption="A file, video and folder clip side by side. Each keeps a reference to the source rather than the bytes.">
+
   
-</PhoneFrame>
+
 
 ### Pasting rich media
 
@@ -53,9 +53,9 @@ Matching is a case-insensitive substring search, and it reaches past a clip's ow
 
 Turn on entity detection and the panel scans your recent clips for one-time codes, phone numbers and links. Each one becomes a dashed-outline chip above the history grid, so the six digits inside a verification text are one tap away rather than a copy-select-paste. Tapping a chip pastes just that fragment and leaves the full clip in place. Press and hold a chip to see it highlighted inside the message it came from.
 
-<PhoneFrame caption="Entity chips above the history grid: an OTP and a phone number pulled out of a longer message.">
+
   
-</PhoneFrame>
+
 
 Detection is conservative on purpose. A 4-digit year is never mistaken for a code, and a run of digits after a currency symbol or a `#` is never mistaken for a phone number. Google's `G-123456` verification prefix is stripped, so only the code itself pastes. Pulling a fragment out of a longer message is the panel's job alone. The suggestion strip only ever offers a copied code when the clip *is* the bare code and the field you are in asks for digits, which is the **Suggest copied codes in code boxes** rule under [Options](#options).
 
@@ -86,9 +86,9 @@ The clipboard is already out of reach while the lock screen is showing, and no s
 
 **Tools / Clipboard**
 
-<PhoneFrame caption="Clipboard settings: the History group and, below it, Passwords and codes.">
+
   ![Clipboard settings: the History group and, below it, Passwords and codes.](assets/screens/tools/clipboard-settings.webp)
-</PhoneFrame>
+
 
 **History**, in the order the rows appear:
 

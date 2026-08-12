@@ -19,7 +19,7 @@ Settings location chip:
 Left empty, it renders the screenshot-pending placeholder. Given an image (or a
 `<video>`), it renders a device frame:
 
-<PhoneFrame caption="An empty PhoneFrame: the placeholder stubs use." />
+
 
 ## LayoutExplorer
 

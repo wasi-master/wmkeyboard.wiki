@@ -1,9 +1,9 @@
 
 Voice typing turns speech into text using your device's own speech recognizer: no setup, works in any language your device supports. Tap the mic, talk, and words appear as you speak.
 
-<PhoneFrame caption="The voice panel: a pulsing mic button on the left, the handwriting-style action rail on the right.">
 
-</PhoneFrame>
+
+
 
 ## Starting dictation
 
@@ -33,9 +33,9 @@ Every word you dictate is learned the same way a typed word is, so frequent dict
 
 The third surface isn't a keyboard at all. Pick **Collapsed bar, keyboard hidden**, or tap the collapse button in the panel or the compact bar, and the keyboard gives its whole window back to the app you're typing in. What's left is a small pill of dictation controls floating on top. Only the pill itself is touchable: taps anywhere around it go through to the app underneath, so you can scroll the thing you're dictating into while you talk.
 
-<PhoneFrame caption="The collapsed bar floating over an app, with the keyboard out of the way.">
 
-</PhoneFrame>
+
+
 
 Drag it wherever you want it. Where it settles is remembered, so it comes back in the same place next time:
 
@@ -53,9 +53,9 @@ The bar isn't just for one field. It stands in for the keyboard on every new fie
 
 ## Undoing a dictated phrase
 
-<PhoneFrame caption="The Undo control, shown after a phrase commits.">
 
-</PhoneFrame>
+
+
 
 An **Undo** control appears (bottom-left in the panel, as a small icon on either bar) right after a phrase commits, as long as it's still sitting immediately before your cursor. Tapping it removes exactly that dictated text in one step. It disappears again once you dictate something else, edit the text some other way, or the text it would remove is no longer where dictation left it.
 
@@ -96,9 +96,9 @@ On Android 12 and up the system recognizer prefers to run fully on-device, once 
 
 On Android 13 and up, a chip offers to download a model that's available for your language but not installed yet. It's named for the language you're actually dictating in: "Get Spanish for offline voice typing", "Get Bangla for offline voice typing", and so on. A dictation language the catalogue doesn't recognise reads "Get this language for offline voice typing" rather than guessing. Tap the chip to start the system's own download. Progress shows on the chip until the model is installed.
 
-<PhoneFrame caption="Offline model download chip in the voice panel.">
 
-</PhoneFrame>
+
+
 
 ## Options
 

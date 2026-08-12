@@ -1,9 +1,9 @@
 
 The Tools screen is the enable switch and the settings entry point for all 63 of WM Keyboard's tools. Turn a tool on or off, tint its icon, or tap through to its own options. This page is the field reference for that one screen. For how the toolbar and toolbox actually work, including pinning, dragging, groups and direct boot, see [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) instead.
 
-<PhoneFrame caption="The Tools screen: Colorful tool icons, then every tool grouped by what it does.">
+
   ![The Tools screen: Colorful tool icons, then every tool grouped by what it does.](assets/screens/reference/settings/tools-list.webp)
-</PhoneFrame>
+
 
 ## The tool list
 
@@ -56,9 +56,9 @@ Every tool's detail screen, reached by tapping its row above, starts with the sa
 2. **Icon colour**: only shown while **Colorful tool icons** is on. Tap it to open a colour picker for just this tool's icon. The swatch reads "Default" until you customise it, then "Custom." With **Gradient tool colors** on as well, this one row becomes two: **Icon colour, top left** and **Icon colour, bottom right**, one per end of the gradient. Leave the bottom-right one alone and it keeps tracking whatever you pick for the top left.
 3. **Keyword shortcut**: a group, shown only for the tools that ship a built-in keyword. It holds a "Trigger words" field and a **Match capitals** switch, plus a "Reset to defaults" row once you've edited the words. Type one of a tool's words on its own (`wiki`, `calc`, `qr`, and so on) and a chip appears that opens the tool. [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips) documents the feature in full. This screen only lets you edit or clear the words for one tool at a time.
 
-<PhoneFrame caption="A tool's own detail screen: Turn on, Icon colour, and its keyword shortcut field above the tool's own settings.">
+
   ![A tool's own detail screen: Turn on, Icon colour, and its keyword shortcut field above the tool's own settings.](assets/screens/reference/settings/tool-detail-top.webp)
-</PhoneFrame>
+
 
 Everything past that is specific to the tool, and most of it is already covered on that tool's own guide page, linked from the table below rather than repeated here.
 

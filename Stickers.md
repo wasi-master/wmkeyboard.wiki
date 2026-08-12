@@ -1,9 +1,9 @@
 
 The sticker tool searches Klipy and GIPHY. Where the app on the other end supports them, results go out as real stickers, and you can build your own packs from photos already on your phone. It sits right next to [GIFs](/wasi-master/wmkeyboard/wiki/GIFs) in the toolbox and shares most of its settings.
 
-<PhoneFrame caption="Sticker search results, with the My stickers tab for your own packs.">
+
   
-</PhoneFrame>
+
 
 ## Searching and sending
 
@@ -15,9 +15,9 @@ Android has no dedicated "this is a sticker" flag. The only signal a receiving a
 
 If the field can't take images at all, the tool doesn't download first and fail after. It vibrates once and shows a standing notice. Results stay visible underneath at 45% opacity, so you can still long-press one to save or copy it (see [Long-pressing a sticker](#long-pressing-a-sticker) below). If the field does take images but rejects this particular file, even after the WebP to PNG fallback, the file lands on the system clipboard with a toast telling you to paste it. That's the same thing the clipboard tool's own image and file commits do when a field refuses them.
 
-<PhoneFrame caption="The standing notice a field that can't take images shows, with results dimmed underneath.">
+
   
-</PhoneFrame>
+
 
 ## Long-pressing a sticker
 
@@ -29,9 +29,9 @@ Long-pressing a Klipy or GIPHY result opens a menu with three kinds of row:
 
 Long-pressing a sticker from **My stickers** shows "Manage packs" (which jumps straight to the pack management screen covered below) and **Copy**. There's no save row, since you already have it, and no report row, since it's your own file and there's nobody to report it to.
 
-<PhoneFrame caption="Long-press menu over a Klipy result: save to a pack, copy, or report.">
+
   
-</PhoneFrame>
+
 
 ## My stickers and your own packs
 
@@ -46,9 +46,9 @@ Building and managing packs happens in the app, not the keyboard, under **Tools 
 - Per pack, you can rename it, **export** it as a `.wmstickers` file to share or back up, or delete it. Deleting warns you to export first if you want to keep a copy.
 - A pack tops out at 200 stickers. You can have up to 50 packs in total.
 
-<PhoneFrame caption="A sticker pack's management screen, with reorder and export controls.">
+
   ![A sticker pack's management screen, with reorder and export controls.](assets/screens/emoji/sticker-pack-manage.webp)
-</PhoneFrame>
+
 
 ### The sticker editor
 

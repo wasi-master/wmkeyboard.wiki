@@ -1,9 +1,9 @@
 
 The Camera tool swaps the key rows for a live viewfinder, so you can snap a photo and send it into whatever you're typing in without ever leaving the keyboard. <Flavor edition="both" />: it's built on plain CameraX, not ML Kit, so it ships in both editions.
 
-<PhoneFrame caption="The live viewfinder: flash and self-timer chips on the left, shutter in the middle, front/back switch on the right.">
+
   
-</PhoneFrame>
+
 
 ## Taking a photo
 
@@ -28,9 +28,9 @@ The capture itself stays modest. Photos are capped at the longest edge **Photo s
 
 ## Confirm, retake, or send
 
-<PhoneFrame caption="The confirm step: the captured photo shown exactly where the viewfinder had it, with Retake and Send underneath.">
+
   
-</PhoneFrame>
+
 
 After the shutter fires, the frozen photo is drawn at the exact spot and size the live preview had it. The confirm screen looks identical to the moment you took the shot, apart from a **Retake** and **Send** button pair underneath.
 
@@ -51,9 +51,9 @@ By default that's the *only* copy that persists anywhere. The private file used 
 
 ## Granting camera access
 
-<PhoneFrame caption="The permission gate shown before camera access is granted, with the Allow camera pill.">
+
   
-</PhoneFrame>
+
 
 The first time you open Camera, you'll likely see a short message instead of a live feed:
 
@@ -76,9 +76,9 @@ On a device with no camera at all, the panel shows "Your device has no camera." 
 
 **Tools / Camera**
 
-<PhoneFrame caption="Camera's Options screen: selfie camera, mirroring, gallery saving, shutter sound and haptics.">
+
   ![Camera's Options screen: selfie camera, mirroring, gallery saving, shutter sound and haptics.](assets/screens/tools/camera-options.webp)
-</PhoneFrame>
+
 
 Like every tool on the [full tool list](/wasi-master/wmkeyboard/wiki/Tools), this screen opens with a **Turn on** switch. An **Icon colour** override follows it, but only while [colorful tool icons](/wasi-master/wmkeyboard/wiki/The-toolbar) are on globally. It's pink by default, and it becomes two rows instead of one if gradient tool colours are on as well.
 

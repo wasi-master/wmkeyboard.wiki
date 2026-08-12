@@ -1,9 +1,9 @@
 
 WM Keyboard writes several file formats: themes, layouts, snippet packs, sticker and icon packs, plugins, and backups. Every one of them is plain JSON or a ZIP, never a proprietary blob. This page is the map: what each extension is, where it comes from, and what happens when you open one.
 
-<PhoneFrame caption="Opening a WM Keyboard file from a file manager: one confirm dialog, then the import.">
+
   
-</PhoneFrame>
+
 
 ## Every format at a glance
 
