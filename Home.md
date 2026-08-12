@@ -1,16 +1,15 @@
 
 
 
-<div class="wm-stats not-content">
-	<a href="/wasi-master/wmkeyboard/wiki/Languages-overview"><strong>352</strong> languages</a>
-	<a href="/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor"><strong>1,274</strong> layouts</a>
-	<a href="/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries"><strong>333</strong> wordlists</a>
-	<a href="/wasi-master/wmkeyboard/wiki/The-toolbar"><strong>63</strong> toolbar tools</a>
-	<a href="/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)"><strong>29</strong> Whisper models</a>
-	<a href="/wasi-master/wmkeyboard/wiki/AI-tools"><strong>8</strong> local LLMs</a>
-</div>
+<a href="/wasi-master/wmkeyboard/wiki/Languages-overview"><strong>352</strong> languages</a>
+<a href="/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor"><strong>1,274</strong> layouts</a>
+<a href="/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries"><strong>333</strong> wordlists</a>
+<a href="/wasi-master/wmkeyboard/wiki/The-toolbar"><strong>63</strong> toolbar tools</a>
+<a href="/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)"><strong>29</strong> Whisper models</a>
+<a href="/wasi-master/wmkeyboard/wiki/AI-tools"><strong>8</strong> local LLMs</a>
 
-<p class="wm-kicker">The short version</p>
+The short version
+
 
 ## Why WM Keyboard
 
@@ -58,7 +57,8 @@ Prediction, autocorrect and learning all happen offline. Every tool that touches
 the network says so up front and stays off until you switch it on. Learned words
 can be inspected, exported or cleared at any time.
 
-<p class="wm-kicker">Pick a door</p>
+Pick a door
+
 
 ## Jump in
 
@@ -79,12 +79,10 @@ can be inspected, exported or cleared at any time.
 - [**Every setting, explained**](/wasi-master/wmkeyboard/wiki/Settings-AZ)
   The reference section documents every screen, toggle and slider.
 
-<div class="wm-cta not-content">
-	<p class="wm-cta-kicker">Free and open source</p>
-	## Get WM Keyboard
-	<p>No ads, no tracking, MIT licensed. Grab the APK and make it yours.</p>
-	<div class="wm-cta-actions">
-		[**Install guide**](/wasi-master/wmkeyboard/wiki/Installation)
-		[**Latest release**](https://github.com/wasi-master/wmkeyboard/releases)
-	</div>
-</div>
+Free and open source
+
+## Get WM Keyboard
+No ads, no tracking, MIT licensed. Grab the APK and make it yours.
+
+[**Install guide**](/wasi-master/wmkeyboard/wiki/Installation)
+[**Latest release**](https://github.com/wasi-master/wmkeyboard/releases)
