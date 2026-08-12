@@ -5,7 +5,7 @@ WM Keyboard ships 63 tools (panels, sensors, generators, and one-tap actions), b
 
 ## Pinning and reordering
 
-The toolbar is a strip of **pinned** tools. The toolbox, behind the grid button on the toolbar, holds every other **enabled** tool that isn't pinned, and a tool never sits in both places at once. Out of the box a phone pins three: **Emoji**, **Clipboard**, and **Settings**. A tablet starts wider, with five on a small tablet (GIF and Voice join the three) and seven on a large one (Translate and Text edit as well); see [Size & position](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use). Everything else starts in the toolbox, ranked roughly by how often people reach for it: expressive media first, then everyday text helpers, then keyboard tweaks, with the specialty and sensor tools last.
+The toolbar is a strip of **pinned** tools. The toolbox, behind the grid button on the toolbar, holds every other **enabled** tool that isn't pinned, and a tool never sits in both places at once. Out of the box a phone pins three: **Emoji**, **Clipboard**, and **Settings**. A tablet starts wider, with five on a small tablet (GIF and Voice join the three) and seven on a large one (Translate and Text edit as well); see [Size & position](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#on-a-tablet). Everything else starts in the toolbox, ranked roughly by how often people reach for it: expressive media first, then everyday text helpers, then keyboard tweaks, with the specialty and sensor tools last.
 
 Open the toolbox and hold-and-drag a tool:
 

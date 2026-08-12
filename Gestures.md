@@ -38,13 +38,13 @@ There's a second, separate **Swipe down to hide** toggle for the toolbar strip, 
 
 ## Opening the numpad with a swipe
 
-Set a slot to **Numpad** and the [numeric keypad panel](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) opens the moment your drag crosses the initial touch slop. There's no further distance to cover. The swipe triggers the panel and then goes inert until you release, and the release types nothing. It's the same panel that ?123's long-press and the toolbar's Numpad tool open. See [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) for what's on it.
+Set a slot to **Numpad** and the [numeric keypad panel](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#the-numeric-keypad) opens the moment your drag crosses the initial touch slop. There's no further distance to cover. The swipe triggers the panel and then goes inert until you release, and the release types nothing. It's the same panel that ?123's long-press and the toolbar's Numpad tool open. See [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) for what's on it.
 
 ## Deleting whole words with backspace
 
 **Typing / Backspace**
 
-**Swipe to delete words** (on by default) lets a leftward drag on ⌫ take out a word at a time instead of a character per press. Backspace treats tap, hold-to-repeat and this swipe as one gesture. A press that stays still starts the normal hold-to-repeat once **Time before a key repeats** has elapsed, exactly as described on [Keys & typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics). Moving left past a small slop cancels that repeat and switches to word deletion.
+**Swipe to delete words** (on by default) lets a leftward drag on ⌫ take out a word at a time instead of a character per press. Backspace treats tap, hold-to-repeat and this swipe as one gesture. A press that stays still starts the normal hold-to-repeat once **Time before a key repeats** has elapsed, exactly as described on [Keys & typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics#multi-touch-and-key-repeat). Moving left past a small slop cancels that repeat and switches to word deletion.
 
 
 
@@ -75,7 +75,7 @@ See [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration) for the 
 A few more drags belong to features big enough to have their own page, so they're only linked here:
 
 - **Language switching** (the spacebar's Language swipe, the hold-drag picker list, and the globe key's tap-vs-long-press) is fully covered on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages).
-- **Swiping across the letters** to write a whole word, or to draw handwriting instead, is one setting with two outcomes. See [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) for the default word-swipe mode and [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting) for drawing ink over the keys.
+- **Swiping across the letters** to write a whole word, or to draw handwriting instead, is one setting with two outcomes. See [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) for the default word-swipe mode and [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting#handwriting-without-opening-the-panel) for drawing ink over the keys.
 
 A printable table of every gesture on one page lives at [Gesture cheat sheet](/wasi-master/wmkeyboard/wiki/Gesture-cheat-sheet).
 
@@ -98,7 +98,7 @@ A printable table of every gesture on one page lives at [Gesture cheat sheet](/w
 | Volume keys move the cursor | Off |
 | Release the keys while audio plays | On |
 
-Open the **Typing** tile in settings, or search "Gestures", "Backspace" or "Volume keys". Cursor speed only appears while a swipe slot is set to Cursor, and Word delete distance only while Swipe to delete words is on. The Gestures group's language-switching settings (Arrows on the spacebar, The spacebar shows, Spacebar text) are covered on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) instead of here. For the field-by-field breakdown see [Typing settings](/wasi-master/wmkeyboard/wiki/Typing).
+Open the **Typing** tile in settings, or search "Gestures", "Backspace" or "Volume keys". Cursor speed only appears while a swipe slot is set to Cursor, and Word delete distance only while Swipe to delete words is on. The Gestures group's language-switching settings (Arrows on the spacebar, The spacebar shows, Spacebar text) are covered on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages#swiping-the-spacebar) instead of here. For the field-by-field breakdown see [Typing settings](/wasi-master/wmkeyboard/wiki/Typing).
 
 ## Details & edge cases
 

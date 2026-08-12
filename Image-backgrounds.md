@@ -14,11 +14,11 @@ Open a theme for editing. Scroll to the **Board** section. Tap **Background imag
 Picking an image changes two things about the theme so the photo is actually visible, both of which stay editable afterward:
 
 - **The board color's opacity drops to zero**, so the photo shows at full strength rather than being hidden under an opaque background. Raise it again if you want to tint or dim the photo.
-- **Fully opaque key and modifier colors drop to 62% opacity**, or to whatever [How solid the keys stay](/wasi-master/wmkeyboard/wiki/Online-photos-and-rotation) is set to, anywhere from 20% to 100%. A keyboard is mostly keys, so leaving them solid means the photo is only visible around the edges. Keys you had already made see-through are left alone.
+- **Fully opaque key and modifier colors drop to 62% opacity**, or to whatever [How solid the keys stay](/wasi-master/wmkeyboard/wiki/Online-photos-and-rotation#how-a-photo-changes-the-keyboard) is set to, anywhere from 20% to 100%. A keyboard is mostly keys, so leaving them solid means the photo is only visible around the edges. Keys you had already made see-through are left alone.
 
 See [Editing a theme](/wasi-master/wmkeyboard/wiki/Theme-editor) for both color controls.
 
-The photo also joins your [photo collection](/wasi-master/wmkeyboard/wiki/Online-photos-and-rotation), so you can put it on another theme, or into the rotation, without finding it in your gallery again.
+The photo also joins your [photo collection](/wasi-master/wmkeyboard/wiki/Online-photos-and-rotation#the-photo-collection), so you can put it on another theme, or into the rotation, without finding it in your gallery again.
 
 ### Cropping to fit
 

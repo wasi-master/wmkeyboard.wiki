@@ -62,7 +62,7 @@ Three ways back out of any open panel:
 - Press the system **Back** button or gesture. It closes the panel and leaves the keyboard up.
 - On a hardware keyboard, press Esc, if "Esc closes the tool" is on (it is by default).
 
-See [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for the full explanation, including which tools are panels and which replace the key rows.
+See [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar#panels-and-captured-keys) for the full explanation, including which tools are panels and which replace the key rows.
 
 ## The Diagnostics screen
 
@@ -85,12 +85,12 @@ The report itself always opens with the build version, edition, Android release 
 
 ## Filing a useful bug report
 
-The **Feedback** group on the [About screen](/wasi-master/wmkeyboard/wiki/About-&-diagnostics) has both routes: **Report a bug** opens the GitHub issue tracker, and **Email the developer** opens a pre-filled draft to `arianmollik323@gmail.com` for anything you'd rather not post publicly. Export a report from Diagnostics first and take it along. See [the FAQ](/wasi-master/wmkeyboard/wiki/FAQ) for the short version.
+The **Feedback** group on the [About screen](/wasi-master/wmkeyboard/wiki/About-&-diagnostics#reporting-a-bug) has both routes: **Report a bug** opens the GitHub issue tracker, and **Email the developer** opens a pre-filled draft to `arianmollik323@gmail.com` for anything you'd rather not post publicly. Export a report from Diagnostics first and take it along. See [the FAQ](/wasi-master/wmkeyboard/wiki/FAQ#how-do-i-report-a-bug-or-request-a-feature) for the short version.
 
 A couple of things worth knowing beyond that quick answer:
 
 - The report already includes version, edition, Android, and device info in its header. You don't need to hand-type any of that alongside it.
-- If a model wrote something wrong or offensive, don't file that as a bug. Use the **Report** button on the AI panel instead, described in [Reporting a result](/wasi-master/wmkeyboard/wiki/AI-tools). It quotes the generation itself, which an issue about the keyboard wouldn't.
+- If a model wrote something wrong or offensive, don't file that as a bug. Use the **Report** button on the AI panel instead, described in [Reporting a result](/wasi-master/wmkeyboard/wiki/AI-tools#reporting-a-result). It quotes the generation itself, which an issue about the keyboard wouldn't.
 - Whether to turn on **Include the system log** before sharing is your call. It's the most useful thing you can attach for a bug that's hard to reproduce, but it's also the one part of the report whose contents the keyboard doesn't control. Skim it first.
 - If the keyboard crashed, the Crashes section of Diagnostics is usually more useful on its own than a description of what happened: it already has the stack trace and the log leading up to it.
 

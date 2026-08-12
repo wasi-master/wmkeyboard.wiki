@@ -25,7 +25,7 @@ The word list behind a glide is whatever dictionary is active for the language y
 <details>
 <summary><b>Note</b></summary>
 
-A letter-area swipe can do something other than glide a word:  lets you set it to **handwrite** instead, drawing letters over the keys for on-device recognition. That's a separate feature with its own page: see [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting). Glide typing itself, the "Type words" mode, ships in both editions.
+A letter-area swipe can do something other than glide a word:  lets you set it to **handwrite** instead, drawing letters over the keys for on-device recognition. That's a separate feature with its own page: see [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting#handwriting-without-opening-the-panel). Glide typing itself, the "Type words" mode, ships in both editions.
 
 </details>
 
@@ -122,7 +122,7 @@ One more shift-related detail: only the **first** word of a multi-word glide hon
 | Trail length | 350 ms | How long a point on the trail lingers before fading out. Range 100–1200 ms. |
 | Trail opacity | 55% | Peak opacity of the trail. Range 0%–100%; set it to 0 to glide with no trail at all. Power saving drives the same value to 0 on its own, see [Details & edge cases](#details--edge-cases). |
 
-**Handwrite with swipes** lives in this same settings group but belongs to a different feature. It's a two-option picker (Type words or Handwrite) rather than a toggle, and it decides what a letter-area swipe means in the first place: see [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting).
+**Handwrite with swipes** lives in this same settings group but belongs to a different feature. It's a two-option picker (Type words or Handwrite) rather than a toggle, and it decides what a letter-area swipe means in the first place: see [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting#handwriting-without-opening-the-panel).
 
 ## Details & edge cases
 

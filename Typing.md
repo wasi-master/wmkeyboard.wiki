@@ -74,7 +74,7 @@ The three navigation rows at the bottom open their own screens rather than an in
 
 ![The Suggestions group, including the three dictionary and blacklist navigation rows.](assets/screens/reference/settings/typing-suggestions-group.webp)
 
-Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction) for the strip itself, [Contact-aware typing](/wasi-master/wmkeyboard/wiki/Contact‐aware-typing) for the three permission-gated toggles, [Password manager chips & smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies) for the two Android-11 toggles, and [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) for smart key-hit detection.
+Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction) for the strip itself, [Contact-aware typing](/wasi-master/wmkeyboard/wiki/Contact‐aware-typing) for the three permission-gated toggles, [Password manager chips & smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies) for the two Android-11 toggles, and [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#reducing-typos-before-they-happen) for smart key-hit detection.
 
 ## Smart chips
 
@@ -93,7 +93,7 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 | Translate hints | Toggle | On | Smart chips on |
 | GIFs for celebrations | Toggle | On | Smart chips on |
 
-**Convert currencies**' own subtitle ends with your live target currency code instead of describing the setting, so out of the box it reads "…offers the amount in BDT". It updates the moment you change that currency inside the Currency converter tool. The same three calculate/currency/unit toggles are mirrored inside each tool's own Options screen. See [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips) for where. The bottom five rows are the phrase-triggered chips: "next friday" offers a date, "will it rain" the forecast, "define serendipity" a dictionary lookup, "in spanish" the translator, and "happy birthday" a GIF search.
+**Convert currencies**' own subtitle ends with your live target currency code instead of describing the setting, so out of the box it reads "…offers the amount in BDT". It updates the moment you change that currency inside the Currency converter tool. The same three calculate/currency/unit toggles are mirrored inside each tool's own Options screen. See [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips#options) for where. The bottom five rows are the phrase-triggered chips: "next friday" offers a date, "will it rain" the forecast, "define serendipity" a dictionary lookup, "in spanish" the translator, and "happy birthday" a GIF search.
 
 ![The Smart chips group: the master switch and its per-family toggles.](assets/screens/reference/settings/typing-smart-chips-group.webp)
 
@@ -147,7 +147,7 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 <details>
 <summary><b>Note</b></summary>
 
-**Two settings are named almost the same thing.** This one, "Swipe down to hide the keyboard" under Typing → Gestures, dismisses the keyboard on a downward swipe of the **spacebar**. A separate, independent toggle under **Appearance / Toolbar / Swipe down to hide** does the same for a downward flick on the **toolbar** strip instead. Search results for "swipe down" bring back both. See [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) for the full disambiguation.
+**Two settings are named almost the same thing.** This one, "Swipe down to hide the keyboard" under Typing → Gestures, dismisses the keyboard on a downward swipe of the **spacebar**. A separate, independent toggle under **Appearance / Toolbar / Swipe down to hide** does the same for a downward flick on the **toolbar** strip instead. Search results for "swipe down" bring back both. See [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#swiping-down-to-hide-the-keyboard) for the full disambiguation.
 
 </details>
 
@@ -157,7 +157,7 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 
 ![The Gestures group: the spacebar's Quick swipe and Hold + swipe pickers.](assets/screens/reference/settings/typing-gestures-group.webp)
 
-Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) for the spacebar/backspace/volume-key drags, [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) for the glide sub-settings, and [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting) for handwrite mode.
+Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) for the spacebar/backspace/volume-key drags, [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) for the glide sub-settings, and [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting#handwriting-without-opening-the-panel) for handwrite mode.
 
 ## Backspace
 
@@ -168,7 +168,7 @@ Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) for the spacebar
 | Swipe to delete words | Toggle | On | always |
 | Word delete distance | Slider, 32–120 dp | 72 dp | Swipe to delete words on |
 
-A leftward drag on ⌫ deletes a word at a time instead of one character per press, and **Word delete distance** is how far you drag before the first word goes. Later words come off faster on a fixed curve, so that one number tunes the whole gesture. Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures).
+A leftward drag on ⌫ deletes a word at a time instead of one character per press, and **Word delete distance** is how far you drag before the first word goes. Later words come off faster on a fixed curve, so that one number tunes the whole gesture. Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#deleting-whole-words-with-backspace).
 
 ## Enter key
 
@@ -193,7 +193,7 @@ With **Volume keys move the cursor** on, volume down/up step the text cursor lef
 
 ![Volume cursor control and its media-aware release toggle.](assets/screens/reference/settings/typing-volume-keys-group.webp)
 
-Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures).
+Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#volume-keys-as-a-cursor-control).
 
 ## Physical keyboard
 
@@ -236,7 +236,7 @@ A **Reset to defaults** button at the bottom restores every letter and the short
 
 ![The Tool shortcuts list screen: every tool with its assigned letter.](assets/screens/reference/settings/typing-hwshortcuts-screen.webp)
 
-T (toolbox) and ? (cheat sheet) are reserved and can never be bound to a tool. Every one of the other 25 letters ships bound to something, close to each tool's own initial. This page only covers the settings screen. The full binding table lives on [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards), and the printable cheat sheet on [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).
+T (toolbox) and ? (cheat sheet) are reserved and can never be bound to a tool. Every one of the other 25 letters ships bound to something, close to each tool's own initial. This page only covers the settings screen. The full binding table lives on [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards#opening-tools-with-the-leader-key), and the printable cheat sheet on [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).
 
 ## Details & edge cases
 
@@ -248,6 +248,6 @@ T (toolbox) and ? (cheat sheet) are reserved and can never be bound to a tool. E
 - **The Tool shortcuts list route isn't reachable by deep link.** Unlike Typing itself, it doesn't appear in the app's `wmkeyboard://settings/` allowlist, so getting there means opening Typing first and tapping through.
 - **Smart detection of key hits needs Suggestions on**, not Autocorrect. It biases boundary taps toward whichever letter the suggestion engine's own prediction favours, so with Suggestions off there's nothing for it to bias toward.
 - **Three rows sit in Automatic corrections without being corrections.** Context-aware suggestions, Adapt to app tone and Typing rhythm all reorder or reweight candidates. Two of them still hang off the Autocorrect switch, Context-aware suggestions and Typing rhythm, so turn autocorrect off and the reranking goes with it. Adapt to app tone stays.
-- **Every row with a control carries the [per-setting reset](/wasi-master/wmkeyboard/wiki/Settings-AZ)**, sliders, pickers and the two text fields included. A restore button next to a control means that row no longer matches the shipped default listed above. The navigation rows (Personal dictionary, Custom dictionaries, Suggestion blacklist, Tool shortcuts list) have nothing to reset, since they only open another screen.
+- **Every row with a control carries the [per-setting reset](/wasi-master/wmkeyboard/wiki/Settings-AZ#putting-one-setting-back)**, sliders, pickers and the two text fields included. A restore button next to a control means that row no longer matches the shipped default listed above. The navigation rows (Personal dictionary, Custom dictionaries, Suggestion blacklist, Tool shortcuts list) have nothing to reset, since they only open another screen.
 
 For dictionary and blacklist screens opened from this page, see [Dictionaries & words](/wasi-master/wmkeyboard/wiki/Dictionaries-&-words). For the toolbar and key-appearance settings that sit next to this screen, see [Appearance](/wasi-master/wmkeyboard/wiki/Appearance). For the printable shortcut and gesture tables, see [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts) and [Gesture cheat sheet](/wasi-master/wmkeyboard/wiki/Gesture-cheat-sheet).

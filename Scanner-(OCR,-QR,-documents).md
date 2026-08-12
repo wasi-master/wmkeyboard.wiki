@@ -23,7 +23,7 @@ If your device has no camera, the panel shows a message instead of a blank viewf
 
 
 
-The first code it decodes freezes into a result card with **Scan again**, **Copy** and **Insert**. If the decoded value is a plain URL (`https://…`, `http://…`, or `www.…`), an **Open** button appears above that row. Anything else is text only, so a scanned value like a Wi-Fi network payload inserts as raw text rather than turning into a connect action. Pinch to zoom while scanning, and a small pill reads out the zoom ("1.2x" style) above roughly 1.05x. One particular link gets a little extra recognition on the result card, over on [Easter eggs](/wasi-master/wmkeyboard/wiki/Easter-eggs).
+The first code it decodes freezes into a result card with **Scan again**, **Copy** and **Insert**. If the decoded value is a plain URL (`https://…`, `http://…`, or `www.…`), an **Open** button appears above that row. Anything else is text only, so a scanned value like a Wi-Fi network payload inserts as raw text rather than turning into a connect action. Pinch to zoom while scanning, and a small pill reads out the zoom ("1.2x" style) above roughly 1.05x. One particular link gets a little extra recognition on the result card, over on [Easter eggs](/wasi-master/wmkeyboard/wiki/Easter-eggs#scan-the-inevitable-qr-code).
 
 ## Options
 
@@ -61,7 +61,7 @@ Once you're back in your app, each captured page is inserted exactly like a Came
 
 ## Details & edge cases
 
-- **Camera permission** works differently across the three tools. OCR and QR/barcode check for it themselves, and when it isn't granted they offer an **Allow the camera** button. That opens the same disclosure-then-system-prompt trampoline the [Camera tool](/wasi-master/wmkeyboard/wiki/Camera-tool) uses, and returns you to the panel. The document scanner skips that prompt entirely. Google's scanner activity manages its own camera permission internally.
+- **Camera permission** works differently across the three tools. OCR and QR/barcode check for it themselves, and when it isn't granted they offer an **Allow the camera** button. That opens the same disclosure-then-system-prompt trampoline the [Camera tool](/wasi-master/wmkeyboard/wiki/Camera-tool#granting-camera-access) uses, and returns you to the panel. The document scanner skips that prompt entirely. Google's scanner activity manages its own camera permission internally.
 - None of the three scanners work before you've unlocked your device once after a restart (no direct-boot support), unlike some other tools that do work at the lock screen.
 - The trigger words in [Options](#options) are what make a standalone `ocr`, `scan` or `docscan` surface a chip into the matching tool. [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips) covers that mechanism in full.
 - Open any of the three from Settings → **Tools** → **Scanners**, or by typing its keyword as described above.

@@ -64,7 +64,7 @@ Every override here defaults to **Inherit** (unset, so the mode falls through to
 
 Below that is the app list. One row per bound app, resolved to its display name and falling back to the raw package name, each removable. An **Add app** row at the end opens a searchable picker of every launcher app on the device.
 
-Set apps and field types together and both have to match, so a mode bound to your chat apps and the Text field type stays off their search boxes. Set only one and it matches on that alone. Set neither and the mode is manual-only, reachable from the Modes tool. Notification replies is the single exception to the AND, as above. When several modes match at once, one that names a field type beats one that only names apps. A mode picked by hand from the Modes tool beats both, for as long as **A mode you pick by hand** says. See [How a mode gets picked](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) for the full resolution order.
+Set apps and field types together and both have to match, so a mode bound to your chat apps and the Text field type stays off their search boxes. Set only one and it matches on that alone. Set neither and the mode is manual-only, reachable from the Modes tool. Notification replies is the single exception to the AND, as above. When several modes match at once, one that names a field type beats one that only names apps. A mode picked by hand from the Modes tool beats both, for as long as **A mode you pick by hand** says. See [How a mode gets picked](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row#how-a-mode-gets-picked) for the full resolution order.
 
 ### Reset and delete
 

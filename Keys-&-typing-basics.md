@@ -80,7 +80,7 @@ This screen's **Type native digits in** setting answers a different question: wh
 
 **Typing / Suggestions**
 
-**Smart detection of key hits** (on by default) quietly widens a key's touch target toward whichever letter the dictionary expects next as you type a word. A tap that lands just inside a neighboring key can still commit the letter you meant, but only near the shared edge. A deliberate press in the middle of a key is never second-guessed. It applies to the letters layer only, and it needs [Suggestions](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction) turned on to have anything to predict from. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) for how it sits alongside autocorrect as an earlier line of defense against typos.
+**Smart detection of key hits** (on by default) quietly widens a key's touch target toward whichever letter the dictionary expects next as you type a word. A tap that lands just inside a neighboring key can still commit the letter you meant, but only near the shared edge. A deliberate press in the middle of a key is never second-guessed. It applies to the letters layer only, and it needs [Suggestions](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction) turned on to have anything to predict from. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#reducing-typos-before-they-happen) for how it sits alongside autocorrect as an earlier line of defense against typos.
 
 ## Multi-touch and key repeat
 

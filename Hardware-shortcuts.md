@@ -142,7 +142,7 @@ WM Keyboard doesn't reimplement the app's editing shortcuts. Any Ctrl or Meta co
 
 Three settings are the exceptions, and each says so on its own row. **Ctrl + number opens a toolbar tool** claims Ctrl+1 through Ctrl+0, on by default. **Ctrl+Space changes the language** claims Ctrl+Space and Ctrl+Shift+Space, on by default, and only while you have two or more layouts enabled. **macOS shortcuts** claims the Command and Option chords in the table above, off by default. Nothing else is intercepted.
 
-The physical-key behavior WM Keyboard adds on top is all on this page: the leader and its picker, Esc closing an open panel, the focus ring, and the suggestion hotkeys. They work regardless of the **Process the physical keys** toggle, since none of them touch typed text. That toggle only governs typing itself. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for what typing on a physical keyboard does and doesn't intercept.
+The physical-key behavior WM Keyboard adds on top is all on this page: the leader and its picker, Esc closing an open panel, the focus ring, and the suggestion hotkeys. They work regardless of the **Process the physical keys** toggle, since none of them touch typed text. That toggle only governs typing itself. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards#typing-on-a-physical-keyboard) for what typing on a physical keyboard does and doesn't intercept.
 
 ## Options
 

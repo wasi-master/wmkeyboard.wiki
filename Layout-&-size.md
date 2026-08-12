@@ -22,9 +22,9 @@ You can reach this screen from the home screen's **Layout & size** tile, from Ac
 
 **Number row** adds a dedicated 1–0 row above the letters, so digits don't need a long-press. It's on out of the box on every device, phones included. Turning it on drops the top row's digit long-press alternate, which is redundant once the row exists. The three sub-settings only appear once Number row is on. **Number row height** sizes the digit row independently of the letter keys. **Symbols on shift** swaps the row to `= \ < > [ ] { } | ~` while Shift is held, instead of showing digits. **Number row in symbols** keeps the digit row on the ?123 layer too, and turning it off shrinks the keyboard by a row there.
 
-The tablet heights in the table are what you get until you touch the slider. Set it yourself and your value applies on every device. See [On a tablet](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use). If you want the digit row on some screen shapes but not others (landscape is the usual one), Per-screen sizing below has its own **Number row** toggle per shape.
+The tablet heights in the table are what you get until you touch the slider. Set it yourself and your value applies on every device. See [On a tablet](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#on-a-tablet). If you want the digit row on some screen shapes but not others (landscape is the usual one), Per-screen sizing below has its own **Number row** toggle per shape.
 
-See [Number row and numerals](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics) for the full walkthrough.
+See [Number row and numerals](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics#number-row-and-numerals) for the full walkthrough.
 
 ### Symbols layer
 
@@ -137,7 +137,7 @@ Full detail on all three (plus the floating panel's drag pill and resize grip) i
 
 
 
-See [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) and [Opening the emoji panel](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search) for what each toggle changes in daily use.
+See [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages#using-the-globe-key) and [Opening the emoji panel](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search) for what each toggle changes in daily use.
 
 ## Details & edge cases
 
@@ -147,13 +147,13 @@ See [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) and 
 - **"Type native digits in" is not the digit-glyph picker.** Which glyphs a language's digits use (Latin, Arabic-Indic, Bengali, Devanagari and so on) is set per language under [Languages](/wasi-master/wmkeyboard/wiki/Languages-overview). This screen only controls where the resulting glyphs get committed.
 - **Bottom row height's 0 value reads as "Follow keys," not "0 dp."** It's the default, and it means the space/enter row matches the letter-key height exactly.
 - **Bottom padding's default depends on your Android version.** It's 32 dp on Android 15 and up, where the IME window can draw behind the gesture bar, and 8 dp on older versions.
-- **Per-screen overrides don't reset one field at a time.** **Follow portrait again** clears a whole shape instead. **Characters that go back** has no restore button either, since it's a plain text field: empty it and the built-in `!?.,;:` comes back. Everything else on this screen has the usual [per-setting restore button](/wasi-master/wmkeyboard/wiki/Settings-AZ).
+- **Per-screen overrides don't reset one field at a time.** **Follow portrait again** clears a whole shape instead. **Characters that go back** has no restore button either, since it's a plain text field: empty it and the built-in `!?.,;:` comes back. Everything else on this screen has the usual [per-setting restore button](/wasi-master/wmkeyboard/wiki/Settings-AZ#putting-one-setting-back).
 - **No edition differences.** Every control on this screen behaves the same on the full and lite builds.
 
 ## Related pages
 
 - [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use): the full guide to Size & position, per-screen sizing, one-handed mode, split and floating, with screenshots of each in action.
-- [Key basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics): the Number row and Numerals groups, explained alongside the rest of everyday typing.
-- [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) and [Opening the emoji panel](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search): what the two Bottom-row keys toggles change.
+- [Key basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics#number-row-and-numerals): the Number row and Numerals groups, explained alongside the rest of everyday typing.
+- [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages#using-the-globe-key) and [Opening the emoji panel](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search): what the two Bottom-row keys toggles change.
 - [Appearance settings](/wasi-master/wmkeyboard/wiki/Appearance): **Key label font size**, the same field this screen's per-screen **Font size** override adjusts.
 - [Accessibility](/wasi-master/wmkeyboard/wiki/Reference-‐-Accessibility): the **Key size & spacing** shortcut that also opens this screen, plus its own touch and vision accommodations.

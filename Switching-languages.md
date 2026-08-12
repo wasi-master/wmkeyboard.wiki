@@ -1,5 +1,5 @@
 
-Once more than one layout is enabled, there are four ways to move between them on the touchscreen: swipe the spacebar, hold the spacebar and drag through a list, use a dedicated key, or reach for Android's own input-method switcher. All four call the same underlying switch. Pick whichever suits your hands, because nothing about what a switch *does* changes. A physical keyboard adds a fifth: its own language key, or Ctrl+Space. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for those.
+Once more than one layout is enabled, there are four ways to move between them on the touchscreen: swipe the spacebar, hold the spacebar and drag through a list, use a dedicated key, or reach for Android's own input-method switcher. All four call the same underlying switch. Pick whichever suits your hands, because nothing about what a switch *does* changes. A physical keyboard adds a fifth: its own language key, or Ctrl+Space. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards#switching-language) for those.
 
 
 

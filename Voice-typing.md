@@ -119,7 +119,7 @@ Want a hard guarantee that audio never leaves the device, whichever model is ins
 
 **Switching tools closes dictation.** Opening any other panel (Handwriting, Clipboard, Emoji, and so on) ends the current dictation session first.
 
-**Every row carries the usual restore button** once you move it off the default listed above. See [Putting one setting back](/wasi-master/wmkeyboard/wiki/Settings-AZ). Where the collapsed bar last rested isn't one of those rows. It has no control on the settings screen, and you reset it by dragging the bar somewhere else.
+**Every row carries the usual restore button** once you move it off the default listed above. See [Putting one setting back](/wasi-master/wmkeyboard/wiki/Settings-AZ#putting-one-setting-back). Where the collapsed bar last rested isn't one of those rows. It has no control on the settings screen, and you reset it by dragging the bar somewhere else.
 
 **The three views aren't full equivalents.** Continuous mode, spoken punctuation, and undo behave the same way whichever one you're in, because they live in the dictation session rather than in the view. Two things are panel-only: hold-to-talk, and the offline-model download chip. The **EN** / **বাং** language-switch chip sits on the panel and, behind the hamburger, on the collapsed bar. The compact bar doesn't get one. Dictation still follows your active layout's language there. You just switch layouts some other way, with a spacebar swipe or the language picker, instead of tapping a chip. Neither bar prompts you to download an offline model.
 

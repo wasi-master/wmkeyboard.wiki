@@ -24,7 +24,7 @@ Reading left to right, the toolbar has:
 2. A **Toolbox** button (the grid icon) that opens a grid of every tool you have enabled.
 3. Your **pinned tools**: the small set of tools that live directly on the bar.
 
-Out of the box a phone pins three tools: **Emoji**, **Clipboard**, and **Settings**. A tablet starts wider, with five on a small tablet (adding GIF and Voice) and seven on a large one (adding Translate and Text edit). See [Size & position](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use) for the tablet defaults.
+Out of the box a phone pins three tools: **Emoji**, **Clipboard**, and **Settings**. A tablet starts wider, with five on a small tablet (adding GIF and Voice) and seven on a large one (adding Translate and Text edit). See [Size & position](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#on-a-tablet) for the tablet defaults.
 
 Everything else (GIFs, translation, the calculator, sensors, scanners, and dozens more) lives one tap away in the Toolbox grid, four columns wide and ordered roughly by how often people reach for each tool. The Toolbox's first-run hint explains the gesture. Hold a tool in the grid and drag it onto the toolbar to pin it. Drag a tool inside the grid to reorder it. Drag a pinned tool back down into the grid to unpin it.
 

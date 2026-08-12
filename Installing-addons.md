@@ -185,7 +185,7 @@ switches sit elsewhere: the plugin subsystem switch above, and **Add-on
 repositories** on the Backup screen, which decides whether your repository
 list rides along in a settings export. See the
 [Addons settings reference](/wasi-master/wmkeyboard/wiki/Addons-&-plugins) for a full
-screen-by-screen breakdown, and [Updates & management](/wasi-master/wmkeyboard/wiki/Updates-&-management)
+screen-by-screen breakdown, and [Updates & management](/wasi-master/wmkeyboard/wiki/Updates-&-management#options)
 for the repository cap and what backup covers.
 
 ## Details & edge cases

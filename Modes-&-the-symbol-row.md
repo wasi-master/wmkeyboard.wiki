@@ -24,7 +24,7 @@ Pressing ?123 to leave letters also drops any in-progress handwriting ink on the
 
 Most trips to ?123 are one character long: a full stop, a question mark, a comma. **Go back to the letters** notices that and returns you to the letter keys as soon as you type one of them, so you don't press ABC yourself every time. It's off by default, and the characters that trigger it are yours to edit (they start as `!` `?` `.` `,` `;` `:`) in **Characters that go back** just below the toggle.
 
-Digits stay off the list on purpose, because typing "12" is exactly when you want the symbols to stay. Only single-character keys count either way, so a `.com` key won't send you back, and both symbol pages behave the same. Full detail is in the [Layout & size reference](/wasi-master/wmkeyboard/wiki/Layout-&-size).
+Digits stay off the list on purpose, because typing "12" is exactly when you want the symbols to stay. Only single-character keys count either way, so a `.com` key won't send you back, and both symbol pages behave the same. Full detail is in the [Layout & size reference](/wasi-master/wmkeyboard/wiki/Layout-&-size#symbols-layer).
 
 The emoji panel has had the same setting for a while, under Emoji → Return to the keyboard after you insert.
 

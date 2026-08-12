@@ -36,7 +36,7 @@ If a repository has changed or gone offline since you installed something from i
 
 ### After installing
 
-For types with an obvious slot to fill, finishing an install shows a prompt asking whether to switch to it now (see [Installing addons](/wasi-master/wmkeyboard/wiki/Installing-addons) for the full question-and-button wording per type). Fonts, dictionaries, emoji keyword packs, snippet packs and sticker packs skip the prompt; they're live the moment they land.
+For types with an obvious slot to fill, finishing an install shows a prompt asking whether to switch to it now (see [Installing addons](/wasi-master/wmkeyboard/wiki/Installing-addons#installing-an-addon) for the full question-and-button wording per type). Fonts, dictionaries, emoji keyword packs, snippet packs and sticker packs skip the prompt; they're live the moment they land.
 
 | Type | Max size | Preview button | "Use" opens |
 |---|---|---|---|
@@ -55,7 +55,7 @@ For types with an obvious slot to fill, finishing an install shows a prompt aski
 
 **Sound** and **Sound pack** are two different types. A sound is one recording the whole keyboard uses. A pack is a set of them, one keyboard's worth of individually recorded keys, which is why it gets four times the size budget. Each recording inside a pack is still held to the same 4 MB a lone sound gets. Both offer a preview, and both land in Key press, just in different rows.
 
-A repository manifest can declare an "Unknown" type too, but the app filters those entries out before they're ever shown. It's a defensive fallback, not something you'll see as an installable card. See [Deep links](/wasi-master/wmkeyboard/wiki/Deep-links-&-launcher-shortcuts) for the `wmkeyboard://addons`, `wmkeyboard://repo` and `wmkeyboard://addon` links that can open any of these screens directly. None of them install anything or add a repository on their own.
+A repository manifest can declare an "Unknown" type too, but the app filters those entries out before they're ever shown. It's a defensive fallback, not something you'll see as an installable card. See [Deep links](/wasi-master/wmkeyboard/wiki/Deep-links-&-launcher-shortcuts#opening-addon-links) for the `wmkeyboard://addons`, `wmkeyboard://repo` and `wmkeyboard://addon` links that can open any of these screens directly. None of them install anything or add a repository on their own.
 
 ## Managing sticker packs
 

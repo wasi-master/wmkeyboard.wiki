@@ -75,7 +75,7 @@ Your personal dictionary really does go. The [Personal dictionary](/wasi-master/
 
 
 
-This is the only bulk clear on this screen. Personal dictionary entries, clipboard history, and downloads each have their own per-item controls elsewhere. See [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device) for the complete map of where every other category's clear control actually lives.
+This is the only bulk clear on this screen. Personal dictionary entries, clipboard history, and downloads each have their own per-item controls elsewhere. See [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device#clearing-whats-stored) for the complete map of where every other category's clear control actually lives.
 
 ## Details & edge cases
 

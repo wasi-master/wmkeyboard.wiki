@@ -15,15 +15,15 @@ Tap the version row in **About** seven times. It's the same ritual Android's own
 
 ## Read your password generator's mind
 
-Roughly one generation in five hundred, the [password generator](/wasi-master/wmkeyboard/wiki/Utility-tools) adds a second caption under its entropy estimate. The caption quotes *"correct horse battery staple"*, then credits xkcd 936 for the point that length beats symbols. That's a citation of the famous comic rather than a suggestion. The quoted words are never part of the generated output, and the generator itself is untouched.
+Roughly one generation in five hundred, the [password generator](/wasi-master/wmkeyboard/wiki/Utility-tools#generating-a-password) adds a second caption under its entropy estimate. The caption quotes *"correct horse battery staple"*, then credits xkcd 936 for the point that length beats symbols. That's a citation of the famous comic rather than a suggestion. The quoted words are never part of the generated output, and the generator itself is untouched.
 
 ## Scan the inevitable QR code
 
-Sooner or later every QR scanner meets *that* link. The [QR & barcode scanner](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents))  knows Rick Astley's "Never Gonna Give You Up" in any of YouTube's usual link shapes. Decode one and the result card adds a line above the payload: **🎵 Rickroll detected. Never gonna scan you up.** The code still scans, copies, and opens like any other. You just walk in warned.
+Sooner or later every QR scanner meets *that* link. The [QR & barcode scanner](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)#scanning-qr-codes-and-barcodes)  knows Rick Astley's "Never Gonna Give You Up" in any of YouTube's usual link shapes. Decode one and the result card adds a line above the payload: **🎵 Rickroll detected. Never gonna scan you up.** The code still scans, copies, and opens like any other. You just walk in warned.
 
 ## Earn typing test achievements
 
-The [typing speed test](/wasi-master/wmkeyboard/wiki/Utility-tools) quietly hands out four badges:
+The [typing speed test](/wasi-master/wmkeyboard/wiki/Utility-tools#testing-your-typing-speed) quietly hands out four badges:
 
 | Badge | How to earn it |
 | --- | --- |
@@ -43,4 +43,4 @@ Badges survive app updates, but like everything else the keyboard stores, they d
 
 ## Send an SOS
 
-On the [Morse code layout](/wasi-master/wmkeyboard/wiki/Music,-braille-&-Morse), key **S**, **O**, **S** as three consecutive letters and the suggestion strip briefly acknowledges: *··· −−− ··· received. Help is not on the way.* It fires once for as long as the keyboard is running, and it retires by itself after five seconds. The live sequence readout outranks it the whole time, so the note only surfaces in the pauses between letters, and switching field or language clears it early. Either way, the letters commit to your field exactly as typed.
+On the [Morse code layout](/wasi-master/wmkeyboard/wiki/Music,-braille-&-Morse#morse-code), key **S**, **O**, **S** as three consecutive letters and the suggestion strip briefly acknowledges: *··· −−− ··· received. Help is not on the way.* It fires once for as long as the keyboard is running, and it retires by itself after five seconds. The live sequence readout outranks it the whole time, so the note only surfaces in the pauses between letters, and switching field or language clears it early. Either way, the letters commit to your field exactly as typed.

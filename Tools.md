@@ -52,7 +52,7 @@ Every tool's detail screen, reached by tapping its row above, starts with the sa
 
 1. **Turn on**: the identical switch from the list screen, just repeated here. Its subtitle reads "Show this tool on the toolbar and in the toolbox".
 2. **Icon colour**: only shown while **Colorful tool icons** is on. Tap it to open a colour picker for just this tool's icon. The swatch reads "Default" until you customise it, then "Custom." With **Gradient tool colors** on as well, this one row becomes two: **Icon colour, top left** and **Icon colour, bottom right**, one per end of the gradient. Leave the bottom-right one alone and it keeps tracking whatever you pick for the top left.
-3. **Keyword shortcut**: a group, shown only for the tools that ship a built-in keyword. It holds a "Trigger words" field and a **Match capitals** switch, plus a "Reset to defaults" row once you've edited the words. Type one of a tool's words on its own (`wiki`, `calc`, `qr`, and so on) and a chip appears that opens the tool. [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips) documents the feature in full. This screen only lets you edit or clear the words for one tool at a time.
+3. **Keyword shortcut**: a group, shown only for the tools that ship a built-in keyword. It holds a "Trigger words" field and a **Match capitals** switch, plus a "Reset to defaults" row once you've edited the words. Type one of a tool's words on its own (`wiki`, `calc`, `qr`, and so on) and a chip appears that opens the tool. [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips#keyword-chips-open-a-tool) documents the feature in full. This screen only lets you edit or clear the words for one tool at a time.
 
 ![A tool's own detail screen: Turn on, Icon colour, and its keyword shortcut field above the tool's own settings.](assets/screens/reference/settings/tool-detail-top.webp)
 
@@ -133,7 +133,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 - **The tune icon is a hint, not a guarantee of depth.** Some tools with a tune icon add only one or two settings past the shared Turn on, Icon colour and Keyword shortcut rows. The icon means "there's at least one more setting," not "there's a lot here."
 - **A tool's icon colour override survives disabling and re-enabling it.** Turning a tool off and back on doesn't reset any customisation made on its detail screen.
 - **Build-gated tools leave no trace.** A tool hidden by the lite edition never appears as a disabled row: not in this list, not in settings search, not in the toolbox. The five lite-hidden tools are absent, and so is Document scanner on a device with no Play services.
-- **Rows here get the same restore button as everywhere else.** Any switch or colour you've moved off its shipped value grows a small reset icon. See [putting one setting back](/wasi-master/wmkeyboard/wiki/Settings-AZ) for how it behaves.
+- **Rows here get the same restore button as everywhere else.** Any switch or colour you've moved off its shipped value grows a small reset icon. See [putting one setting back](/wasi-master/wmkeyboard/wiki/Settings-AZ#putting-one-setting-back) for how it behaves.
 
 ## Related pages
 

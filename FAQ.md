@@ -70,7 +70,7 @@ This screen shows what the keyboard has recorded since it last started, plus any
 
 **About → Source code** opens the project's GitHub repository, where you can open an issue or start a discussion the same way you would for any open-source project.
 
-If what went wrong is something the [AI tool](/wasi-master/wmkeyboard/wiki/AI-tools) generated rather than the keyboard misbehaving, use the **Report** button on the AI panel instead. It builds a draft that quotes the generation itself, which a bug report wouldn't.
+If what went wrong is something the [AI tool](/wasi-master/wmkeyboard/wiki/AI-tools#reporting-a-result) generated rather than the keyboard misbehaving, use the **Report** button on the AI panel instead. It builds a draft that quotes the generation itself, which a bug report wouldn't.
 
 ## Details & edge cases
 

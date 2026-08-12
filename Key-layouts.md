@@ -123,7 +123,7 @@ Of the four keys the Letters layer is checked for, shift is the one that only wa
 
 This list is also the gate. Turning a layout on under Languages runs the same check, and a layout with any blocking finding refuses. You get a "Cannot turn on *name*" dialog, headed "Fix these problems in the layout editor first:" and listing every blocking reason, and the switch stays off. It's the same list the editor shows, so the two can never disagree. Turning a layout *off* is never gated.
 
-Behind that sits a second, separate pass that repairs rather than reports. It force-adds a delete, space or enter key and drops keys this build doesn't recognise. It runs on import, on activation, and again when the keyboard draws the grid, so even a layout you're mid-edit on stays typeable. See [Details & edge cases](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) on the guide page for how the two relate.
+Behind that sits a second, separate pass that repairs rather than reports. It force-adds a delete, space or enter key and drops keys this build doesn't recognise. It runs on import, on activation, and again when the keyboard draws the grid, so even a layout you're mid-edit on stays typeable. See [Details & edge cases](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#details--edge-cases) on the guide page for how the two relate.
 
 ## The raw JSON editor
 
@@ -154,7 +154,7 @@ The list screen itself holds no toggles: it manages a layout registry, not prefe
 
 | Setting | Default |
 |---|---|
-| Enabled layouts | Seeded on first run from your phone's language list, plus QWERTY, at most four (see [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview)) |
+| Enabled layouts | Seeded on first run from your phone's language list, plus QWERTY, at most four (see [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview#what-ships)) |
 | Your own layouts | None |
 
 **Key layouts / Edit layout**
@@ -181,7 +181,7 @@ No separate settings: it edits the same stored layout the visual editor does, ju
 - **Duplicating never switches to the copy.** The new copy opens for editing and never becomes the active grid, and that holds for a shipped layout and one of your own alike.
 - **Addon-installed layouts don't appear under "Your layouts."** A layout you installed from an [addon repository](/wasi-master/wmkeyboard/wiki/Installing-addons) lives under Languages, and it's uninstalled from Addons rather than from this screen. Editing it here would only produce changes a future update silently discards.
 - **What the JSON screen shows you is shorter than what's stored.** Its caption says re-opening it leaves out the values that match the default, and it means it. The editor uses its own encoder with defaults omitted. Storage uses the other one, writing every field every time, which is what lets a downgrade read what an upgrade wrote. The difference isn't small. A plain four-row QWERTY comes to about 33 kB stored, almost all of it `"output":null,"shiftLabel":null` repeated a few hundred times, and roughly a tenth of that on screen. Nothing is lost either way, since every omitted field has a default. Re-opening also reformats, so your own spacing doesn't survive.
-- **No per-setting restore button here.** The [restore control](/wasi-master/wmkeyboard/wiki/Settings-AZ) that appears on a settings row once its value differs from the shipped default isn't wired up on these screens. "Show the shift plane" and "Preview at your key height" are editor state rather than preferences, and "Add tablet keys automatically" and "Typing method" are stored on the layout itself, so none of them declares a default to its row and none grows the icon. The way back on a layout is Reset this layer, or Reset on the row of an edited built-in.
+- **No per-setting restore button here.** The [restore control](/wasi-master/wmkeyboard/wiki/Settings-AZ#putting-one-setting-back) that appears on a settings row once its value differs from the shipped default isn't wired up on these screens. "Show the shift plane" and "Preview at your key height" are editor state rather than preferences, and "Add tablet keys automatically" and "Typing method" are stored on the layout itself, so none of them declares a default to its row and none grows the icon. The way back on a layout is Reset this layer, or Reset on the row of an edited built-in.
 - **No edition restriction.** Everything on all three screens behaves the same on both editions of the app.
 
 ## Related pages
@@ -190,5 +190,5 @@ No separate settings: it edits the same stored layout the visual editor does, ju
 - [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages): where a layout actually gets turned on or off. This screen only ever edits.
 - [Importing from other keyboards](/wasi-master/wmkeyboard/wiki/Importing-from-other-keyboards): what the second import row does with a FlorisBoard or HeliBoard file.
 - [Installing addons](/wasi-master/wmkeyboard/wiki/Installing-addons) and [Updates & management](/wasi-master/wmkeyboard/wiki/Updates-&-management): layout as an installable addon type.
-- [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview): how a fresh install picks which layouts start enabled.
+- [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview#what-ships): how a fresh install picks which layouts start enabled.
 - [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-size): the differently-named screen for key/row sizing, the number row, and split & floating mode.

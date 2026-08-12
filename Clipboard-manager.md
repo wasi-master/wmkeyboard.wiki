@@ -112,7 +112,7 @@ The whole-app [config backup](/wasi-master/wmkeyboard/wiki/Privacy-&-security-â€
 
 ## Details & edge cases
 
-- Every toggle and slider on this screen carries the usual [restore button](/wasi-master/wmkeyboard/wiki/Settings-AZ) once you've moved it off its shipped value, so the rows that grew one are the ones you've changed.
+- Every toggle and slider on this screen carries the usual [restore button](/wasi-master/wmkeyboard/wiki/Settings-AZ#putting-one-setting-back) once you've moved it off its shipped value, so the rows that grew one are the ones you've changed.
 - The clipboard tool needs the device to have been unlocked at least once since restart. Its history lives in credential-encrypted storage, so it sits out any lock-screen or pre-unlock typing until then.
 - Ships the same way in the full and lite editions. Nothing about this tool is edition-gated.
 - Link previews make a direct, unauthenticated request to whichever site you copied a link from, not through any of the app's own network services. Turn that setting on and the site sees a request from your device the moment you open the panel with a fresh link in history.

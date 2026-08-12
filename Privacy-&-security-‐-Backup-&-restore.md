@@ -95,7 +95,7 @@ OpenAI-compatible one, the Hugging Face token, and the passwords and tokens
 for your backup destinations (WebDAV, S3, FTP, Dropbox, OneDrive) plus your
 backup passphrase.
 
-[AI history](/wasi-master/wmkeyboard/wiki/AI-tools) never travels, with or without that switch,
+[AI history](/wasi-master/wmkeyboard/wiki/AI-tools#history) never travels, with or without that switch,
 and there is no section for it to travel in. The two settings that control it
 do, because they're configuration. The records themselves are your own
 writing, and an off-by-default log of it is the last thing that should ride
@@ -199,7 +199,7 @@ toggle. They're large, and the keyboard can fetch them again: on-device
 speech and AI models, downloaded dictionaries, emoji keyword packs, and the
 scratch files the camera and document scanner write while you're using them. Clipboard images are excluded too, though the clip text itself
 travels. So are the photos your own stickers were cut out of, which the
-[sticker editor](/wasi-master/wmkeyboard/wiki/Stickers) keeps on the phone so
+[sticker editor](/wasi-master/wmkeyboard/wiki/Stickers#the-sticker-editor) keeps on the phone so
 you can edit a sticker again later. The stickers themselves still travel.
 None of this is a secrecy decision. It's Android's own backup quota, which is
 only a few tens of megabytes per app and drops the whole backup if you exceed

@@ -22,7 +22,7 @@ The custom keypad (`7 8 9 ÷ ⌫`, `4 5 6 × (`, `1 2 3 − )`, `0 . % + =`) rep
 
 **Tools / Calculator / Options**
 
-- **Calculate as you type**: on by default. This is the strip's inline chip behavior described above. The same toggle also appears under [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips), since it's one setting surfaced in both places.
+- **Calculate as you type**: on by default. This is the strip's inline chip behavior described above. The same toggle also appears under [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips#options), since it's one setting surfaced in both places.
 - **Degrees**: on by default. Off switches trig functions to radians.
 - **Result precision**: a slider from 0 to 12 decimal places, defaulting to **8**. Trailing zeros are stripped either way, and this same setting shapes the unit converter's output below.
 
@@ -76,7 +76,7 @@ Both converters are also reachable inline. Typing `1 ft` or `150 usd` on the str
 
 Every symbol you tap is remembered under a **Recents** chip at the front of the category row, capped at 24 and most recent first. A repeat tap moves a symbol back to the front instead of duplicating it. A few characters render invisibly, so they get a text label instead of a blank cell: non-breaking space shows as "NBSP", zero-width space as "ZWSP", zero-width joiner as "ZWJ".
 
-This tool is separate from the **symbol row** (off by default), a strip of one-tap characters that sits above the key grid and is covered under [Modes & the symbol row](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row). That's a persistent row you configure once, while Special symbols is a picker you open on demand.
+This tool is separate from the **symbol row** (off by default), a strip of one-tap characters that sits above the key grid and is covered under [Modes & the symbol row](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row#the-symbol-row). That's a persistent row you configure once, while Special symbols is a picker you open on demand.
 
 ### Options
 
@@ -108,7 +108,7 @@ The preview updates as you type, up to **Longest text** characters (500 to 4,000
 
 
 
-**Password mode** picks one character from every enabled class first, fills the rest at random, then shuffles the whole string so the guaranteed characters aren't front-loaded. **Passphrase mode** draws words from the keyboard's own bundled English dictionary, filtered down to short (4–8 letter), plain-lowercase, distinct words. That works regardless of which language you're actually typing in, with no separate wordlist to download. Both modes show a rough "≈N bits of entropy" estimate, and both have **Copy** and **Insert** chips plus a regenerate icon. Once in a long while the entropy line picks up a second caption. See [Easter eggs](/wasi-master/wmkeyboard/wiki/Easter-eggs).
+**Password mode** picks one character from every enabled class first, fills the rest at random, then shuffles the whole string so the guaranteed characters aren't front-loaded. **Passphrase mode** draws words from the keyboard's own bundled English dictionary, filtered down to short (4–8 letter), plain-lowercase, distinct words. That works regardless of which language you're actually typing in, with no separate wordlist to download. Both modes show a rough "≈N bits of entropy" estimate, and both have **Copy** and **Insert** chips plus a regenerate icon. Once in a long while the entropy line picks up a second caption. See [Easter eggs](/wasi-master/wmkeyboard/wiki/Easter-eggs#read-your-password-generators-mind).
 
 ### Options
 
@@ -138,7 +138,7 @@ Three modes decide when a run ends: **Time** (the default, 30 seconds), **Word c
 
 
 
-Results show four numbers. Words per minute is correct characters ÷ 5 ÷ minutes, the usual "5 characters = 1 word" convention. Raw speed counts every character you typed whether or not it matched. Accuracy is keystroke-level, so it still counts a mistake after you correct it. Consistency scores how even your pace stayed through the run. **Insert score** types the result straight into your field as `"83 WPM · 96% accuracy (30s)"`, with your own numbers and config in place of that example. Personal bests are tracked per configuration, so a 15-second sprint and a 2-minute run don't share a record, alongside a rolling history of your last 24 runs and a running count of tests completed. There are also four achievement badges to chase, listed with their conditions on [Easter eggs](/wasi-master/wmkeyboard/wiki/Easter-eggs).
+Results show four numbers. Words per minute is correct characters ÷ 5 ÷ minutes, the usual "5 characters = 1 word" convention. Raw speed counts every character you typed whether or not it matched. Accuracy is keystroke-level, so it still counts a mistake after you correct it. Consistency scores how even your pace stayed through the run. **Insert score** types the result straight into your field as `"83 WPM · 96% accuracy (30s)"`, with your own numbers and config in place of that example. Personal bests are tracked per configuration, so a 15-second sprint and a 2-minute run don't share a record, alongside a rolling history of your last 24 runs and a running count of tests completed. There are also four achievement badges to chase, listed with their conditions on [Easter eggs](/wasi-master/wmkeyboard/wiki/Easter-eggs#earn-typing-test-achievements).
 
 ### Options
 
@@ -148,12 +148,12 @@ Results show four numbers. Words per minute is correct characters ÷ 5 ÷ minute
 - **Length**: for Timed, a slider from 15 to 120 seconds (default **30**); for Word count, a slider from 10 to 100 words (default **25**). Quote mode has no length control, since a quote runs to its own end.
 - **Difficulty**: the **Punctuation** and **Numbers** toggles, both off by default. This group is hidden entirely while Quote mode is selected.
 - **Records**: tests completed, a recent average once you have history, a best-WPM row per configuration you've actually run, and **Clear records** to wipe all of it.
-- **Achievements**: all four badges, listed whether you've earned them or not. **100 wpm club** (finish a run at 100 wpm or faster), **Flawless run** (nothing wrong, extra or missed in a run of at least 30 characters), **Quick brown fox** (finish a quote that uses every letter of the alphabet), and **50 runs**. Earned ones carry a green tick, the rest a faded padlock, so this group is where the goals are visible. The panel's own results screen only shows badges you already have. Same list, with the conditions written out, on [Easter eggs](/wasi-master/wmkeyboard/wiki/Easter-eggs).
+- **Achievements**: all four badges, listed whether you've earned them or not. **100 wpm club** (finish a run at 100 wpm or faster), **Flawless run** (nothing wrong, extra or missed in a run of at least 30 characters), **Quick brown fox** (finish a quote that uses every letter of the alphabet), and **50 runs**. Earned ones carry a green tick, the rest a faded padlock, so this group is where the goals are visible. The panel's own results screen only shows badges you already have. Same list, with the conditions written out, on [Easter eggs](/wasi-master/wmkeyboard/wiki/Easter-eggs#earn-typing-test-achievements).
 
 ## Details & edge cases
 
-- **What's offline, and what's direct-boot safe.** All seven tools work with no network connection except Currency, which needs one to fetch rates. Separately, Symbols, Calculator, Unit converter, Password generator and QR generator all still work during **direct boot**, the window right after a restart before you've unlocked the device for the first time. Currency doesn't, having no network yet, and neither does Typing test, for reasons the app doesn't surface anywhere. See [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for the full direct-boot picture across every tool.
+- **What's offline, and what's direct-boot safe.** All seven tools work with no network connection except Currency, which needs one to fetch rates. Separately, Symbols, Calculator, Unit converter, Password generator and QR generator all still work during **direct boot**, the window right after a restart before you've unlocked the device for the first time. Currency doesn't, having no network yet, and neither does Typing test, for reasons the app doesn't surface anywhere. See [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar#which-tools-work-before-you-unlock-your-phone) for the full direct-boot picture across every tool.
 - **Hardware shortcuts.** With a [physical keyboard](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) attached, double-tap Ctrl then a letter: Y for Symbols, L for Calculator, U for Unit converter, Q for QR generator, P for Password generator. Currency converter and Typing test have no default letter. Reach them through the toolbox (T) or [assign one yourself](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).
 - **Discoverable by typing.** Typing one of a tool's keywords as a standalone word offers a [smart chip](/wasi-master/wmkeyboard/wiki/Smart-chips) straight into it: `symbol`/`symbols`, `calc`/`calculator`, `convert`/`unit`, `currency`/`forex`, `qr`, `password`/`passgen`, `wpm`. Each list is editable per tool under that tool's own **Keyword shortcut** field.
 - **None of these seven are edition-gated.** Unlike the scanners and handwriting, which lean on ML Kit, Full and Lite ship all seven identically (see [Full vs Lite](/wasi-master/wmkeyboard/wiki/Full-vs-Lite) if you're comparing builds).
-- Every tool here has its own **Enabled** switch, and an **Icon colour** override if [colorful tool icons](/wasi-master/wmkeyboard/wiki/The-toolbar) are on globally. Both live at the top of that tool's own settings screen, above everything documented in this page's Options sections.
+- Every tool here has its own **Enabled** switch, and an **Icon colour** override if [colorful tool icons](/wasi-master/wmkeyboard/wiki/The-toolbar#browsing-all-63-tools) are on globally. Both live at the top of that tool's own settings screen, above everything documented in this page's Options sections.

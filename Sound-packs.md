@@ -9,7 +9,7 @@ a letter key, and a mechanical switch makes a second, quieter noise when your
 finger comes off it. A pack carries all three.
 
 If you just want to install one, see
-[Sound &amp; vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration). This page is for
+[Sound &amp; vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration#sound-packs). This page is for
 publishing them.
 
 ## The file

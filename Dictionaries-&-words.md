@@ -70,7 +70,7 @@ A language's group appears here if it's currently enabled, has a downloaded cata
 
 The import format is a tab-separated file: one emoji per line, then its comma-separated keywords, then optionally another tab and a display name. Lines starting with `"# "` are ignored. A bare `#` isn't a comment here, since it starts the keycap row. The repo's own JSON dictionaries import as-is too. The size cap is 8 MiB, smaller than Custom dictionaries' 32 MiB, and it's enforced the same way for local files and URL downloads. Once the download starts, every failure collapses onto one code path, so a dead link or a network error reports the same "That file is too large to import." as a genuinely oversized file. A URL with the wrong scheme is the exception, since it never gets that far. A successful import reports "The app added keywords for N emoji to `<language>`." An empty file reports "The app found no emoji in that file. Make sure that it is a keyword pack."
 
-See [Emoji search in your language](/wasi-master/wmkeyboard/wiki/Emoji-customization) for why 125 languages, what auto-download does in practice, and how a pack changes what you see while typing.
+See [Emoji search in your language](/wasi-master/wmkeyboard/wiki/Emoji-customization#emoji-search-in-your-language) for why 125 languages, what auto-download does in practice, and how a pack changes what you see while typing.
 
 ## Details & edge cases
 

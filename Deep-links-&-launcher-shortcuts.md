@@ -76,7 +76,7 @@ A repository's README, a forum post, or a message can link straight into the
 The `url` and `repo` values go through the same address resolution as pasting
 one by hand: a bare `github.com/user/repo` becomes a raw-content URL, a
 plain address gets `wmkeyboard-repo.json` appended, and so on. See
-[Installing addons](/wasi-master/wmkeyboard/wiki/Installing-addons) for the full
+[Installing addons](/wasi-master/wmkeyboard/wiki/Installing-addons#adding-a-repository) for the full
 resolution table rather than duplicating it here. If the address doesn't
 resolve, or an `addon` link is missing its `repo` or `id` parameter, the link
 goes nowhere rather than opening a broken screen.

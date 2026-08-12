@@ -81,7 +81,7 @@ holds an on-device model, which costs nothing to reach.
 ## Details & edge cases
 
 - **Any row you've changed grows a restore button.** Same as everywhere else
-  in Settings; see [Putting one setting back](/wasi-master/wmkeyboard/wiki/Settings-AZ).
+  in Settings; see [Putting one setting back](/wasi-master/wmkeyboard/wiki/Settings-AZ#putting-one-setting-back).
 - **The keyboard and the settings app ask separately.** A yes given to a
   panel doesn't carry into a download you start from a settings screen, and
   the other way round.

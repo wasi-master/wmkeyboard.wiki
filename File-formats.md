@@ -59,7 +59,7 @@ Both formats are plain `application/json`, not a custom MIME type, since a vendo
 
 `.wmstickers` and `.wmicons` are both ZIP archives holding a `pack.json` manifest plus the pack's image files: up to 500 entries / 64 MB for a sticker pack, and 400 entries / 8 MB for an icon pack. An installed device can hold up to 50 sticker packs and 20 icon packs at a time. In both formats, entry names inside the ZIP are never used as file paths directly, so a maliciously named entry can't write outside the pack's own folder.
 
-The full manifest shape, slot-id tables, and supported SVG subset for icon packs are documented once, in the addon repository format's [Sticker packs](/wasi-master/wmkeyboard/wiki/Addon-repository-format) and [Icon packs](/wasi-master/wmkeyboard/wiki/Addon-repository-format) sections. The same files these export buttons produce are what a repository serves, so there's no separate packaging step to publish one. See [Emoji & stickers](/wasi-master/wmkeyboard/wiki/Stickers) and [Icon packs](/wasi-master/wmkeyboard/wiki/Icon-packs) for the in-app side.
+The full manifest shape, slot-id tables, and supported SVG subset for icon packs are documented once, in the addon repository format's [Sticker packs](/wasi-master/wmkeyboard/wiki/Addon-repository-format#sticker-packs) and [Icon packs](/wasi-master/wmkeyboard/wiki/Addon-repository-format#icon-packs) sections. The same files these export buttons produce are what a repository serves, so there's no separate packaging step to publish one. See [Emoji & stickers](/wasi-master/wmkeyboard/wiki/Stickers) and [Icon packs](/wasi-master/wmkeyboard/wiki/Icon-packs) for the in-app side.
 
 ## Plugins
 

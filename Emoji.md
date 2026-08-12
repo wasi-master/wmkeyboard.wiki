@@ -90,9 +90,9 @@ Typing `:cat:` to search or auto-commit an emoji from the suggestion strip is a 
 
 **Emoji descriptions** shows the emoji's Unicode name above the favourite and skin-tone controls on its long-press popup, so near-identical emoji are easier to tell apart.
 
-**Animated emoji** adds a looping preview and a **Send animated emoji** button to that same long-press popup, for the roughly 880 emoji Google publishes an animation of. Full coverage: [Animated emoji](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search).
+**Animated emoji** adds a looping preview and a **Send animated emoji** button to that same long-press popup, for the roughly 880 emoji Google publishes an animation of. Full coverage: [Animated emoji](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search#animated-emoji).
 
-**Send emoji as image** adds a **Send image as sticker** button to the popup for *every* emoji. It draws the emoji at 512×512 in your chosen emoji font and sends it as a WebP image. Full coverage: [Sending an emoji as a picture](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search).
+**Send emoji as image** adds a **Send image as sticker** button to the popup for *every* emoji. It draws the emoji at 512×512 in your chosen emoji font and sends it as a WebP image. Full coverage: [Sending an emoji as a picture](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search#sending-an-emoji-as-a-picture).
 
 **Emoji keywords** is a navigation row, not a setting stored here: it opens the sub-screen documented below.
 

@@ -57,7 +57,7 @@ The same data can also go from **About / Storage / Typing statistics**. It's an 
 |---|---|---|
 | Count typing statistics | Toggle | **On** |
 
-The row carries an info button repeating the privacy terms. The counts stay on your device, nothing you type is saved, nothing leaves the device, and counting pauses while incognito pauses learning. Turn it off and the screen keeps whatever it already has, with "Statistics are off. Turn them on to start counting." underneath. It's a normal settings row, so it has the restore control described in [Putting one setting back](/wasi-master/wmkeyboard/wiki/Settings-AZ).
+The row carries an info button repeating the privacy terms. The counts stay on your device, nothing you type is saved, nothing leaves the device, and counting pauses while incognito pauses learning. Turn it off and the screen keeps whatever it already has, with "Statistics are off. Turn them on to start counting." underneath. It's a normal settings row, so it has the restore control described in [Putting one setting back](/wasi-master/wmkeyboard/wiki/Settings-AZ#putting-one-setting-back).
 
 ## Details & edge cases
 

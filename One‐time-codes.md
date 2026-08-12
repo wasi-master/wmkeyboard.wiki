@@ -50,7 +50,7 @@ Plenty of apps and websites split a code across a row of single-character boxes 
 
 **Type codes one character at a time** (on by default) handles that. The keyboard sends one character every 40 ms or so, and re-reads the input connection between each one, because the focus moving to the next box is exactly what replaces it. In an ordinary single field the result is identical, just spread over a few frames.
 
-This setting sits outside the rest of the group on purpose. It governs every path that types a code, including a code tapped from a [clipboard chip](/wasi-master/wmkeyboard/wiki/Smart-chips), which needs no notification access at all.
+This setting sits outside the rest of the group on purpose. It governs every path that types a code, including a code tapped from a [clipboard chip](/wasi-master/wmkeyboard/wiki/Smart-chips#pulling-fragments-out-of-your-clipboard), which needs no notification access at all.
 
 ## Options
 
@@ -75,6 +75,6 @@ This setting sits outside the rest of the group on purpose. It governs every pat
 
 - **The code never leaves the device and is never stored.** It lives in memory until it's used, dismissed, replaced by a newer code, or ages out. There's no history of past codes anywhere in the app.
 - **An app updating the same notification doesn't re-raise a dismissed chip.** Recently processed notifications are remembered by key and post time, so progress ticks and group re-sorts don't bring back a chip you just closed.
-- **The clipboard has its own, separate code path.** Copying a verification text offers a **Code** chip too, covered under [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips). It needs no notification access, and it has its own setting under the Clipboard tool. Pasting a whole clip that is nothing but a code goes in character by character as well, on the same reasoning.
+- **The clipboard has its own, separate code path.** Copying a verification text offers a **Code** chip too, covered under [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips#pulling-fragments-out-of-your-clipboard). It needs no notification access, and it has its own setting under the Clipboard tool. Pasting a whole clip that is nothing but a code goes in character by character as well, on the same reasoning.
 - **Turning the feature off is immediate, not on next launch.** The flag the notification listener reads is flipped at the same moment as the setting, and any captured code is dropped with it.
 - **Nothing runs before your first unlock.** Between a restart and the first time you enter your device credential, the feature behaves as off whatever the switch says. The lock screen still redacts notification content at that point, and a chip printing a code out of one would put exactly that on the keyboard.

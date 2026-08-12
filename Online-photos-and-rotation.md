@@ -50,7 +50,7 @@ Putting a photo behind your keys changes three theme values, all of which stay e
 2. **Fully opaque key and modifier colors drop to whatever How solid the keys stay says**, 62% by default and adjustable from 20% to 100%. A keyboard is mostly keys, so leaving them solid means the photo is only visible around the edges. Keys you had already made see-through are left alone.
 3. **The photographer's credit is stored on the theme**, so it survives an export and shows with no network.
 
-If the keys end up hard to read over a busy or bright photo, the page says so and offers a one-tap fix. See [Keeping keys readable](/wasi-master/wmkeyboard/wiki/Image-backgrounds).
+If the keys end up hard to read over a busy or bright photo, the page says so and offers a one-tap fix. See [Keeping keys readable](/wasi-master/wmkeyboard/wiki/Image-backgrounds#keeping-keys-readable).
 
 ## The photo collection
 

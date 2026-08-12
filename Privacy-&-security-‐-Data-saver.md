@@ -96,7 +96,7 @@ Add-ons screen. Either one holding is enough to skip the automatic refresh.
   never touched it.
 - **Power saving still applies on top.** If both are on, either one is
   enough to hold a fetch back. See
-  [Power saving](/wasi-master/wmkeyboard/wiki/Power-saving).
+  [Power saving](/wasi-master/wmkeyboard/wiki/Power-saving#what-gets-dropped).
 - **An unknown connection counts as free.** In the second before the first
   network reading lands, nothing is held. It's better to fetch one photo too
   many than to have every panel come up refusing to work on a cold start.

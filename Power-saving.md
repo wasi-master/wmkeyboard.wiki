@@ -43,7 +43,7 @@ Power saving is twelve independent switches rather than one bundle of "reduce ev
 |---|---|---|
 | Key vibration | On | The vibration motor on every keystroke (the single biggest per-key power draw). |
 | Key sounds | On | The key click sound. See [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration). |
-| Animations | On | Every transition and motion effect (the same flag [Reduce motion](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility) uses), so it can end up on even if you never touched that toggle. |
+| Animations | On | Every transition and motion effect (the same flag [Reduce motion](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility#reducing-motion) uses), so it can end up on even if you never touched that toggle. |
 | Glide trail | On | Only the comet trail drawn behind a swipe. The swipe itself keeps decoding: see [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing). |
 | Key popup | Off | The character bubble over a pressed key. Off by default, since it's cheap to draw. |
 | Glide typing | Off | Swipe-to-type entirely. Left off by default: decoding a swipe is the most expensive thing the keyboard does, but it's also why many people installed it, so only the trail is dropped unless you opt into this too. |

@@ -63,7 +63,7 @@ You can switch this off per language if you'd rather have the letter-for-letter 
 
 ## Choosing a layout: Avro, Probhat, or Jatiya
 
-Bangla ships three layouts. A fresh install turns on one of them, Avro, and only if your phone's own language list has Bangla in it. What starts enabled is read off the phone rather than fixed (see [What ships](/wasi-master/wmkeyboard/wiki/Languages-overview)). Turn the other two on whenever you want them, from Bangla's own screen under **Languages**. There's one exception: a keyboard you enabled from Android's settings and then typed on without ever opening the app. The setup wizard never ran, so the built-in fallback stands, which is Avro alongside English QWERTY.
+Bangla ships three layouts. A fresh install turns on one of them, Avro, and only if your phone's own language list has Bangla in it. What starts enabled is read off the phone rather than fixed (see [What ships](/wasi-master/wmkeyboard/wiki/Languages-overview#what-ships)). Turn the other two on whenever you want them, from Bangla's own screen under **Languages**. There's one exception: a keyboard you enabled from Android's settings and then typed on without ever opening the app. The setup wizard never ran, so the built-in fallback stands, which is Avro alongside English QWERTY.
 
 - **Avro phonetic**: the QWERTY grid described above, and the default layout when you add Bangla by searching for it.
 - **প্রভাত (Probhat)**: the fixed Bangla layout popular on Linux, following the standard desktop keymap as shipped by Avro Keyboard and OpenBangla. You type Bengali letters directly, with nothing transliterated.
@@ -93,7 +93,7 @@ This toggle isn't unique to Bangla. Every language on a cluster-forming script g
 
 ## Emoji search in Bangla
 
-Bangla is one of the two languages (with English) whose search keywords are baked directly into the bundled emoji catalog, so searching emoji by their Bangla name works with nothing to download. A larger keyword pack for Bangla is downloadable too, and it stacks on top of the bundled set rather than replacing it. See [Emoji search in your language](/wasi-master/wmkeyboard/wiki/Emoji-customization) and [Emoji picker](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search) for how the ranking and language-merging work.
+Bangla is one of the two languages (with English) whose search keywords are baked directly into the bundled emoji catalog, so searching emoji by their Bangla name works with nothing to download. A larger keyword pack for Bangla is downloadable too, and it stacks on top of the bundled set rather than replacing it. See [Emoji search in your language](/wasi-master/wmkeyboard/wiki/Emoji-customization#emoji-search-in-your-language) and [Emoji picker](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search) for how the ranking and language-merging work.
 
 ## Options
 

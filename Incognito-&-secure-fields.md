@@ -58,7 +58,7 @@ Turning incognito on does eight things:
    manager can draw above the keyboard don't appear, and neither do the
    system's [smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies). A proposed reply means the
    system read the conversation, which is what incognito is there to stop.
-6. **Pauses AI history.** If you've turned [AI history](/wasi-master/wmkeyboard/wiki/AI-tools)
+6. **Pauses AI history.** If you've turned [AI history](/wasi-master/wmkeyboard/wiki/AI-tools#history)
    on, nothing is recorded while incognito is: not the text you send, not
    the answer. This one has no switch of its own, because a record of what
    you wrote in incognito is the exact thing incognito exists to prevent.

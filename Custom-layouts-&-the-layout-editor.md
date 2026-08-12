@@ -44,7 +44,7 @@ A "Problems" section at the bottom lists live validation findings as you edit. S
 
 ### Tablet keys
 
-**Add tablet keys automatically** is a switch for the whole layout, not one layer. On a tablet the keyboard widens every ordinary alphabetic grid by a column each side and fills the space with Tab, backslash, caps lock, a second shift and the rest, described in full under [size & position](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use). It's on for every layout, including yours.
+**Add tablet keys automatically** is a switch for the whole layout, not one layer. On a tablet the keyboard widens every ordinary alphabetic grid by a column each side and fills the space with Tab, backslash, caps lock, a second shift and the rest, described in full under [size & position](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#on-a-tablet). It's on for every layout, including yours.
 
 Turn it off for a layout you've already laid out wide by hand, or one you want kept exactly as authored. If the switch says the setting has no effect, the widening already declines this layout on its own (it does that for flick pads, braille, morse and any grid with no shift key), and the switch is only there to record your answer in case the layout changes later.
 
@@ -89,7 +89,7 @@ Addon-installed layouts don't show up in the "Your layouts" group on the Key lay
 
 This screen has two sections plus two import rows between them. **Your layouts** starts with **Start a new layout** and then lists every layout you've made or edited yourself, on or off. Both Duplicate and Import leave their result switched off, and hiding it would mean the thing you just made disappearing. **Built in** lists the shipped layouts you've enabled (1,274 ship in total: 18 compiled built-ins, including QWERTY's English alternates like Dvorak and Colemak, plus 1,256 JSON assets covering the long tail of languages and scripts, including regional Latin standards like BÉPO and 862 converted Keyman keyboards). That's the one filtered group, so enable a layout for a language first under [Languages → Switching](/wasi-master/wmkeyboard/wiki/Switching-languages) and it shows up here to edit.
 
-There's no default value to quote for "which layouts exist": a fresh install starts with no custom layouts of your own. The active layout defaults to QWERTY, and the initial enabled set is seeded from your phone's own language list plus QWERTY. See [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview) for how that seeding works.
+There's no default value to quote for "which layouts exist": a fresh install starts with no custom layouts of your own. The active layout defaults to QWERTY, and the initial enabled set is seeded from your phone's own language list plus QWERTY. See [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview#what-ships) for how that seeding works.
 
 ## Details & edge cases
 

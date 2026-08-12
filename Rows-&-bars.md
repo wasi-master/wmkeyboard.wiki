@@ -18,7 +18,7 @@ The screen has three groups, top to bottom: Symbol row, Row order, and Symbol se
 | Symbol row | Toggle | Off |
 | Symbol row height *(shown only while Symbol row is on)* | Slider, 28–64 dp | 40 dp |
 
-**Symbol row** is off out of the box. Its info button explains what the row does: it shows one symbol set at a time, and a chip at the row's left edge switches between whichever sets you've enabled. A keyboard mode can pick a set automatically per app as well. See [The symbol row](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) for how the row behaves once it's on.
+**Symbol row** is off out of the box. Its info button explains what the row does: it shows one symbol set at a time, and a chip at the row's left edge switches between whichever sets you've enabled. A keyboard mode can pick a set automatically per app as well. See [The symbol row](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row#the-symbol-row) for how the row behaves once it's on.
 
 **Symbol row height** appears under the toggle once the row is on. It ships at 40 dp and runs 28–64 dp. The number row's own **Number row height** slider on [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-size) covers a wider 32–100 dp, so the two rows can be brought to the same height, or the symbol row shortened to give the keys below it more room.
 

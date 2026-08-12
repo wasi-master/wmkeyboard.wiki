@@ -63,12 +63,12 @@ Don't confuse this with the standalone **Numpad** tool in the toolbox, which is 
 - **Nothing is learned.** The same gate feeds **Privacy / Learning on this device / Learn from typing**. Typing in a password field, or any structured field, never reaches the on-device learning dictionary.
 - **Voice typing refuses to start.** Both the voice panel and the toolbar strip's dictation toggle decline while a secure field is focused. The toolbar toggle shows a toast reading "You cannot use voice typing in a password field", the panel shows its own inline notice ("Voice typing does not work in password fields."), and the voice bar reads "Not available in password fields".
 - **Clipboard history stops recording** while a secure field has focus, so new copies (and screenshot-to-clipboard captures) are skipped for as long as it's focused.
-- **Pasting into a password field can wipe the clip afterward.** See [Clipboard: passwords are handled deliberately](/wasi-master/wmkeyboard/wiki/Clipboard-manager) for the full paste-time purge behavior and its setting.
+- **Pasting into a password field can wipe the clip afterward.** See [Clipboard: passwords are handled deliberately](/wasi-master/wmkeyboard/wiki/Clipboard-manager#passwords-are-handled-deliberately) for the full paste-time purge behavior and its setting.
 
 <details>
 <summary><b>Password manager suggestions are a separate feature</b></summary>
 
-**Typing / Suggestions / Password manager suggestions** shows your system autofill service's saved-login chips inline in the suggestion strip. It isn't gated by `secureField`, since it's tied to a login field rather than a secure one, and your password manager draws the chips itself: the keyboard is only told their size and never sees the username or password inside them. It needs Android 11+ and a password manager set as your system autofill service, and it turns itself off automatically while incognito mode is on. The system's [smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies) come down the same channel but have their own toggle, and aren't tied to field type at all.
+**Typing / Suggestions / Password manager suggestions** shows your system autofill service's saved-login chips inline in the suggestion strip. It isn't gated by `secureField`, since it's tied to a login field rather than a secure one, and your password manager draws the chips itself: the keyboard is only told their size and never sees the username or password inside them. It needs Android 11+ and a password manager set as your system autofill service, and it turns itself off automatically while incognito mode is on. The system's [smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies#smart-replies) come down the same channel but have their own toggle, and aren't tied to field type at all.
 
 </details>
 

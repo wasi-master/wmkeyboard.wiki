@@ -40,7 +40,7 @@ Most of what gets cut is runtime *library code*, not language data. The biggest 
 
 Two do ship inside it, though. The direct-download builds pull in ML Kit's bundled text-recognition and barcode-scanning libraries, which carry their models with them, so OCR and QR scanning work on a phone with no Google services at all. Play builds swap both for the unbundled versions, which fetch their models through Play services instead. Either way it's a Full-only dependency, so Lite carries neither the libraries nor the models.
 
-Measuring the real 0.3.0 release APKs tells the same story, with a smaller gap than that code comment's rough number. On `arm64-v8a`, Full lands at 63.2 MB and Lite at 8.25 MB, so about 55 MB apart rather than 100. Figures shift as dependencies update, same as noted on [Installation](/wasi-master/wmkeyboard/wiki/Installation).
+Measuring the real 0.3.0 release APKs tells the same story, with a smaller gap than that code comment's rough number. On `arm64-v8a`, Full lands at 63.2 MB and Lite at 8.25 MB, so about 55 MB apart rather than 100. Figures shift as dependencies update, same as noted on [Installation](/wasi-master/wmkeyboard/wiki/Installation#choosing-an-edition).
 
 ## Privacy doesn't change between editions
 
@@ -61,5 +61,5 @@ There's no in-app switch between editions. Which one you have depends entirely o
 ## Details & edge cases
 
 - Toggling a Lite build's settings never leaves Handwriting, OCR, QR, Doc scan or Grammar "enabled but hidden" in some special sense. All five are still listed among the keyboard's default enabled tools internally. They just never pass the supported-tool check that decides what renders, and that is true on either build.
-- Build release APKs for both editions on different machines without sharing a signing keystore and the packages carry different signatures. Installing one over the other then fails the way any mismatched-signature update does (see [Installation → Details & edge cases](/wasi-master/wmkeyboard/wiki/Installation)).
+- Build release APKs for both editions on different machines without sharing a signing keystore and the packages carry different signatures. Installing one over the other then fails the way any mismatched-signature update does (see [Installation → Details & edge cases](/wasi-master/wmkeyboard/wiki/Installation#details--edge-cases)).
 - Exported debug logs stamp which flavor produced them, which is useful context if you're sharing one for a bug report.

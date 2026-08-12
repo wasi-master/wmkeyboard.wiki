@@ -15,7 +15,7 @@ Up to four predicted emoji can ride after the word chips (see [Emoji in the stri
 
 
 
-The strip shares its row with the toolbar, and several other features can claim that row instead of word candidates. A [smart chip](/wasi-master/wmkeyboard/wiki/Smart-chips) (calculator, currency, unit conversion) takes the full row when it has an answer. [Autofill chips](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies) take it over completely on a login field. The system's [smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies) take the row when nothing is typed, then ride the tail once you start typing. A "paste your last copy" or one-time-code chip can appear from the [clipboard tool](/wasi-master/wmkeyboard/wiki/Clipboard-manager). Typing `:` turns the row into [inline emoji search](/wasi-master/wmkeyboard/wiki/Emoji-customization). Any of these counts as "the strip has something to show," so the row rests on suggestions rather than falling back to the toolbar. **Suggestion strip always visible** (see [Options](#options)) keeps the strip as the resting view even before any of them has anything to offer.
+The strip shares its row with the toolbar, and several other features can claim that row instead of word candidates. A [smart chip](/wasi-master/wmkeyboard/wiki/Smart-chips) (calculator, currency, unit conversion) takes the full row when it has an answer. [Autofill chips](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies) take it over completely on a login field. The system's [smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies#smart-replies) take the row when nothing is typed, then ride the tail once you start typing. A "paste your last copy" or one-time-code chip can appear from the [clipboard tool](/wasi-master/wmkeyboard/wiki/Clipboard-manager). Typing `:` turns the row into [inline emoji search](/wasi-master/wmkeyboard/wiki/Emoji-customization#inline-emoji-search-and-shortcodes). Any of these counts as "the strip has something to show," so the row rests on suggestions rather than falling back to the toolbar. **Suggestion strip always visible** (see [Options](#options)) keeps the strip as the resting view even before any of them has anything to offer.
 
 ## Completions, corrections, and predictions
 
@@ -55,11 +55,11 @@ Arm Shift and every chip in the strip re-cases in real time to match what would 
 
 
 
-This is a display rule only. It doesn't reject or change which candidate is offered, and it's unrelated to [reverting an autocorrected word](/wasi-master/wmkeyboard/wiki/Autocorrect) with backspace.
+This is a display rule only. It doesn't reject or change which candidate is offered, and it's unrelated to [reverting an autocorrected word](/wasi-master/wmkeyboard/wiki/Autocorrect#undoing-a-correction) with backspace.
 
 ## Emoji in the strip
 
-Matching emoji append to the end of the word candidates once you finish typing a whole word. The same mechanism can offer an emoji on an empty buffer once it has learned that a word you often type is usually followed by one. Emoji suggestions have their own settings and their own page: see [Emoji suggestions while typing](/wasi-master/wmkeyboard/wiki/Emoji-customization) for the toggle, the default, and how tapping or holding one behaves. What matters here is the tail of the strip, which fits up to four emoji. The emoji tail and the [punctuation chips](#punctuation-chips) both want that space, and emoji always wins.
+Matching emoji append to the end of the word candidates once you finish typing a whole word. The same mechanism can offer an emoji on an empty buffer once it has learned that a word you often type is usually followed by one. Emoji suggestions have their own settings and their own page: see [Emoji suggestions while typing](/wasi-master/wmkeyboard/wiki/Emoji-customization#emoji-suggestions-while-typing) for the toggle, the default, and how tapping or holding one behaves. What matters here is the tail of the strip, which fits up to four emoji. The emoji tail and the [punctuation chips](#punctuation-chips) both want that space, and emoji always wins.
 
 ## Learning from what you type
 
