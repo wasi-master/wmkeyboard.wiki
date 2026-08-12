@@ -48,18 +48,18 @@ Pick a door
 
 ## Jump in
 
-[Install & set up](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/start/installation) - Get the APK, enable the keyboard, and pick your languages.
-[A two-minute tour](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/start/tour) - The strip, the toolbar and the panels, in the order you'll meet them.
-[Languages & layouts](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/languages/overview) - Add languages, switch between them, and edit or build your own layout.
-[The tool belt](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/tools/overview) - Clipboard, translate, voice, OCR, handwriting and the rest of the panels.
-[Suggestions & autocorrect](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/smart/suggestions) - Tune prediction, autocorrect confidence, smart chips and your personal dictionary.
-[Themes & appearance](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/themes/overview) - Material You themes, the theme editor, fonts, icon packs and backgrounds.
-[Privacy at a glance](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/privacy/overview) - What stays on device, what the network is used for, and how to turn it off.
-[Every setting, explained](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/reference/settings) - The reference section documents every screen, toggle and slider.
+[Install & set up](/wasi-master/wmkeyboard/wiki/wasi-master-wmkeyboard-wiki-start-installation) - Get the APK, enable the keyboard, and pick your languages.
+[A two-minute tour](/wasi-master/wmkeyboard/wiki/wasi-master-wmkeyboard-wiki-start-tour) - The strip, the toolbar and the panels, in the order you'll meet them.
+[Languages & layouts](/wasi-master/wmkeyboard/wiki/wasi-master-wmkeyboard-wiki-languages-overview) - Add languages, switch between them, and edit or build your own layout.
+[The tool belt](/wasi-master/wmkeyboard/wiki/wasi-master-wmkeyboard-wiki-tools-overview) - Clipboard, translate, voice, OCR, handwriting and the rest of the panels.
+[Suggestions & autocorrect](/wasi-master/wmkeyboard/wiki/wasi-master-wmkeyboard-wiki-smart-suggestions) - Tune prediction, autocorrect confidence, smart chips and your personal dictionary.
+[Themes & appearance](/wasi-master/wmkeyboard/wiki/wasi-master-wmkeyboard-wiki-themes-overview) - Material You themes, the theme editor, fonts, icon packs and backgrounds.
+[Privacy at a glance](/wasi-master/wmkeyboard/wiki/wasi-master-wmkeyboard-wiki-privacy-overview) - What stays on device, what the network is used for, and how to turn it off.
+[Every setting, explained](/wasi-master/wmkeyboard/wiki/wasi-master-wmkeyboard-wiki-reference-settings) - The reference section documents every screen, toggle and slider.
 
 Free and open source
 ## Get WM Keyboard
 No ads, no tracking, MIT licensed. Grab the APK and make it yours.
 
-[Install guide](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/start/installation)
+[Install guide](/wasi-master/wmkeyboard/wiki/wasi-master-wmkeyboard-wiki-start-installation)
 [Latest release](https://github.com/wasi-master/wmkeyboard/releases)

@@ -1,0 +1,249 @@
+The Typing screen is the largest single screen in Settings. Nine groups cover everything from autocorrect confidence to physical-keyboard shortcuts, plus one sub-screen a tap deeper (the tool-shortcuts letter list). Most of what's here has its own task-focused guide too, linked from each group below. This page is the field-by-field reference, for checking a default or finding a setting by name.
+
+  ![The Typing settings screen, scrolled to the Automatic corrections group.](@assets/screens/reference/settings/typing-overview.webp)
+
+## Automatic corrections
+
+**Typing / Automatic corrections**
+
+| Setting | Type | Default | Shown when |
+| --- | --- | --- | --- |
+| Autocorrect | Toggle | On | always |
+| Autocorrect confidence | Slider, ×1.5–×10 | ×4.0 | Autocorrect on |
+| Adaptive confidence | Toggle | On | Autocorrect on |
+| Typing rhythm | Slider, 0%–100% | 0% (off) | Autocorrect on |
+| Undo autocorrect with backspace | Toggle | On | Autocorrect on |
+| Skip words in capital letters | Toggle | On | Autocorrect on |
+| Block offensive words | Toggle | On | Autocorrect on |
+| Context-aware suggestions | Toggle | On | Autocorrect on |
+| Add missing spaces | Toggle | On | Autocorrect on |
+| Detect the language you type | Toggle | On | Autocorrect on |
+| Detection strength | Choice: Gentle / Balanced / Aggressive | Balanced | Autocorrect on and Detect the language you type on |
+| Fix number row slips | Toggle | On | Autocorrect on and the number row is shown |
+| Adapt to app tone | Toggle | On | always |
+| Fix missing apostrophes | Toggle | On | always |
+| Automatic capital letters | Toggle | On | always |
+| Double space for a full stop | Toggle | On | always |
+| Double space for a tab | Toggle | Off | always |
+| Double space speed | Slider, 200–800 ms | 400 ms | either double-space rule on |
+| Automatic space after punctuation | Toggle | Off | always |
+| Space after a suggestion | Toggle | On | always |
+| Wrap the selection with brackets | Toggle | On | always |
+| Shift changes the case of the selection | Toggle | On | always |
+
+**Autocorrect** is this group's master switch, and eleven rows hang off it: the confidence slider, the two rows that tune how hard it tries (Adaptive confidence, Typing rhythm), and everything down to Fix number row slips. Two of those eleven carry a second condition. Detection strength needs Detect the language you type on. Fix number row slips shows up only while the [number row](/wasi-master/wmkeyboard/wiki/reference-settings-layout) is actually on screen, since it corrects a digit to the letter below it. From **Adapt to app tone** downwards the rows stay put whether autocorrect is on or off.
+
+**Double space for a tab** takes priority over **Double space for a full stop** when both are on, and the **Double space speed** slider they share only appears once one of them is. **Space after a suggestion** lives in this group even though it governs the suggestion strip, not autocorrect. That's where the app's own settings screen files it, so that's where it is here.
+
+Three of these rows rank candidates rather than correct them, and they sit here because that's where the app puts them. **Context-aware suggestions** reorders the strip using the words before what you're typing. **Adapt to app tone** nudges chat-speak up in messaging apps and down in email. **Typing rhythm** lets a fast, sloppy burst make autocorrect fire more eagerly than slow deliberate typing does. Rhythm ships at 0%, so it does nothing until you move the slider.
+
+Full writeup: [Autocorrect](/wasi-master/wmkeyboard/wiki/smart-autocorrect) covers the confidence math, what a word is never corrected to, and reverting a correction with backspace. [Mixed-language typing](/wasi-master/wmkeyboard/wiki/smart-mixed-language) covers Detect the language you type and its three strengths. [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart-suggestions) covers auto-space-after-suggestion, context reranking and app tone, and [Gestures](/wasi-master/wmkeyboard/wiki/typing-gestures) and [Text editing](/wasi-master/wmkeyboard/wiki/tools-text-editing) cover selection-wrap and shift-recase.
+
+## Suggestions
+
+**Typing / Suggestions**
+
+| Setting | Type | Default | Shown when |
+| --- | --- | --- | --- |
+| Suggestions | Toggle | On | always |
+| Punctuation suggestions | Toggle | Off | always |
+| Punctuation marks | Text field | `.,?!'` | Punctuation suggestions on |
+| Number of suggestions | Slider, 2–6 | 3 | always |
+| Learn a word after | Slider, 1–5 ("Once" at 1) | Once | always |
+| Suggestions in every field | Toggle | On | always |
+| Suggestion strip always visible | Toggle | Off | always |
+| Best suggestion in the middle | Toggle | On | always |
+| Suggest contact names | Toggle | Off | always (requests Contacts permission) |
+| Suggest contact emails | Toggle | Off | always (requests Contacts permission) |
+| Contact emails in email fields too | Toggle | On | Suggest contact emails on |
+| Suggest app names | Toggle | Off | always |
+| Inline emoji search | Toggle | On | always |
+| Password manager suggestions | Toggle | On | Android 11+ only |
+| Smart replies | Toggle | On | Android 11+ only |
+| Smart detection of key hits | Toggle | On | always (needs Suggestions on to bias toward anything) |
+| Personal dictionary | Nav row | n/a | always (opens the [Personal dictionary](/wasi-master/wmkeyboard/wiki/smart-personal-dictionary) screen) |
+| Custom dictionaries | Nav row | n/a | always (opens the Custom dictionaries screen) |
+| Suggestion blacklist | Nav row | n/a | always (opens the [Suggestion blacklist](/wasi-master/wmkeyboard/wiki/smart-blacklist) screen) |
+
+**Suggestions** is the master switch for the whole strip: word completions, typo corrections offered as candidates, and next-word prediction. **Punctuation marks** sets which marks the punctuation chips offer, one per character, in the order you want them. Leave it blank and it falls back to the shipped `.,?!'`. **Number of suggestions** splits the strip evenly, so raising it on a narrow screen buys candidates at the cost of reading each one.
+
+**Learn a word after** is how many times you have to type a word before autocorrect leaves it alone. At the default of 1 the slider reads "Once", so one typing is enough to protect a name or a piece of slang. It also protects a typo you commit once. Raise the slider and the keyboard waits until it has seen the word that many times. Suggestions are untouched either way: a word under the count can still be offered, it just isn't shielded from correction.
+
+The three navigation rows at the bottom open their own screens rather than an inline setting. The subtitle on **Suggestion blacklist** starts as "Words to never suggest or autocorrect to" and becomes a running count ("3 words never suggested") once you've added something. All three are documented in full on [Dictionaries & words](/wasi-master/wmkeyboard/wiki/reference-settings-dictionaries).
+
+  ![The Suggestions group, including the three dictionary and blacklist navigation rows.](@assets/screens/reference/settings/typing-suggestions-group.webp)
+
+Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart-suggestions) for the strip itself, [Contact-aware typing](/wasi-master/wmkeyboard/wiki/smart-contacts) for the three permission-gated toggles, [Password manager chips & smart replies](/wasi-master/wmkeyboard/wiki/smart-autofill) for the two Android-11 toggles, and [Autocorrect](/wasi-master/wmkeyboard/wiki/smart-autocorrect-#reducing-typos-before-they-happen) for smart key-hit detection.
+
+## Smart chips
+
+**Typing / Smart chips**
+
+| Setting | Type | Default | Shown when |
+| --- | --- | --- | --- |
+| Smart chips | Toggle | On | always |
+| Calculate as you type | Toggle | On | Smart chips on |
+| Convert currencies | Toggle | On | Smart chips on |
+| Convert units | Toggle | On | Smart chips on |
+| Tool keywords | Toggle | On | Smart chips on |
+| Resolve dates | Toggle | On | Smart chips on |
+| Answer weather questions | Toggle | On | Smart chips on |
+| Offer lookups | Toggle | On | Smart chips on |
+| Translate hints | Toggle | On | Smart chips on |
+| GIFs for celebrations | Toggle | On | Smart chips on |
+
+**Convert currencies**' own subtitle ends with your live target currency code instead of describing the setting, so out of the box it reads "…offers the amount in BDT". It updates the moment you change that currency inside the Currency converter tool. The same three calculate/currency/unit toggles are mirrored inside each tool's own Options screen. See [Smart chips](/wasi-master/wmkeyboard/wiki/smart-chips-#options) for where. The bottom five rows are the phrase-triggered chips: "next friday" offers a date, "will it rain" the forecast, "define serendipity" a dictionary lookup, "in spanish" the translator, and "happy birthday" a GIF search.
+
+  ![The Smart chips group: the master switch and its per-family toggles.](@assets/screens/reference/settings/typing-smart-chips-group.webp)
+
+Full writeup: [Smart chips](/wasi-master/wmkeyboard/wiki/smart-chips).
+
+## One-time codes
+
+**Typing / One-time codes**
+
+| Setting | Type | Default | Shown when |
+| --- | --- | --- | --- |
+| Codes from notifications | Toggle | Off | always |
+| Allow notification access | Nav row | n/a | Codes from notifications on and access not granted yet |
+| Only in number fields | Toggle | On | Codes from notifications on |
+| Offer a code for | Slider, 1–10 min | 3 min | Codes from notifications on |
+| Clear the notification | Toggle | Off | Codes from notifications on |
+| Type codes one character at a time | Toggle | On | always |
+
+**Codes from notifications** is the only row here that needs a grant. Turn it on and you get a disclosure, then the system's notification-listener screen. The **Allow notification access** row is the way back to that screen, and it disappears once access is granted. Turn the toggle off and the keyboard stops reading notifications at once, dropping any code it was holding.
+
+**Type codes one character at a time** sits outside the enabled block on purpose. It governs how *every* code is typed, including one tapped from a clipboard chip, which needs no notification access at all.
+
+Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/smart-one-time-codes), and [Permissions](/wasi-master/wmkeyboard/wiki/privacy-permissions) for the grant itself.
+
+## Gestures
+
+**Typing / Gestures**
+
+| Setting | Type | Default | Shown when |
+| --- | --- | --- | --- |
+| Glide typing | Toggle | On | always |
+| Handwrite with swipes | Choice: Type words / Handwrite | Type words |  and Glide typing on |
+| Glide across the spacebar | Toggle | On | Glide typing on and swipe mode is Type words |
+| Ask when a glide is unclear | Toggle | On | Glide typing on and swipe mode is Type words |
+| Space after a glided word | Toggle | On | Glide typing on and swipe mode is Type words |
+| Swipe start distance | Slider, 0.5×–4× | 2.0× | Glide typing on |
+| Delay after typing | Slider, 0–500 ms ("Off" at 0) | 160 ms | Glide typing on and swipe mode is Type words |
+| Extra time for a dot or a cross | Slider, 0–1500 ms ("Off" at 0) | 700 ms |  and swipe mode is Handwrite |
+| Trail width | Slider, 2–24 dp | 10 dp | Glide typing on |
+| Trail length | Slider, 100–1200 ms | 350 ms | Glide typing on |
+| Trail opacity | Slider, 0%–100% | 55% | Glide typing on |
+| Quick swipe on the spacebar | Choice: Nothing / Language / Cursor / Numpad | Language | always |
+| Press and hold, then swipe | Choice: Nothing / Language / Cursor / Numpad | Cursor | always |
+| 2-D cursor touchpad | Toggle | Off | either swipe slot above is Cursor |
+| Cursor speed | Slider, 8–32 dp | 16 dp | either swipe slot above is Cursor |
+| Swipe down to hide the keyboard | Toggle | Off | always (this is the **spacebar's** swipe, see note below) |
+| Arrows on the spacebar | Toggle | On | either swipe slot above is Language |
+| The spacebar shows | Choice: Language / Layout / Both | Language | always |
+| Spacebar text | Text field | Blank (falls back to the live spacebar label) | always |
+
+:::note
+**Two settings are named almost the same thing.** This one, "Swipe down to hide the keyboard" under Typing → Gestures, dismisses the keyboard on a downward swipe of the **spacebar**. A separate, independent toggle under **Appearance / Toolbar / Swipe down to hide** does the same for a downward flick on the **toolbar** strip instead. Search results for "swipe down" bring back both. See [Gestures](/wasi-master/wmkeyboard/wiki/typing-gestures-#swiping-down-to-hide-the-keyboard) for the full disambiguation.
+:::
+
+**Handwrite with swipes** is a two-option picker rather than a toggle. It decides what a letter-area swipe *means*, and it only appears in the full edition, which is the one that bundles the ML Kit handwriting model. **Extra time for a dot or a cross** is the mirror image of **Delay after typing**. One guards against reading a tap as the start of a glide, the other against reading a tap as a handwriting dot. Only one of the pair is ever on screen, since they hang off opposite `Handwrite with swipes` choices.
+
+**Ask when a glide is unclear** covers the strokes that have no single right answer. Hold your finger still at the end of one and the closest words appear under your fingertip. Slide onto one and lift to take it. Lift without choosing and you get the best guess, as before. It matters most on a fixed Bangla layout, where ক and খ share a key, so a word and its aspirated twin are drawn identically.
+
+  ![The Gestures group: the spacebar's Quick swipe and Hold + swipe pickers.](@assets/screens/reference/settings/typing-gestures-group.webp)
+
+Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/typing-gestures) for the spacebar/backspace/volume-key drags, [Glide typing](/wasi-master/wmkeyboard/wiki/typing-glide-typing) for the glide sub-settings, and [Handwriting](/wasi-master/wmkeyboard/wiki/tools-handwriting-#handwriting-without-opening-the-panel) for handwrite mode.
+
+## Backspace
+
+**Typing / Backspace**
+
+| Setting | Type | Default | Shown when |
+| --- | --- | --- | --- |
+| Swipe to delete words | Toggle | On | always |
+| Word delete distance | Slider, 32–120 dp | 72 dp | Swipe to delete words on |
+
+A leftward drag on <KeyCap>⌫</KeyCap> deletes a word at a time instead of one character per press, and **Word delete distance** is how far you drag before the first word goes. Later words come off faster on a fixed curve, so that one number tunes the whole gesture. Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/typing-gestures-#deleting-whole-words-with-backspace).
+
+## Enter key
+
+**Typing / Enter key**
+
+| Setting | Type | Default |
+| --- | --- | --- |
+| Shift and Enter type a new line | Toggle | Off |
+
+With this on, holding <KeyCap>Shift</KeyCap> (or pressing it first on a physical keyboard) makes <KeyCap>Enter</KeyCap> insert a line break instead of triggering the field's Send/Go/Search action. Only a shift you pressed yourself counts: auto-capitalize's own shift doesn't arm it, and caps lock is ignored.
+
+## Volume keys
+
+**Typing / Volume keys**
+
+| Setting | Type | Default | Shown when |
+| --- | --- | --- | --- |
+| Volume keys move the cursor | Toggle | Off | always |
+| Release the keys while audio plays | Toggle | On | Volume keys move the cursor on |
+
+With **Volume keys move the cursor** on, volume down/up step the text cursor left/right instead of changing the volume while the keyboard is showing. **Release the keys while audio plays** hands the keys back to normal volume control the instant something is actually playing, re-checked on every keypress.
+
+  ![Volume cursor control and its media-aware release toggle.](@assets/screens/reference/settings/typing-volume-keys-group.webp)
+
+Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/typing-gestures-#volume-keys-as-a-cursor-control).
+
+## Physical keyboard
+
+**Typing / Physical keyboard**
+
+| Setting | Type | Default | Shown when |
+| --- | --- | --- | --- |
+| Process the physical keys | Toggle | On | always |
+| Tool shortcuts | Toggle | On | always |
+| Tool shortcuts list | Nav row | value = current shortcut key, e.g. "Double-tap Ctrl" | Tool shortcuts on |
+| Ctrl + number opens a toolbar tool | Toggle | On | Tool shortcuts on |
+| Write the modifier names | Toggle | On | Tool shortcuts on |
+| Time to press a key | Slider, 1.0s–30.0s | 8.0s | Tool shortcuts on |
+| Arrow keys move a highlight | Toggle | On | always |
+| Esc closes the tool | Toggle | On | always |
+| Number keys select suggestions | Choice: Off / After the shortcut key / Alt + number | Alt + number | always |
+| Show the suggestion numbers | Toggle | On | Number keys select suggestions is Alt + number |
+| macOS shortcuts | Toggle | Off | always |
+| Ctrl+Space changes the language | Toggle | On | always |
+| Show the keyboard for shortcuts | Toggle | On | always |
+
+**Process the physical keys** only governs typed characters. Turning it off stops physical keys from running through autocorrect and suggestions, but Tool shortcuts, panel navigation, and Esc keep working regardless, since none of them touch typed text.
+
+Three rows decide how much the keyboard takes from your apps. Check them first if a shortcut you rely on stops working. **Ctrl + number opens a toolbar tool** claims Ctrl+1 to Ctrl+0 while a text field has focus, which is exactly what browsers and editors use to switch tabs. **Ctrl+Space changes the language** claims the chord code editors use for completions. **macOS shortcuts** is off by default and only makes sense on a Mac keyboard, because on a PC one the Meta key is the Search/Windows key and belongs to the system.
+
+**Number keys select suggestions** ships on **Alt + number**, so a digit picks a strip candidate with no shortcut key first. **Show the suggestion numbers** only appears in that mode. It puts the key under each suggestion for as long as a physical keyboard is attached, and on "After the shortcut key" the numbers already show at the moment they work. **Time to press a key** is how long the badges stay up after the shortcut key. Nothing else happens until they clear or you press one.
+
+  ![The Physical keyboard group, with Tool shortcuts list showing the current shortcut key.](@assets/screens/reference/settings/typing-physical-keyboard-group.webp)
+
+Full writeup: [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing-hardware-keyboard).
+
+### The Tool shortcuts list screen
+
+Tapping **Tool shortcuts list** opens a dedicated screen (route `hwshortcuts`) with no reference page of its own, so it's documented here instead. It has two groups:
+
+- **Shortcut key**: one nav row showing the current trigger, a double-tapped modifier or a captured chord, defaulting to **Double-tap Ctrl**. Tap it to open a capture dialog and record a different double-tap, or an arbitrary chord live from an attached keyboard. A chord apps commonly claim for themselves (Ctrl+C, Ctrl+V, Ctrl+S, Ctrl+Tab) is still accepted, with a warning rather than a block.
+- **Tools**: one row per supported tool, bound ones first sorted by letter, then unbound ones. Each row shows the tool's icon, its name, and its assigned letter, or "None" where nothing is bound. A tool turned off under [Tools](/wasi-master/wmkeyboard/wiki/reference-settings-tools) shows a "This tool is off in Tools" caption instead. Tap a row to open a dialog with a one-character field. Type a letter or a digit there, since the field works with no keyboard plugged in. If that character is already taken, the dialog says which tool loses it and the button reads **Move the letter**.
+
+A **Reset to defaults** button at the bottom restores every letter and the shortcut key itself, behind a confirmation dialog.
+
+  ![The Tool shortcuts list screen: every tool with its assigned letter.](@assets/screens/reference/settings/typing-hwshortcuts-screen.webp)
+
+<KeyCap>T</KeyCap> (toolbox) and <KeyCap>?</KeyCap> (cheat sheet) are reserved and can never be bound to a tool. Every one of the other 25 letters ships bound to something, close to each tool's own initial. This page only covers the settings screen. The full binding table lives on [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing-hardware-keyboard-#opening-tools-with-the-leader-key), and the printable cheat sheet on [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/reference-shortcuts).
+
+## Details & edge cases
+
+- **"Space after a suggestion" sits in the wrong-sounding group on purpose.** It reads like a Suggestions setting, but the app itself files it under Automatic corrections, alongside the other space-insertion rules (double-space period/tab, auto-space after punctuation) it shares logic with.
+- **Structured and secure fields gate autocorrect, suggestions and the smart key-hit bias together. Smart chips use a related but separate check.** Those first three share one check keyed on field kind: plain text only. Password fields, the two structured letter fields (email, URL) and every keypad field (number, phone, date, time, date-time) lose all three, whatever each toggle says. Smart chips instead follow whether the app has asked to hide the suggestion strip. So with **Suggestions in every field** on (the default), a calc or currency chip can still appear in an email or URL field where autocorrect and suggestions stay off. Number, phone, date and password fields block chips either way.
+- **Three separate settings each add a space, and none of them covers the others.** "Automatic space after punctuation" spaces what follows a mark. "Space after a suggestion" spaces a word tapped from the strip. "Space after a glided word" spaces a word a swipe committed. All three treat that space as the keyboard's to take back, so punctuation typed next removes it and a space press is spent on it. Each has its own switch, and turning one off leaves the other two alone.
+- **The two swipe-down settings are genuinely independent**: "Swipe down to hide the keyboard" here under Gestures, and "Swipe down to hide" for the toolbar under [Appearance](/wasi-master/wmkeyboard/wiki/reference-settings-appearance). Turning one on has no effect on the other.
+- **Handwrite with swipes only exists in the full edition**, since it needs the bundled ML Kit handwriting model. On lite, the Gestures group goes straight from Glide typing to Glide across the spacebar.
+- **The Tool shortcuts list route isn't reachable by deep link.** Unlike Typing itself, it doesn't appear in the app's `wmkeyboard://settings/` allowlist, so getting there means opening Typing first and tapping through.
+- **Smart detection of key hits needs Suggestions on**, not Autocorrect. It biases boundary taps toward whichever letter the suggestion engine's own prediction favours, so with Suggestions off there's nothing for it to bias toward.
+- **Three rows sit in Automatic corrections without being corrections.** Context-aware suggestions, Adapt to app tone and Typing rhythm all reorder or reweight candidates. Two of them still hang off the Autocorrect switch, Context-aware suggestions and Typing rhythm, so turn autocorrect off and the reranking goes with it. Adapt to app tone stays.
+- **Every row with a control carries the [per-setting reset](/wasi-master/wmkeyboard/wiki/reference-settings-#putting-one-setting-back)**, sliders, pickers and the two text fields included. A restore button next to a control means that row no longer matches the shipped default listed above. The navigation rows (Personal dictionary, Custom dictionaries, Suggestion blacklist, Tool shortcuts list) have nothing to reset, since they only open another screen.
+
+For dictionary and blacklist screens opened from this page, see [Dictionaries & words](/wasi-master/wmkeyboard/wiki/reference-settings-dictionaries). For the toolbar and key-appearance settings that sit next to this screen, see [Appearance](/wasi-master/wmkeyboard/wiki/reference-settings-appearance). For the printable shortcut and gesture tables, see [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/reference-shortcuts) and [Gesture cheat sheet](/wasi-master/wmkeyboard/wiki/reference-gestures).

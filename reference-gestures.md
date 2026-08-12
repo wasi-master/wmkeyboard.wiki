@@ -1,0 +1,127 @@
+Every drag, long-press, and hold on WM Keyboard, flattened onto one page: what it does, where it lives, and the setting that controls it. Each family gets its own short table here. For the reasoning and the numbers behind each one, follow the link into its full page.
+
+  ![The Gestures group on the Typing settings screen, home to most of the spacebar and backspace gestures below.](@assets/screens/reference/gestures-typing-screen.webp)
+
+This page covers touch gestures only. For the physical-keyboard leader key, its letter bindings, and panel navigation, see [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/reference-shortcuts) instead.
+
+## Swiping the spacebar
+
+**Typing / Gestures**
+
+Which action a spacebar swipe runs depends on *when* the drag starts relative to the press-and-hold delay (300&nbsp;ms by default), not on how far it travels. A drag that crosses the slop before the delay elapses uses the **Quick swipe on the spacebar** slot. One that starts after uses the **Press and hold, then swipe** slot. Full mechanics on [Gestures](/wasi-master/wmkeyboard/wiki/typing-gestures) and [Switching languages](/wasi-master/wmkeyboard/wiki/languages-switching).
+
+| Gesture | Where | What it does | Setting |
+| --- | --- | --- | --- |
+| Tap, no movement | Spacebar | Types a space | None |
+| Swipe starting before the press-and-hold delay | Spacebar | Runs the quick-swipe slot's action | Quick swipe on the spacebar (default Language) |
+| Hold past the press-and-hold delay, then swipe | Spacebar | Runs the hold-swipe slot's action | Press and hold, then swipe (default Cursor) |
+| Slot = Language, swipe sideways | Spacebar | Steps through enabled layouts (44&nbsp;dp per step, 110&nbsp;dp to wrap past either end) | Either slot set to Language |
+| Slot = Cursor, swipe sideways | Spacebar | Moves the text cursor one character per 16&nbsp;dp of drag | Either slot set to Cursor |
+| Same, dragging vertically | Spacebar | Also steps the cursor a line at a time | 2-D cursor touchpad (Off) |
+| Slot = Numpad, cross the initial slop | Spacebar | Opens the numeric keypad (one-shot, so the rest of the drag does nothing) | Either slot set to Numpad |
+| Straight downward drag, steeper than it is wide | Spacebar | Dismisses the keyboard | Swipe down to hide the keyboard (Off) |
+| Press and hold (~250&nbsp;ms, or your press-and-hold delay if shorter), with two or more layouts enabled | Spacebar | Opens the inline language preview or a scrollable picker list | None |
+| Drag once the preview or picker is open | Spacebar | Always switches language, regardless of which slot is configured | None |
+
+## Dragging backspace to delete words
+
+**Typing / Backspace**
+
+Tap, hold-to-repeat, and word-swipe are one state machine on <KeyCap>⌫</KeyCap>, so a drag can take over from the repeat loop mid-press. Each word costs less to delete than the last: 72&nbsp;dp for the first, 56&nbsp;dp for the second, then 6&nbsp;dp less per word down to a 28&nbsp;dp floor. Full breakdown, including the character-run and selection rules, on [Gestures](/wasi-master/wmkeyboard/wiki/typing-gestures-#deleting-whole-words-with-backspace).
+
+| Gesture | Where | What it does | Setting |
+| --- | --- | --- | --- |
+| Tap | Backspace | Deletes one character | None |
+| Hold still | Backspace | Repeats character deletion after the repeat wait, at the delete interval | Time before a key repeats · Delete repeat interval |
+| Drag left past a small slop | Backspace | Cancels the repeat and deletes a word per step, shrinking with each word | Swipe to delete words (On) |
+| Drag right mid-swipe | Backspace | Re-anchors instead of undeleting, so the next leftward word costs full travel again | (same) |
+
+## Long-pressing a key
+
+**Key press**
+
+The full field-by-field list (haptics, sound, popup timing, and every long-press shortcut) is on [Key press settings](/wasi-master/wmkeyboard/wiki/reference-settings-keypress).
+
+| Gesture | Where | What it does | Setting |
+| --- | --- | --- | --- |
+| Long-press a letter key | Letter keys | Opens its accent/alternate-character popup | Press and hold hints (On) · All accents on press and hold (Off) |
+| Long-press <KeyCap>?123</KeyCap> | <KeyCap>?123</KeyCap> | Opens the numeric keypad panel (a tap still switches symbol layers as usual) | Press and hold ?123 for the number pad (On) |
+| Long-press <KeyCap>A</KeyCap>/<KeyCap>C</KeyCap>/<KeyCap>X</KeyCap>/<KeyCap>V</KeyCap>/<KeyCap>Z</KeyCap>/<KeyCap>Y</KeyCap> | Those letter keys, or whichever six you rebind them to | Runs select-all / copy / cut / paste / undo / redo instead of that letter's accents | Press and hold A to select all, and its five siblings (all Off) |
+| Double-tap <KeyCap>Shift</KeyCap> within the window | Shift key | Turns on caps lock | Caps lock double press (350 ms) |
+| Hold any key still | Any key | Shows the key preview bubble | Key popup (On) |
+
+## Using the volume keys as a cursor
+
+**Typing / Volume keys**
+
+Off by default, and only active while the keyboard is on screen. As soon as it closes, the volume keys go back to controlling volume. See [Gestures](/wasi-master/wmkeyboard/wiki/typing-gestures-#volume-keys-as-a-cursor-control) for the swallow-press-and-release detail.
+
+| Gesture | Where | What it does | Setting |
+| --- | --- | --- | --- |
+| Press volume down | Hardware volume rocker | Moves the cursor one character left | Volume keys move the cursor (Off) |
+| Press volume up | Hardware volume rocker | Moves the cursor one character right | (same) |
+| Hold a volume key | Hardware volume rocker | Repeats via Android's own hardware key-repeat | (same) |
+| Press while audio is actually playing | Hardware volume rocker | Falls back to real volume control instead of the cursor | Release the keys while audio plays (On) |
+
+## Dragging inside a panel or the toolbar
+
+A grab-bag of drags that live on their own feature pages, linked below each row.
+
+| Gesture | Where | What it does | Setting |
+| --- | --- | --- | --- |
+| Long-press an emoji | [Emoji picker](/wasi-master/wmkeyboard/wiki/emoji-picker) | Opens the skin-tone/gender variant popup, with a star-to-favourite toggle | Emoji descriptions adds the name (On) |
+| Long-press a favourited emoji, then tap Reorder favourites | Emoji picker, anywhere an emoji is drawn | Opens the drag-to-reorder list (needs two or more favourites) | None |
+| Drag a row in that list | The reorder list | Moves the favourite, saved on confirm | None |
+| Long-press a Klipy/GIPHY result | [Stickers panel](/wasi-master/wmkeyboard/wiki/emoji-stickers) | Opens an action sheet: save to each of your packs (or "Save to a new pack" if you have none), Copy, Report | None |
+| Long-press a GIF result | [GIF panel](/wasi-master/wmkeyboard/wiki/emoji-gifs) | Opens the same sheet with Copy and Report. Saving to a pack is sticker-only | None |
+| Swipe a card left or right | [Clipboard panel](/wasi-master/wmkeyboard/wiki/tools-clipboard) | Deletes it once the drag passes 40% of the card's width (no confirmation, no undo) | None |
+| Hold and drag a tool | [Toolbar / toolbox](/wasi-master/wmkeyboard/wiki/tools-overview) | Pins, unpins, or reorders it | None |
+| Swipe down on the toolbar strip | Toolbar | Dismisses the keyboard | Swipe down to hide, toolbar (Off) |
+| Drag the seek bar | [Media controls](/wasi-master/wmkeyboard/wiki/tools-media) | Scrubs playback to that point | None |
+| Swipe across the letters | Letter keys | Glides a word, or draws [handwriting](/wasi-master/wmkeyboard/wiki/tools-handwriting-#handwriting-without-opening-the-panel) instead if reassigned  | Glide typing (On) |
+| Drag the floating panel's handle bar | [Floating keyboard](/wasi-master/wmkeyboard/wiki/typing-size-position-#floating-the-keyboard) | Moves the panel | Floating keyboard (Off) |
+| Drag the floating panel's resize grip | Floating keyboard | Resizes width and height together (height clamped 60%–160% of normal) | (same) |
+
+## Options
+
+**Typing / Gestures**
+
+Every default on this page, gathered in one place. "Where" is the settings screen and group; most are one tap from the **Typing** tile, but a few live under Key press, Emoji, Appearance, or Layout & size.
+
+| Setting | Where | Default |
+| --- | --- | --- |
+| Quick swipe on the spacebar | Typing → Gestures | Language |
+| Press and hold, then swipe | Typing → Gestures | Cursor |
+| 2-D cursor touchpad | Typing → Gestures | Off |
+| Swipe down to hide the keyboard | Typing → Gestures | Off |
+| Glide typing | Typing → Gestures | On |
+| Swipe to delete words | Typing → Backspace | On |
+| Volume keys move the cursor | Typing → Volume keys | Off |
+| Release the keys while audio plays | Typing → Volume keys | On |
+| Press and hold delay | Key press → Timing | 300 ms (150–700 ms) |
+| Time before a key repeats | Key press → Timing | 300 ms (150–800 ms) |
+| Delete repeat interval | Key press → Timing | 50 ms (20–200 ms) |
+| Space repeat interval | Key press → Timing | 100 ms (20–200 ms) |
+| Caps lock double press | Key press → Timing | 350 ms (150–600 ms) |
+| Press and hold hints | Key press → Press and hold shortcuts | On |
+| All accents on press and hold | Key press → Press and hold shortcuts | Off |
+| Press and hold ?123 for the number pad | Key press → Press and hold shortcuts | **On** |
+| Press and hold A/C/X/V/Z/Y to … | Key press → Press and hold shortcuts | Off (each) |
+| Emoji descriptions | Emoji → Emoji panel | On |
+| Swipe down to hide (toolbar) | Appearance → Toolbar | Off |
+| Floating keyboard width | Layout & size → One-handed, split & floating | 320 dp (240–500 dp) |
+
+## Details & edge cases
+
+- **The two spacebar slots resolve by hold time, not distance.** A fast flick and a careful drag can cover the same ground, so the keyboard can't tell them apart by how far you've moved, only by whether the press-and-hold delay has elapsed yet.
+- **Numpad is a discrete action.** Unlike Cursor or Language, which keep responding for as long as you drag, a slot set to Numpad only needs the initial slop crossed once; everything after that is inert.
+- **Two settings hide the keyboard on a downward swipe, two words apart.** "Swipe down to hide the keyboard" under Typing → Gestures applies to the spacebar. A separate "Swipe down to hide" under Appearance → Toolbar applies to the toolbar strip. Turning one on doesn't touch the other, and both ship off.
+- **The 2-D cursor touchpad only claims the vertical axis once a drag has actually resolved to Cursor.** With the defaults (quick swipe = Language, press-and-hold swipe = Cursor), a fast downward flick within the press-and-hold delay is still governed by the quick-swipe slot and dismisses the keyboard rather than scrolling through lines.
+- **Backspace's word-delete acceleration resets on a reversal, not on release.** Dragging right mid-swipe doesn't bring back a deleted word. It only means the next leftward word costs full travel (72&nbsp;dp) again instead of the shrunk amount.
+- **Volume-key cursor control re-checks "is audio playing" on every key press**, not once at the start, so Release the keys while audio plays hands control back and forth live as playback starts and stops mid-typing.
+- **Two press-and-hold delay sliders share one value.** The Key press → Timing slider ranges 150–700&nbsp;ms. The Accessibility → Touch slider for the same setting shows a wider 150–800&nbsp;ms range, but the stored value still clamps to 700&nbsp;ms, so dragging that slider to 800 silently snaps back once you let go.
+- **The backspace repeat has its own wait, not the press-and-hold delay.** Holding <KeyCap>⌫</KeyCap> starts repeating after Time before a key repeats (300&nbsp;ms), which is a separate slider. Lengthening the press-and-hold delay for accent popups no longer slows backspace down with it.
+- **A very wide screen can let the floating panel's resize grip briefly exceed its 500&nbsp;dp maximum mid-drag.** It snaps back the moment you release.
+- **With TalkBack or another screen reader running, most drags above stop working unless you turn on gesture pass-through.** Set **TalkBack support** to **Gestures** under Accessibility → Screen reader. Then grant the "WM Keyboard gestures" accessibility service. Those two steps keep the spacebar cursor slide, the backspace word-swipe, glide typing, and handwriting alive underneath TalkBack's own touch exploration. Without that service granted, all four fall back to Explore-by-touch and don't respond to a drag. See [Accessibility overview](/wasi-master/wmkeyboard/wiki/accessibility-overview-#the-gesture-pass-through-service).
+
+See [Gestures](/wasi-master/wmkeyboard/wiki/typing-gestures) for the full spacebar, backspace, and volume-key writeup, [Switching languages](/wasi-master/wmkeyboard/wiki/languages-switching) for everything about the language ring, [Glide typing](/wasi-master/wmkeyboard/wiki/typing-glide-typing) for the letter-area swipe, and [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/reference-shortcuts) for the physical-keyboard leader key and panel navigation this page doesn't cover.
