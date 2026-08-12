@@ -1,0 +1,158 @@
+
+The emoji panel does more than lay emoji out in a grid. Search understands synonyms and typos in English and Bangla, every toned emoji remembers the variant you last picked for it, and your favourites and recents ride at the front of their own tab.
+
+<PhoneFrame caption="The emoji panel open over a text field, with the search icon, tab strip, and category grid.">
+  
+</PhoneFrame>
+
+## Opening the panel
+
+**Emoji / Access / Emoji button in toolbar**
+
+The most direct route is the emoji button in the toolbar (on by default). Tap it and the panel opens over the keys. If you've turned on a [dedicated emoji row](/wasi-master/wmkeyboard/wiki/Emoji-customization), its own launcher icon opens the same full panel.
+
+Two more toggles replace a bottom-row key outright with an emoji key, so opening the panel takes one less tap:
+
+**Layout & size / Bottom row keys / Emoji key instead of 🌐**
+
+**Emoji key instead of 🌐** is on by default, so the <KeyCap>🌐</KeyCap> key opens the emoji panel instead of switching language. Language switching doesn't disappear. It moves to a spacebar swipe, set to Language by default, so you get it back for free. See [Gestures](/wasi-master/wmkeyboard/wiki/Gestures).
+
+**Comma key opens emoji**, under the same group, is off by default. Turn it on and the bottom-row comma key becomes an emoji key too, with comma itself demoted to a long-press alternate. Its own info text warns that turning this on also removes the emoji tool from the toolbar, since the key is meant to replace it. Drag the tool back into the toolbar if you want both.
+
+<details>
+<summary><b>Note</b></summary>
+
+Typing `:cat:` is a different feature entirely: it searches or auto-commits an emoji from inside the suggestion strip while you type, without opening this panel at all. See [Inline emoji search and shortcodes](/wasi-master/wmkeyboard/wiki/Emoji-customization).
+
+</details>
+
+## Searching for an emoji
+
+Tap the magnifying-glass tab at the start of the tab strip. The panel switches into search mode and a search pill appears. With the full-screen panel on (the default) the pill takes the header row beside the back button, in place of the tab strip. With it off, the pill sits under the results instead, just above the keys that type into it, so the emoji stay at the top of the panel where your thumb left them.
+
+The pill is not a text field you type into directly. Tap it, and the letter keys underneath become a query editor: what you type appends to the pill instead of going to your document, and the keyboard's own backspace key deletes from the pill. A small backspace icon inside the pill deletes from your actual text field instead, without leaving search. Tapping the pill again unlatches typing, and the tab strip returns once the query is empty, so backspacing your query away is the way back to browsing.
+
+<PhoneFrame caption="Typing 'cat' and 'বিড়াল' in the panel's search field, both surfacing the same cat emoji.">
+  
+</PhoneFrame>
+
+Search understands more than an exact keyword match, layered in this order, where matches on more than one query word add up:
+
+1. **An exact shortcode.** `tada` finds only 🎉, unambiguously, ahead of anything else.
+2. **A shortcode prefix.** `thumb` starts narrowing toward `:thumbsup:` and its neighbors.
+3. **An exact keyword.** `cat` matches every emoji tagged with the word "cat".
+4. **A synonym.** A small hand-curated list expands common searches. `party` also surfaces 🍾 via "celebration", and `happy` also reaches emoji tagged "joy" or "cheerful". Bangla concepts expand the same way (খুশি → হাসি, আনন্দ).
+5. **A keyword prefix.** `cele` starts matching "celebration" before you finish typing it.
+6. **A one-typo fuzzy match.** `hapy` still finds 😀, for query words of four letters or more.
+
+English and Bangla keywords are merged into the same index, so a query never needs to name a language. বিড়াল and "cat" surface the same set of cat emoji, and that holds for every cat-family emoji in the catalog, not only the smiley ones. Typing in a language you haven't installed a keyword pack for still works for anything carrying English or Bangla tags. To download a pack for another language, see [Emoji search in your language](/wasi-master/wmkeyboard/wiki/Emoji-customization).
+
+## Picking a skin tone
+
+**Emoji / Skin tone / Default skin tone**
+
+Long-press any emoji in the panel grid (search results included) to open its variant popup. If **Emoji / Emoji panel / Emoji descriptions** is on (the default), the popup opens with the emoji's name at the top, so near-identical faces are easy to tell apart.
+
+<PhoneFrame caption="Long-pressing a toned emoji opens six variants: the neutral base plus five Fitzpatrick tones.">
+  
+</PhoneFrame>
+
+Most toned emoji offer a single row of six choices: the neutral base plus five Fitzpatrick skin tones. Tap any one to insert it. A small number of two-person emoji, like 🤝 and 👫, open a dual-tone picker instead. It has two independent swatch rows, one per person, so each side of a handshake or hug can carry its own tone.
+
+<PhoneFrame caption="The dual-tone picker for 🤝, with independent skin tones for each hand.">
+  
+</PhoneFrame>
+
+Whichever variant you tap becomes that emoji's new default. The picker remembers your last choice per emoji and shows it from then on, in the grid and in your recents. Two settings shape how tones work everywhere else:
+
+**Emoji / Skin tone / Override with last used**
+
+**Default skin tone** sets the tone every toned emoji gets when you haven't picked one for it yourself. That covers the panel grid, the suggestion strip, search results and the starter set in the emoji row alike. The [setup wizard](/wasi-master/wmkeyboard/wiki/Enable-the-keyboard) asks for it on its Emoji page, so it's usually set before the first emoji you insert; this row is where you change it later. **Override with last used** (on by default) keeps your per-emoji memory ahead of that default, so an emoji you've already toned by hand stays the way you left it. Turn it off if you'd rather the default tone win everywhere and your per-emoji picks only apply to that one insertion.
+
+Emoji with gender or role variants (a runner shown as 🏃‍♀️ or 🏃‍♂️, a doctor as 👨‍⚕️ or 👩‍⚕️) collapse into the same long-press popup, so the grid isn't cluttered with every combination as its own cell. The popup then stacks one six-cell row per member, so a single tap picks the member and its tone together. The two-person emoji are the exception: their dual-tone picker puts the members in a row of their own at the top, above the two tone rows.
+
+## Favourites, recents, and most used
+
+**Emoji / Emoji panel / History tab**
+
+The first tab in the panel shows your history, once you have at least one recent or favourited emoji. **History tab** chooses what fills it. **Recent** orders by when you last used an emoji, and **Most used** ranks by frequency. Favourited emoji are pinned to the front either way.
+
+<PhoneFrame caption="The history tab with favourites pinned first, and the long-press options for a starred emoji.">
+  
+</PhoneFrame>
+
+Long-press any emoji to star it as a favourite from the same popup used for skin tones: the star toggle sits right above the variant grid. Once you have two or more favourites, a **Reorder favourites** row appears in that popup too, opening a drag-to-reorder list so you can put your most-used ones first.
+
+<PhoneFrame caption="Dragging a favourite into a new position in the reorder list.">
+  
+</PhoneFrame>
+
+Long-pressing a cell on the history tab specifically also offers **Remove from recents**, for pulling a one-off emoji back out without waiting for it to age off the list. For clearing the whole list at once:
+
+**Emoji / Emoji panel / Clear recents button**
+
+Off by default. Turn it on to add a "Clear recents" button to the Recent tab. It only appears on the Recent view, not Most used, since a frequency ranking isn't something a single tap should wipe.
+
+## Animated emoji
+
+**Emoji / Emoji panel / Animated emoji**
+
+Around 880 emoji have an animated version published by Google as part of [Noto Animated Emoji](https://googlefonts.github.io/noto-emoji-animation/). Long-press any of them in the panel and the popup loops the animation, with a **Send animated emoji** button under it that sends the 512×512 GIF into the field you're typing in.
+
+The button only appears once the animation has loaded, so no control ever offers to send something you haven't seen. The popup stays open afterward, preview and all, so you can fire off two in a row or pick a skin tone next.
+
+<PhoneFrame caption="Long-pressing 😀 shows its animation looping, over the send button.">
+  
+</PhoneFrame>
+
+Two files exist for every animation, and the popup uses them for different jobs. Opening it fetches the WebP (around 350 KB) to loop in the preview. Pressing the button fetches the GIF (around 800 KB) and sends that. Long-press is also how you reach skin tones and favourites, so most long-presses send nothing and shouldn't cost the larger file. The GIF is what goes out because an app that accepts `image/webp` may still draw only its first frame, which would make a "send animated emoji" button a liar.
+
+Both come from `fonts.gstatic.com`, and nothing is downloaded until you long-press. Nothing about you goes with either request: it's a plain fetch of a fixed URL, with no query, no key, and no identifier.
+
+The button is deliberately absent in three cases:
+
+- **The emoji has no animation.** Flags, most ZWJ sequences, and plenty of symbols aren't in the set. The app ships the list of which ones are (`assets/emoji/animated.txt`, about 8 KB) rather than asking the server, so a long-press never stalls on a request that was going to 404.
+- **The app can't take images.** A GIF goes through the same rich-content path as a sticker, so a field that accepts no images (a plain search box, most password fields) doesn't get the offer. See [GIFs](/wasi-master/wmkeyboard/wiki/GIFs) for what does and doesn't accept them.
+- **The setting is off.** Turn **Animated emoji** off and long-press goes back to skin tones and favourites only.
+
+Sending one counts as using that emoji, so it lands in your recents like an ordinary tap would.
+
+## Sending an emoji as a picture
+
+**Emoji / Emoji panel / Send emoji as image**
+
+Under the animation (and on every emoji, animated or not) is **Send image as sticker**: the emoji itself, drawn at 512×512 in whichever [emoji font](/wasi-master/wmkeyboard/wiki/Emoji-customization) you've picked, sent as a transparent WebP.
+
+It answers the oldest emoji problem there is: the other person's phone drawing your emoji as something else, or as an empty box. Send it as a picture and they see the one you saw.
+
+The picture is drawn in the font the keyboard itself draws with, whichever that is: an imported font, one installed from an addon repository, Google's Noto Color Emoji, or the phone's own set. Noto is fetched once from the same system font provider Compose draws it with, then kept. Everything else is already on the device, so this normally works offline and sends nothing anywhere.
+
+How it goes out follows the sticker tool's own setting, so one preference governs every sticker the keyboard sends:
+
+**Tools / Stickers / Send stickers as**
+
+Left at **Sticker** (the default) WhatsApp receives it as a real sticker. Set it to **Image** and it arrives as an ordinary picture in the message box instead. That's the thing to try if an app does something unhelpful with a sticker, like sending it instantly or closing the keyboard afterward.
+
+Like the animated button, this one only shows on a field that accepts images, and it can be switched off on its own.
+
+<details>
+<summary><b>Attribution</b></summary>
+
+The animations are **Noto Animated Emoji** by Google, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The credit is repeated under the send button in the app, and the full notice is in Settings → About → Licences, under the downloaded data packs.
+
+</details>
+
+## Details & edge cases
+
+- **Inserting doesn't close the panel by default.** **Emoji / Emoji panel / Return to the keyboard after you insert** is off, so you can tap several emoji in a row (including several results from the same search) without the panel folding away after each one. Turn it on to jump straight back to the keys after a single insert. The same setting also governs the clipboard panel.
+- **Full-screen panel is the default, not an opt-in.** **Emoji / Access / Full-screen emoji panel** is on out of the box: the toolbar, emoji row, and symbol row all step aside, and the category tabs move into the row they leave behind next to a back button. Turn it off to keep the toolbar within reach while picking emoji.
+- **Search and the panel grid both respect "Hide emoji that your device cannot show."** An emoji neither your chosen font nor the phone's system font can draw is filtered out everywhere: panel, search, and suggestions alike. See [Fixing emoji that won't display](/wasi-master/wmkeyboard/wiki/Emoji-customization).
+- **Kaomoji and emoticons are a separate, unsearched system.** If you've turned on their two extra tabs, they sit after the last Unicode category, but the panel's search field never indexes them, since it only searches the Unicode emoji catalog. See [Kaomoji & text art](/wasi-master/wmkeyboard/wiki/Kaomoji-&-text-art).
+- **The panel has its own compact bottom row** (a key back to letters, a spacebar, and a hold-to-repeat backspace) so you can type a word, drop in an emoji, and keep typing without leaving the panel.
+- **Both editions.** Search, skin tones, and favourites aren't gated to one edition: the same emoji panel ships in both.
+
+### Coverage
+
+The bundled catalog covers **1,914 base emoji** across ten categories (activities, animals, flags, food, nature, objects, people, smileys, symbols, travel). Of those, 330 carry Fitzpatrick skin-tone variants, five uniform tones each, and 19 of that 330 also support independently-toned pairs like 🤝. Together that's 2,030 additional toned sequences on top of the base count.
+
+For the settings that shape all of this (which font draws the emoji, keyword packs for other languages, word-typing predictions, and the emoji row), see [Emoji customization](/wasi-master/wmkeyboard/wiki/Emoji-customization).

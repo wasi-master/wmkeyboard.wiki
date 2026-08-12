@@ -1,0 +1,55 @@
+
+Media controls turns the keyboard into a transport for whatever is playing elsewhere on your phone: album art, track title, a seek bar, and play/pause/skip. It's the same session your lock screen and quick-settings tile already show, so it saves you from switching apps just to pause a song.
+
+<PhoneFrame caption="Media controls showing album art, track info, a seek bar, and the play/pause/skip transport.">
+  
+</PhoneFrame>
+
+## Opening the panel
+
+Open **Media controls** from the [toolbar, or the toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar) if you haven't pinned it. It isn't pinned out of the box, so the first time you'll likely reach it through the toolbox. On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>M</KeyCap>. Unlike many other tools it has no suggestion-strip keyword shortcut, so there's no word you can type to summon it.
+
+The panel shows one of three things:
+
+- **Now playing**: album art (or a music-note placeholder if the app didn't publish any), title, artist and album, with a seek bar and Previous / Play-Pause / Next buttons.
+- **"Nothing plays now"**: shown when no app currently holds an active media session, with a line underneath telling you to start a song, video or podcast in any app. Do that and its controls appear here automatically.
+- **A one-time access prompt**: shown until you grant notification access. See below.
+
+### The transport
+
+- **Play/Pause** toggles playback. **Previous** and **Next** skip a track. Both go dim and unresponsive if the current app's session doesn't advertise that action. Some players don't expose a "next track" action for the current content, during a live stream or a single long file for instance.
+- The **seek bar** only appears once the session reports a track duration. Drag it and release to jump playback to that point. It's disabled the same way the skip buttons are, whenever the session doesn't support seeking.
+- Controls act on whichever app currently owns the active media session, usually the one you left playing. If more than one app is publishing a session at once, it's the one actively playing. There's no in-panel app switcher, so open the source app directly to change what's playing.
+
+## Options
+
+**Tools / Media controls**
+
+There's nothing to tune beyond the tool's own visibility:
+
+- **Enabled**: which way this starts depends on how you answered the setup wizard. Media controls is only in the "show me everything" starter set. Pick either of the two simpler answers and it arrives switched off, so you turn it on here. Turning it off removes Media controls from both the toolbar and the toolbox.
+- **Icon colour**: only shown if [colorful tool icons](/wasi-master/wmkeyboard/wiki/Tools) are turned on globally (on by default). It overrides this tool's icon colour, purple out of the box.
+
+The transport itself has no settings screen of its own. There's nothing to configure beyond showing or hiding the tool.
+
+## Granting notification access
+
+The Android API that hands over another app's media session is `MediaSessionManager`, and it's gated behind notification-listener access, the same permission class notification-reading apps use. This tool never reads a single notification anyway. One other feature shares that grant: the [one-time code chip](/wasi-master/wmkeyboard/wiki/One‐time-codes), which does read notification text, and only while you have it switched on. See [privacy at a glance](/wasi-master/wmkeyboard/wiki/Privacy-at-a-glance) for how this fits the keyboard's per-tool, opt-in approach to anything that touches data outside the keyboard itself. The panel explains the grant up front:
+
+> WM Keyboard needs notification access to show and control the media. This tool reads no notification content, only the media session. The same access powers the optional one-time code chip, which reads notification text only while you have that turned on.
+
+<PhoneFrame caption="The access prompt shown before notification-listener access is granted.">
+  
+</PhoneFrame>
+
+Tap **Allow access**. A short explanation appears first, restating what the access is for. Tap **Open system settings** on it. Your device's Notification access screen then opens on WM Keyboard's row. On Android 10 and older it opens the full list instead, so find WM Keyboard yourself. Look for **"WM Keyboard media controls and one-time codes."** That's the label the system lists it under, and it names both features because both ride on the one grant.
+
+An IME cannot show its own permission dialog, which is why this detour through system Settings is needed. You do it once, and you can revoke it at any time from the same Settings screen. The keyboard re-checks the grant every time it returns to the foreground, so grant it in Settings and come back: the panel picks it up without being reopened.
+
+## Details & edge cases
+
+- **Works with anything that publishes an Android media session**: music players, YouTube, podcast apps and the like. That isn't every app that makes sound. An app has to implement the platform's Media Session API for its controls to show up here. One that plays audio without publishing a session won't appear.
+- The **listener service** that unlocks this (`MediaNotificationListener`) is one component worn by two features. For media controls it is an empty stub: the tool needs the grant, not the notifications, and nothing on that path reads a notification. The service's one working method belongs to the [one-time code chip](/wasi-master/wmkeyboard/wiki/One‐time-codes), and it returns immediately unless that chip is switched on. Never renamed, because Android stores the grant against the component name.
+- The **seek bar is touch-only**: it doesn't participate in hardware-keyboard focus-ring navigation, so <KeyCap>Tab</KeyCap>/arrow-key cycling skips over it. The three transport buttons do take the ring, and <KeyCap>Enter</KeyCap> on a dimmed Previous or Next does nothing, exactly like a tap.
+- Media controls has **no direct-boot support**. It isn't available on the lock screen before you've unlocked your device once after a restart, since the notification-listener grant and session data aren't available that early.
+- This tool ships in both the full and lite editions. There's no edition gating to worry about here.

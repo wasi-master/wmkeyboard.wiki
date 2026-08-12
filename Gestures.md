@@ -1,0 +1,118 @@
+
+Past tapping and long-pressing single keys, WM Keyboard has a few drag gestures that move across or along a key. The spacebar, backspace and the volume rocker each do something different when you swipe instead of tap. This page covers what those drags do once they're moving. Where a gesture belongs to another page, it links there rather than repeating it.
+
+## Which swipe fires: quick vs hold
+
+**Typing / Gestures**
+
+The spacebar has two independent swipe slots: **Quick swipe on the spacebar** (default **Language**) and **Press and hold, then swipe** (default **Cursor**). Which one a drag resolves to depends on *when* it starts relative to the long-press delay, not on how far it travels. The full timing engine, the language-switch behavior and the hold-drag picker list all live on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages). This page covers the other two things a slot can be set to: **Cursor** and **Numpad**.
+
+<GestureDemo type="space-swipe" caption="A spacebar swipe resolves to whichever action its slot is set to." />
+
+Each slot's options are **Nothing**, **Language**, **Cursor** or **Numpad**. A tap with no movement always types a space, whatever either slot is set to.
+
+## Moving the cursor with a spacebar swipe
+
+Set a slot to **Cursor** and the drag moves the text cursor instead of typing. The caret steps one character for every 16&nbsp;dp of horizontal travel, in whichever direction you drag. That distance is a slider of its own, **Cursor speed**, which sits under the two swipe pickers and runs 8–32&nbsp;dp. Shorter moves the caret faster. Any composing text in progress (a word mid-transliteration, say) commits first, without autocorrect, so the cursor lands where you can see it rather than jumping past a word that was still being corrected.
+
+<PhoneFrame caption="Dragging the spacebar moves the text cursor a character at a time.">
+  
+</PhoneFrame>
+
+**Typing / Gestures / 2-D cursor touchpad**
+
+**2-D cursor touchpad** (off by default) turns the same drag into a touchpad. A vertical component now steps the cursor up and down through the text too, on the same Cursor speed distance. Both axes send real arrow-key events rather than computing a raw text offset, so vertical movement follows whatever line-wrapping the app is doing instead of guessing at it. The toggle only appears once one of the two swipe slots above is set to Cursor, and Cursor speed appears beside it.
+
+## Swiping down to hide the keyboard
+
+**Typing / Gestures / Swipe down to hide the keyboard**
+
+A straight downward drag on the spacebar dismisses the keyboard, once it clears a short threshold and is steeper than it is wide. It's off by default, so a stray vertical wobble mid-drag never closes the keyboard on you.
+
+The 2-D cursor touchpad, when it's on, claims the vertical axis ahead of this only once a drag has actually resolved to the Cursor action. Hold time decides that resolution, same as any other spacebar swipe. With the defaults (quick swipe = Language, press and hold then swipe = Cursor), a downward flick fast enough to clear the hide threshold before the long-press delay elapses still belongs to the quick-swipe slot, so it dismisses the keyboard. Only a drag held past that delay hands the vertical axis to the touchpad.
+
+<details>
+<summary><b>Note</b></summary>
+
+There's a second, separate **Swipe down to hide** toggle for the toolbar strip, under Appearance → Toolbar. Two words shorter in the settings list, and a different element it acts on: a downward swipe on the toolbar, not on the spacebar. The two are independent switches, and both ship off.
+
+</details>
+
+## Opening the numpad with a swipe
+
+Set a slot to **Numpad** and the [numeric keypad panel](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) opens the moment your drag crosses the initial touch slop. There's no further distance to cover. The swipe triggers the panel and then goes inert until you release, and the release types nothing. It's the same panel that <KeyCap>?123</KeyCap>'s long-press and the toolbar's Numpad tool open. See [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) for what's on it.
+
+## Deleting whole words with backspace
+
+**Typing / Backspace**
+
+**Swipe to delete words** (on by default) lets a leftward drag on <KeyCap>⌫</KeyCap> take out a word at a time instead of a character per press. Backspace treats tap, hold-to-repeat and this swipe as one gesture. A press that stays still starts the normal hold-to-repeat once **Time before a key repeats** has elapsed, exactly as described on [Keys & typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics). Moving left past a small slop cancels that repeat and switches to word deletion.
+
+<PhoneFrame caption="Dragging backspace to the left deletes text a word at a time instead of a character at a time.">
+  
+</PhoneFrame>
+
+Each step costs a certain amount of leftward travel, and the cost shrinks as you go, so clearing a whole sentence is one long pull rather than a series of flicks. The first word costs the most: **Word delete distance**, 72&nbsp;dp by default and adjustable 32–120&nbsp;dp in the same Backspace group. Every word after it costs less, on a fixed curve derived from that one number, down to a floor past which extra words get no cheaper. Dragging back to the right doesn't undelete anything. It re-anchors the gesture, so the next word costs the full first-word distance again instead of picking up where the shrinking curve left off.
+
+One step deletes any trailing whitespace plus the run of same-kind characters behind the cursor, where letters and digits count as one kind and punctuation as another. That's what stops a step from stalling on a run like `...` or a string of dashes. It also means a word glued to punctuation (a contraction, a trailing comma) can take more than one step to clear, since the letters and the punctuation are different kinds and each gets its own step.
+
+A few things a word-delete step does specially, rather than falling back to plain character deletion:
+
+- If there's an active text **selection**, one step clears the whole selection instead of doing word math.
+- If a word is still mid-composition (a transliteration buffer, for a phonetic layout), one step clears the entire composing word in one go.
+- Inside a panel's own search box (emoji, clipboard or dictionary search, a plugin's text field, the typing-test box) or mid-stroke on a handwriting panel, word deletion steps down to one character at a time. Word-deleting the field hidden behind the overlay would be invisible and wrong, so it doesn't try.
+
+See [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration) for the **Vibrate on delete swipe** haptic that ticks on each word this gesture removes.
+
+## Volume keys as a cursor control
+
+**Typing / Volume keys**
+
+**Volume keys move the cursor** (off by default) repurposes the hardware volume rocker while the keyboard is on screen: volume down moves the cursor one character left, volume up moves it one character right. Holding a volume key repeats for free, riding Android's own hardware key-repeat rather than a separate timer. Both the press and the release are swallowed, so the app underneath never sees a stray volume keypress. It applies only while the keyboard is actually shown. Once it closes, the volume keys go back to controlling volume.
+
+<PhoneFrame caption="With Volume keys move the cursor on, the hardware volume keys move the text cursor instead of the volume.">
+  
+</PhoneFrame>
+
+**Release the keys while audio plays** (on by default) hands the volume keys back to ordinary volume control the instant something is playing: music, a video, a podcast. Typing a reply never costs you the ability to turn the sound down. The keys return to the cursor the moment playback stops. This is re-checked on every key press rather than latched once, so starting or stopping playback mid-typing takes effect immediately. Turn it off if you'd rather the volume keys always moved the cursor while the keyboard is open, playback or not.
+
+## Gestures that live on other pages
+
+A few more drags belong to features big enough to have their own page, so they're only linked here:
+
+- **Language switching** (the spacebar's Language swipe, the hold-drag picker list, and the globe key's tap-vs-long-press) is fully covered on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages).
+- **Swiping across the letters** to write a whole word, or to draw handwriting instead, is one setting with two outcomes. See [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) for the default word-swipe mode and [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting) for drawing ink over the keys.
+
+A printable table of every gesture on one page lives at [Gesture cheat sheet](/wasi-master/wmkeyboard/wiki/Gesture-cheat-sheet).
+
+## Options
+
+**Typing / Gestures**
+
+| Setting | Default |
+| --- | --- |
+| Quick swipe on the spacebar | Language |
+| Press and hold, then swipe | Cursor |
+| 2-D cursor touchpad | Off |
+| Cursor speed | 16&nbsp;dp (8–32&nbsp;dp) |
+| Swipe down to hide the keyboard | Off |
+| Arrows on the spacebar | On |
+| The spacebar shows | Language |
+| Spacebar text | Blank (live language name) |
+| Swipe to delete words (backspace) | On |
+| Word delete distance | 72&nbsp;dp (32–120&nbsp;dp) |
+| Volume keys move the cursor | Off |
+| Release the keys while audio plays | On |
+
+Open the **Typing** tile in settings, or search "Gestures", "Backspace" or "Volume keys". Cursor speed only appears while a swipe slot is set to Cursor, and Word delete distance only while Swipe to delete words is on. The Gestures group's language-switching settings (Arrows on the spacebar, The spacebar shows, Spacebar text) are covered on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) instead of here. For the field-by-field breakdown see [Typing settings](/wasi-master/wmkeyboard/wiki/Typing).
+
+## Details & edge cases
+
+- **Numpad is a discrete action, not a distance-based one.** Cursor keeps stepping for as long as you keep dragging. A swipe assigned to Numpad only needs to clear the initial slop once: the panel opens immediately and the rest of the drag does nothing.
+- **Two settings hide the keyboard on a downward swipe, two words apart.** "Swipe down to hide the keyboard" lives here under Typing → Gestures and applies to the spacebar. "Swipe down to hide" under Appearance → Toolbar applies to the toolbar strip. They don't affect each other, and both are off out of the box.
+- **The 2-D cursor touchpad only takes precedence over swipe-down-to-hide once a drag has resolved to Cursor.** Hold time decides which slot governs a drag. With the defaults (quick swipe = Language, press and hold then swipe = Cursor), a fast downward flick inside the long-press delay belongs to the quick-swipe slot and dismisses the keyboard instead of moving the cursor down through lines.
+- **Backspace's word-delete acceleration resets on a reversal, not on release.** Dragging right mid-swipe doesn't bring back a deleted word. It only means the *next* leftward word costs full travel again instead of the shrunk amount.
+- **Volume-key cursor control re-checks "is audio playing" on every key press**, not once at the start of the drag, so control passes back and forth live as playback starts and stops.
+- **Word deletion falls back to character-by-character inside overlay search boxes** (emoji, clipboard or dictionary search, a plugin text field, the typing-test box, or an in-progress handwriting stroke), since word-deleting the real field hidden behind the overlay would be invisible and wrong.
+
+See [Keys & typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics) for tap and long-press behavior on single keys, [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) for the spacebar's Language swipe and the hold-drag picker, [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) for swiping across the letters, and [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) for the numpad panel and the other cursor tools.

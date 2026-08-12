@@ -1,0 +1,110 @@
+
+The Camera tool swaps the key rows for a live viewfinder, so you can snap a photo and send it into whatever you're typing in without ever leaving the keyboard. <Flavor edition="both" />: it's built on plain CameraX, not ML Kit, so it ships in both editions.
+
+<PhoneFrame caption="The live viewfinder: flash and self-timer chips on the left, shutter in the middle, front/back switch on the right.">
+  
+</PhoneFrame>
+
+## Taking a photo
+
+Open **Camera** from the [toolbar, or the toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar) if you haven't pinned it. Camera isn't in the toolbar's default pinned set on a phone, where only Emoji, Clipboard, and Settings are. So the first time, you'll probably reach it through the toolbox or by typing its trigger keyword. See [smart suggestion chips](/wasi-master/wmkeyboard/wiki/Smart-chips).
+
+The viewfinder fills the width of the panel and behaves like any camera app:
+
+- **Tap anywhere to focus.** A tap starts focus-and-metering at that point.
+- **Pinch to zoom.** A zoom pill ("1.2x" style) appears top-center once you're past 1.05x, and the pinch is clamped to whatever range the current lens supports.
+- **Flash**: a chip on the bottom-left, shown only if the active lens reports a flash unit. Tapping it cycles Off → Auto → On.
+- **Self-timer**: the next chip over, cycling Off → 3s → 10s → Off. Once it's running, a large countdown digit appears at the center of the frame, with a feedback tick each second, before the shutter fires on its own.
+- **Front/back switch**: bottom-right, and only shown if the device has both a front and a back camera. [Start with the selfie camera](#options) below decides which one the tool opens on.
+- **Shutter**: the button in the middle. Tap it to take the photo, or let the self-timer run out.
+
+### What you see is what you get
+
+There's no manual crop step, no drag handles, and no filters, whatever the word "crop" suggests elsewhere. The viewfinder is taller than the visible panel, because it spills upward to fill the panel's width at the sensor's aspect ratio. The moment you tap the shutter, WM Keyboard slices the raw capture down to exactly the region that was on screen. What you framed is what ends up in the photo.
+
+If you'd rather keep everything the sensor saw, turn on **Send the whole photo** in [Options](#options). The photo is then the full 4:3 frame, top and bottom strips included, and the confirm step fits all of it inside the panel instead of drawing it where the viewfinder had it.
+
+The capture itself stays modest. Photos are capped at the longest edge **Photo size** names, which is 1000, 1600 (the default), 2400 or 3200 px, rather than the sensor's full resolution. A photo headed straight into a chat message doesn't need 12+ megapixels, and a smaller capture processes faster. Each shot is written to the app's private storage as a JPEG before the confirm step appears.
+
+## Confirm, retake, or send
+
+<PhoneFrame caption="The confirm step: the captured photo shown exactly where the viewfinder had it, with Retake and Send underneath.">
+  
+</PhoneFrame>
+
+After the shutter fires, the frozen photo is drawn at the exact spot and size the live preview had it. The confirm screen looks identical to the moment you took the shot, apart from a **Retake** and **Send** button pair underneath.
+
+- **Retake** discards the file and goes straight back to a live viewfinder.
+- **Send** hands the photo off (see [Where the photo goes](#where-the-photo-goes) below) and closes the panel back to your keys.
+
+If you took the photo with the front camera and [Mirror selfies](#options) is on, the saved file is flipped horizontally to match what you saw while framing. Camera sensors record selfies un-mirrored by default: text reads the right way round, but the shot looks flipped against the live preview. Shutter sound and haptic feedback on the controls, timer ticks, and shutter are each their own setting. See [Options](#options).
+
+## Where the photo goes
+
+Tapping **Send** inserts the photo the same way clipboard images, GIFs, and stickers do: through Android's `commitContent` API, matched against whatever image types the field you're typing into says it accepts. If the field doesn't advertise support for any compatible image type, the photo is copied to the system clipboard instead, with a toast:
+
+> This app does not accept images here. The keyboard copied the image. Paste it instead.
+
+Either way, the send closes the panel and hands you back the keys.
+
+By default that's the *only* copy that persists anywhere. The private file used to hand the image off is scratch storage, not a saved photo. On each panel open, anything beyond the four most recent capture files is deleted, which only matters if the app was killed mid-confirm. Want a permanent copy? Turn on **Save to the gallery**, off by default, and every capture is also written to `Pictures/WM Keyboard` in your device's shared gallery. See [your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device) for how WM Keyboard's on-device storage is organized more generally. The camera tool never touches the network in any of this: capture, crop, save, and send are all local. [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy) has the wider picture.
+
+## Granting camera access
+
+<PhoneFrame caption="The permission gate shown before camera access is granted, with the Allow camera pill.">
+  
+</PhoneFrame>
+
+The first time you open Camera, you'll likely see a short message instead of a live feed:
+
+> The camera tool needs permission to use the camera. The app takes a photo only when you press the shutter.
+
+Tapping **Allow camera** starts a small trampoline activity that exists for one reason. An IME service cannot show Android's runtime permission dialog itself, so this activity comes up instead. It shows a disclosure first, headed "Camera access for the camera tool", spelling out that the camera only runs while the tool is on screen and that no photo is uploaded anywhere. **Continue** hands you Android's own permission prompt. **Not now** leaves without asking for anything. Either way the activity closes the moment you answer, and the keyboard re-checks the permission as soon as it regains focus. You don't need to reopen the panel.
+
+This same trampoline is shared by the [OCR and QR scanner tools](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)): granting camera access from any one of the three covers all three, since they all request the same `android.permission.CAMERA`.
+
+<details>
+<summary><b>If you've permanently denied the permission</b></summary>
+
+Android stops showing its own prompt once you've denied camera access twice ("Don't ask again"). The disclosure still appears if that has happened, with a line saying so, and its button reads **Open system settings** instead of Continue. That takes you to WM Keyboard's permission page, which is the only place left to grant it.
+
+</details>
+
+On a device with no camera at all, the panel shows "Your device has no camera." in place of the viewfinder. WM Keyboard installs and runs fine either way. Nothing about the app requires a camera.
+
+## Options
+
+**Tools / Camera**
+
+<PhoneFrame caption="Camera's Options screen: selfie camera, mirroring, gallery saving, shutter sound and haptics.">
+  ![Camera's Options screen: selfie camera, mirroring, gallery saving, shutter sound and haptics.](@assets/screens/tools/camera-options.webp)
+</PhoneFrame>
+
+Like every tool on the [full tool list](/wasi-master/wmkeyboard/wiki/Tools), this screen opens with a **Turn on** switch. An **Icon colour** override follows it, but only while [colorful tool icons](/wasi-master/wmkeyboard/wiki/The-toolbar) are on globally. It's pink by default, and it becomes two rows instead of one if gradient tool colours are on as well.
+
+Under those sits the **Keyword shortcut** group, which every tool that ships a built-in keyword gets:
+
+- **Trigger words**: a text field pre-filled with "camera". Type that word on its own and the suggestion strip offers to open the tool, dropping the word (see [smart suggestion chips](/wasi-master/wmkeyboard/wiki/Smart-chips)). Commas separate more than one word. Clear the field and the tool stops offering itself this way.
+- **Match capitals**: off by default, so "camera", "Camera" and "CAMERA" all match. Turn it on and only the exact spelling in the field above counts. That's worth doing for a short trigger word that's also ordinary text.
+- **Reset to defaults**: only appears once you've edited the trigger words, and puts them back to "camera". Its subtitle shows what you'd be going back to.
+
+The tool's own settings, split into two groups:
+
+**Options**
+- **Start with the selfie camera**: off by default. Opens the panel on the front camera instead of the back one.
+- **Self-timer**: Off by default. The timer the panel opens on, so a habitual 3s user doesn't re-pick it every time. The in-panel chip still steps Off → 3s → 10s.
+- **Photo size**: 1600 px by default, from a choice of 1000, 1600, 2400 and 3200. It's the longest edge of the photos you take, and the camera picks the closest size its sensor offers. Larger photos hold more detail, which matters for a picture of a document somebody has to read, and they take longer to capture and to send.
+- **Mirror selfies**: on by default. See [Confirm, retake, or send](#confirm-retake-or-send) above for what this does and why it exists.
+- **Send the whole photo**: off by default. It skips the crop described in [What you see is what you get](#what-you-see-is-what-you-get) and sends the full 4:3 frame, including the strips that ran off the top and bottom of the screen. The live viewfinder is unchanged, so this is the one case where the photo holds more than you framed. The confirm step fits the whole picture inside the panel so you can see what you're about to send.
+- **Save to the gallery**: off by default. Also copies every capture into `Pictures/WM Keyboard`, on top of sending it.
+
+**Feedback**
+- **Shutter sound**: on by default. Plays the camera click when a photo is taken.
+- **Haptics**: on by default. Vibrates on the shutter, the controls, and the timer countdown. It only gates feedback inside the panel itself. The final vibration when you tap Send is the keyboard's regular key-press haptic, controlled separately under [Typing → Feedback](/wasi-master/wmkeyboard/wiki/Sound-&-vibration).
+
+## Details & edge cases
+
+- **No manual crop, no filters, no multi-shot.** One photo per open of the panel. Retaking replaces rather than appends.
+- **Not pinned or recommended by default.** Camera ships enabled, but it isn't in the toolbar's default pinned set and isn't part of the onboarding wizard's "Recommended" starter selection either. If you went through setup and picked "Recommended" rather than "Everything" on the tools page, you'll need to turn Camera on yourself under Settings → Tools.
+- **No direct-boot support.** Camera doesn't work on the lock screen before you've unlocked your device once after a restart, since it depends on the app's private storage, which isn't available that early.
+- **Both editions, no gating.** The OCR, QR, document-scan, and handwriting tools are full-edition-only, because they depend on Google ML Kit. Camera has no edition restriction anywhere in its code path.

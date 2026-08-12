@@ -1,0 +1,135 @@
+
+The suggestion strip is the row of tappable words above the keys. It offers completions while you're mid-word, corrections when what you typed doesn't look like a real word, and next-word predictions once you've finished one. All three come out of the same on-device engine, which also learns your own vocabulary and phrasing the more you type.
+
+<PhoneFrame caption="Word candidates in the suggestion strip, mid-word.">
+  
+</PhoneFrame>
+
+This page covers the strip itself: its layout, the completion/correction/prediction engine, and how ranking adapts to you. A few things that also live in the strip have their own pages: [autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect)'s confidence math, the [personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary) screen, the [suggestion blacklist](/wasi-master/wmkeyboard/wiki/Suggestion-blacklist), [smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips) (calculator, currency, unit conversion), [password-manager chips and smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies), [contact and app-name suggestions](/wasi-master/wmkeyboard/wiki/Contact‐aware-typing), and [emoji suggestions](/wasi-master/wmkeyboard/wiki/Emoji-customization). Each is linked from the relevant section below rather than repeated here. Everything on this page is about the Latin/English-style strip. A conversion IME like pinyin or kana&rarr;kanji draws a different, scrolling candidate row that isn't covered here.
+
+## What's on the strip
+
+Word candidates fill three slots by default. **Number of suggestions** (see [Options](#options)) takes that as low as two or as high as six. The strongest candidate, the one autocorrect would pick, sits in the middle with the runner-up to its left. That's the layout most keyboards use. Turn off **Best suggestion in the middle** and the candidates rank left to right instead.
+
+Slots are equal width, so a long word gets no more room than a short one. Rather than cut it off, the strip shrinks it to fit: the point size drops first, down to about two thirds of normal, and past that the letters themselves narrow a little. Most words that would once have read "internationali…" now fit whole, just set smaller and tighter. The shrinking itself has no settings, though the size it shrinks *from* does: **Suggestion text size** under **Appearance / Toolbar** runs from 80% to 160%. Short words are never scaled, and a word that already fits is drawn at full size.
+
+Up to four predicted emoji can ride after the word chips (see [Emoji in the strip](#emoji-in-the-strip)), and a row of punctuation marks can ride after that (see [Punctuation chips](#punctuation-chips)), but never both at once. The emoji tail always wins the shared space. Punctuation only appears when no emoji prediction is offered.
+
+<PhoneFrame caption="Word candidates followed by predicted emoji.">
+  
+</PhoneFrame>
+
+The strip shares its row with the toolbar, and several other features can claim that row instead of word candidates. A [smart chip](/wasi-master/wmkeyboard/wiki/Smart-chips) (calculator, currency, unit conversion) takes the full row when it has an answer. [Autofill chips](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies) take it over completely on a login field. The system's [smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies) take the row when nothing is typed, then ride the tail once you start typing. A "paste your last copy" or one-time-code chip can appear from the [clipboard tool](/wasi-master/wmkeyboard/wiki/Clipboard-manager). Typing `:` turns the row into [inline emoji search](/wasi-master/wmkeyboard/wiki/Emoji-customization). Any of these counts as "the strip has something to show," so the row rests on suggestions rather than falling back to the toolbar. **Suggestion strip always visible** (see [Options](#options)) keeps the strip as the resting view even before any of them has anything to offer.
+
+## Completions, corrections, and predictions
+
+One engine produces everything in the word-candidate slots, drawing from several sources depending on what you've typed:
+
+- **Completions.** While you're mid-word, every source that has a word starting with what you've typed contributes a candidate: the active dictionary, any downloaded or custom-imported dictionary, a secondary language's dictionary if you type bilingually, your own [personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary) of learned words, and (if you've turned them on) [contacts, contact emails, and app names](/wasi-master/wmkeyboard/wiki/Contact‐aware-typing). If the only thing wrong with what you typed is a missing space, as in "ofthe", an "of the" candidate is offered too.
+- **Corrections.** If what you've typed matches no known word anywhere, the engine walks the dictionaries for words a short edit away: a letter dropped, added, doubled, swapped with its neighbour, or substituted. A word of five letters or more may be reached in two such edits; anything shorter gets one, since a two-edit fix on a four-letter word explains almost anything. Each candidate is scored by how plausible that slip is on your active keyboard layout, and by where your finger actually landed. The best-scoring one appears as an ordinary tappable candidate, not only as a silent autocorrect target. So a genuinely ambiguous typo like "helo", evenly split between "hello" and "help", still gets you both real words to pick from, even when [autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) itself stays quiet because neither candidate clearly wins.
+- **Predictions.** With nothing composing, right after you finish a word, the strip predicts what comes next instead. Your own learned pairs come first, the three-word context ahead of the two-word one. Next comes the following part of a contact's name, if the previous word matched one. Then a downloaded n-gram pack for your language, if you have one installed. Last is a small bundled set of common English pairs, so a fresh install has something to offer before you've typed anything of your own. If nothing knows the word you just typed, a name or a typo, the strip falls back to what tends to follow the word before it rather than going quiet.
+
+<PhoneFrame caption="A genuinely ambiguous typo offered as two tappable candidates instead of being auto-corrected.">
+  
+</PhoneFrame>
+
+Candidates from every source merge into one ranked list, and the sources don't count equally. Each is weighted well above plain dictionary frequency, so a source that's more clearly *you* (or more clearly what you're reaching for) dominates once it has anything to offer:
+
+| Source | Weight |
+| --- | --- |
+| Bundled/downloaded dictionary | baseline |
+| Custom-imported dictionary | &times;100 |
+| Secondary-language dictionary | &times;40, scaled 0.5&times;&ndash;2&times; by how much you actually mix that language in |
+| Your personal dictionary | &times;500 |
+| App names | &times;400 |
+| Contact names | &times;3,000 |
+| Contact emails (2+ character prefix) | flat 4,000 |
+
+Tap a candidate to insert it (see [Options](#options) for the space that follows). It's cased to match what you typed: a leading capital gives you a capitalized candidate ("Hte" &rarr; "The"), and typing in all caps gives you the candidate in all caps ("HTE" &rarr; "THE"). Anything else is inserted as stored.
+
+## Punctuation chips
+
+Turn on **Punctuation suggestions** (off by default) and a short row of marks (<KeyCap>.</KeyCap> <KeyCap>,</KeyCap> <KeyCap>?</KeyCap> <KeyCap>!</KeyCap> <KeyCap>'</KeyCap>) rides after the word candidates, set off by a thin divider. Tap one and it commits exactly as typing that key would, so a full stop or comma is one tap away without switching to the symbols layout. Those five marks are only the default. A **Punctuation marks** text field appears under the toggle and takes up to twelve characters, one chip per character, so a Bengali danda or the Spanish inverted marks can sit here instead. Clearing the field puts the five back.
+
+<PhoneFrame caption="Punctuation chips riding after the word candidates.">
+  
+</PhoneFrame>
+
+The row only appears while word candidates are already showing, and only when no emoji prediction has claimed the tail instead.
+
+## Shift re-cases the strip live
+
+Arm <KeyCap>Shift</KeyCap> and every chip in the strip re-cases in real time to match what would actually be typed if you tapped it right then. Shift is a latch rather than a hold, so one tap gives you Title Case, a double tap (caps lock) gives you UPPERCASE, and another tap goes back to lowercase. The chips follow the shift state, so they revert the moment it clears, which includes the letter or suggestion that spends it. The whole row follows, not only the top candidate. One thing is left alone: a contact-email suggestion, meaning anything containing `@`, since an address isn't meant to change case.
+
+<PhoneFrame caption="Suggestion chips re-cased to Title Case while Shift is armed.">
+  
+</PhoneFrame>
+
+This is a display rule only. It doesn't reject or change which candidate is offered, and it's unrelated to [reverting an autocorrected word](/wasi-master/wmkeyboard/wiki/Autocorrect) with backspace.
+
+## Emoji in the strip
+
+Matching emoji append to the end of the word candidates once you finish typing a whole word. The same mechanism can offer an emoji on an empty buffer once it has learned that a word you often type is usually followed by one. Emoji suggestions have their own settings and their own page: see [Emoji suggestions while typing](/wasi-master/wmkeyboard/wiki/Emoji-customization) for the toggle, the default, and how tapping or holding one behaves. What matters here is the tail of the strip, which fits up to four emoji. The emoji tail and the [punctuation chips](#punctuation-chips) both want that space, and emoji always wins.
+
+## Learning from what you type
+
+Every word you commit, and every pair of words you type back to back, feeds a private on-device vocabulary. Both the completion ranking above and next-word prediction draw from it. How strongly a word is taught depends on how deliberately you typed it. Tapping a suggestion from the strip teaches harder than a word that was merely typed and committed, and a word autocorrect chose *for* you earns no credit at all, only the word pair around it. The [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary) page covers that grading in full, along with adding, removing, and clearing what's been learned. What belongs here is what learning does to ranking: a learned word carries a &times;500 weight (see the table [above](#completions-corrections-and-predictions)), so it competes with genuinely common dictionary words almost immediately instead of needing to be typed dozens of times first.
+
+<details>
+<summary><b>Note</b></summary>
+
+If you type in more than one language, the keyboard separately tracks which secondary language you actually reach for and how often. Older commits decay geometrically, so the weighting follows your recent habit rather than your whole history. That's the 0.5&times;&ndash;2&times; scaling factor on secondary dictionaries in the table above. It's a deeper multi-language topic than this page covers, and it isn't tied to word-level personal-dictionary learning. A second, much faster signal reads the language of the field you're in right now and leans ranking toward it. That one has its own page: [Mixed-language typing](/wasi-master/wmkeyboard/wiki/Mixed‐language-typing).
+
+</details>
+
+## Removing an unwanted suggestion
+
+There's no long-press gesture on a suggestion chip. Every chip in the strip responds to a tap and nothing else. To get rid of a word the keyboard keeps offering, use one of two settings screens, depending on what you want:
+
+- To stop a *learned* word from being offered, delete it from the [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary) screen.
+- To make sure a word is *never* offered or auto-corrected to, whether or not it's ever been learned, add it to the [suggestion blacklist](/wasi-master/wmkeyboard/wiki/Suggestion-blacklist) instead. That screen wants the word typed into an "Add word" dialog by hand. There's no way to seed it from a suggestion you just saw.
+
+## Options
+
+**Typing / Suggestions**
+
+| Setting | Default |
+| --- | --- |
+| Suggestions | On |
+| Punctuation suggestions | Off |
+| Number of suggestions | 3 (range 2&ndash;6) |
+| Suggestions in every field | On |
+| Suggestion strip always visible | Off |
+| Best suggestion in the middle | On |
+| Space after a suggestion | On |
+| Block offensive words | On |
+| Context-aware suggestions | On |
+| Adapt to app tone | On |
+| Suggestion blacklist | Empty |
+
+**Suggestions** is the master switch for the whole strip described on this page. Turn it off and completions, corrections and next-word prediction all stop. On an ordinary Latin layout it takes [autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) with it: with suggestions off the keyboard stops composing the word you're typing, so there's nothing for autocorrect to inspect when you press space. Autocorrect still has its own toggle, but leave Suggestions on if you want autocorrect to fire. **Number of suggestions** is how many word slots the strip splits itself into. Three suits a phone; a tablet or a landscape screen has the room for more, at the cost of each candidate getting narrower. **Suggestions in every field** overrides the handful of apps that ask the keyboard to hide suggestions on an ordinary text field. Password fields and structured keypads (number, phone, and similar) never show suggestions whatever this is set to. **Space after a suggestion** adds a trailing space when you tap a candidate, the same as finishing a word yourself would.
+
+Four of the rows above aren't in the Suggestions group at all. They live under **Typing / Automatic corrections**, and they're listed here because what they actually do is change the strip:
+
+- **Space after a suggestion** (on) is described above, and sits with the other spacing rules rather than with the strip.
+- **Block offensive words** (on, and only visible while autocorrect is on) uses the same filtering mechanism as the [suggestion blacklist](/wasi-master/wmkeyboard/wiki/Suggestion-blacklist) to keep a bundled list of profanity and slurs out of the strip, not only out of autocorrect.
+- **Context-aware suggestions** (on, also only visible while autocorrect is on) reorders the top eight candidates using the words you typed before them: your own learned word pairs and triples, a downloaded n-gram pack if you have one, common English pairs, and words already used in this conversation. It only reorders when there's real evidence to reorder on, so an unfamiliar context keeps the usual order. It never changes which word autocorrect would apply.
+- **Adapt to app tone** (on, and visible whatever autocorrect is set to) tilts ranking by where you're typing. Chat-speak like "lol" and "gonna" ranks a little higher in messaging apps and a little lower in email apps and email fields. It's ranking only: no word is ever hidden or blocked, and autocorrect doesn't change.
+
+A physical keyboard can also pick a strip candidate by number without touching the screen (see [Hardware keyboard](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for how that's bound).
+
+<PhoneFrame caption="The Suggestions group on the Typing settings screen.">
+  ![The Suggestions group on the Typing settings screen.](@assets/screens/smart/suggestions-settings-group.webp)
+</PhoneFrame>
+
+## Details & edge cases
+
+- **A correction candidate only appears when the typed word isn't already known.** Anything in the active dictionary, a custom or secondary-language dictionary, or your personal dictionary is offered as-is. Edited candidates are thrown away for a word the engine already recognizes, so only plain completions reach the strip.
+- **A dictionary word and a contact name can collide on capitalization.** A contact's name keeps its own capitalization ("Wasi") independent of how a dictionary word would be cased. If the same word would otherwise appear twice, once lowercase and once capitalized, only the better-scored one is shown.
+- **Missing-space splits need a real word on both sides.** "ofthe" only becomes "of the" if both halves are independently known words. An arbitrary split of an unknown word never appears as a candidate.
+- **Shrinking a word has a floor, and past it the ellipsis is back.** The two stages together fit roughly twice the slot width. A word longer than that still ends in "…", and so does a slot squeezed narrow by a long smart reply or a full row of predicted emoji riding the tail.
+- **Only the word candidates scale.** Conversion candidates (Pinyin, kana, jyutping) keep their fixed larger size, since Han and kana need it, and they scroll instead of splitting the bar evenly. Predicted emoji, punctuation chips and the clipboard pill are all fixed-size too.
+- **The strip fades rather than snapping.** The composing buffer or field can empty out completely: you delete back to nothing, clear the field, or back out of a `:` emoji search. The last set of candidates stays visible and fades out over a short animation instead of disappearing instantly.
+- **A contact-email suggestion is never added to your personal dictionary**, since an address isn't a word to learn. Tap it inside a field the keyboard recognizes as an email input and it commits with no trailing space, because the address is usually the whole field. Tap it from an ordinary text field and it gets a trailing space like any other suggestion. [Contact-aware typing](/wasi-master/wmkeyboard/wiki/Contact‐aware-typing) has that behavior in full.
+
+For the word-typo confidence math, and for how a correction is applied automatically instead of just offered, see [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect). [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary) has the full story on what gets learned, how strongly, and how to review or clear it. To keep a specific word out of the strip entirely, see the [suggestion blacklist](/wasi-master/wmkeyboard/wiki/Suggestion-blacklist).

@@ -1,0 +1,99 @@
+
+Addons are how the keyboard grows past what ships in the app. Themes, layouts, dictionaries, fonts and sounds can all come from anyone who can host a JSON file. You add a repository by its URL, browse what it lists, and install straight from the phone. No app store, no build step, no account.
+
+<PhoneFrame caption="The Addons screen: repositories you've added, plus everything you've installed from them.">
+  
+</PhoneFrame>
+
+## What you can install
+
+There are twelve addon types, and every one of them maps onto something the app already knows how to produce or import on its own:
+
+| Type | Max download | Live preview before installing |
+|---|---|---|
+| Theme | 16 MB | No |
+| Layout | 4 MB | No |
+| Dictionary | 32 MB | Yes |
+| Emoji keyword pack | 8 MB | Yes |
+| Snippet pack | 4 MB | Yes |
+| Sticker pack | 64 MB | Yes |
+| Icon pack | 8 MB | No |
+| Font | 32 MB | No |
+| Emoji font | 32 MB | No |
+| Key sound | 4 MB | Yes |
+| Sound pack | 16 MB | Yes |
+| Plugin | 1 MB | Yes |
+
+Some types you judge by wearing rather than by looking at in isolation. A theme or a font only makes sense on the keyboard itself, so its detail page has no content preview to offer, just whatever screenshots the publisher chose to include. Dictionaries, emoji keyword packs, sticker packs, snippet packs, key sounds, sound packs and plugins preview their actual content, because the content is the thing you're deciding on.
+
+For the type-by-type walkthrough of what each one looks like once installed, see [Installing addons](/wasi-master/wmkeyboard/wiki/Installing-addons) and [Managing addons](/wasi-master/wmkeyboard/wiki/Updates-&-management).
+
+## How installing works
+
+A repository is an index over files the app already knows how to read, and nothing more. The theme, layout, dictionary or plugin you install from one arrives in exactly the file format the app writes when you export the same thing yourself. Opening a `.wmtheme.json` you found on a forum and installing a theme from a repository both end up running the same import code. Publishers do no packaging, no signing and no building.
+
+Installing and applying are two separate steps. Downloading an addon only puts the file on your device. It doesn't repaint your keyboard, swap your icon pack, or start a plugin running. For addon types with an obvious "slot" to fill (theme, icon pack, emoji font, key sound, sound pack, layout, plugin), the app asks you afterward whether to switch to what you just installed. Fonts, dictionaries, emoji keyword packs, snippet packs and sticker packs skip that prompt, because installing already is the whole effect: a font waits for you in a picker, and the rest are live the moment they land.
+
+<details>
+<summary><b>Note</b></summary>
+
+Browsing a repository, or even opening a `wmkeyboard://` link from someone else's page, can never change what your keyboard does on its own. Every install still ends on a screen where you tap Install yourself.
+
+</details>
+
+## What a repository can and can't do
+
+With one exception, every addon type is plain data. No code runs when you install or use one. A theme is colors and shapes, a dictionary is a word list, a sound is an audio file. Nothing in any of those formats can do anything besides be read.
+
+A few rules keep that trust model intact even before an addon reaches your device:
+
+- **HTTPS only.** A repository or asset URL that isn't https fails outright rather than silently upgrading. A link that was supposed to be intercepted fails visibly instead of loading anyway.
+- **A relative path stays inside the repository.** A reference written relative to the manifest resolves under the manifest's own folder and nowhere else: a `../` walking up, a `/`-rooted path, or a protocol-relative `//host/path` are all refused, so one manifest can't quietly serve files that belong to somebody else on the same host. A publisher can still name an absolute `https://` URL, on any host, which is how a release asset or a CDN gets used.
+- **Checksums, verified when present.** A repository can publish a `sha256` for any file. If it does, the app verifies it after download and refuses the install on a mismatch.
+- **Size caps are enforced mid-download.** A download that exceeds its type's limit (the table above) is aborted in flight rather than flagged after the fact.
+
+<PhoneFrame caption="A plugin's detail page shows what it can do before you install it. This is the one addon type that isn't pure data.">
+  
+</PhoneFrame>
+
+Plugins are the sole exception: they carry Lua that actually runs. That code is sandboxed with no way to read what you type and no access to the text field, the clipboard, or the network. The sandbox has no such API to withhold in the first place. A plugin can ask for local on-device storage and nothing else, and because nothing in the sandbox can reach the network, whatever it stores can't leave the device either.
+
+Because a plugin runs code, it's held to stricter rules than the other eleven types:
+
+- A plugin **must** publish a checksum. Installing one with no `sha256` is refused before any network call happens at all, unlike every other type where a checksum is optional.
+- A plugin you install from a repository always lands switched off. Installing never doubles as "run this," so it doesn't even appear where plugins run until you turn it on yourself.
+- Installing is refused outright if plugins are switched off at the subsystem level. See [Options](#options) below.
+
+A `wmkeyboard://` link (from a repository's README, a chat message, wherever) can only navigate to a screen that shows you the repository address and the addon before you decide anything. It can't add a repository or install anything by itself.
+
+## Finding repositories to add
+
+WM Keyboard ships pointed at two repositories, so the Addons screen isn't empty the first time you open it. The first is the sample: [`wmkeyboard-addon-repository`](https://github.com/wasi-master/wmkeyboard-addon-repository) on GitHub. It's a plain repository (a `wmkeyboard-repo.json` index plus the addon files it lists, served over https with no build step), so forking it is the fastest way to start publishing your own. It also doubles as the canonical copy of the repository spec and JSON Schema. The second is `wmkeyboard-monkeytype-sounds`, a companion repository of typing sounds.
+
+If you remove either one, the app won't add it back on its own. The seeding pass remembers which addresses it has already offered, so a repository you removed stays gone, and a new default shipped in a later version still turns up on your next visit.
+
+For the technical side of writing your own (the manifest schema, hosting requirements, and what each addon type's payload format looks like), see the [addon repository format](/wasi-master/wmkeyboard/wiki/Addon-repository-format) reference.
+
+## Options
+
+**Tools / Plugins / Allow plugins**
+
+Plugins have their own subsystem switch, off by default. With it off, no plugin can run, whether you installed it locally or from a repository. Installing a new plugin from a repository is refused outright rather than silently landing disabled. Turn this on before you install your first plugin.
+
+<details>
+<summary><b>Caution</b></summary>
+
+The **Plugins tool** you can add to the toolbar is a separate setting from this switch. It only decides whether a Plugins panel shows up on the toolbar, not whether plugins are allowed to run at all. Turning the subsystem off here doesn't remove the toolbar tool, and adding the toolbar tool doesn't turn plugins on.
+
+</details>
+
+## Details & edge cases
+
+- An addon can declare a minimum app version. If your build is older than what it needs, its detail page still shows it, but installing is refused until you update.
+- A repository's manifest is capped at 1 MB to fetch, so a repository that's mostly index and little payload stays cheap to add and refresh.
+- You can add up to 30 repositories at once.
+- A `github.com/user/repo` link resolves to that repository's `wmkeyboard-repo.json` automatically (from its default branch, or a specific branch if the link points at one), so you don't need to type the raw file path yourself.
+- Removing every repository doesn't uninstall anything you've already installed from them. Installed content and the repository list are tracked separately. See [Managing addons](/wasi-master/wmkeyboard/wiki/Updates-&-management) for uninstalling and update checks.
+- Config backup and restore includes your repository list, though not the addons you've installed from it. Restoring merges the list into whatever you already have rather than replacing it. See [Backup & restore](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore) for the full picture.
+
+Related reading: [Installing addons](/wasi-master/wmkeyboard/wiki/Installing-addons) for the browse-and-install flow, [Managing addons](/wasi-master/wmkeyboard/wiki/Updates-&-management) for updates and uninstalling, the [Addons settings reference](/wasi-master/wmkeyboard/wiki/Addons-&-plugins) for a screen-by-screen breakdown, and [Addon repositories](/wasi-master/wmkeyboard/wiki/Addon-repositories) for publishing your own.
