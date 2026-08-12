@@ -88,4 +88,4 @@ allow potential violations of Google Play policies". That is a question about
 what is *possible*, not about what is consented to. The only answer that holds
 is not to build the capability.
 
-[Security](/plugins/security/) covers how that is enforced.
+[Security](/wasi-master/wmkeyboard/wiki/plugins/security) covers how that is enforced.

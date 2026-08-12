@@ -37,8 +37,8 @@ Pass `specs` to render an actual export file:
 ## FilterTable
 
 Client-filterable, sortable table for big datasets. It's live on the
-[language overview](/languages/overview/) (843 rows) and
-[dictionaries](/languages/dictionaries/) (333 rows) pages. The data is
+[language overview](/wasi-master/wmkeyboard/wiki/languages/overview) (843 rows) and
+[dictionaries](/wasi-master/wmkeyboard/wiki/languages/dictionaries) (333 rows) pages. The data is
 generated from the app's registries by `docs/scripts/extract_data.py`:
 
  [l.id, l.name, l.script])}

@@ -15,7 +15,7 @@ The keyboard font screen picks the typeface for key labels, the suggestion strip
 
 Selecting a row applies it immediately. There's no separate download or apply step. The English section is always shown. Every script section appears only while a language using that script is enabled, so you never see a picker for a script you don't type in.
 
-**Download more** is the first row on the screen, above the English section. It opens the addon catalogue already filtered to fonts, so you can go looking for a face without knowing the addon store exists first. Anything you install from there lands in the same Installed fonts library the import button fills, and shows up under whichever sections its script matches. See [Installing addons](/addons/installing/).
+**Download more** is the first row on the screen, above the English section. It opens the addon catalogue already filtered to fonts, so you can go looking for a face without knowing the addon store exists first. Anything you install from there lands in the same Installed fonts library the import button fills, and shows up under whichever sections its script matches. See [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing).
 
 Every script section carries an **Import a font file (.ttf or .otf)** button and its own **Installed `<script>` fonts** list. Importing writes into one shared library that every script selects from, so a Devanagari or Thai font shows up in that script's own picker whether you imported it by hand or installed it from an addon repository. English and Bengali keep one extra thing from older builds: a legacy single-file slot, stored on its own. An existing Bengali font choice carries over by itself, imported files included.
 
@@ -25,7 +25,7 @@ A related shortcut lives on **Accessibility / Keyboard font**: it opens this sam
 Font face and font size are different settings. The 0.7×–2.0× scale for key labels lives on the main Appearance screen, and again as a percentage on the Accessibility screen. It isn't on this screen.
 :::
 
-For the full explanation of how Google Fonts are fetched and how imports and addon fonts share one library, see [Keyboard fonts](/themes/fonts/).
+For the full explanation of how Google Fonts are fetched and how imports and addon fonts share one library, see [Keyboard fonts](/wasi-master/wmkeyboard/wiki/themes/fonts).
 
 ## Details & edge cases
 
@@ -33,5 +33,5 @@ For the full explanation of how Google Fonts are fetched and how imports and add
 - Deleting a font from its row on this screen first drops any selection pointing at it, English, Bengali and every per-script override alike, so the keyboard never points at a file that's about to disappear. Uninstalling the same font from the Addons screen clears the selection too, for the same reason: the uninstaller drops the file and then drops every setting pointing at it, so no picker is left naming a font that isn't there.
 - On a device with no Google Play Services, the Google Fonts rows aren't listed at all. Every one of them would resolve to the system face there, so the screen leaves them out rather than offering rows that change nothing. A short line under the intro text says why. System default, your imported file and the Installed fonts library are the app's own, and they stay exactly where they are.
 - Being offline is a different case. The provider is there, so the rows are too. A font that hasn't been fetched yet draws in the system face for now, then swaps itself in once the download lands. Each one is fetched once and kept on the device.
-- The Addons screen's **Use** button for a font addon deep-links here with the anchor `Installed fonts`, scrolled to the English section. See [Installing addons](/addons/installing/).
-- Emoji have their own font setting, entirely separate from this screen. See [Emoji customization](/emoji/customization/).
+- The Addons screen's **Use** button for a font addon deep-links here with the anchor `Installed fonts`, scrolled to the English section. See [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing).
+- Emoji have their own font setting, entirely separate from this screen. See [Emoji customization](/wasi-master/wmkeyboard/wiki/emoji/customization).

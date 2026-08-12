@@ -175,9 +175,9 @@ copy of each, nothing to keep in step.
 The lite flavour has no ML Kit, no Whisper and no Harper, so it has no
 handwriting, no text or QR scanning, no offline dictation and no on-device AI
 models. `fastlane/metadata/android/en-US/full_description.txt` names those as
-*absent* and links [`/privacy/policy-fdroid/`](/privacy/policy-fdroid/); the
+*absent* and links [`/privacy/policy-fdroid/`](/wasi-master/wmkeyboard/wiki/privacy/policy-fdroid); the
 Play copy describes them as present and links
-[`/privacy/policy/`](/privacy/policy/). Adding a feature to one description
+[`/privacy/policy/`](/wasi-master/wmkeyboard/wiki/privacy/policy). Adding a feature to one description
 means deciding, deliberately, whether it belongs in the other.
 
 `preflight` runs `ensure_listing_limits!`, which checks both trees against
@@ -200,7 +200,7 @@ non-UTF-8 locale otherwise raises rather than counting.
      are not the same app underneath: the full edition carries ML Kit and the
      Play libraries and has to disclose what they report, and the lite edition
      F-Droid builds carries neither. F-Droid's own policy is at
-     [`/privacy/policy-fdroid/`](/privacy/policy-fdroid/). Never point the Play
+     [`/privacy/policy-fdroid/`](/wasi-master/wmkeyboard/wiki/privacy/policy-fdroid). Never point the Play
      listing at that one, because it would under-disclose. The About screen picks the
      right page from `BuildConfig.FLAVOR`, so a user always reads the policy
      for the APK they actually installed.
@@ -217,7 +217,7 @@ non-UTF-8 locale otherwise raises rather than counting.
      not shared, encrypted in transit, and not deletable on request, since
      Google offers no opt-out. Answering "no data collected" here is the
      mismatch that gets a keyboard rejected, because the reviewer can see the
-     SDK in the bundle. Read [Network policy](/privacy/network/) while you fill
+     SDK in the bundle. Read [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) while you fill
      it in.
    - **AI-generated content**: yes. The AI writing tools, the AI chat screen
      and the on-device models all produce generated text, and the policy asks

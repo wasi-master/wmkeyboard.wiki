@@ -4,7 +4,7 @@ Offline Whisper is a second dictation engine that runs entirely on your phone. I
 
 ## Why offline dictation
 
-The system recognizer, covered in [Voice typing](/tools/voice/), is fast and shows words as you speak. It also leans on your OS and its installed languages, and without the on-device language pack it sends audio to a recognizer service. Offline Whisper trades all of that away for a hard guarantee: it works across many languages and never sends audio anywhere.
+The system recognizer, covered in [Voice typing](/wasi-master/wmkeyboard/wiki/tools/voice), is fast and shows words as you speak. It also leans on your OS and its installed languages, and without the on-device language pack it sends audio to a recognizer service. Offline Whisper trades all of that away for a hard guarantee: it works across many languages and never sends audio anywhere.
 
 You feel that trade every time you dictate, because Whisper doesn't stream. It records into a buffer and transcribes the whole clip once you stop talking, or once you hit the 30-second cap (see [Details & edge cases](#details--edge-cases)). The panel shows "Listening. Press when you are done." rather than live partial words.
 
@@ -89,11 +89,11 @@ Nine of the 10 multilingual models support translation. Turbo doesn't, because l
 
 **Every clip is a fixed 30-second window.** Whisper always processes a full 30-second spectrogram: a short utterance is padded, and hitting the 30-second mark auto-triggers transcription of whatever was captured. This makes transcription latency roughly constant per phrase rather than scaling with how long you spoke.
 
-**Only three rows here can be reset.** **Recognition engine**, **Translate to English** and **Model for other languages** are ordinary settings, so each grows the usual restore button once you move it off the default. See [Putting one setting back](/reference/settings/#putting-one-setting-back). The per-language routing rows and the catalog aren't settings rows at all, so they have no button. You undo a pin by opening that language's dialog and picking **Automatic** again.
+**Only three rows here can be reset.** **Recognition engine**, **Translate to English** and **Model for other languages** are ordinary settings, so each grows the usual restore button once you move it off the default. See [Putting one setting back](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back). The per-language routing rows and the catalog aren't settings rows at all, so they have no button. You undo a pin by opening that language's dialog and picking **Automatic** again.
 
 **Speed has no benchmarked numbers.** The app carries no measured per-device timing table. The only official guidance is the relative sizing above, with Tiny fastest and the two Large graphs slowest and heaviest on RAM, plus a general note that bigger models are more accurate and slower to download and to transcribe.
 
-**Full edition only.** Offline Whisper is unavailable on the lite edition: the "Recognition engine" section doesn't render at all, so dictation always uses the system recognizer there. See [Full vs Lite](/start/editions/) if you're not sure which one you have.
+**Full edition only.** Offline Whisper is unavailable on the lite edition: the "Recognition engine" section doesn't render at all, so dictation always uses the system recognizer there. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/start/editions) if you're not sure which one you have.
 
 **Power saving can silently override your choice.** Its "On-device models" option is on by default, and power saving arms itself whenever Android's own battery saver turns on. While both of those are true, dictation falls back to the system recognizer even with Whisper selected and a model downloaded. If dictation seems to have switched engines on its own, check your power-saving settings first.
 
@@ -101,8 +101,8 @@ Nine of the 10 multilingual models support translation. Turbo doesn't, because l
 
 **Panel keys don't end a recording.** Space, backspace and enter on the voice panel's right-hand rail edit the text while the microphone stays open, so you can add a space or fix a character without losing what you've said. A keystroke that lands while a clip is being transcribed behaves the same way. The audio is already captured, so the words still arrive. They just land after whatever you typed. Typing on the keyboard itself during a system-recognizer dictation still ends that utterance, because its live partial text sits in the editor and a keystroke inside it would corrupt it.
 
-**Privacy and downloads are separate concerns.** Transcription itself makes no network calls. The only network activity Whisper causes is fetching a model file over HTTPS from its public repository when you tap download (see [Network policy](/privacy/network/) for the full picture of what WM Keyboard can send and when).
+**Privacy and downloads are separate concerns.** Transcription itself makes no network calls. The only network activity Whisper causes is fetching a model file over HTTPS from its public repository when you tap download (see [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for the full picture of what WM Keyboard can send and when).
 
 **Attribution.** The engine is TensorFlow Lite, branded LiteRT (Apache-2.0, Google). The model architecture and weights are OpenAI's Whisper (MIT). The `.tflite` graphs themselves are third-party conversions hosted on Hugging Face, not built by this project. Full credits are in the app's About screen.
 
-Related: [Voice typing](/tools/voice/) covers starting dictation, strip vs. panel mode, continuous mode, and spoken punctuation, all shared behavior between the system recognizer and Whisper.
+Related: [Voice typing](/wasi-master/wmkeyboard/wiki/tools/voice) covers starting dictation, strip vs. panel mode, continuous mode, and spoken punctuation, all shared behavior between the system recognizer and Whisper.

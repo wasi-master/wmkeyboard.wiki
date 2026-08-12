@@ -1,4 +1,4 @@
-The Icons screen lists every glyph the keyboard draws, grouped by where it appears, with the active pack's controls above the list. This page walks the screen top to bottom. For why you'd swap icons and how to build a pack of your own, see [Icon packs](/themes/icon-packs/) instead.
+The Icons screen lists every glyph the keyboard draws, grouped by where it appears, with the active pack's controls above the list. This page walks the screen top to bottom. For why you'd swap icons and how to build a pack of your own, see [Icon packs](/wasi-master/wmkeyboard/wiki/themes/icon-packs) instead.
 
   
 
@@ -29,7 +29,7 @@ Three rows sit below the pack list, in their own untitled group:
 | Import an icon pack | Opens a file picker for a `.wmicons` file and installs it, switching to it right away |
 | Reset all icons | Turns off the active pack and clears every per-slot override in one step. Installed packs are kept: subtitle reads "This turns the pack off and deletes every single-icon change. The app keeps the installed packs." |
 
-**Download more** sits first, next to the file importer, because the two answer the same question from opposite ends. One takes a `.wmicons` file you already have. The other goes looking for packs in whichever repositories you've added. See [Installing addons](/addons/installing/).
+**Download more** sits first, next to the file importer, because the two answer the same question from opposite ends. One takes a `.wmicons` file you already have. The other goes looking for packs in whichever repositories you've added. See [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing).
 
 Unlike deleting a pack, Reset all icons runs immediately with no confirmation dialog. Afterward you see "Every icon is back to the built-in one."
 
@@ -61,13 +61,13 @@ The dialog's confirm button reads **Use the default**, not "OK". It resets only 
 - **Import limits.** The device holds at most 20 icon packs at once, and the reserved "My icons" pack counts toward that total. Each SVG inside a pack is capped at 256 KB, and a `.wmicons` archive itself at 8 MB. Importing past the pack limit reports "You already have 20 icon packs. Delete one first." A file that isn't a recognizable icon pack reports "That file is not a WM Keyboard icon pack." One that can't be read reports "The app could not read that file."
 - **Resolution order** for any slot is: a per-slot override you picked by hand, then the active pack (if it covers that slot), then the app's built-in default. Setting one icon from the picker always wins over an installed pack, even after that pack is later updated or swapped for another.
 - **Deleting the active pack** turns off "active pack" entirely rather than only removing that row. Any slot that was relying on it, and wasn't separately overridden, falls back to the built-in icon.
-- **Layout key glyphs aren't here.** The per-key symbols a language layout draws into its own keys are never part of this list, so an icon pack can't touch them. That covers the layout's keys, not the app's chrome. See [Icon packs](/themes/icon-packs/#what-you-can-replace) for why.
+- **Layout key glyphs aren't here.** The per-key symbols a language layout draws into its own keys are never part of this list, so an icon pack can't touch them. That covers the layout's keys, not the app's chrome. See [Icon packs](/wasi-master/wmkeyboard/wiki/themes/icon-packs/#what-you-can-replace) for why.
 - **Colour follows the theme by default.** A row's icon that sets no colour of its own picks up the current theme's colour. With **Colorful tool icons** on, it picks up that tool's own accent colour too. See **Tools**.
 - **No edition restriction.** Everything on this screen behaves the same on both editions of the app.
 
 ## Related pages
 
-- [Icon packs](/themes/icon-packs/): the guide. Why you'd swap icons, installing a pack from an addon repository, and building your own from scratch.
-- [Appearance](/reference/settings/appearance/): the Style group this screen is opened from, alongside Keyboard themes and Keyboard font.
-- [Tools](/reference/settings/tools/): **Colorful tool icons**, the toggle that decides whether a monochrome tool icon picks up its own accent colour.
-- [Backup & restore](/reference/settings/backup/): icon packs are an optional, off-by-default section in a full settings export.
+- [Icon packs](/wasi-master/wmkeyboard/wiki/themes/icon-packs): the guide. Why you'd swap icons, installing a pack from an addon repository, and building your own from scratch.
+- [Appearance](/wasi-master/wmkeyboard/wiki/reference/settings/appearance): the Style group this screen is opened from, alongside Keyboard themes and Keyboard font.
+- [Tools](/wasi-master/wmkeyboard/wiki/reference/settings/tools): **Colorful tool icons**, the toggle that decides whether a monochrome tool icon picks up its own accent colour.
+- [Backup & restore](/wasi-master/wmkeyboard/wiki/reference/settings/backup): icon packs are an optional, off-by-default section in a full settings export.

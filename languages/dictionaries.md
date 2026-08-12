@@ -57,7 +57,7 @@ A download can fail for a few distinct reasons, each with its own message: no ne
 
 ## Emoji keyword packs
 
-Emoji search ships with English and Bangla keywords built in. A separate, much smaller catalog of 125 language keyword packs lets emoji search and suggestions work in other languages too. The pipeline is the same shape (stream, unpack, use locally), but the packs are small enough that there's no size tier, and unlike word dictionaries they can download automatically as soon as you enable a language. That toggle and the rest of the keyword-pack details live on [Emoji customization](/emoji/customization/); this page covers word dictionaries only.
+Emoji search ships with English and Bangla keywords built in. A separate, much smaller catalog of 125 language keyword packs lets emoji search and suggestions work in other languages too. The pipeline is the same shape (stream, unpack, use locally), but the packs are small enough that there's no size tier, and unlike word dictionaries they can download automatically as soon as you enable a language. That toggle and the rest of the keyword-pack details live on [Emoji customization](/wasi-master/wmkeyboard/wiki/emoji/customization); this page covers word dictionaries only.
 
 ## Options
 
@@ -67,7 +67,7 @@ There's no global dictionary settings screen. Each language's own screen has its
 
 - **Download data automatically**, at **Languages / Language data / Download data automatically**, is **on** by default. It's the master switch over everything the keyboard fetches by itself: emoji keyword packs and word-pair data. Word dictionaries aren't in that set, so it never downloads one.
 - **Emoji keywords auto-download**, at **Emoji / Emoji keywords / Download automatically**, is **on** by default. It's the emoji half of the switch above, and both have to be on for a pack to arrive by itself. It governs the emoji keyword packs, not word dictionaries.
-- **Download all data**, at **Languages / (a language) / Language data / Download all data**, is one button per language that fetches its word list, emoji keywords and word-pair data together. Unlike the two toggles, it *does* pull the word list, at the Large tier. Off Wi-Fi it confirms first and names the size, unless you've set [Data saver](/privacy/data-saver/)'s **Downloads** row to **Allow**.
+- **Download all data**, at **Languages / (a language) / Language data / Download all data**, is one button per language that fetches its word list, emoji keywords and word-pair data together. Unlike the two toggles, it *does* pull the word list, at the Large tier. Off Wi-Fi it confirms first and names the size, unless you've set [Data saver](/wasi-master/wmkeyboard/wiki/privacy/data-saver)'s **Downloads** row to **Allow**.
 - **Custom dictionaries** (import your own word list), under **Typing / Suggestions / Custom dictionaries**. The same screen is also one tap from a language's own Dictionary section, above.
 - **Personal dictionary** (words the keyboard has learned from your typing), under **Typing / Suggestions / Personal dictionary**. This is a different, unrelated store from anything on this page.
 
@@ -77,9 +77,9 @@ There's no global dictionary settings screen. Each language's own screen has its
 - **Custom and personal dictionaries are different things.** A custom dictionary is a word list you import yourself. The personal dictionary is what the keyboard has learned from your own typing. Neither is the downloadable-wordlist catalog this page covers. See [Options](#options) above for where each one lives.
 - **The size shown in the wordlist table below is a download cap, not a storage promise.** It's the compressed size of the full remote file, used only as an upper bound while the progress bar is indeterminate. What actually lands on your device depends on the tier you pick and is reported as an exact figure once the download finishes.
 - **Romanized languages are their own catalog entries, not a toggle.** Fourteen languages (including Bangla, Hindi, Arabic, and Russian in Latin transliteration) have their own separate dictionary entry and their own selectable language (Banglish, Hinglish, Arabizi, and so on), distinct from the native-script version.
-- **Downloads come from one place.** Every wordlist and every emoji keyword pack downloads from the same public data repository over a plain HTTPS connection, and nothing else is contacted. Once a file is written to disk, using it needs no further network access. See [Network policy](/privacy/network/) for the full picture of what this keyboard sends and when.
+- **Downloads come from one place.** Every wordlist and every emoji keyword pack downloads from the same public data repository over a plain HTTPS connection, and nothing else is contacted. Once a file is written to disk, using it needs no further network access. See [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for the full picture of what this keyboard sends and when.
 - **Downloadable wordlists keep their own licenses.** The bundled seed data (bigrams, the loanword map, the offensive-word filter) is hand-curated for this project, but each downloadable wordlist carries whatever license its own upstream source uses.
-- **One download here asks before spending mobile data.** The **Downloads** row in [Data saver](/privacy/data-saver/), set to **Ask each time** by default, puts a size-naming confirmation in front of the one-tap **Download all data** button whenever you're not on Wi-Fi. The individual Download buttons on a wordlist or emoji-pack row don't consult it, and neither do the automatic packs. They start on whatever connection is up. [Downloads & mobile data](/languages/downloads/) has the full picture, including which downloads elsewhere in the app ask first.
+- **One download here asks before spending mobile data.** The **Downloads** row in [Data saver](/wasi-master/wmkeyboard/wiki/privacy/data-saver), set to **Ask each time** by default, puts a size-naming confirmation in front of the one-tap **Download all data** button whenever you're not on Wi-Fi. The individual Download buttons on a wordlist or emoji-pack row don't consult it, and neither do the automatic packs. They start on whatever connection is up. [Downloads & mobile data](/wasi-master/wmkeyboard/wiki/languages/downloads) has the full picture, including which downloads elsewhere in the app ask first.
 
 ## Every wordlist
 
@@ -98,4 +98,4 @@ placeholder="Filter 333 wordlists…"
 caption="Generated from the app's dictionary catalog; sizes are the gzipped downloads."
 />
 
-See also [Languages overview](/languages/overview/) for enabling a language in the first place, and [Emoji customization](/emoji/customization/) for the keyword-pack side of this same pipeline.
+See also [Languages overview](/wasi-master/wmkeyboard/wiki/languages/overview) for enabling a language in the first place, and [Emoji customization](/wasi-master/wmkeyboard/wiki/emoji/customization) for the keyword-pack side of this same pipeline.

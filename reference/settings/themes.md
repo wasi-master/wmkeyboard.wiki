@@ -1,4 +1,4 @@
-Two screens live behind **Keyboard themes**. One is a gallery for picking, creating, and managing themes. The other is an editor for building one from scratch. This page is the field reference for both. For the reasoning and the bigger picture, read [Theming overview](/themes/overview/) and [Theme editor](/themes/editor/) instead.
+Two screens live behind **Keyboard themes**. One is a gallery for picking, creating, and managing themes. The other is an editor for building one from scratch. This page is the field reference for both. For the reasoning and the bigger picture, read [Theming overview](/wasi-master/wmkeyboard/wiki/themes/overview) and [Theme editor](/wasi-master/wmkeyboard/wiki/themes/editor) instead.
 
 ![The theme gallery: Mode, Auto (light + dark), and the Themes grid.](@assets/screens/reference/settings/themes-gallery-overview.webp)
 
@@ -44,13 +44,13 @@ Each half of the pair is independent: one can hold a single theme while the othe
 |---|---|---|---|
 | Theme gallery style | Segmented row | Auto / Grouped / Separate | Auto |
 
-**Grouped** draws a theme that has more than one look as a single card with a dot per look. **Separate** gives every look its own card. **Auto** reads your answer to the setup wizard's "how much do you want to tweak" question: "keep it simple" gets Separate, and every other answer (including never having answered) gets Grouped. A caption above the control says which way it's currently resolving. See [Theme families and looks](/themes/families/).
+**Grouped** draws a theme that has more than one look as a single card with a dot per look. **Separate** gives every look its own card. **Auto** reads your answer to the setup wizard's "how much do you want to tweak" question: "keep it simple" gets Separate, and every other answer (including never having answered) gets Grouped. A caption above the control says which way it's currently resolving. See [Theme families and looks](/wasi-master/wmkeyboard/wiki/themes/families).
 
 | Control | What it does |
 |---|---|
 | Create theme | Makes a new custom theme named "My theme", seeded from the first swatch in the theme editor's color row, generated dark or light to match what your phone is showing right now, sets it active, and opens the editor on it right away |
 | Import | Opens a file picker for a theme file, adds it to Your themes under a fresh id, and switches to it immediately (the editor doesn't open) |
-| FlorisBoard | Reads a FlorisBoard `.flex` theme file and converts it into a custom theme. See [Importing other keyboards](/reference/importing-other-keyboards/) |
+| FlorisBoard | Reads a FlorisBoard `.flex` theme file and converts it into a custom theme. See [Importing other keyboards](/wasi-master/wmkeyboard/wiki/reference/importing-other-keyboards) |
 | Card tap | Applies that theme to the keyboard immediately. On a family card, tapping a dot applies that look and turns the card's preview to it |
 | Card pencil (custom theme) | Opens that theme in the editor |
 | Card pencil (built-in theme) | Copies the built-in into a new custom theme named "*(name) copy*", makes the copy active, and opens the editor on the copy (the original is untouched) |
@@ -63,7 +63,7 @@ The grid runs two cards per row. **Default (system)** comes first, with no edit,
 
 ![Deleting a custom theme asks for confirmation before removing it.](@assets/screens/reference/settings/themes-delete-confirm.webp)
 
-There are 28 built-in themes: 19 original WM Keyboard designs, plus 9 ports of well-known editor colour schemes (Dracula, Nord, Solarized Dark, Solarized Light, Catppuccin Mocha, Catppuccin Latte, Catppuccin Frappé, Catppuccin Macchiato, Tokyo Night). Cyberpunk sits with the ports in the source but isn't one: it's ours, and it's the theme that uses the whole feature set at once (animated board gradient, cut keys, translucent faces, neon outline). Twenty-two of the 28 sit in five families (Nightfall, Pastel, Gradients, Solarized, Catppuccin), so the grouped grid shows eleven built-in cards. See [Theming overview](/themes/overview/#choosing-a-theme) for the full list and what each one showcases.
+There are 28 built-in themes: 19 original WM Keyboard designs, plus 9 ports of well-known editor colour schemes (Dracula, Nord, Solarized Dark, Solarized Light, Catppuccin Mocha, Catppuccin Latte, Catppuccin Frappé, Catppuccin Macchiato, Tokyo Night). Cyberpunk sits with the ports in the source but isn't one: it's ours, and it's the theme that uses the whole feature set at once (animated board gradient, cut keys, translucent faces, neon outline). Twenty-two of the 28 sit in five families (Nightfall, Pastel, Gradients, Solarized, Catppuccin), so the grouped grid shows eleven built-in cards. See [Theming overview](/wasi-master/wmkeyboard/wiki/themes/overview/#choosing-a-theme) for the full list and what each one showcases.
 
 ## Theme editor
 
@@ -84,7 +84,7 @@ Every field here writes and applies the instant you touch it, so there's no save
 | Delete this look (bin icon) | Confirms, then removes the open look and reopens the first one | While a look other than the first is open |
 | Group name | Text field for the label the gallery card shows over the dots | Once the theme has more than one look |
 
-Everything below this row edits the open look alone. See [Theme families and looks](/themes/families/).
+Everything below this row edits the open look alone. See [Theme families and looks](/wasi-master/wmkeyboard/wiki/themes/families).
 
 ### Theme name and start-from-a-color
 
@@ -112,10 +112,10 @@ Tapping a swatch, or flipping **Dark theme**, reseeds every seed-derived color a
 | Landscape background image | Opens **Select a background**, always shown | None |
 | Crop landscape image *(landscape image set)* | Opens the crop dialog | n/a |
 | Photo credit *(service photo set)* | Opens the photographer's page | n/a |
-| Rotating background *(collection not empty, or rotation on)* | Opens [Rotating background](/themes/online-photos/#rotating-background) | Off |
-| Photo services *(own key set, or a service photo kept)* | Opens the [service keys](/themes/online-photos/#service-keys) screen | n/a |
+| Rotating background *(collection not empty, or rotation on)* | Opens [Rotating background](/wasi-master/wmkeyboard/wiki/themes/online-photos/#rotating-background) | Off |
+| Photo services *(own key set, or a service photo kept)* | Opens the [service keys](/wasi-master/wmkeyboard/wiki/themes/online-photos/#service-keys) screen | n/a |
 
-**Select a background** offers four choices: **Add from this device** (the system photo picker), **Find a photo online** ([Unsplash and Pexels](/themes/online-photos/)), **Photo collection**, and **Remove** when the slot already has an image.
+**Select a background** offers four choices: **Add from this device** (the system photo picker), **Find a photo online** ([Unsplash and Pexels](/wasi-master/wmkeyboard/wiki/themes/online-photos)), **Photo collection**, and **Remove** when the slot already has an image.
 
 Applying a background zeroes the board color's alpha and drops fully opaque key and modifier colors to about 62%, so the photo is visible rather than covered by solid keys; both stay editable afterward. Keys you had already made see-through are left alone.
 
@@ -123,7 +123,7 @@ The landscape image row is independent: it's shown even with no portrait image s
 
 **Play animated image** plays a GIF or animated WebP background instead of freezing it on frame one. Picking one turns the switch on for you, so a GIF from your gallery moves without your having to find this row; picking a still, or cropping the animation away, turns it back off. It and the blur slider exclude each other. Turning the switch on zeroes the blur, and raising the blur turns the switch off, because blurring a running animation re-renders it every frame. The animation also holds still under reduce motion and power saving.
 
-The last two rows stay hidden until you have started using photos, so a theme with one gallery picture never shows them. Full walkthroughs: [Image backgrounds](/themes/backgrounds/) and [Online photos and rotation](/themes/online-photos/).
+The last two rows stay hidden until you have started using photos, so a theme with one gallery picture never shows them. Full walkthroughs: [Image backgrounds](/wasi-master/wmkeyboard/wiki/themes/backgrounds) and [Online photos and rotation](/wasi-master/wmkeyboard/wiki/themes/online-photos).
 
 ### Keys
 
@@ -141,7 +141,7 @@ The last two rows stay hidden until you have started using photos, so a theme wi
 | Key border | Color, Auto → no border | Auto |
 | Border width *(border color set)* | Slider, 0–3dp | 0dp |
 
-The Key shape row opens a dialog rather than filling a segmented row. Twelve names don't fit side by side, and a name on its own doesn't tell you much. So each row of the dialog draws the shape at key proportions and at this theme's corner radius. Rounded and Cut both follow the corner-radius value (global or per-theme, see [Corners](#corners)), but Cut clamps its own radius to 2–14dp regardless of the slider. The other ten size themselves off the key's own width and height, and ignore the slider. Shape descriptions are on [the theme editor page](/themes/editor/#key-shapes). Setting a key border color alone shows no visible border until you also raise **Border width** above 0.
+The Key shape row opens a dialog rather than filling a segmented row. Twelve names don't fit side by side, and a name on its own doesn't tell you much. So each row of the dialog draws the shape at key proportions and at this theme's corner radius. Rounded and Cut both follow the corner-radius value (global or per-theme, see [Corners](#corners)), but Cut clamps its own radius to 2–14dp regardless of the slider. The other ten size themselves off the key's own width and height, and ignore the slider. Shape descriptions are on [the theme editor page](/wasi-master/wmkeyboard/wiki/themes/editor/#key-shapes). Setting a key border color alone shows no visible border until you also raise **Border width** above 0.
 
 ### Key textures
 
@@ -217,7 +217,7 @@ Accent drives the shift-on tint, the active-tool highlight, and buttons across t
 
 "Cards & search bar" covers suggestion chips and the search bar surface across the tool panels.
 
-Any row still on Auto shows an "Auto" label instead of a swatch; once you override it, its color picker gains an **Auto** button next to Apply that clears the override again. See [Theme editor](/themes/editor/#options) for the exact fallback formula behind every Auto field.
+Any row still on Auto shows an "Auto" label instead of a swatch; once you override it, its color picker gains an **Auto** button next to Apply that clears the override again. See [Theme editor](/wasi-master/wmkeyboard/wiki/themes/editor/#options) for the exact fallback formula behind every Auto field.
 
 ### Chips & buttons
 
@@ -301,7 +301,7 @@ A small particle burst under every key press. With **Emoji**, each character you
 | Add a font for a script | Row → script picker, then a font picker | n/a |
 | Key sound | Row → picker of the sounds on this device | Follow settings |
 
-Both are referenced by name, never copied into the theme file. Import a theme without the font or sound installed and it falls back to your own global choice. **Key font** covers Latin, Cyrillic and Greek only. Every other script keeps its automatic Noto face unless the theme names one for it. The theme sits between your two kinds of pick in **Appearance / Keyboard font**: a per-script face you chose yourself beats the theme's face for that script, and the theme's own **Key font** beats your English pick. See [Theme editor](/themes/editor/#font-and-sound) for the id forms that travel between devices.
+Both are referenced by name, never copied into the theme file. Import a theme without the font or sound installed and it falls back to your own global choice. **Key font** covers Latin, Cyrillic and Greek only. Every other script keeps its automatic Noto face unless the theme names one for it. The theme sits between your two kinds of pick in **Appearance / Keyboard font**: a per-script face you chose yourself beats the theme's face for that script, and the theme's own **Key font** beats your English pick. See [Theme editor](/wasi-master/wmkeyboard/wiki/themes/editor/#font-and-sound) for the id forms that travel between devices.
 
 ### Gradients
 
@@ -325,7 +325,7 @@ Tapping any color row opens the same dialog. At the top is a hex field, labelled
 
 ## Details & edge cases
 
-- **No per-row restore buttons on either screen.** The app-wide [putting one setting back](/reference/settings/#putting-one-setting-back) control doesn't appear here, because a theme is something you built rather than a setting the app shipped a default for. Undo works the way each thing itself works. A colour row goes back with its picker's **Auto** button. The two opt-in groups (theme-specific corner radii, layout for this theme) clear by switching the group off. A look, sticker or single-key style goes by deleting it. And the built-in you copied from is still sitting in the gallery if you want to start over.
+- **No per-row restore buttons on either screen.** The app-wide [putting one setting back](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back) control doesn't appear here, because a theme is something you built rather than a setting the app shipped a default for. Undo works the way each thing itself works. A colour row goes back with its picker's **Auto** button. The two opt-in groups (theme-specific corner radii, layout for this theme) clear by switching the group off. A look, sticker or single-key style goes by deleting it. And the built-in you copied from is still sitting in the gallery if you want to start over.
 - **Editing an existing custom theme doesn't switch to it.** Opening the pencil on a theme already in Your themes just opens the editor. Only Create, the built-in pencil (duplicate), and Import set the opened theme as active, as a side effect of those specific actions.
 - **"Landscape background image" is reached only through a specific theme's editor**, not from the gallery screen itself. Its settings-search entry is filed under the gallery's breadcrumb anyway, because the editor needs a real theme open and search alone can't supply one.
 - **Mode, Material You colors, and the Auto trigger picker have no settings-search entry.** They're real rows on the gallery screen, but searching for "Mode" or "Trigger" won't surface them directly. Search "themes" or "auto theme" instead. Light theme, Dark theme, Change the theme, and Change the theme now are all indexed.
@@ -341,11 +341,11 @@ Tapping any color row opens the same dialog. At the top is a hex field, labelled
 
 ## Related pages
 
-- [Theming overview](/themes/overview/): why you'd pick each mode, the full built-in theme list, and how Auto's three triggers behave.
-- [Theme families and looks](/themes/families/): family cards, the swatch dots, the Grouped and Separate gallery styles, and building a multi-look theme.
-- [Theme editor](/themes/editor/): the guided walkthrough of building a theme, with the exact fallback formula behind every Auto color.
-- [Image backgrounds](/themes/backgrounds/): the background-image picker, crop, opacity, and blur controls in full.
-- [Online photos and rotation](/themes/online-photos/): searching Unsplash and Pexels, the photo collection, and the background that changes on a schedule.
-- [Sharing themes](/themes/sharing/): exporting, importing, and installing a theme from an addon repository.
-- [Appearance](/reference/settings/appearance/): the Style group Keyboard themes opens from, alongside Keyboard font and Icons.
-- [Keyboard font](/reference/settings/fonts/) and [Icons](/reference/settings/icons/): the two other Style rows, holding the global choices a theme's own font, key label size and bold-label settings sit on top of. Icon glyphs are the one part of the look a theme has no say over.
+- [Theming overview](/wasi-master/wmkeyboard/wiki/themes/overview): why you'd pick each mode, the full built-in theme list, and how Auto's three triggers behave.
+- [Theme families and looks](/wasi-master/wmkeyboard/wiki/themes/families): family cards, the swatch dots, the Grouped and Separate gallery styles, and building a multi-look theme.
+- [Theme editor](/wasi-master/wmkeyboard/wiki/themes/editor): the guided walkthrough of building a theme, with the exact fallback formula behind every Auto color.
+- [Image backgrounds](/wasi-master/wmkeyboard/wiki/themes/backgrounds): the background-image picker, crop, opacity, and blur controls in full.
+- [Online photos and rotation](/wasi-master/wmkeyboard/wiki/themes/online-photos): searching Unsplash and Pexels, the photo collection, and the background that changes on a schedule.
+- [Sharing themes](/wasi-master/wmkeyboard/wiki/themes/sharing): exporting, importing, and installing a theme from an addon repository.
+- [Appearance](/wasi-master/wmkeyboard/wiki/reference/settings/appearance): the Style group Keyboard themes opens from, alongside Keyboard font and Icons.
+- [Keyboard font](/wasi-master/wmkeyboard/wiki/reference/settings/fonts) and [Icons](/wasi-master/wmkeyboard/wiki/reference/settings/icons): the two other Style rows, holding the global choices a theme's own font, key label size and bold-label settings sit on top of. Icon glyphs are the one part of the look a theme has no say over.

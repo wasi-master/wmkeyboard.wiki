@@ -6,7 +6,7 @@ Fancy Text isn't a language. It's 22 Unicode "font" styles on a single keyboard.
 
 **Languages / Add language**
 
-Fancy Text lives in the same language catalogue as everything else, and [Languages overview](/languages/overview/) covers how that catalogue works in general. Search for "fancy" (or scroll to "𝓕𝓪𝓷𝓬𝔂 · Fancy Text") and tap the row. That's the whole setup: one entry in your language list, one layout, one stop on the <KeyCap>🌐</KeyCap> cycle and the OS keyboard switcher.
+Fancy Text lives in the same language catalogue as everything else, and [Languages overview](/wasi-master/wmkeyboard/wiki/languages/overview) covers how that catalogue works in general. Search for "fancy" (or scroll to "𝓕𝓪𝓷𝓬𝔂 · Fancy Text") and tap the row. That's the whole setup: one entry in your language list, one layout, one stop on the <KeyCap>🌐</KeyCap> cycle and the OS keyboard switcher.
 
 ### The Fancy text tool
 
@@ -18,7 +18,7 @@ Its own screen, at **Tools / Fancy text**, has three settings:
 - **Keep the language after you turn it off.** On, Fancy Text stays in your language list once the tool has added it, so a spacebar swipe reaches it too. Off (the default) takes it back out again.
 - **Turn off when the keyboard closes.** On by default. For one nickname or one message: leave the field and the keyboard comes back typing plainly. It only undoes what the tool itself turned on, so a Fancy Text language you added in Settings stays put.
 
-On a hardware keyboard the tool answers to the leader key followed by <KeyCap>F</KeyCap>; see [Hardware keyboards](/typing/hardware-keyboard/).
+On a hardware keyboard the tool answers to the leader key followed by <KeyCap>F</KeyCap>; see [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard).
 
 ## Picking a style
 
@@ -69,4 +69,4 @@ Fancy Text is exempt from the keyboard's normal ASCII-only safeguard. Fields tha
 
 **Search and screen readers** in the receiving app are governed by that app, not by WM Keyboard. Styled Unicode letters aren't the same codepoints as their plain equivalents, so a search box or screen reader that only matches literal ASCII text won't recognize 𝕥𝕙𝕚𝕤 as "this." That's general behavior of the receiving app, not something this keyboard controls either way.
 
-**The base grid is just a layout**, so you can open it in the visual layout editor to remap a key or add long-press entries. See [Custom layouts & the layout editor](/languages/custom-layouts/). The styles themselves aren't separate layouts anymore, so they can't be edited individually: your remapped keys apply to every style.
+**The base grid is just a layout**, so you can open it in the visual layout editor to remap a key or add long-press entries. See [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/languages/custom-layouts). The styles themselves aren't separate layouts anymore, so they can't be edited individually: your remapped keys apply to every style.

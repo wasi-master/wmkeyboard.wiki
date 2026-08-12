@@ -1,6 +1,6 @@
 **Tools / Clipboard / Phone number formats**
 
-The clipboard's [entity chips](/tools/clipboard/#pulling-codes-and-links-out-of-a-clip) pull one-time codes, links and phone numbers out of what you copy. A code has a shape and a link has a scheme, but a phone number is just digits, so with nothing to go on the detector keeps every run of 7 to 15 of them. That's how an invoice total, an order reference or a column out of a spreadsheet ends up wearing a phone chip. This screen is where you tell it what your numbers look like, and it stops guessing.
+The clipboard's [entity chips](/wasi-master/wmkeyboard/wiki/tools/clipboard/#pulling-codes-and-links-out-of-a-clip) pull one-time codes, links and phone numbers out of what you copy. A code has a shape and a link has a scheme, but a phone number is just digits, so with nothing to go on the detector keeps every run of 7 to 15 of them. That's how an invoice total, an order reference or a column out of a spreadsheet ends up wearing a phone chip. This screen is where you tell it what your numbers look like, and it stops guessing.
 
 The list is not empty to begin with. It starts with one mask for your own country, read off your phone's region the same way the calendar tool picks its alternate calendars: a phone in Bangladesh opens on `+880 XXXX-XXXXXX`, one in the US on `+1 XXX-XXX-XXXX`. The table covers about 110 regions, and it's mobile numbers, so a country whose landlines run to a different length will drop those. Edit the mask, add a second one, or delete it and go back to catching every number. A region the table doesn't know, and one it deliberately leaves out because its numbers have no single length (Germany and Austria), start with nothing.
 
@@ -86,13 +86,13 @@ The list has no cap: add one per country you deal with. It's a set rather than a
 
 - **Delete has no confirmation.** The trash icon on a row removes that mask on the tap, with no prompt and no undo. Deleting your last one puts you back to catching every number.
 - **This screen is a filter, not a switch.** Turning **Detect codes, numbers and links** off hides it and stops all the chips, formats or no formats.
-- **Masks are settings, so they travel.** They're stored with the rest of your preferences and ride along in a [settings export](/privacy/backup/), not in the clipboard section of a backup (that section carries clips).
+- **Masks are settings, so they travel.** They're stored with the rest of your preferences and ride along in a [settings export](/wasi-master/wmkeyboard/wiki/privacy/backup), not in the clipboard section of a backup (that section carries clips).
 - **Written formats keep your separators, examples keep the example's.** The mask is stored as typed apart from the `x`/`#` folding, so `+880 1XXX-XXXXXX` and `+8801XXXXXXXXX` both sit in the list looking like what you gave it, and match identically.
 - **The dial-code rules are rules, not a table of countries.** They cover every dial code in three lines instead of two hundred rows, which is why a mask you wrote without separators is split where E.164 says rather than where a particular country's list says.
 - **No edition differences.** The screen and the matching behave the same on the full and lite builds.
 
 ## Related pages
 
-- [Clipboard manager](/tools/clipboard/): the entity chips these masks filter, and every other clipboard setting.
-- [One-time codes](/smart/one-time-codes/): the other fragment the clipboard pulls out on its own, which needs no configuring.
-- [Tools](/reference/settings/tools/): the master tool list this screen hangs off, two levels up.
+- [Clipboard manager](/wasi-master/wmkeyboard/wiki/tools/clipboard): the entity chips these masks filter, and every other clipboard setting.
+- [One-time codes](/wasi-master/wmkeyboard/wiki/smart/one-time-codes): the other fragment the clipboard pulls out on its own, which needs no configuring.
+- [Tools](/wasi-master/wmkeyboard/wiki/reference/settings/tools): the master tool list this screen hangs off, two levels up.

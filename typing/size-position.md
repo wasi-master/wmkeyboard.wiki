@@ -73,7 +73,7 @@ Change either of them and your value sticks on every device, tablet included.
 
 The **Layout & size / Number row / Number row** isn't one of them any more. It's on by default everywhere now, phones included, so there's nothing left for a tablet to override.
 
-The extra keys are added to whatever layout you're using, so every shipped language gets them, and so does anything you build in the [layout editor](/languages/custom-layouts/). Layouts that aren't ordinary alphabetic grids are left alone: the Japanese flick pads, braille, morse, the Chinese shape and phonetic pads, and a handful of scripts whose grids have no shift key. If you'd rather a particular layout was left alone too, the editor has an **Add tablet keys automatically** switch for it.
+The extra keys are added to whatever layout you're using, so every shipped language gets them, and so does anything you build in the [layout editor](/wasi-master/wmkeyboard/wiki/languages/custom-layouts). Layouts that aren't ordinary alphabetic grids are left alone: the Japanese flick pads, braille, morse, the Chinese shape and phonetic pads, and a handful of scripts whose grids have no shift key. If you'd rather a particular layout was left alone too, the editor has an **Add tablet keys automatically** switch for it.
 
 ## One-handed mode
 
@@ -91,7 +91,7 @@ Each orientation gets its own three controls:
 
 On the keyboard itself, a narrow rail fills the space one-handed mode leaves behind. It carries two buttons: an arrow that flips the keyboard to the other edge (live, and remembered as that orientation's new default side) and a fullscreen icon that exits one-handed mode entirely.
 
-Pin the **One-handed** tool to your toolbar and tapping it toggles one-handed on using that orientation's preferred side, or off if it's already on. It has no default letter binding on a physical keyboard, but the leader key still reaches it. Bind it a letter in **Tool shortcuts list**, or press <KeyCap>T</KeyCap> for the toolbox if you've pinned it there. See [Hardware keyboards](/typing/hardware-keyboard/).
+Pin the **One-handed** tool to your toolbar and tapping it toggles one-handed on using that orientation's preferred side, or off if it's already on. It has no default letter binding on a physical keyboard, but the leader key still reaches it. Bind it a letter in **Tool shortcuts list**, or press <KeyCap>T</KeyCap> for the toolbox if you've pinned it there. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard).
 
 ## Splitting the keyboard in half
 
@@ -150,9 +150,9 @@ Touches outside the panel pass straight through to the app underneath, and the k
 | Floating keyboard width | 320 dp |
 | Floating keyboard height | 100% |
 
-Related but not part of this settings screen: **Key label font size** lives under [Appearance settings](/reference/settings/appearance/). The **Number row** toggle itself, as opposed to its height slider above, lives in its own group at the top of this same Layout & size screen.
+Related but not part of this settings screen: **Key label font size** lives under [Appearance settings](/wasi-master/wmkeyboard/wiki/reference/settings/appearance). The **Number row** toggle itself, as opposed to its height slider above, lives in its own group at the top of this same Layout & size screen.
 
-Accessibility settings has its own **Key size and spacing** shortcut that opens this exact screen. See [Accessibility](/accessibility/overview/) if you got here looking for bigger, easier-to-hit keys rather than a specific size.
+Accessibility settings has its own **Key size and spacing** shortcut that opens this exact screen. See [Accessibility](/wasi-master/wmkeyboard/wiki/accessibility/overview) if you got here looking for bigger, easier-to-hit keys rather than a specific size.
 
 ## Details & edge cases
 
@@ -162,4 +162,4 @@ Accessibility settings has its own **Key size and spacing** shortcut that opens 
 - **A very wide screen can let the floating panel's resize grip briefly exceed 500dp mid-drag.** It snaps back to the 500dp maximum once you release it.
 - **No edition split.** Every setting on this page (sizing, one-handed, split and floating) works identically on the full and lite builds.
 
-For haptics and sound on each keystroke, see [Sound & vibration](/typing/feedback/). For the physical-keyboard leader key that can toggle one-handed, split and floating without touching the screen, see [Hardware keyboards](/typing/hardware-keyboard/).
+For haptics and sound on each keystroke, see [Sound & vibration](/wasi-master/wmkeyboard/wiki/typing/feedback). For the physical-keyboard leader key that can toggle one-handed, split and floating without touching the screen, see [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard).

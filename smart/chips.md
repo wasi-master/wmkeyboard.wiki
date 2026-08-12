@@ -56,7 +56,7 @@ All five only fire when the tool they would open is switched on under Tools. The
 
 ## Pulling fragments out of your clipboard
 
-Open the [Clipboard](/tools/clipboard/) tool and a row of dashed-outline chips sits above the grid of copied items. It surfaces one-time codes, phone numbers, and links found buried inside your clipboard history, not only in your latest copy. The scan covers your recent clips, sorts codes before phone numbers before links, and shows up to a dozen chips at once. Long-press a chip to see the fragment highlighted inside the clip it came from. Tap it to paste just that fragment, leaving the full clip in history untouched.
+Open the [Clipboard](/wasi-master/wmkeyboard/wiki/tools/clipboard) tool and a row of dashed-outline chips sits above the grid of copied items. It surfaces one-time codes, phone numbers, and links found buried inside your clipboard history, not only in your latest copy. The scan covers your recent clips, sorts codes before phone numbers before links, and shows up to a dozen chips at once. Long-press a chip to see the fragment highlighted inside the clip it came from. Tap it to paste just that fragment, leaving the full clip in history untouched.
 
   
 
@@ -66,7 +66,7 @@ One fast path doesn't need the panel at all. Copy a bare one-time code, then tap
 
 Both surfaces are covered by the same setting (see [Options](#options)), and neither one scans a clip you've marked sensitive, or an image or file clip.
 
-A code you never copied has its own route to the strip. If you let the keyboard watch notifications, a verification code that arrives in one raises its own chip above the keys with no copy-paste step at all. That's a separate, off-by-default feature with its own page: see [One-time codes](/smart/one-time-codes/).
+A code you never copied has its own route to the strip. If you let the keyboard watch notifications, a verification code that arrives in one raises its own chip above the keys with no copy-paste step at all. That's a separate, off-by-default feature with its own page: see [One-time codes](/wasi-master/wmkeyboard/wiki/smart/one-time-codes).
 
 ## Why a chip stays quiet
 
@@ -79,7 +79,7 @@ Each detector has guards against the shapes of text that look like a trigger but
 - A code needs a nearby keyword (`otp`, `verification`, `code`, `pin`, `2fa`, and similar) within 40 characters. A deny-list (`zip`, `postal`, `hex`, `swift`, `ifsc`, and others) stops things like "zip code 90210" from qualifying anyway.
 - **`try`** in lowercase reads as the English verb, not Turkish lira. Type `TRY` in capitals to convert it.
 - Short unit abbreviations (`c`, `f`, `in`, `s`, `k`, and others) only count glued to the number, so "meet me in 5" or "about 30 c out" stay quiet.
-- Unpunctuated digit runs longer than 11 digits aren't treated as phone numbers unless they start with `+`. That shape rule is what stands in for knowing where you live, so it steps aside once you've listed your own [phone formats](/reference/settings/phone-formats/) and the masks decide the length instead.
+- Unpunctuated digit runs longer than 11 digits aren't treated as phone numbers unless they start with `+`. That shape rule is what stands in for knowing where you live, so it steps aside once you've listed your own [phone formats](/wasi-master/wmkeyboard/wiki/reference/settings/phone-formats) and the masks decide the length instead.
 
 ## Options
 
@@ -112,7 +112,7 @@ A few related settings live under each tool instead:
 - A chip won't reconsider text it just inserted. After you tap one, the strip mutes until you edit the field again, so converting 150 USD to Taka doesn't immediately offer to convert the Taka amount right back.
 - Smart chips step aside for secure fields, fields that ask for no suggestions, any open panel, and CJK-style conversion composing, since a chip would otherwise steal the space a pinyin reading needs for its own candidates.
 - They're independent of word prediction. Turning off suggestions elsewhere doesn't turn off any of the smart chips.
-- [Power saving mode](/typing/power-saving/) flips the master switch off by default (its own toggle lives under Power saving), so every chip family goes at once, but it leaves clipboard entity detection alone. Codes, numbers, and links keep getting pulled out of your clips even while chips elsewhere are dimmed.
-- Exchange rates come from open.er-api.com (about 160 currencies, updated daily), with frankfurter.app (European Central Bank, about 30 currencies) as a fallback. Coin prices come from Coinbase with the jsDelivr currency-api behind it. All of them are free, with no account or key required, and any of them can be swapped for another under the tool's settings. See [network policy](/privacy/network/) for what else touches the network.
+- [Power saving mode](/wasi-master/wmkeyboard/wiki/typing/power-saving) flips the master switch off by default (its own toggle lives under Power saving), so every chip family goes at once, but it leaves clipboard entity detection alone. Codes, numbers, and links keep getting pulled out of your clips even while chips elsewhere are dimmed.
+- Exchange rates come from open.er-api.com (about 160 currencies, updated daily), with frankfurter.app (European Central Bank, about 30 currencies) as a fallback. Coin prices come from Coinbase with the jsDelivr currency-api behind it. All of them are free, with no account or key required, and any of them can be swapped for another under the tool's settings. See [network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for what else touches the network.
 - A coin chip shows the ticker (`BTC`) where a currency chip shows a name (`Taka`), because coin names shorten badly. It also keeps five meaningful digits rather than two decimals, so a small fraction of a coin still reads as a number instead of `0.00`.
-- The currency and unit pair a chip converts into isn't set from a Settings screen. It's remembered from whichever pair you last used inside the [Currency converter](/tools/utilities/) or [Unit converter](/tools/utilities/) panel itself.
+- The currency and unit pair a chip converts into isn't set from a Settings screen. It's remembered from whichever pair you last used inside the [Currency converter](/wasi-master/wmkeyboard/wiki/tools/utilities) or [Unit converter](/wasi-master/wmkeyboard/wiki/tools/utilities) panel itself.

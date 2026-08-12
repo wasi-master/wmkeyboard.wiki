@@ -15,7 +15,7 @@ Where a language has a [Romanized variant](#adding-a-language), it sits directly
 
 Four things can say what your region is: the **SIM's** country, the **network's** country, your phone's **time zone**, and last the region attached to your locale. Only the first of them with anything to offer is used. They disagree more often than you'd think. A phone set to English (United Kingdom) sitting in Dhaka carries both BD and GB, and reading both would bury Bangla under Welsh, Irish and Scottish Gaelic. The SIM and the time zone say where the phone actually is, while a locale's region is very often just the ROM it shipped with.
 
-Nothing else is read. The keyboard doesn't look at what you've typed, your contacts, your accounts, or which apps you have installed. None of this needs a permission, and no part of it leaves the device. See [Permissions](/privacy/permissions/) for the full accounting.
+Nothing else is read. The keyboard doesn't look at what you've typed, your contacts, your accounts, or which apps you have installed. None of this needs a permission, and no part of it leaves the device. See [Permissions](/wasi-master/wmkeyboard/wiki/privacy/permissions) for the full accounting.
 
 Suggestions stay suggestions: nothing is enabled until you tap it. A brand-new install is the one exception, since it starts out in the languages your phone is already set to. See [What ships](#what-ships).
 
@@ -23,7 +23,7 @@ Suggestions stay suggestions: nothing is enabled until you tap it. A brand-new i
 
 Below the suggestions, tap **Add language** to search the whole registry. The search box matches on endonym, English name, id, locale tag, and the names and ids of the layouts the language ships, so "german", "Deutsch", "de", "de-DE" and "QWERTZ" all find the same entry. Tap an unadded language and it's enabled immediately on its first layout, then that language's own screen opens so you can pick a different layout or turn on suggestions from another enabled language.
 
-If the language has data to download (a word list, emoji keywords, an n-gram pack of word pairs, or any mix of the three) you're asked once, right there, with the rough size for the lot on the dialog. **Download** starts all of them in the background. **Not now** adds the language without them. **Cancel** backs out of the whole thing, for the tap that landed on the wrong row. Nothing is enabled until you answer, so Cancel really does leave your language list as it was. You can start any of them by hand later from the language's own screen. Emoji keywords also have an automatic download of their own, covered in [Emoji search in your language](/emoji/customization/#emoji-search-in-your-language), but the prompt is the one chance to get the word list at the same time.
+If the language has data to download (a word list, emoji keywords, an n-gram pack of word pairs, or any mix of the three) you're asked once, right there, with the rough size for the lot on the dialog. **Download** starts all of them in the background. **Not now** adds the language without them. **Cancel** backs out of the whole thing, for the tap that landed on the wrong row. Nothing is enabled until you answer, so Cancel really does leave your language list as it was. You can start any of them by hand later from the language's own screen. Emoji keywords also have an automatic download of their own, covered in [Emoji search in your language](/wasi-master/wmkeyboard/wiki/emoji/customization/#emoji-search-in-your-language), but the prompt is the one chance to get the word list at the same time.
 
 Removing a language asks the mirror question when it has files on disk: delete its downloaded word list and keywords to get the storage back, or keep them for next time. The language goes either way, because the dialog is only about the files. Deleting the keywords also tells the automatic download to leave that language alone, so they don't quietly come back.
 
@@ -32,7 +32,7 @@ Language names in the list are shown as `endonym · English`, for example "ব�
   
 
 :::tip[Typing a language in Latin letters]
-Fourteen languages (including Bangla, Hindi, Arabic, and Russian) have a separate Romanized entry in the catalogue: Banglish, Hinglish, Arabizi, Translit, and so on. These type on a plain Latin QWERTY layout and draw suggestions from a transliterated word list. Each one is its own selectable language rather than a mode switch on the native-script one. Bangla's own phonetic typing (Avro) is different again, and it's covered on [Bangla](/languages/bengali/).
+Fourteen languages (including Bangla, Hindi, Arabic, and Russian) have a separate Romanized entry in the catalogue: Banglish, Hinglish, Arabizi, Translit, and so on. These type on a plain Latin QWERTY layout and draw suggestions from a transliterated word list. Each one is its own selectable language rather than a mode switch on the native-script one. Bangla's own phonetic typing (Avro) is different again, and it's covered on [Bangla](/wasi-master/wmkeyboard/wiki/languages/bengali).
 :::
 
 ## Each language has its own screen
@@ -42,7 +42,7 @@ Tap any enabled language to reach its screen. **Layouts**, **Dictionary** and **
 - **Layouts**: a toggle per layout the language ships. Bangla offers Avro, Probhat, and Jatiya. At least one layout has to stay enabled somewhere across your whole set, so the last one can't be switched off from here.
 - **Numerals**: which digits the number row and keypad show while this language is active. Two options: the language's own digits (the default) or plain `0-9`. This is set per language, so Arabic can show `٠-٩` while English next to it stays on `0-9`. Languages that already use `0-9` don't get the group at all, and no language offers another language's digits, since nobody writes Bangla with Persian numerals.
 - **Also suggest from**: appears once you have more than one language enabled. Toggle other enabled languages on to blend their words into suggestions while you type this one. Words pulled in this way are never autocorrected away.
-- **Dictionary**, **Emoji**, and, for Chinese, Japanese, and Cantonese, a conversion-dictionary group. Between them they cover downloadable word lists, emoji keyword packs, and for those three languages a larger conversion dictionary plus script and input-scheme options. [Downloadable dictionaries](/languages/dictionaries/) covers all three in full, and [Chinese, Japanese & Korean](/languages/cjk/) covers Chinese and Japanese input specifically.
+- **Dictionary**, **Emoji**, and, for Chinese, Japanese, and Cantonese, a conversion-dictionary group. Between them they cover downloadable word lists, emoji keyword packs, and for those three languages a larger conversion dictionary plus script and input-scheme options. [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/languages/dictionaries) covers all three in full, and [Chinese, Japanese & Korean](/wasi-master/wmkeyboard/wiki/languages/cjk) covers Chinese and Japanese input specifically.
 - **Language data**, a single button that fetches everything the language has to download at once, with the size for the lot printed on it. It's there for any language that has something to download, and the download managers skip whatever is already on disk.
 
 Three more groups turn up on the languages that have them: **Clusters** on a conjunct script (see the note below), **Spellings** on Bangla, whose "Use known spellings" switch turns "tmr" into তোমার and "table" into টেবিল, and **Style** on the Fancy Text entry, which is where its 22 styles are listed.
@@ -53,7 +53,7 @@ A **Remove** button sits at the bottom once you have more than one language enab
 
 ## Switching between enabled languages
 
-Once more than one layout is enabled, cycle between them with the <KeyCap>🌐</KeyCap> key, a spacebar swipe, or by holding the spacebar and dragging to the one you want. [Switching languages](/languages/switching/) has the full detail, including the hold-drag picker and how the cycle order is set. That order is its own setting, **Switch order** on the Languages screen, and it reorders every enabled *layout* rather than every language. AZERTY and QWERTY keep separate slots in the cycle even though they're both "English."
+Once more than one layout is enabled, cycle between them with the <KeyCap>🌐</KeyCap> key, a spacebar swipe, or by holding the spacebar and dragging to the one you want. [Switching languages](/wasi-master/wmkeyboard/wiki/languages/switching) has the full detail, including the hold-drag picker and how the cycle order is set. That order is its own setting, **Switch order** on the Languages screen, and it reorders every enabled *layout* rather than every language. AZERTY and QWERTY keep separate slots in the cycle even though they're both "English."
 
 ## Where languages show up outside the keyboard
 
@@ -77,7 +77,7 @@ WM Keyboard ships 1,274 layouts in total, in three groups.
 
 394 more are bundled as individual layout files, one per language or variant that isn't among those 18.
 
-The remaining 862 are key grids converted from the [Keyman keyboards repository](https://github.com/keymanapp/keyboards), which is where most of the long tail comes from. They're what takes the language count past 800. See [Keyman layouts](/languages/keyman/) for what they are and what they can and can't do yet.
+The remaining 862 are key grids converted from the [Keyman keyboards repository](https://github.com/keymanapp/keyboards), which is where most of the long tail comes from. They're what takes the language count past 800. See [Keyman layouts](/wasi-master/wmkeyboard/wiki/languages/keyman) for what they are and what they can and can't do yet.
 
 Which of them start enabled depends on your phone. A fresh install reads your phone's language list and turns on one layout per language it recognises, up to four, always including English. English is there because it's what fields that force plain ASCII fall back to: passwords, URLs, email addresses. A phone set to Bangla starts with Avro and QWERTY. A phone set only to English starts with QWERTY alone. Your region is *not* used here. Being somewhere is a reason to offer a language, not to switch your keyboard to it.
 
@@ -95,22 +95,22 @@ Past the languages most keyboards cover, the catalogue reaches into territory mo
 
   
 
-The registry also carries a handful of entries that aren't spoken languages at all but behave like one in every setting on this page: IPA, musical notation, chorded Braille, and Morse code, plus a Unicode "fancy text" keyboard with 22 switchable styles. These get their own pages, [Music, braille & Morse](/languages/notation/) and [Fancy text](/languages/fancy-text/), because typing on them works differently enough to need separate walkthroughs.
+The registry also carries a handful of entries that aren't spoken languages at all but behave like one in every setting on this page: IPA, musical notation, chorded Braille, and Morse code, plus a Unicode "fancy text" keyboard with 22 switchable styles. These get their own pages, [Music, braille & Morse](/wasi-master/wmkeyboard/wiki/languages/notation) and [Fancy text](/wasi-master/wmkeyboard/wiki/languages/fancy-text), because typing on them works differently enough to need separate walkthroughs.
 
 ## Options
 
 **Languages**
 
-Everything on this page is reachable from the app's **Languages** screen, and the exhaustive setting-by-setting reference lives on [Languages](/reference/settings/languages/) in the Settings reference. A few settings that touch languages live elsewhere:
+Everything on this page is reachable from the app's **Languages** screen, and the exhaustive setting-by-setting reference lives on [Languages](/wasi-master/wmkeyboard/wiki/reference/settings/languages) in the Settings reference. A few settings that touch languages live elsewhere:
 
-- **Emoji keyword downloads** sit under **Emoji / Emoji keywords** and are covered on [Emoji customization](/emoji/customization/).
-- **Word-list downloads and custom dictionaries** sit under **Languages / (a language) / Dictionary** and are covered on [Downloadable dictionaries](/languages/dictionaries/).
-- **Your own layouts**, including edits of a shipped layout, live under **Languages / Key layouts** and are covered on [Custom layouts & the layout editor](/languages/custom-layouts/).
+- **Emoji keyword downloads** sit under **Emoji / Emoji keywords** and are covered on [Emoji customization](/wasi-master/wmkeyboard/wiki/emoji/customization).
+- **Word-list downloads and custom dictionaries** sit under **Languages / (a language) / Dictionary** and are covered on [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/languages/dictionaries).
+- **Your own layouts**, including edits of a shipped layout, live under **Languages / Key layouts** and are covered on [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/languages/custom-layouts).
 
 ## Details & edge cases
 
 - **A language you haven't added yet isn't silently active.** Only enabled layouts are ever offered on the <KeyCap>🌐</KeyCap> cycle or spacebar swipe. Everything else sits in the catalogue, unloaded, until you search for it and tap it.
-- **Dictionaries aren't tied to whether a language is "complete."** Only English and Bangla bundle a built-in word list. Nearly every other language in the catalogue starts with zero suggestions beyond what you type, until you download or import one. See [Downloadable dictionaries](/languages/dictionaries/) for exactly which languages have which.
+- **Dictionaries aren't tied to whether a language is "complete."** Only English and Bangla bundle a built-in word list. Nearly every other language in the catalogue starts with zero suggestions beyond what you type, until you download or import one. See [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/languages/dictionaries) for exactly which languages have which.
 - **"Also suggest from" only adds words.** It never demotes the language you're actually typing. Suggestions from a secondary language are blended in rather than swapped to, and they're exempt from autocorrect, so a word you meant to borrow doesn't get "corrected" back.
 - **Numerals change the glyphs, not the script.** Switching Hindi from `०-९` to `0-9` leaves its dictionary, its layout, and the script its letters use alone. All it changes is which glyphs `0`-`9` show as and, depending on the field, which glyphs get committed.
 - **Romanized languages widen the catalogue's reach without doubling its content.** Banglish, Hinglish, Arabizi, and the other eleven Romanized entries are dictionary-only variants: same underlying language, plain Latin QWERTY layout, transliterated suggestions.

@@ -1,10 +1,10 @@
-"Instruments" is this site's name for five small utility tools that Settings groups together as "Utilities," alongside [Calendar](/tools/calendar/): **Flashlight**, **Compass**, **Bubble level**, **Moon phase** and **Weather**. None of them makes you leave the keyboard to check something. Four open as a panel that replaces the key rows. Flashlight is the odd one out, a single tap with no panel at all.
+"Instruments" is this site's name for five small utility tools that Settings groups together as "Utilities," alongside [Calendar](/wasi-master/wmkeyboard/wiki/tools/calendar): **Flashlight**, **Compass**, **Bubble level**, **Moon phase** and **Weather**. None of them makes you leave the keyboard to check something. Four open as a panel that replaces the key rows. Flashlight is the odd one out, a single tap with no panel at all.
 
   ![The Utilities group under Settings → Tools: Flashlight, Compass, Bubble level, Calendar, Weather and Moon phase.](@assets/screens/tools/instruments-settings-utilities-group.webp)
 
 Open any of the five from the toolbar if you've pinned it, or from the toolbox. None ships pinned by default, and none is in the onboarding wizard's Recommended set, so the first time you want one you'll probably find it in the toolbox. Weather is the one the "show me everything" answer does turn on, next to Calendar. The toolbox doesn't label a "Utilities" section the way Settings does, and it doesn't keep the five together either. Flashlight, Compass, Bubble level and Moon phase sit as a block near the end of the default ranking, after the scanners and the camera and just before the one-tap cursor moves. Weather is much earlier, right after Calendar in the everyday run.
 
-None of the five needs an Android runtime permission. The torch doesn't need the `CAMERA` permission (that's only for the separate [camera tool](/tools/camera/)), and Weather's location is typed or searched rather than read from the device's GPS. Neither edition is short-changed either: Full and Lite behave identically across all five.
+None of the five needs an Android runtime permission. The torch doesn't need the `CAMERA` permission (that's only for the separate [camera tool](/wasi-master/wmkeyboard/wiki/tools/camera)), and Weather's location is typed or searched rather than read from the device's GPS. Neither edition is short-changed either: Full and Lite behave identically across all five.
 
 ## Flashlight: a one-tap torch
 
@@ -81,13 +81,13 @@ Once a location is set, the panel shows an emoji and short description for the c
 - **Fahrenheit**: off by default, so temperatures show in Celsius until you turn this on. It moves the current, feels-like, and day's high and low temperatures. **Wind speed follows this switch too**: km/h with Celsius, mph with Fahrenheit. Pressure stays in hPa, which has no second unit here.
 - **How often to check**: how long a reading is reused before the tool fetches again. 1 to 180 minutes, default 15. The panel's refresh button still forces a fetch whatever this says.
 
-Those three rows are the whole screen. The settings screen carries its own privacy note underneath: "The weather and the place search both use Open-Meteo, only when you use them. The keyboard makes no other network requests." Weather is the only one of the five instruments that reaches the network at all. See [network policy](/privacy/network/) for what every network-touching feature sends and when.
+Those three rows are the whole screen. The settings screen carries its own privacy note underneath: "The weather and the place search both use Open-Meteo, only when you use them. The keyboard makes no other network requests." Weather is the only one of the five instruments that reaches the network at all. See [network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for what every network-touching feature sends and when.
 
 ## Details & edge cases
 
-- **None have a default hardware-keyboard letter.** Tools such as web search (<KeyCap>W</KeyCap>) and dictionary (<KeyCap>D</KeyCap>) ship with a leader-key letter, and none of these five do. Reach them through the toolbox shortcut (double-tap <KeyCap>Ctrl</KeyCap>, then <KeyCap>T</KeyCap>) or [rebind a letter to one yourself](/reference/shortcuts/).
+- **None have a default hardware-keyboard letter.** Tools such as web search (<KeyCap>W</KeyCap>) and dictionary (<KeyCap>D</KeyCap>) ship with a leader-key letter, and none of these five do. Reach them through the toolbox shortcut (double-tap <KeyCap>Ctrl</KeyCap>, then <KeyCap>T</KeyCap>) or [rebind a letter to one yourself](/wasi-master/wmkeyboard/wiki/reference/shortcuts).
 - **Four keep working before your first unlock. Weather doesn't.** Flashlight, Compass, Bubble level and Moon phase are all direct-boot safe. They're pure sensor readings or arithmetic, so they work right after a restart, before you've entered your PIN or pattern for the first time. Weather is the exception: it needs network access and reads a location saved in credential-encrypted storage, and neither is available until you unlock.
 - **Every tool here has more than a bare switch.** Each of the five gets a "Tune" icon in **Tools**, meaning it has real options beyond the shared Enabled toggle. None of them is one of the toggle-only tools on that screen.
 - **Colored tool icons** under **Tools** is on out of the box, so each of these five already wears its own accent color in the toolbox and in the Tools list itself. The pinned toolbar row keeps the theme's plain icon color regardless, same as every other tool.
 
-For the toolbar and toolbox mechanics these five share with every other tool (pinning, the toolbox drag, and what "direct-boot safe" means more broadly), see [the toolbar](/tools/overview/).
+For the toolbar and toolbox mechanics these five share with every other tool (pinning, the toolbox drag, and what "direct-boot safe" means more broadly), see [the toolbar](/wasi-master/wmkeyboard/wiki/tools/overview).

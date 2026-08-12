@@ -14,7 +14,7 @@ The dialog takes anything you type, but the store won't: a word over 32 characte
 
   ![The Personal dictionary screen: learned and manually-added words, most-used first.](@assets/screens/reference/settings/dictionary-personal.webp)
 
-Before you've typed or added anything, the screen says there's nothing here yet, that words appear as you type when "Learn from typing" is on in Privacy, and that you can add one above. The screen itself carries no toggles. Everything that governs *whether* a word gets learned in the first place (Learn from typing, Incognito, Follow private browsing) lives on the Privacy screen instead. See [Personal dictionary](/smart/personal-dictionary/) for the full learning-weight mechanics, what disqualifies a field, and how to clear everything at once.
+Before you've typed or added anything, the screen says there's nothing here yet, that words appear as you type when "Learn from typing" is on in Privacy, and that you can add one above. The screen itself carries no toggles. Everything that governs *whether* a word gets learned in the first place (Learn from typing, Incognito, Follow private browsing) lives on the Privacy screen instead. See [Personal dictionary](/wasi-master/wmkeyboard/wiki/smart/personal-dictionary) for the full learning-weight mechanics, what disqualifies a field, and how to clear everything at once.
 
 ### The list is capped at 10,000 words
 
@@ -38,7 +38,7 @@ The format, per the screen's own description: one word per line, optionally foll
 
 A local-file import over 32 MiB is turned down before it's even read, with "That file is too large to import." A URL import enforces the same 32 MiB cap mid-download, but every failure there, oversized file or dead link or network error alike, surfaces as "The app cannot download that list. Check the URL and try again." Only `http://` and `https://` URLs are accepted, and anything else is caught before the download starts with its own message, "The app accepts only http:// and https:// links." A successful import reports "The app added N words to `<language>`." An empty file reports "The app found no words in that file. Make sure that it is a word list." Every successful import or removal signals a running keyboard session to reload.
 
-Lists are additive, so several can sit under one language, and for English and Bangla they stack on top of the bundled dictionary rather than replacing it. That's a different mechanism from the downloadable wordlists reached from a language's own Dictionary section, which *do* replace the built-in English or Bangla list. See [Downloadable dictionaries](/languages/dictionaries/) for that pipeline, its size tiers, and the full list of every available wordlist.
+Lists are additive, so several can sit under one language, and for English and Bangla they stack on top of the bundled dictionary rather than replacing it. That's a different mechanism from the downloadable wordlists reached from a language's own Dictionary section, which *do* replace the built-in English or Bangla list. See [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/languages/dictionaries) for that pipeline, its size tiers, and the full list of every available wordlist.
 
 ## Suggestion blacklist
 
@@ -48,7 +48,7 @@ Words the keyboard must never suggest or autocorrect to, listed alphabetically w
 
   ![The Suggestion blacklist editor, empty until you add a word.](@assets/screens/reference/settings/dictionary-blacklist.webp)
 
-Before you add anything, the screen reads "No words in this list yet. Add a word above." Back on the Typing screen, the nav row's subtitle changes with the list: "Words to never suggest or autocorrect to" while empty, or "N words never suggested" once it has entries. See [Suggestion blacklist](/smart/blacklist/) for exactly which suggestion paths it filters and how it interacts with the personal dictionary.
+Before you add anything, the screen reads "No words in this list yet. Add a word above." Back on the Typing screen, the nav row's subtitle changes with the list: "Words to never suggest or autocorrect to" while empty, or "N words never suggested" once it has entries. See [Suggestion blacklist](/wasi-master/wmkeyboard/wiki/smart/blacklist) for exactly which suggestion paths it filters and how it interacts with the personal dictionary.
 
 ## Emoji keywords
 
@@ -69,7 +69,7 @@ A language's group appears here if it's currently enabled, has a downloaded cata
 
 The import format is a tab-separated file: one emoji per line, then its comma-separated keywords, then optionally another tab and a display name. Lines starting with `"# "` are ignored. A bare `#` isn't a comment here, since it starts the keycap row. The repo's own JSON dictionaries import as-is too. The size cap is 8 MiB, smaller than Custom dictionaries' 32 MiB, and it's enforced the same way for local files and URL downloads. Once the download starts, every failure collapses onto one code path, so a dead link or a network error reports the same "That file is too large to import." as a genuinely oversized file. A URL with the wrong scheme is the exception, since it never gets that far. A successful import reports "The app added keywords for N emoji to `<language>`." An empty file reports "The app found no emoji in that file. Make sure that it is a keyword pack."
 
-See [Emoji search in your language](/emoji/customization/#emoji-search-in-your-language) for why 125 languages, what auto-download does in practice, and how a pack changes what you see while typing.
+See [Emoji search in your language](/wasi-master/wmkeyboard/wiki/emoji/customization/#emoji-search-in-your-language) for why 125 languages, what auto-download does in practice, and how a pack changes what you see while typing.
 
 ## Details & edge cases
 
@@ -81,9 +81,9 @@ See [Emoji search in your language](/emoji/customization/#emoji-search-in-your-l
 
 ## Related pages
 
-- [Personal dictionary](/smart/personal-dictionary/): learning weights, incognito interaction, and clearing everything at once.
-- [Suggestion blacklist](/smart/blacklist/): every suggestion path it filters and how it interacts with autocorrect.
-- [Suggestions & prediction](/smart/suggestions/): how completions, corrections and next-word prediction fit together.
-- [Downloadable dictionaries](/languages/dictionaries/): the other word-list mechanism, reached via Languages, with size tiers and the full wordlist table.
-- [Emoji customization](/emoji/customization/): the conceptual explanation behind emoji keyword packs.
-- [Backup & restore](/privacy/backup/): the Dictionary section of a manual export, off by default, and Android-backup opt-in.
+- [Personal dictionary](/wasi-master/wmkeyboard/wiki/smart/personal-dictionary): learning weights, incognito interaction, and clearing everything at once.
+- [Suggestion blacklist](/wasi-master/wmkeyboard/wiki/smart/blacklist): every suggestion path it filters and how it interacts with autocorrect.
+- [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart/suggestions): how completions, corrections and next-word prediction fit together.
+- [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/languages/dictionaries): the other word-list mechanism, reached via Languages, with size tiers and the full wordlist table.
+- [Emoji customization](/wasi-master/wmkeyboard/wiki/emoji/customization): the conceptual explanation behind emoji keyword packs.
+- [Backup & restore](/wasi-master/wmkeyboard/wiki/privacy/backup): the Dictionary section of a manual export, off by default, and Android-backup opt-in.

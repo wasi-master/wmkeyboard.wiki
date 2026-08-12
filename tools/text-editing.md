@@ -4,7 +4,7 @@ Fixing a typo three lines up, selecting a whole paragraph, or nudging the cursor
 
 ## Moving and selecting text
 
-Open **Text editing** from the toolbar, or from the toolbox if you haven't pinned it there (see [the toolbar](/tools/overview/) for pinning and the toolbox in general). On a hardware keyboard, use the [leader key](/reference/shortcuts/): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>X</KeyCap>.
+Open **Text editing** from the toolbar, or from the toolbox if you haven't pinned it there (see [the toolbar](/wasi-master/wmkeyboard/wiki/tools/overview) for pinning and the toolbox in general). On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/reference/shortcuts): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>X</KeyCap>.
 
 The panel is a d-pad cluster: <KeyCap>◀</KeyCap> and <KeyCap>▶</KeyCap> span the full height on either side, with <KeyCap>▲</KeyCap>, a <KeyCap>Select</KeyCap> toggle, and <KeyCap>▼</KeyCap> stacked in the middle. A bottom row adds <KeyCap>Home</KeyCap>, <KeyCap>End</KeyCap>, and <KeyCap>Backspace</KeyCap>. Each of those keys sends the field a real key event, the same one a hardware arrow key would send, rather than a movement the keyboard computed itself. So the cursor behaves exactly as it would with a physical keyboard plugged in.
 
@@ -20,9 +20,9 @@ The panel's second column holds <KeyCap>Select all</KeyCap>, <KeyCap>Copy</KeyCa
 - **Copy** copies the current selection and turns selection mode back off.
 - **Paste** inserts the clipboard content at the cursor (replacing any selection) and doesn't touch selection mode either way.
 
-Copy and paste run through the target field's own handling, the same as if you'd triggered them from that app's text-selection menu. What exactly gets copied, and whether a "Copied" system toast appears, therefore follows the app you're typing into. WM Keyboard can add its own **"Copied"** confirmation on top, off by default, under **Tools / Clipboard / History** (see [Clipboard manager](/tools/clipboard/)).
+Copy and paste run through the target field's own handling, the same as if you'd triggered them from that app's text-selection menu. What exactly gets copied, and whether a "Copied" system toast appears, therefore follows the app you're typing into. WM Keyboard can add its own **"Copied"** confirmation on top, off by default, under **Tools / Clipboard / History** (see [Clipboard manager](/wasi-master/wmkeyboard/wiki/tools/clipboard)).
 
-Pasting into a password field clears the system clipboard afterward by default, so a copied password doesn't linger (also configured on the [Clipboard manager](/tools/clipboard/) page, not here).
+Pasting into a password field clears the system clipboard afterward by default, so a copied password doesn't linger (also configured on the [Clipboard manager](/wasi-master/wmkeyboard/wiki/tools/clipboard) page, not here).
 
 ## One-tap cursor tools for the toolbar
 
@@ -65,7 +65,7 @@ Backspace repeats on hold like the rest of the keyboard, and Enter sends a norma
 
 ## The quick alternative: spacebar cursor swipe
 
-You don't have to open a panel at all for the most common move: sliding the cursor a short distance. By default, a **long** swipe on the spacebar moves the cursor (a **short** swipe switches language instead), and there's an optional 2-D touchpad mode that adds vertical line movement to the same gesture. Full mechanics, including how to reassign what each swipe length does, live on [Gestures](/typing/gestures/).
+You don't have to open a panel at all for the most common move: sliding the cursor a short distance. By default, a **long** swipe on the spacebar moves the cursor (a **short** swipe switches language instead), and there's an optional 2-D touchpad mode that adds vertical line movement to the same gesture. Full mechanics, including how to reassign what each swipe length does, live on [Gestures](/wasi-master/wmkeyboard/wiki/typing/gestures).
 
 ## Options
 
@@ -107,7 +107,7 @@ This is the only place cut lives: there's no Cut button in the text-editing pane
 ## Details & edge cases
 
 - **Two Typing-screen toggles change what Select mode does elsewhere on the keyboard**, even though neither is on this page's own settings screens. Typing a bracket or quote with text selected wraps the selection in the pair instead of replacing it (on by default). Tapping Shift with text selected cycles its case instead of arming Shift for the next letter (also on by default, and a no-op in caseless scripts like Bengali). Both live under **Typing / Automatic corrections**.
-- **Every tool on this page works before you've unlocked your device for the first time after a restart** (direct boot). The panel, the cursor tools, undo/redo and the numpad only touch the input connection, never stored data, so none of them wait on your device being unlocked. Compare [Media controls](/tools/media/), which can't.
+- **Every tool on this page works before you've unlocked your device for the first time after a restart** (direct boot). The panel, the cursor tools, undo/redo and the numpad only touch the input connection, never stored data, so none of them wait on your device being unlocked. Compare [Media controls](/wasi-master/wmkeyboard/wiki/tools/media), which can't.
 - **Nothing here is edition-gated.** The panel, every cursor tool, undo/redo, and the numpad all work identically on the full and lite builds.
-- The hardware [leader key](/reference/shortcuts/) reaches Text editing (<KeyCap>X</KeyCap>) and Numpad (<KeyCap>N</KeyCap>) as panels, and fires Undo (<KeyCap>Z</KeyCap>) directly. There's no leader-key letter for Redo or for any individual cursor tool.
-- All copy and paste actions here go through the target app's own text-selection handling, not a WM-Keyboard-side clipboard bypass (see [Clipboard manager](/tools/clipboard/) for the separate clipboard history panel these actions feed into).
+- The hardware [leader key](/wasi-master/wmkeyboard/wiki/reference/shortcuts) reaches Text editing (<KeyCap>X</KeyCap>) and Numpad (<KeyCap>N</KeyCap>) as panels, and fires Undo (<KeyCap>Z</KeyCap>) directly. There's no leader-key letter for Redo or for any individual cursor tool.
+- All copy and paste actions here go through the target app's own text-selection handling, not a WM-Keyboard-side clipboard bypass (see [Clipboard manager](/wasi-master/wmkeyboard/wiki/tools/clipboard) for the separate clipboard history panel these actions feed into).

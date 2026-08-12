@@ -1,6 +1,6 @@
 Any keyboard theme can carry a photo behind its keys instead of a flat color or gradient. You crop it to the keyboard's shape, dial in opacity and blur so keys stay readable, and optionally swap in a different image for landscape.
 
-This page covers a picture from your own device. A photo from Unsplash or Pexels, the collection they go into, and the background that changes on a schedule are all in [Online photos and rotation](/themes/online-photos/).
+This page covers a picture from your own device. A photo from Unsplash or Pexels, the collection they go into, and the background that changes on a schedule are all in [Online photos and rotation](/wasi-master/wmkeyboard/wiki/themes/online-photos).
 
   ![A theme with a background image showing through the keys.](@assets/screens/themes/background-image-live.webp)
 
@@ -13,11 +13,11 @@ Open a theme for editing. Scroll to the **Board** section. Tap **Background imag
 Picking an image changes two things about the theme so the photo is actually visible, both of which stay editable afterward:
 
 - **The board color's opacity drops to zero**, so the photo shows at full strength rather than being hidden under an opaque background. Raise it again if you want to tint or dim the photo.
-- **Fully opaque key and modifier colors drop to 62% opacity**, or to whatever [How solid the keys stay](/themes/online-photos/#how-a-photo-changes-the-keyboard) is set to, anywhere from 20% to 100%. A keyboard is mostly keys, so leaving them solid means the photo is only visible around the edges. Keys you had already made see-through are left alone.
+- **Fully opaque key and modifier colors drop to 62% opacity**, or to whatever [How solid the keys stay](/wasi-master/wmkeyboard/wiki/themes/online-photos/#how-a-photo-changes-the-keyboard) is set to, anywhere from 20% to 100%. A keyboard is mostly keys, so leaving them solid means the photo is only visible around the edges. Keys you had already made see-through are left alone.
 
-See [Editing a theme](/themes/editor/) for both color controls.
+See [Editing a theme](/wasi-master/wmkeyboard/wiki/themes/editor) for both color controls.
 
-The photo also joins your [photo collection](/themes/online-photos/#the-photo-collection), so you can put it on another theme, or into the rotation, without finding it in your gallery again.
+The photo also joins your [photo collection](/wasi-master/wmkeyboard/wiki/themes/online-photos/#the-photo-collection), so you can put it on another theme, or into the rotation, without finding it in your gallery again.
 
 ### Cropping to fit
 
@@ -61,5 +61,5 @@ Opacity and blur are shared between both images rather than set per orientation,
 - **Changing the seed color keeps your photo visible.** Picking a seed swatch, or flipping the light and dark switch, rebuilds every color in the theme. When the theme has a background image, how see-through the board and keys are is carried across, so the new palette does not bury the photo under a fresh opaque color.
 - **Images are decoded at the size they are drawn.** A photo straight off a camera is far larger than the strip behind your keys, so the app samples it down first rather than holding it at full size.
 - **The gallery preview card only shows the portrait image.** The small theme thumbnail in the theme list never shows the landscape variant, even if one is set.
-- **Background images travel with exports.** Both a single-theme export and a full settings backup embed the image data directly in the file, so restoring the export or importing the theme on another device brings the photo with it; you don't need to re-pick the image after importing. See [Sharing themes](/themes/sharing/) for what else a theme export contains.
-- **This page is about a single theme's own image.** Switching between two different themes automatically by time of day or by system light/dark mode (where each half of the pair might have its own background image) is covered in [Themes overview](/themes/overview/). A single theme whose *photo* changes on a schedule is [Online photos and rotation](/themes/online-photos/).
+- **Background images travel with exports.** Both a single-theme export and a full settings backup embed the image data directly in the file, so restoring the export or importing the theme on another device brings the photo with it; you don't need to re-pick the image after importing. See [Sharing themes](/wasi-master/wmkeyboard/wiki/themes/sharing) for what else a theme export contains.
+- **This page is about a single theme's own image.** Switching between two different themes automatically by time of day or by system light/dark mode (where each half of the pair might have its own background image) is covered in [Themes overview](/wasi-master/wmkeyboard/wiki/themes/overview). A single theme whose *photo* changes on a schedule is [Online photos and rotation](/wasi-master/wmkeyboard/wiki/themes/online-photos).

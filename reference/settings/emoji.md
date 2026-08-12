@@ -1,4 +1,4 @@
-The Emoji screen collects every setting behind emoji access, suggestions, the panel, and emoji fonts in one place, grouped exactly as they appear on screen. This page is the field reference. For the emoji panel itself, with search, skin tones and favourites, see [Emoji picker & search](/emoji/picker/). For the reasoning behind fonts, keyword packs, suggestions, and the emoji row, see [Emoji customization](/emoji/customization/).
+The Emoji screen collects every setting behind emoji access, suggestions, the panel, and emoji fonts in one place, grouped exactly as they appear on screen. This page is the field reference. For the emoji panel itself, with search, skin tones and favourites, see [Emoji picker & search](/wasi-master/wmkeyboard/wiki/emoji/picker). For the reasoning behind fonts, keyword packs, suggestions, and the emoji row, see [Emoji customization](/wasi-master/wmkeyboard/wiki/emoji/customization).
 
   
 
@@ -35,7 +35,7 @@ Two more emoji-access toggles live on a different screen. See [Details & edge ca
 **Press an emoji suggestion** decides what happens when you tap one. **Replace word** swaps the typed word for the emoji entirely, Gboard-style: "birthday" plus a tap on 🎂 leaves just 🎂. **Keep word** adds the emoji after it instead, giving you "birthday 🎂". Long-pressing a suggestion runs whichever of the two this setting didn't pick, so the other behaviour is one hold away rather than a trip back to this screen.
 
 :::note
-Typing `:cat:` to search or auto-commit an emoji from the suggestion strip is a separate toggle on the [Typing](/reference/settings/typing/) screen, not this one. See [Details & edge cases](#details--edge-cases).
+Typing `:cat:` to search or auto-commit an emoji from the suggestion strip is a separate toggle on the [Typing](/wasi-master/wmkeyboard/wiki/reference/settings/typing) screen, not this one. See [Details & edge cases](#details--edge-cases).
 :::
 
 ### Skin tone
@@ -82,13 +82,13 @@ Typing `:cat:` to search or auto-commit an emoji from the suggestion strip is a 
 
 **History tab** sets what the panel's first tab shows. **Recent** lists emoji in the order you last used them, and **Most used** ranks by frequency. Favourited emoji are pinned to the front of either list.
 
-**Kaomoji and Emoticons** adds two extra tabs to the end of the panel's tab strip: Kaomoji (Japanese-style faces) and Emoticons (Western ASCII faces). Full coverage: [Kaomoji & text art](/emoji/kaomoji/).
+**Kaomoji and Emoticons** adds two extra tabs to the end of the panel's tab strip: Kaomoji (Japanese-style faces) and Emoticons (Western ASCII faces). Full coverage: [Kaomoji & text art](/wasi-master/wmkeyboard/wiki/emoji/kaomoji).
 
 **Emoji descriptions** shows the emoji's Unicode name above the favourite and skin-tone controls on its long-press popup, so near-identical emoji are easier to tell apart.
 
-**Animated emoji** adds a looping preview and a **Send animated emoji** button to that same long-press popup, for the roughly 880 emoji Google publishes an animation of. Full coverage: [Animated emoji](/emoji/picker/#animated-emoji).
+**Animated emoji** adds a looping preview and a **Send animated emoji** button to that same long-press popup, for the roughly 880 emoji Google publishes an animation of. Full coverage: [Animated emoji](/wasi-master/wmkeyboard/wiki/emoji/picker/#animated-emoji).
 
-**Send emoji as image** adds a **Send image as sticker** button to the popup for *every* emoji. It draws the emoji at 512×512 in your chosen emoji font and sends it as a WebP image. Full coverage: [Sending an emoji as a picture](/emoji/picker/#sending-an-emoji-as-a-picture).
+**Send emoji as image** adds a **Send image as sticker** button to the popup for *every* emoji. It draws the emoji at 512×512 in your chosen emoji font and sends it as a WebP image. Full coverage: [Sending an emoji as a picture](/wasi-master/wmkeyboard/wiki/emoji/picker/#sending-an-emoji-as-a-picture).
 
 **Emoji keywords** is a navigation row, not a setting stored here: it opens the sub-screen documented below.
 
@@ -128,7 +128,7 @@ When Emoji row is set to **Own row**, a caption on this screen points to **Rows 
 | Download more | Opens the addon catalogue, filtered to emoji fonts | n/a | n/a |
 | Hide emoji that your device cannot show | Toggle | On / Off | Off |
 
-**Emoji font** decides which font draws emoji on the keyboard itself. WM Keyboard ships no emoji font of its own. A live preview row (😀😂🥰😎🤔👍❤️🎉) runs through the real shaping pipeline, so it shows exactly what the panel will draw. **System** uses your phone's own emoji pack. **Google** fetches Noto Color Emoji once through the system font provider and caches it. **Installed** picks from an emoji font installed via [Addons](/addons/installing/). **Custom** uses a single font file you import through a document picker. Whichever you choose, the text you send stays plain Unicode, and other apps and phones draw it with their own emoji font.
+**Emoji font** decides which font draws emoji on the keyboard itself. WM Keyboard ships no emoji font of its own. A live preview row (😀😂🥰😎🤔👍❤️🎉) runs through the real shaping pipeline, so it shows exactly what the panel will draw. **System** uses your phone's own emoji pack. **Google** fetches Noto Color Emoji once through the system font provider and caches it. **Installed** picks from an emoji font installed via [Addons](/wasi-master/wmkeyboard/wiki/addons/installing). **Custom** uses a single font file you import through a document picker. Whichever you choose, the text you send stays plain Unicode, and other apps and phones draw it with their own emoji font.
 
 **Get the newest emoji** is a card rather than a row, sitting just under the font choice and its preview. It's the one-tap route to emoji your phone is too old to draw. Tap **Download**. It fetches the current Noto Color Emoji (around 10 MB) from WM Keyboard's addon repository, installs it into the font library, and points **Emoji font** at it as **Installed**. The **Google** choice above can't do that job. A downloadable font is asked for by family name with no version in the request, so the system font provider serves whichever build it happens to have. On a phone with a recent system emoji font, that's the older of the two.
 
@@ -140,7 +140,7 @@ The card only shows when there's something to do:
 
 While the download runs the button becomes a progress bar, and a failure leaves the card in place with the reason and a **Retry** button. It's the same file that's published as an emoji-font addon, so this shortcut and the catalogue install the same font.
 
-**Download more** opens the addon catalogue filtered to emoji fonts, for faces like Twemoji or OpenMoji from whichever repositories you've added. See [Installing addons](/addons/installing/).
+**Download more** opens the addon catalogue filtered to emoji fonts, for faces like Twemoji or OpenMoji from whichever repositories you've added. See [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing).
 
 **Hide emoji that your device cannot show** is off by default. It hides an emoji from the panel, search, and suggestions only when *neither* the chosen font *nor* the phone's own system font can draw it. An emoji missing from just the chosen font is drawn quietly in the system font instead, in a different style.
 
@@ -185,17 +185,17 @@ Each enabled language's own settings screen also carries a matching **Emoji** gr
 - **Emoji row content, count, and scrolling only appear while Emoji row is not Off.**
 - **Installed and Custom emoji fonts each reveal their own extra controls.** A font list pulled from Addons for Installed, an import button for Custom, shows only while that choice is selected.
 - **Kaomoji and emoticons insert as plain text.** Tapping one from those two tabs types it directly. It never joins your emoji recents or most-used history.
-- **Power Saving mode can drop emoji suggestions independently of the toggle here.** See [Power saving](/typing/power-saving/) for its own emoji-prediction toggle.
-- **The toolbar's Emoji tool has its own mini-settings panel** with a duplicate "Emoji button in toolbar" toggle and an "All emoji settings" shortcut back to this screen. See [Tools](/tools/overview/) for toolbar-tool customization in general.
+- **Power Saving mode can drop emoji suggestions independently of the toggle here.** See [Power saving](/wasi-master/wmkeyboard/wiki/typing/power-saving) for its own emoji-prediction toggle.
+- **The toolbar's Emoji tool has its own mini-settings panel** with a duplicate "Emoji button in toolbar" toggle and an "All emoji settings" shortcut back to this screen. See [Tools](/wasi-master/wmkeyboard/wiki/tools/overview) for toolbar-tool customization in general.
 - **No edition differences.** Every setting on this screen and its keyword sub-screen works the same on both the full and lite builds.
 
 ## Related pages
 
-- [Emoji picker & search](/emoji/picker/): the panel itself. Search, skin tones, favourites and recents.
-- [Emoji customization](/emoji/customization/): the reasoning behind fonts, keyword packs, suggestions, and the emoji row.
-- [Kaomoji & text art](/emoji/kaomoji/): what the Kaomoji and Emoticons tabs add.
-- [Layout & size](/reference/settings/layout/): the 🌐-key and comma-key emoji shortcuts.
-- [Typing](/reference/settings/typing/): inline `:word:` emoji search and shortcodes.
-- [Rows & bars](/reference/settings/rows/): where the emoji row sits relative to the toolbar and symbol row.
-- [Addons](/addons/installing/): installing emoji fonts for the Installed choice.
-- [Power saving](/typing/power-saving/): dropping emoji suggestions to save battery.
+- [Emoji picker & search](/wasi-master/wmkeyboard/wiki/emoji/picker): the panel itself. Search, skin tones, favourites and recents.
+- [Emoji customization](/wasi-master/wmkeyboard/wiki/emoji/customization): the reasoning behind fonts, keyword packs, suggestions, and the emoji row.
+- [Kaomoji & text art](/wasi-master/wmkeyboard/wiki/emoji/kaomoji): what the Kaomoji and Emoticons tabs add.
+- [Layout & size](/wasi-master/wmkeyboard/wiki/reference/settings/layout): the 🌐-key and comma-key emoji shortcuts.
+- [Typing](/wasi-master/wmkeyboard/wiki/reference/settings/typing): inline `:word:` emoji search and shortcodes.
+- [Rows & bars](/wasi-master/wmkeyboard/wiki/reference/settings/rows): where the emoji row sits relative to the toolbar and symbol row.
+- [Addons](/wasi-master/wmkeyboard/wiki/addons/installing): installing emoji fonts for the Installed choice.
+- [Power saving](/wasi-master/wmkeyboard/wiki/typing/power-saving): dropping emoji suggestions to save battery.

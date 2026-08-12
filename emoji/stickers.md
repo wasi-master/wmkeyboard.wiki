@@ -1,4 +1,4 @@
-The sticker tool searches Klipy and GIPHY. Where the app on the other end supports them, results go out as real stickers, and you can build your own packs from photos already on your phone. It sits right next to [GIFs](/emoji/gifs/) in the toolbox and shares most of its settings.
+The sticker tool searches Klipy and GIPHY. Where the app on the other end supports them, results go out as real stickers, and you can build your own packs from photos already on your phone. It sits right next to [GIFs](/wasi-master/wmkeyboard/wiki/emoji/gifs) in the toolbox and shares most of its settings.
 
   
 
@@ -6,7 +6,7 @@ The sticker tool searches Klipy and GIPHY. Where the app on the other end suppor
 
 Open the tool from the toolbox, or from the toolbar once you've pinned it there. Type to search Klipy and GIPHY, or switch to **My stickers** for packs you've built yourself. Tap a result to download and insert it. While it downloads, the tile dims and shows a spinner over the preview.
 
-With the search box empty, a scrollable row of category chips (Trending, Love, Happy, Sad, Cute…) sits above the grid. Tap one to run it as a search, and tap the active chip to go back to trending. It works the same as the [GIF panel's row](/emoji/gifs/#searching-for-a-gif), and like that one it steps aside as soon as you type. **My stickers** doesn't get the row, because its pack chips already fill that job.
+With the search box empty, a scrollable row of category chips (Trending, Love, Happy, Sad, Cute…) sits above the grid. Tap one to run it as a search, and tap the active chip to go back to trending. It works the same as the [GIF panel's row](/wasi-master/wmkeyboard/wiki/emoji/gifs/#searching-for-a-gif), and like that one it steps aside as soon as you type. **My stickers** doesn't get the row, because its pack chips already fill that job.
 
 Android has no dedicated "this is a sticker" flag. The only signal a receiving app gets is the file's MIME type, and WhatsApp in particular only recognizes its own private `image/webp.wasticker` type, not plain `image/webp`. So with **Send stickers as** set to Sticker, the keyboard offers that WhatsApp type first and falls back to a normal image if the field doesn't advertise it. A source that isn't WebP, an animated GIF result say, can never go out with the sticker MIME, because Android has no animated-WebP encoder. Those always send as a plain image whatever that setting says.
 
@@ -20,7 +20,7 @@ Long-pressing a Klipy or GIPHY result opens a menu with three kinds of row:
 
 - **Save to a pack**, shown as "Save to a new pack" if you have none yet, or "Save to ``" for each pack you've made. This is the only save path. There's no way to pull a sticker back out of a chat someone sent you, only to keep one you were about to send yourself.
 - **Copy** puts the sticker on the system clipboard instead of into the field, to paste wherever you like.
-- **Report** opens a mail draft to the maintainer naming the provider, your search term, and the sticker's id and URL, with room at the top to say what's wrong with it. Nothing leaves the device on its own. The draft sits in your mail app for you to read, edit, or drop. Klipy and GIPHY search their own catalogues, so results arrive unvetted, and this is where a bad one goes. [GIFs](/emoji/gifs/) have the same menu, minus the save rows.
+- **Report** opens a mail draft to the maintainer naming the provider, your search term, and the sticker's id and URL, with room at the top to say what's wrong with it. Nothing leaves the device on its own. The draft sits in your mail app for you to read, edit, or drop. Klipy and GIPHY search their own catalogues, so results arrive unvetted, and this is where a bad one goes. [GIFs](/wasi-master/wmkeyboard/wiki/emoji/gifs) have the same menu, minus the save rows.
 
 Long-pressing a sticker from **My stickers** shows "Manage packs" (which jumps straight to the pack management screen covered below) and **Copy**. There's no save row, since you already have it, and no report row, since it's your own file and there's nobody to report it to.
 
@@ -101,7 +101,7 @@ Both tools are among the ones the setup wizard suggests enabling, and neither ne
 - **Save and report don't apply to your own stickers.** Long-pressing something from My stickers offers pack management and Copy only. There's nothing to save (you already have it) and nothing to report (nobody served it to you).
 - **A source already at spec is left alone.** If a picked image is already a 512×512 WebP under 100 KB, it's stored as-is rather than re-encoded.
 - **One process, one store, but two independent views of it.** The keyboard and the settings app run in the same app process and share the same on-disk pack store, so every mutator saves immediately rather than batching. Each side still caches its own snapshot of the packs. The keyboard checks a cheap size-and-timestamp signal against the manifest and only reloads when that changed, rather than re-parsing it on every keystroke.
-- **Multiple sources and Content filter don't get a restore button.** Every other row on this screen grows [a small restore button](/reference/settings/#putting-one-setting-back) once you move it off its shipped value. Those two are drawn as a bare segmented row under a heading rather than as full setting rows, so there's nowhere to hang one. Undo them by picking Tabs and the middle filter level back yourself. The Klipy and GIPHY key fields have no button either, though clearing the box does the same job there.
+- **Multiple sources and Content filter don't get a restore button.** Every other row on this screen grows [a small restore button](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back) once you move it off its shipped value. Those two are drawn as a bare segmented row under a heading rather than as full setting rows, so there's nowhere to hang one. Undo them by picking Tabs and the middle filter level back yourself. The Klipy and GIPHY key fields have no button either, though clearing the box does the same job there.
 - **Packs need the device unlocked.** Sticker packs live in app-private storage that isn't available before you unlock the device after a restart, so the sticker tool isn't usable from a locked-screen field the way some other tools are.
 
-See also [GIFs](/emoji/gifs/) for the tool this one shares its settings and layout with, and [Emoji picker & search](/emoji/picker/) for the other route into expressive content on this keyboard.
+See also [GIFs](/wasi-master/wmkeyboard/wiki/emoji/gifs) for the tool this one shares its settings and layout with, and [Emoji picker & search](/wasi-master/wmkeyboard/wiki/emoji/picker) for the other route into expressive content on this keyboard.

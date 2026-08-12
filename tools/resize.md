@@ -8,7 +8,7 @@
 
 Resize is one of the 63 toolbar tools, filed under **Keyboard modes** on the Tools screen next to Modes, One-handed, Split and Floating. Its row is just a switch: everything it changes already has a slider on the **Layout & size** screen, and the tool is only the in-place way to drag them.
 
-Once it's on, it waits in the toolbox like any other tool, and you can drag it up onto the toolbar if you resize often enough to want it one tap away. See [The toolbar](/tools/overview/) for how pinning works.
+Once it's on, it waits in the toolbox like any other tool, and you can drag it up onto the toolbar if you resize often enough to want it one tap away. See [The toolbar](/wasi-master/wmkeyboard/wiki/tools/overview) for how pinning works.
 
 ## Dragging
 
@@ -29,7 +29,7 @@ The limits are the same ones the sliders in Settings use: key height and number 
 
 ## What gets saved, and where
 
-Done writes to whichever screen shape you're currently in. In portrait, that's the plain **Key height** and **Bottom padding** values under **Layout & size / Size & position**, plus the **Number row height** slider that sits one group higher under **Layout & size / Number row**. In landscape, or unfolded, it writes that shape's own override instead, exactly as if you'd opened the per-screen group in Settings and moved the sliders there yourself. Resizing in landscape therefore never disturbs your portrait sizing. See [Size, position & one-handed use](/typing/size-position/) for how the per-screen overrides work.
+Done writes to whichever screen shape you're currently in. In portrait, that's the plain **Key height** and **Bottom padding** values under **Layout & size / Size & position**, plus the **Number row height** slider that sits one group higher under **Layout & size / Number row**. In landscape, or unfolded, it writes that shape's own override instead, exactly as if you'd opened the per-screen group in Settings and moved the sliders there yourself. Resizing in landscape therefore never disturbs your portrait sizing. See [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/typing/size-position) for how the per-screen overrides work.
 
 Only the values you actually moved get written. Nudge the keyboard up without touching the top handle and no key height is saved at all, so a tablet still keeps its larger shipped default rather than being frozen at whatever number the drag happened to start from.
 
@@ -37,16 +37,16 @@ Only the values you actually moved get written. Nudge the keyboard up without to
 
 - **Tapping the tool again cancels.** A second tap while resize mode is open closes it without saving, which is also what happens if you reach it twice from a hardware shortcut.
 - **Done is the only thing that saves.** Anything else that takes the keyboard down drops the session unchanged: switching apps, hiding the keyboard, or the system **Back** gesture, which just dismisses the keyboard here. So does rotating, folding, unfolding, or moving to another display, since that swaps the screen shape out from under a preview that belongs to the old one.
-- **It only works docked.** With the [floating keyboard](/typing/size-position/) on, the tool refuses and says "Dock the keyboard to resize it": floating has its own drag grip on the frame, and these handles are laid out against the docked shape.
+- **It only works docked.** With the [floating keyboard](/wasi-master/wmkeyboard/wiki/typing/size-position) on, the tool refuses and says "Dock the keyboard to resize it": floating has its own drag grip on the frame, and these handles are laid out against the docked shape.
 - **One-handed mode switches off when you enter.** So does any open panel, which closes through the normal path rather than just vanishing, so nothing is left behind it.
 - **It does nothing while the voice bar is up.** Finish or dismiss the dictation strip first.
-- **It works before you unlock.** Resize is one of the 38 tools available during [direct boot](/tools/overview/#which-tools-work-before-you-unlock-your-phone), since it only touches the keyboard's own geometry.
+- **It works before you unlock.** Resize is one of the 38 tools available during [direct boot](/wasi-master/wmkeyboard/wiki/tools/overview/#which-tools-work-before-you-unlock-your-phone), since it only touches the keyboard's own geometry.
 - **A theme that pins its own key height wins afterwards.** Some themes ship a key height as part of their look. The drag previews fine and the value is saved, but the theme's number is what gets drawn once you're out of resize mode. A per-screen override beats the theme, so the same drag does stick in landscape or unfolded.
-- **No hardware shortcut letter by default.** About two dozen tools have a default leader-key letter and Resize isn't one of them, but you can bind one under **Typing / Physical keyboard**. See [Hardware keyboards](/typing/hardware-keyboard/).
+- **No hardware shortcut letter by default.** About two dozen tools have a default leader-key letter and Resize isn't one of them, but you can bind one under **Typing / Physical keyboard**. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard).
 - **The pill toolbox draws no arrow on it.** Resize doesn't open a panel or an activity, so it reads as an action rather than a destination, alongside Undo and Flashlight.
 
 ## Related pages
 
-- [Size, position & one-handed use](/typing/size-position/): every sizing slider the tool drags, plus per-screen overrides, split and floating.
-- [The toolbar](/tools/overview/): pinning, the toolbox, and direct boot.
-- [Tools](/reference/settings/tools/): the master list of all 63 tools and what each row on the Tools screen does.
+- [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/typing/size-position): every sizing slider the tool drags, plus per-screen overrides, split and floating.
+- [The toolbar](/wasi-master/wmkeyboard/wiki/tools/overview): pinning, the toolbox, and direct boot.
+- [Tools](/wasi-master/wmkeyboard/wiki/reference/settings/tools): the master list of all 63 tools and what each row on the Tools screen does.

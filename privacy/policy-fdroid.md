@@ -15,7 +15,7 @@ at all**.
 
 If you installed from **Google Play**, you have the full edition, which does
 carry Google libraries. Read [Privacy policy (Google Play
-edition)](/privacy/policy/) instead. The app tells you which one you have
+edition)](/wasi-master/wmkeyboard/wiki/privacy/policy) instead. The app tells you which one you have
 under About: the version line names the edition.
 :::
 
@@ -111,8 +111,8 @@ edition minus the rows that need code this build does not have.
 Three of these can fire without you opening a tool under default settings: the
 currency smart chip, automatic language data downloads, and the dictionary
 tool's look-up-at-cursor. Each has its own switch. [Network
-policy](/privacy/network/) documents every one of these in full, including what
-is cached and for how long, and [Permissions](/privacy/permissions/) covers
+policy](/wasi-master/wmkeyboard/wiki/privacy/network) documents every one of these in full, including what
+is cached and for how long, and [Permissions](/wasi-master/wmkeyboard/wiki/privacy/permissions) covers
 what each Android permission is for.
 
 Every one of them is an ordinary HTTPS request made by this app's own code. You
@@ -140,7 +140,7 @@ screenshot capture, notification access for media controls and one-time-code
 chips, usage access for the clipboard's "show source app". Each shows a plain
 explanation inside the app before Android's own prompt appears, and refusing
 leaves the rest of the keyboard working. The full list is on
-[Permissions](/privacy/permissions/).
+[Permissions](/wasi-master/wmkeyboard/wiki/privacy/permissions).
 
 ## Backups
 
@@ -149,7 +149,7 @@ local storage, a cloud drive you connect, or a WebDAV server you run. Google
 Drive is not offered in this edition. By default the file is plain JSON. Turn
 on a backup passphrase and it is encrypted with AES-GCM under a
 PBKDF2-derived key. Nothing is uploaded anywhere by default and no copy is
-sent to the developer. See [Backup and restore](/privacy/backup/).
+sent to the developer. See [Backup and restore](/wasi-master/wmkeyboard/wiki/privacy/backup).
 
 ## Children
 

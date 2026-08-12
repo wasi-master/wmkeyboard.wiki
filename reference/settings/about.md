@@ -10,14 +10,14 @@ The **Share** group at the top has up to three rows: **Share the Play Store link
 
 The **App** group holds eight rows:
 
-- **Version** shows the edition, build type and store channel as its subtitle ("Full build (release · Play Store)", or "Lite build (debug)" on something you sideloaded), with the build number after "code," and the version name as the row's trailing value. It navigates nowhere, but it isn't quite inert. Tap it seven times and you get [the hidden mini game](/reference/easter-eggs/#find-the-hidden-mini-game), with a toast counting you down from the fourth tap.
+- **Version** shows the edition, build type and store channel as its subtitle ("Full build (release · Play Store)", or "Lite build (debug)" on something you sideloaded), with the build number after "code," and the version name as the row's trailing value. It navigates nowhere, but it isn't quite inert. Tap it seven times and you get [the hidden mini game](/wasi-master/wmkeyboard/wiki/reference/easter-eggs/#find-the-hidden-mini-game), with a toast counting you down from the fourth tap.
 - **Licence** shows "MIT, © 2026 Wasi Master" and opens the app's own MIT licence text in full underneath it, monospaced and horizontally scrollable.
 - **Source code** opens the GitHub repository directly in your browser; unlike the Share rows above, this one navigates immediately rather than opening a share sheet.
 - **Storage** opens the [storage screen](#seeing-what-the-app-is-using) below, which is where you see what the app keeps on your device and delete any of it.
-- **Statistics** opens [Statistics](/reference/settings/statistics/): how much you type, day by day, plus the switch that turns the counting off.
+- **Statistics** opens [Statistics](/wasi-master/wmkeyboard/wiki/reference/settings/statistics): how much you type, day by day, plus the switch that turns the counting off.
 - **Diagnostics** opens the [diagnostics screen](#diagnosing-a-problem) covered below.
 - **How you set the keyboard up** shows the two answers you gave the setup wizard, as *depth · languages*. "A good middle · Several languages", for instance, or "Not answered" if you skipped it. Depth is one of Keep it simple, A good middle, or Show me everything, and languages is One language or Several languages. These aren't decoration. They still decide how many tools get pinned, how the theme gallery is laid out, and which pages the wizard would show you. Tapping the row opens the wizard at that first question.
-- **Run setup again** walks you back through the first-run wizard. A replay changes nothing on its own, so your settings stay as they are. See [Running it again](/start/setup/#running-it-again).
+- **Run setup again** walks you back through the first-run wizard. A replay changes nothing on its own, so your settings stay as they are. See [Running it again](/wasi-master/wmkeyboard/wiki/start/setup/#running-it-again).
 
 Underneath the group, a caption spells out what the MIT licence means in practice: you can use, modify, and redistribute the app, provided the copyright notice and licence text travel with it.
 
@@ -51,7 +51,7 @@ Tap a row to open that piece on its own: what it holds, how big each item in it 
 
 A few rows worth knowing about:
 
-- **Sticker packs** lists one row per pack, plus **Images you made stickers from**, the photos the [sticker editor](/emoji/stickers/#the-sticker-editor) keeps so you can edit a sticker again later. Deleting that row keeps every sticker and only costs you the ability to resume those edits.
+- **Sticker packs** lists one row per pack, plus **Images you made stickers from**, the photos the [sticker editor](/wasi-master/wmkeyboard/wiki/emoji/stickers/#the-sticker-editor) keeps so you can edit a sticker again later. Deleting that row keeps every sticker and only costs you the ability to resume those edits.
 - **Downloads** covers the things the app fetched and can fetch again: word lists, CJK dictionaries, emoji keyword packs, and (on the full build) the speech and AI models, which are usually the biggest rows on the screen.
 - **Your data** is the personal end: learned words, clipboard history, snippets, AI history, and your own imported word lists. This group is also where the reset lives, and it asks twice.
 
@@ -66,15 +66,15 @@ The **Feedback** group is where a problem goes. It has two rows:
 
 Either way, take **Diagnostics** along. It names the exact build and device, and it never contains anything you typed. A phone with no mail app installed shows a toast with the address instead of opening anything.
 
-Something a model wrote isn't a bug in the app, and it has its own button. See [Reporting a result](/tools/ai/#reporting-a-result) in the AI tool.
+Something a model wrote isn't a bug in the app, and it has its own button. See [Reporting a result](/wasi-master/wmkeyboard/wiki/tools/ai/#reporting-a-result) in the AI tool.
 
 ## Documentation, third-party notices, and word lists
 
 Two more single-purpose groups round out the screen:
 
-- **Documentation** links to this documentation site (**User guide**) and to the privacy policy, both opening directly in your browser. The policy row goes to the page that is true of the APK you're holding, so a full build opens [Privacy policy (Google Play edition)](/privacy/policy/) and a lite build opens [Privacy policy (F-Droid edition)](/privacy/policy-fdroid/).
+- **Documentation** links to this documentation site (**User guide**) and to the privacy policy, both opening directly in your browser. The policy row goes to the page that is true of the APK you're holding, so a full build opens [Privacy policy (Google Play edition)](/wasi-master/wmkeyboard/wiki/privacy/policy) and a lite build opens [Privacy policy (F-Droid edition)](/wasi-master/wmkeyboard/wiki/privacy/policy-fdroid).
 - **Third party** has one row, **Open-source licences**, which opens the [licence browser](#browsing-the-licences) below.
-- **Word lists** has one row, **Dictionaries**, explaining that the seed bigrams, loanword map, and offensive-word list are hand-curated for this project and covered by its licence, while downloadable wordlists keep their own sources' licences, listed under Open-source licences. Like Version, this row is informational only and doesn't navigate anywhere. See [Every wordlist](/languages/dictionaries/#every-wordlist) for the full, filterable list of what's downloadable per language.
+- **Word lists** has one row, **Dictionaries**, explaining that the seed bigrams, loanword map, and offensive-word list are hand-curated for this project and covered by its licence, while downloadable wordlists keep their own sources' licences, listed under Open-source licences. Like Version, this row is informational only and doesn't navigate anywhere. See [Every wordlist](/wasi-master/wmkeyboard/wiki/languages/dictionaries/#every-wordlist) for the full, filterable list of what's downloadable per language.
 
 ## Browsing the licences
 
@@ -88,7 +88,7 @@ That makes 21 bundled components on a full Play build and 13 on a lite F-Droid o
 
 **Data packs you can download** (not edition-gated, since any build can fetch them) covers the frequency wordlists, offensive word lists, emoji keyword dictionaries and Noto Animated Emoji served from the WM Keyboard data repository, plus the CJK-specific conversion data: CC-CEDICT, mozc, rime-cantonese & CC-Canto, a Chinese stroke code table, and the Unicode Unihan database. Nine rows in all. A caption underneath notes these keep their upstream licences whether or not they're actually installed on your device.
 
-**Online services** lists what each network tool talks to and under what terms: Brave Search, KLIPY & GIPHY, Wikipedia, Google Translate, Open-Meteo, Frankfurter & ExchangeRate-API, Coinbase & the other coin-price sources, the Free Dictionary API, Hugging Face, and the bring-your-own-key AI providers (Anthropic, OpenAI, Google AI, xAI, DeepSeek, and whichever OpenAI-compatible service you point the escape hatch at). None of their code or data ships inside the app; see [Network policy](/privacy/network/) for what each one actually sends and when.
+**Online services** lists what each network tool talks to and under what terms: Brave Search, KLIPY & GIPHY, Wikipedia, Google Translate, Open-Meteo, Frankfurter & ExchangeRate-API, Coinbase & the other coin-price sources, the Free Dictionary API, Hugging Face, and the bring-your-own-key AI providers (Anthropic, OpenAI, Google AI, xAI, DeepSeek, and whichever OpenAI-compatible service you point the escape hatch at). None of their code or data ships inside the app; see [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for what each one actually sends and when.
 
 ## Diagnosing a problem
 
@@ -122,7 +122,7 @@ There are only two switches in this whole tree. Everything else is either a disp
 |---|---|---|
 | Include the system log | Toggle | Off, and off again on every visit |
 
-See [Privacy at a glance](/privacy/overview/) and [Network policy](/privacy/network/) for what the app does and doesn't send over the network in general. Diagnostics itself never touches the network on its own, since sharing or copying the report is something you trigger and send yourself.
+See [Privacy at a glance](/wasi-master/wmkeyboard/wiki/privacy/overview) and [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for what the app does and doesn't send over the network in general. Diagnostics itself never touches the network on its own, since sharing or copying the report is something you trigger and send yourself.
 
 ## Details & edge cases
 
@@ -133,4 +133,4 @@ See [Privacy at a glance](/privacy/overview/) and [Network policy](/privacy/netw
 - **Sharing a link isn't the same as opening one.** The three Share rows always hand off to the system share sheet with a pre-filled message. Source code, Report a bug, User guide and Privacy policy open a browser tab directly, and so does any row inside the licence browser without a bundled text. Email the developer is the odd one out again: it opens a mail composer, not a browser or a share sheet.
 - **A report is a draft, not a submission.** Both the Feedback rows and the AI panel's Report button hand you something to read and edit. Nothing is sent until you send it, and the app has no reporting server of its own.
 
-See [Privacy at a glance](/privacy/overview/) for what leaves the device and when, [Network policy](/privacy/network/) for the tool-by-tool network breakdown referenced above, and [Every wordlist](/languages/dictionaries/#every-wordlist) for the downloadable dictionaries this page's Word lists group points at.
+See [Privacy at a glance](/wasi-master/wmkeyboard/wiki/privacy/overview) for what leaves the device and when, [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for the tool-by-tool network breakdown referenced above, and [Every wordlist](/wasi-master/wmkeyboard/wiki/languages/dictionaries/#every-wordlist) for the downloadable dictionaries this page's Word lists group points at.

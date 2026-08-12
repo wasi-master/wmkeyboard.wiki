@@ -44,7 +44,7 @@ The addon repositories section is only the list of repository addresses
 you've added, so a restore can point back at them. The addons you installed
 *from* those repositories already travel inside their own sections. An
 installed theme is in Themes, an installed icon pack is in Icon packs. See
-[Installing addons](/addons/installing/) for how that catalogue works.
+[Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing) for how that catalogue works.
 :::
 
 ## Importing a file
@@ -91,7 +91,7 @@ OpenAI-compatible one, the Hugging Face token, and the passwords and tokens
 for your backup destinations (WebDAV, S3, FTP, Dropbox, OneDrive) plus your
 backup passphrase.
 
-[AI history](/tools/ai/#history) never travels, with or without that switch,
+[AI history](/wasi-master/wmkeyboard/wiki/tools/ai/#history) never travels, with or without that switch,
 and there is no section for it to travel in. The two settings that control it
 do, because they're configuration. The records themselves are your own
 writing, and an off-by-default log of it is the last thing that should ride
@@ -195,7 +195,7 @@ toggle. They're large, and the keyboard can fetch them again: on-device
 speech and AI models, downloaded dictionaries, emoji keyword packs, and the
 scratch files the camera and document scanner write while you're using them. Clipboard images are excluded too, though the clip text itself
 travels. So are the photos your own stickers were cut out of, which the
-[sticker editor](/emoji/stickers/#the-sticker-editor) keeps on the phone so
+[sticker editor](/wasi-master/wmkeyboard/wiki/emoji/stickers/#the-sticker-editor) keeps on the phone so
 you can edit a sticker again later. The stickers themselves still travel.
 None of this is a secrecy decision. It's Android's own backup quota, which is
 only a few tens of megabytes per app and drops the whole backup if you exceed
@@ -223,7 +223,7 @@ search. Its export switches are the ones described in
 ordinary stored settings, so what you tick stays ticked when you come back.
 They have to. The automatic backup reads the same list, and there's nobody
 there to set it. Field by field, they're on
-[Backup & restore settings](/reference/settings/backup/).
+[Backup & restore settings](/wasi-master/wmkeyboard/wiki/reference/settings/backup).
 
 **Privacy / Android backup / Back up with Android**
 
@@ -276,11 +276,11 @@ moves fine as a file you export by hand.
 - **Backups don't cover installed addons directly.** What travels in the
   Addons section is the repository list, not the addon files themselves.
   Those are already accounted for in Themes, Icon packs and the rest. See
-  [What are addons?](/addons/overview/) for how repositories and installed
+  [What are addons?](/wasi-master/wmkeyboard/wiki/addons/overview) for how repositories and installed
   addons relate.
 - **The reference page for every field and default** on the Backup & restore
-  screen lives at [Backup & restore settings](/reference/settings/backup/).
+  screen lives at [Backup & restore settings](/wasi-master/wmkeyboard/wiki/reference/settings/backup).
 
-See [Network policy](/privacy/network/) for what leaves the device outside of
-backups, and [Data collection](/privacy/data/) for what the keyboard learns
+See [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for what leaves the device outside of
+backups, and [Data collection](/wasi-master/wmkeyboard/wiki/privacy/data) for what the keyboard learns
 from you in the first place.

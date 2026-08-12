@@ -18,7 +18,7 @@ WM Keyboard is an ordinary Gradle/AGP Android project. There's no bootstrap scri
 
 4. **Install the APK.** Run `adb install app/build/outputs/apk/full/debug/app-full-debug.apk`. A default debug build is a single APK restricted to `arm64-v8a` by `ndk.abiFilters`. ABI-suffixed filenames like `app-full-arm64-v8a-release.apk` only appear when `-Pwmkb.splitApks=true` turns on `splits.abi`, which is what the release workflow does.
 
-5. **Turn the keyboard on.** Open the app. Follow the setup card to enable WM Keyboard as a system input method. See [installation](/start/installation/) and [initial setup](/start/setup/) for the in-app side of this.
+5. **Turn the keyboard on.** Open the app. Follow the setup card to enable WM Keyboard as a system input method. See [installation](/wasi-master/wmkeyboard/wiki/start/installation) and [initial setup](/wasi-master/wmkeyboard/wiki/start/setup) for the in-app side of this.
 
 :::note[JDK 21 runs Gradle, not your code]
 The auto-provisioned JDK 21 toolchain is not the project's bytecode target. Every Android module compiles to Java 11 bytecode, with `sourceCompatibility`, `targetCompatibility` and Kotlin's `jvmTarget` all set to 11. The exception is `:tools:dictc`, a host-only JVM tool that never ships inside the APK and builds on a JDK 17 toolchain. JDK 21 is only what the Gradle daemon itself runs on.
@@ -33,7 +33,7 @@ WM Keyboard ships as two build flavors on the same `capabilities` flavor dimensi
 
 Both flavors exist on every module so the project builds uniformly across variants. Four modules actually carry different Kotlin per flavor: `core/voice`, `core/content`, `core/intelligence` and `feature/ime` each have a real `src/full/` and `src/lite/` split. `:app` has a `src/full/` as well, holding the spell-checker service's manifest entry and its strings, with nothing on the lite side. Everywhere else the flavor dimension is structural, and the sources compiling under `full` and `lite` are identical. `core/config` mirrors five `ENABLE_*` flags as `BuildConfig` booleans so library modules can read them without depending on `:app`. The sticker cutout has no flag of its own: `core/content` declares the segmentation library as `fullImplementation` and its lite stub reports `supported = false`.
 
-See [full vs. lite](/start/editions/) for what this means from the user's side, and [architecture](/development/architecture/) for how the module graph is laid out.
+See [full vs. lite](/wasi-master/wmkeyboard/wiki/start/editions) for what this means from the user's side, and [architecture](/wasi-master/wmkeyboard/wiki/development/architecture) for how the module graph is laid out.
 
 ## Rebuilding the native grammar engine
 
@@ -77,12 +77,12 @@ If you want the Kotlin compiler itself to fail the build on any warning (unused 
 
 This is off by default so a mid-refactor warning doesn't block a local build.
 
-See [contributing](/development/contributing/) for how static analysis fits into a pull request, and [testing](/development/testing/) for running the unit test suite itself.
+See [contributing](/wasi-master/wmkeyboard/wiki/development/contributing) for how static analysis fits into a pull request, and [testing](/wasi-master/wmkeyboard/wiki/development/testing) for running the unit test suite itself.
 
 ## Details & edge cases
 
 - **No `local.properties` is required to build.** API keys for the network tools (GIF/sticker search, web search, translation, and the Unsplash/Pexels photo backgrounds) are read from `local.properties`, falling back to environment variables, falling back to an empty string. The Dropbox and OneDrive backup destinations read their OAuth client ids the same way. A missing key never fails the build. The affected tool just shows a "needs API key" panel at runtime, and a backup destination with no client id is left out of the list instead.
 - **A missing release keystore doesn't fail a release build, but it doesn't sign it either.** If `RELEASE_STORE_FILE` isn't set or the file doesn't exist, `assembleFullRelease` drops the signing config and emits an *unsigned* release APK. There's no debug-key fallback, and that's deliberate: a debug-signed "release" looks shippable and isn't, because Play rejects the debug key and nothing installed from such a build could ever be updated by the real one.
 - **Module build files can't declare their own repositories.** `settings.gradle.kts` sets `repositoriesMode = FAIL_ON_PROJECT_REPOS`, so only the `google()`/`mavenCentral()` repositories declared centrally are allowed. Adding a `repositories { }` block inside any module's `build.gradle.kts` hard-fails the build rather than silently working.
-- **Dictionaries compile automatically.** Every build variant wires in a `compileBundledDictionaries` task that runs the `:tools:dictc` compiler over `dictionaries-src/*.txt` and produces the `.wmdict` assets bundled into the APK. There's no separate manual compilation step. See [the dictionary pipeline](/development/dictionaries/) for the format and how to add or edit a wordlist.
+- **Dictionaries compile automatically.** Every build variant wires in a `compileBundledDictionaries` task that runs the `:tools:dictc` compiler over `dictionaries-src/*.txt` and produces the `.wmdict` assets bundled into the APK. There's no separate manual compilation step. See [the dictionary pipeline](/wasi-master/wmkeyboard/wiki/development/dictionaries) for the format and how to add or edit a wordlist.
 - **CI runs on every pull request** (`.github/workflows/ci.yml`): unit tests (`testFullDebugUnitTest`), a full **and** lite debug assemble, an advisory prediction/gesture eval run, and a docs link-check. `./gradlew staticAnalysis` is *not* in CI, so run it yourself before opening a PR. There's no pull-request or issue template.

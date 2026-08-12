@@ -19,8 +19,8 @@ A word is never a correction target, whatever the confidence factor is set to, i
 
 - **It's shorter than three letters.** Too little signal to guess at safely.
 - **It's already a known word.** Anything in the active dictionary, a downloaded or custom wordlist, a secondary-language dictionary, or your own personal dictionary is left exactly as typed. A known word is never "corrected." A learned word counts as known from the first time you type it, unless you raise **Learn a word after** under **Typing / Suggestions**, which asks for that many sightings before the word is shielded.
-- **It's a contact's name or an installed app's label**, if [contact and app-name suggestions](/smart/contacts/) have indexed it.
-- **It's in your [suggestion blacklist](/smart/blacklist/), or offensive-word filtering catches it.** A blacklisted or filtered word is dropped from the candidate pool before scoring, so it can never be silently forced in as a fix.
+- **It's a contact's name or an installed app's label**, if [contact and app-name suggestions](/wasi-master/wmkeyboard/wiki/smart/contacts) have indexed it.
+- **It's in your [suggestion blacklist](/wasi-master/wmkeyboard/wiki/smart/blacklist), or offensive-word filtering catches it.** A blacklisted or filtered word is dropped from the candidate pool before scoring, so it can never be silently forced in as a fix.
 - **It's typed in ALL CAPS.** Acronyms and shouted words (ASAP, NOOO) are usually capitals on purpose. This is its own toggle, on by default (see [Options](#options)). A leading capital on an otherwise-lowercase word ("Wprld") is still corrected normally; only a fully-capitalized word is spared.
 - **The active language isn't English and has no bundled dictionary of its own.** The bundled English dictionary feeds autocorrect only while your active language is English, or has English configured as a secondary language. Type in French, German, or another language and corrections come from that language's own dictionary and whatever you've personally taught the keyboard.
 - **The field is a password field, or any structured field**: email, web address, number pad, phone pad. Autocorrect, like the rest of typing intelligence, is off in all of them.
@@ -28,7 +28,7 @@ A word is never a correction target, whatever the confidence factor is set to, i
   
 
 :::note
-Missing apostrophes ("dont" &rarr; "don't") are fixed by a separate, fixed lookup of common contractions. That lookup runs *before* autocorrect even looks at the word, so it's a known-contraction fix rather than a confidence-scored guess, and it wins whenever both could apply. The list is English, so it only fires while English is the active language. It has its own toggle, "Fix missing apostrophes," in the same settings group. Offensive-word filtering and the suggestion blacklist also keep those words out of the plain suggestion strip, not only out of autocorrect. See [Suggestion blacklist](/smart/blacklist/) for the full mechanism.
+Missing apostrophes ("dont" &rarr; "don't") are fixed by a separate, fixed lookup of common contractions. That lookup runs *before* autocorrect even looks at the word, so it's a known-contraction fix rather than a confidence-scored guess, and it wins whenever both could apply. The list is English, so it only fires while English is the active language. It has its own toggle, "Fix missing apostrophes," in the same settings group. Offensive-word filtering and the suggestion blacklist also keep those words out of the plain suggestion strip, not only out of autocorrect. See [Suggestion blacklist](/wasi-master/wmkeyboard/wiki/smart/blacklist) for the full mechanism.
 :::
 
 ## Undoing a correction
@@ -37,9 +37,9 @@ Missing apostrophes ("dont" &rarr; "don't") are fixed by a separate, fixed looku
 
   
 
-Reverting a correction also teaches the original word to your personal dictionary with a strong boost. Deleting a fix is the clearest possible signal that you meant what you typed, so the same word won't be "corrected" again next time. This follow-on teaching only happens if [learning from typing](/smart/personal-dictionary/) is on, which it is by default. It's skipped in [incognito mode](/privacy/incognito/) (when incognito is set to pause learning) and in a secure field.
+Reverting a correction also teaches the original word to your personal dictionary with a strong boost. Deleting a fix is the clearest possible signal that you meant what you typed, so the same word won't be "corrected" again next time. This follow-on teaching only happens if [learning from typing](/wasi-master/wmkeyboard/wiki/smart/personal-dictionary) is on, which it is by default. It's skipped in [incognito mode](/wasi-master/wmkeyboard/wiki/privacy/incognito) (when incognito is set to pause learning) and in a secure field.
 
-One related behavior is easy to mistake for this toggle. Arming <KeyCap>Shift</KeyCap> live re-cases every chip in the suggestion strip, not only an autocorrect candidate, to match what would actually be committed if you tapped it. Shift is a latch rather than a hold here, so the chips stay re-cased until the shift state clears. That's a strip-wide display rule rather than a way to reject a correction. See [Suggestions & prediction](/smart/suggestions/) for how it works.
+One related behavior is easy to mistake for this toggle. Arming <KeyCap>Shift</KeyCap> live re-cases every chip in the suggestion strip, not only an autocorrect candidate, to match what would actually be committed if you tapped it. Shift is a latch rather than a hold here, so the chips stay re-cased until the shift state clears. That's a strip-wide display rule rather than a way to reject a correction. See [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart/suggestions) for how it works.
 
 ## Auto-space and punctuation
 
@@ -54,7 +54,7 @@ Right after either rule above inserts a space, the very next <KeyCap>Shift</KeyC
 
 ## Reducing typos before they happen
 
-Smart key-hit detection nudges which key a *borderline* tap resolves to, biasing toward whichever neighboring letter is more likely to continue the word you're typing. Fewer boundary mis-taps happen in the first place, before autocorrect would ever need to fix them. It lives in the Suggestions settings group rather than alongside autocorrect, since it needs suggestions on to have anything to bias toward, and it's off by default. See [Suggestions & prediction](/smart/suggestions/) for the rest of how the suggestion engine ranks candidates.
+Smart key-hit detection nudges which key a *borderline* tap resolves to, biasing toward whichever neighboring letter is more likely to continue the word you're typing. Fewer boundary mis-taps happen in the first place, before autocorrect would ever need to fix them. It lives in the Suggestions settings group rather than alongside autocorrect, since it needs suggestions on to have anything to bias toward, and it's off by default. See [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart/suggestions) for the rest of how the suggestion engine ranks candidates.
 
 ## Options
 
@@ -82,7 +82,7 @@ Smart key-hit detection nudges which key a *borderline* tap resolves to, biasing
 | Double space speed | 400 ms (range 200&ndash;800 ms) | either double-space rule on |
 | Automatic space after punctuation | Off | always |
 
-The table covers the rows this page is about. The same group also carries **Adapt to app tone** and **Space after a suggestion** (both described on [Suggestions & prediction](/smart/suggestions/)), **Automatic capital letters**, and the two selection rules, wrap-with-a-pair and shift-re-cases-the-selection.
+The table covers the rows this page is about. The same group also carries **Adapt to app tone** and **Space after a suggestion** (both described on [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart/suggestions)), **Automatic capital letters**, and the two selection rules, wrap-with-a-pair and shift-re-cases-the-selection.
 
 The **Autocorrect** toggle is the master switch for the eleven rows marked "Autocorrect on" above, from the confidence slider down to Fix number row slips. It is *not* a switch for the whole group. The apostrophe fix, both double-space rules and the auto-space after punctuation carry on working with autocorrect off, which is the point of them having their own toggles. Autocorrect is also reachable as a one-tap toolbar tool that flips the same switch without leaving the keyboard, showing a brief "Autocorrect on"/"Autocorrect off" confirmation.
 
@@ -92,12 +92,12 @@ Three more rows change what autocorrect does without you touching the slider:
 
 - **Adaptive confidence** (on) watches how often you undo corrections and raises the bar when you undo a lot. It stays out of the way until it has seen twenty corrections fire, and it can move the gate anywhere from 0.85&times; the slider (a spotless record) up to 2.5&times; it, with the result always held inside the slider's own 1.5&times;&ndash;10&times; range. It also remembers each correction you reverted: one you've undone once fights uphill from then on, and one you've undone twice never fires again. Undoing a correction also blocks that exact pair for the rest of the session, whatever the counts on disk say.
 - **Typing rhythm** (0%, so off until you move it) measures how fast you typed the word. A quick sloppy burst makes autocorrect a bit braver. Slow deliberate typing, as with an unusual name or a word from another language, makes it hold back. The slider is how much the rhythm is allowed to sway things.
-- **Detection strength** decides how hard the language the keyboard reads the field as leans on ranking, from a light nudge at Gentle through Balanced to a heavy tilt at Aggressive. It reweights the word lists rather than moving the confidence gate, so it changes *which* word autocorrect reaches for, not how sure it has to be. See [Mixed-language typing](/smart/mixed-language/).
+- **Detection strength** decides how hard the language the keyboard reads the field as leans on ranking, from a light nudge at Gentle through Balanced to a heavy tilt at Aggressive. It reweights the word lists rather than moving the confidence gate, so it changes *which* word autocorrect reaches for, not how sure it has to be. See [Mixed-language typing](/wasi-master/wmkeyboard/wiki/smart/mixed-language).
 
 The other new rows are corrections in their own right rather than gate tuning:
 
 - **Add missing spaces** (on) splits a word you typed without its space when both halves are known words and nothing else explains it. "ofthe" becomes "of the", and a letter next to the spacebar can stand in for the space itself, so "amibtomake" becomes "ami tomake". Backspace right after puts your text back, like any other correction.
-- **Fix number row slips** (on) treats a lone digit inside a word as a tap that landed one row too high, so "as3" can commit as "ase". Only a same-length, single-digit swap is ever trusted: a word starting with a digit, or one with two or more digits, is left alone. The row only appears while the [number row](/reference/settings/layout/) is on, since that's the only time the slip is possible.
+- **Fix number row slips** (on) treats a lone digit inside a word as a tap that landed one row too high, so "as3" can commit as "ase". Only a same-length, single-digit swap is ever trusted: a word starting with a digit, or one with two or more digits, is left alone. The row only appears while the [number row](/wasi-master/wmkeyboard/wiki/reference/settings/layout) is on, since that's the only time the slip is possible.
 - **Context-aware suggestions** (on) reorders the top candidates using the words before them, drawing on your own word pairs, common English pairs and the words already in this conversation. It only reorders where there's real evidence, and it never changes which word autocorrect applies.
 
 ## Details & edge cases
@@ -108,4 +108,4 @@ The other new rows are corrections in their own right rather than gate tuning:
 - **Two-source agreement bypasses the slider.** If your personal dictionary and the standard dictionary happen to name the same fix for a typo, it's applied even below the confidence slider's threshold. The slider only governs cases where the two disagree, or where only one source has an opinion. It can't resurrect a rejected fix, though: a blacklisted, filtered or twice-undone candidate is dropped from the pool before this test ever runs.
 - **The confidence check is symmetric with the engine's internal default.** The slider's default position (4.0&times;) matches the value the underlying suggestion engine falls back to if a setting were ever missing, so a fresh install and an explicitly-set default behave identically.
 
-For the rest of the suggestion strip, including completions, next-word prediction, and how learning ranks your own words over time, see [Suggestions & prediction](/smart/suggestions/). To keep a word out of both suggestions and autocorrect entirely, use the [suggestion blacklist](/smart/blacklist/).
+For the rest of the suggestion strip, including completions, next-word prediction, and how learning ranks your own words over time, see [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart/suggestions). To keep a word out of both suggestions and autocorrect entirely, use the [suggestion blacklist](/wasi-master/wmkeyboard/wiki/smart/blacklist).

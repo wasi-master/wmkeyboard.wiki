@@ -74,7 +74,7 @@ Open **Tool shortcuts list** to change any of it. (The screen is reachable only 
 
   ![The Tool shortcuts list screen: every tool with the letter that opens it.](@assets/screens/typing/hardware-shortcuts-list.webp)
 
-<KeyCap>T</KeyCap> and <KeyCap>?</KeyCap> are reserved and can never be bound to a tool: they always open the toolbox and the cheat sheet, respectively. The full binding table and cheat sheet also live in [Hardware shortcuts](/reference/shortcuts/).
+<KeyCap>T</KeyCap> and <KeyCap>?</KeyCap> are reserved and can never be bound to a tool: they always open the toolbox and the cheat sheet, respectively. The full binding table and cheat sheet also live in [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/reference/shortcuts).
 
 There are dozens of tools and only 25 bindable letters on the bare tier (<KeyCap>T</KeyCap> is spoken for), so "give everything its own key" is arithmetically impossible on one tier. The ones with no letter of their own get a <KeyCap>Shift</KeyCap>+key assigned automatically while the toolbox is open, drawing on the letters first and then the digits. The Shift tier uses all 26 letters, <KeyCap>Shift</KeyCap>+<KeyCap>T</KeyCap> included, because only the bare <KeyCap>T</KeyCap> is reserved. That's what the badges in the grid are showing. They follow the grid's order, so they stay put unless you rearrange the toolbox itself.
 
@@ -186,4 +186,4 @@ A related setting lives elsewhere. **Appearance / Only the toolbar with a hardwa
 - **No edition split.** Everything on this page works the same on both the full and lite builds.
 - **Presence detection is automatic.** The keyboard notices a physical keyboard attaching and detaching through the system's own configuration, which is also what drives the separate "Only the toolbar with a hardware keyboard" setting above.
 
-For the complete shortcut and cheat-sheet reference in one table, see [Hardware shortcuts](/reference/shortcuts/). For the toolbar setting that hides the key grid when a keyboard is attached, see [Appearance settings](/reference/settings/appearance/).
+For the complete shortcut and cheat-sheet reference in one table, see [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/reference/shortcuts). For the toolbar setting that hides the key grid when a keyboard is attached, see [Appearance settings](/wasi-master/wmkeyboard/wiki/reference/settings/appearance).

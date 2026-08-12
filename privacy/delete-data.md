@@ -74,8 +74,8 @@ and scanning, which sends its own diagnostics to Google. That collection is
 Google's, and Google offers no deletion path for it; the only way to avoid it
 is not to use those features, or to use the lite edition, which does not
 contain ML Kit. See the
-[Google Play edition privacy policy](/privacy/policy/) and the
-[F-Droid edition privacy policy](/privacy/policy-fdroid/).
+[Google Play edition privacy policy](/wasi-master/wmkeyboard/wiki/privacy/policy) and the
+[F-Droid edition privacy policy](/wasi-master/wmkeyboard/wiki/privacy/policy-fdroid).
 
 ## Questions
 

@@ -66,7 +66,7 @@ Looks don't nest. A look can't have looks of its own, and anything that would cr
 
 Because every look keeps its own id rather than being an index into a family, a look is addressable everywhere a theme is:
 
-- **Auto theme's** light and dark slots name looks, one each or a whole set. The picker lists them flat with the family's name as a heading above its members, so you can put Solarized Light in one slot and Solarized Dark in the other. In Random mode the family's name carries a checkbox of its own that ticks every look under it, which is the quick way to say "any of the four Catppuccins". See [Theming overview](/themes/overview/#one-theme-or-a-set).
+- **Auto theme's** light and dark slots name looks, one each or a whole set. The picker lists them flat with the family's name as a heading above its members, so you can put Solarized Light in one slot and Solarized Dark in the other. In Random mode the family's name carries a checkbox of its own that ticks every look under it, which is the quick way to say "any of the four Catppuccins". See [Theming overview](/wasi-master/wmkeyboard/wiki/themes/overview/#one-theme-or-a-set).
 - **The Themes tool's** pin list holds look ids, so you can pin Aurora without pinning the rest of the gradient family.
 - **Per-mode themes** name a look the same way.
 
@@ -78,12 +78,12 @@ The ids didn't change when families landed, either. Every built-in id that ever 
 - **A separate card exports a look on its own.** The export strips the variants and the group name, so what the other person imports is one theme, not the family minus a few looks.
 - **Importing a family mints fresh ids for every look.** The ids inside the file are discarded (the head gets a new one and each look is reminted off it), so importing the same family twice gives you two independent families rather than one overwritten one.
 - **Older builds see the head look only.** The looks live in a key an older importer doesn't know, so a family imported into a build from before this shipped comes in as the first look alone rather than failing.
-- **A FlorisBoard theme with a day and a night version arrives as one theme with two looks.** See [Importing other keyboards](/reference/importing-other-keyboards/).
+- **A FlorisBoard theme with a day and a night version arrives as one theme with two looks.** See [Importing other keyboards](/wasi-master/wmkeyboard/wiki/reference/importing-other-keyboards).
 - **Image files are shared between looks, not copied.** Add look points the new look at the same background file, and a file is only deleted once nothing in the theme still points at it.
 
 ## Related pages
 
-- [Theming overview](/themes/overview/) for the gallery, Mode, Material You and Auto theme
-- [Theme editor](/themes/editor/) for everything below the Looks row
-- [Sharing themes](/themes/sharing/) for exporting and importing
-- [Keyboard themes reference](/reference/settings/themes/) for the field-by-field tables
+- [Theming overview](/wasi-master/wmkeyboard/wiki/themes/overview) for the gallery, Mode, Material You and Auto theme
+- [Theme editor](/wasi-master/wmkeyboard/wiki/themes/editor) for everything below the Looks row
+- [Sharing themes](/wasi-master/wmkeyboard/wiki/themes/sharing) for exporting and importing
+- [Keyboard themes reference](/wasi-master/wmkeyboard/wiki/reference/settings/themes) for the field-by-field tables

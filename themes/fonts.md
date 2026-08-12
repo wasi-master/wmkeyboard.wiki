@@ -36,7 +36,7 @@ Fonts are one of the addon types repositories can ship: a text font (`font`) and
 
 Installing a text font addon adds it straight to the library with no follow-up question. The catalogue's **Use** button takes you to the Keyboard font screen and scrolls to the font's own row, in whichever section lists it, so a Devanagari face lands in the Devanagari section rather than at the top. The **Installed fonts** heading under English is only the fallback, for when no row on the screen carries that font. An emoji font addon works differently, and asks whether to start drawing emoji with it right away (see below). Uninstalling a text font removes it from the library outright, and clears it from every slot that named it: the English face, the Bengali face, and any per-script override all go back to their automatic default in the same step.
 
-See [Installing addons](/addons/installing/) for the general install flow, and [Addon repository format](/development/addon-repos/repo-format/) if you're building a repository of your own.
+See [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing) for the general install flow, and [Addon repository format](/wasi-master/wmkeyboard/wiki/development/addon-repos/repo-format) if you're building a repository of your own.
 
 ## Why a font only shows up where it fits
 
@@ -48,7 +48,7 @@ The filter only curates which fonts a picker *offers*. It isn't what keeps keys 
 
 ## Emoji fonts are separate
 
-The font you pick here never touches emoji: key labels and emoji are two independent settings, with their own pickers, their own addon type, and their own defaults. See [Emoji customization](/emoji/customization/) for choosing between your phone's system emoji set, Google's Noto Color Emoji, an installed addon font, or a custom file.
+The font you pick here never touches emoji: key labels and emoji are two independent settings, with their own pickers, their own addon type, and their own defaults. See [Emoji customization](/wasi-master/wmkeyboard/wiki/emoji/customization) for choosing between your phone's system emoji set, Google's Noto Color Emoji, an installed addon font, or a custom file.
 
 ## Options
 

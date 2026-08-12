@@ -21,9 +21,9 @@ You can reach this screen from the home screen's **Layout & size** tile, from Ac
 
 **Number row** adds a dedicated 1–0 row above the letters, so digits don't need a long-press. It's on out of the box on every device, phones included. Turning it on drops the top row's digit long-press alternate, which is redundant once the row exists. The three sub-settings only appear once Number row is on. **Number row height** sizes the digit row independently of the letter keys. **Symbols on shift** swaps the row to `= \ < > [ ] { } | ~` while <KeyCap>Shift</KeyCap> is held, instead of showing digits. **Number row in symbols** keeps the digit row on the ?123 layer too, and turning it off shrinks the keyboard by a row there.
 
-The tablet heights in the table are what you get until you touch the slider. Set it yourself and your value applies on every device. See [On a tablet](/typing/size-position/#on-a-tablet). If you want the digit row on some screen shapes but not others (landscape is the usual one), Per-screen sizing below has its own **Number row** toggle per shape.
+The tablet heights in the table are what you get until you touch the slider. Set it yourself and your value applies on every device. See [On a tablet](/wasi-master/wmkeyboard/wiki/typing/size-position/#on-a-tablet). If you want the digit row on some screen shapes but not others (landscape is the usual one), Per-screen sizing below has its own **Number row** toggle per shape.
 
-See [Number row and numerals](/typing/basics/#number-row-and-numerals) for the full walkthrough.
+See [Number row and numerals](/wasi-master/wmkeyboard/wiki/typing/basics/#number-row-and-numerals) for the full walkthrough.
 
 ### Symbols layer
 
@@ -48,7 +48,7 @@ Only single-character keys count, so a `.com` key or an emoticon key never trigg
 |---|---|---|---|
 | Type native digits in | Choice | Text fields / Everywhere / Display only | Text fields |
 
-**Type native digits in** controls where a language's native digit glyphs actually get committed, not which glyphs it uses. That per-language picker (Auto, or a forced script like Arabic-Indic or Bengali) lives on each language's own screen under [Languages](/languages/overview/). **Text fields**, the default, keeps plain 0–9 in number, phone, date and time fields so they stay machine-readable, and types native digits everywhere else. **Everywhere** commits native digits in those fields too. **Display only** draws the native glyphs on the keys but always inserts 0–9.
+**Type native digits in** controls where a language's native digit glyphs actually get committed, not which glyphs it uses. That per-language picker (Auto, or a forced script like Arabic-Indic or Bengali) lives on each language's own screen under [Languages](/wasi-master/wmkeyboard/wiki/languages/overview). **Text fields**, the default, keeps plain 0–9 in number, phone, date and time fields so they stay machine-readable, and types native digits everywhere else. **Everywhere** commits native digits in those fields too. **Display only** draws the native glyphs on the keys but always inserts 0–9.
 
 ### Size & position
 
@@ -64,9 +64,9 @@ Only single-character keys count, so a `.com` key or an emoticon key never trigg
 | Keyboard width | Slider | 50–100% | 100% |
 | Keyboard position *(shown only below 100% width)* | Choice | Left / Centre / Right | Centre |
 
-These sliders set the everyday shape of the keyboard: how tall the keys and the space/enter row are, how much air sits around each key and along the edges, and whether the keyboard docks narrower than the full screen width. For the full breakdown of each one, including how they interact with one-handed mode and split, see [Size, position & one-handed use](/typing/size-position/).
+These sliders set the everyday shape of the keyboard: how tall the keys and the space/enter row are, how much air sits around each key and along the edges, and whether the keyboard docks narrower than the full screen width. For the full breakdown of each one, including how they interact with one-handed mode and split, see [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/typing/size-position).
 
-Once you've moved anything in this group, a **Reset size and position** row appears at the bottom of it. It asks first, then puts every slider here back at once. Two sliders it reaches that don't sit in this group come with them: **Number row height** from the top of this screen, and **Key corner radius** over on [Appearance](/reference/settings/appearance/), which is sizing even though it doesn't live here. The per-screen overrides below are left alone.
+Once you've moved anything in this group, a **Reset size and position** row appears at the bottom of it. It asks first, then puts every slider here back at once. Two sliders it reaches that don't sit in this group come with them: **Number row height** from the top of this screen, and **Key corner radius** over on [Appearance](/wasi-master/wmkeyboard/wiki/reference/settings/appearance), which is sizing even though it doesn't live here. The per-screen overrides below are left alone.
 
 ### Per-screen sizing
 
@@ -92,7 +92,7 @@ A **Follow portrait again** row appears at the bottom of the editor once any fie
 
   
 
-**Keyboard scale** has no portrait equivalent. It's a whole-keyboard multiplier that only exists on these three override shapes. It earns its keep on a foldable, whose roomy inner display often wants a smaller keyboard than the cover screen. **Font size** here is the same field as **Key label font size** under [Appearance settings](/reference/settings/appearance/). This screen doesn't own it, but you can still give it a different value per screen shape from here. **Number row** is the one override that isn't a number, and landscape is what it's for: least room for a sixth row, most need for the keys under it.
+**Keyboard scale** has no portrait equivalent. It's a whole-keyboard multiplier that only exists on these three override shapes. It earns its keep on a foldable, whose roomy inner display often wants a smaller keyboard than the cover screen. **Font size** here is the same field as **Key label font size** under [Appearance settings](/wasi-master/wmkeyboard/wiki/reference/settings/appearance). This screen doesn't own it, but you can still give it a different value per screen shape from here. **Number row** is the one override that isn't a number, and landscape is what it's for: least room for a sixth row, most need for the keys under it.
 
 ### One-handed, split & floating
 
@@ -118,7 +118,7 @@ One-handed mode tunes separately per orientation. The rail's arrow inside the ke
 
   
 
-Full detail on all three (plus the floating panel's drag pill and resize grip) is on [Size, position & one-handed use](/typing/size-position/).
+Full detail on all three (plus the floating panel's drag pill and resize grip) is on [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/typing/size-position).
 
 ### Bottom-row keys
 
@@ -136,23 +136,23 @@ Full detail on all three (plus the floating panel's drag pill and resize grip) i
 
   
 
-See [Switching languages](/languages/switching/#using-the-globe-key) and [Opening the emoji panel](/emoji/picker/) for what each toggle changes in daily use.
+See [Switching languages](/wasi-master/wmkeyboard/wiki/languages/switching/#using-the-globe-key) and [Opening the emoji panel](/wasi-master/wmkeyboard/wiki/emoji/picker) for what each toggle changes in daily use.
 
 ## Details & edge cases
 
 - **Both emoji-key toggles sit out the expanded tablet grid.** A tablet-width grid draws a real emoji key of its own, so applying either toggle there would give you two, and turning the globe into an emoji key would take language switching off the board entirely. On that grid the keyboard ignores both switches, whatever they say here.
 - **Bottom padding goes a lot higher than it looks like it needs to.** The slider runs to 160 dp because the inline **Resize** tool drives the same value, and dragging the keyboard well up the screen has to land somewhere.
 - **Per-screen sizing has no "folded" shape.** Portrait itself is the base folded size. "Unfolded" is decided live by screen width rather than a fold sensor, so it can flip mid-session on a foldable device.
-- **"Type native digits in" is not the digit-glyph picker.** Which glyphs a language's digits use (Latin, Arabic-Indic, Bengali, Devanagari and so on) is set per language under [Languages](/languages/overview/). This screen only controls where the resulting glyphs get committed.
+- **"Type native digits in" is not the digit-glyph picker.** Which glyphs a language's digits use (Latin, Arabic-Indic, Bengali, Devanagari and so on) is set per language under [Languages](/wasi-master/wmkeyboard/wiki/languages/overview). This screen only controls where the resulting glyphs get committed.
 - **Bottom row height's 0 value reads as "Follow keys," not "0 dp."** It's the default, and it means the space/enter row matches the letter-key height exactly.
 - **Bottom padding's default depends on your Android version.** It's 32 dp on Android 15 and up, where the IME window can draw behind the gesture bar, and 8 dp on older versions.
-- **Per-screen overrides don't reset one field at a time.** **Follow portrait again** clears a whole shape instead. **Characters that go back** has no restore button either, since it's a plain text field: empty it and the built-in `!?.,;:` comes back. Everything else on this screen has the usual [per-setting restore button](/reference/settings/#putting-one-setting-back).
+- **Per-screen overrides don't reset one field at a time.** **Follow portrait again** clears a whole shape instead. **Characters that go back** has no restore button either, since it's a plain text field: empty it and the built-in `!?.,;:` comes back. Everything else on this screen has the usual [per-setting restore button](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back).
 - **No edition differences.** Every control on this screen behaves the same on the full and lite builds.
 
 ## Related pages
 
-- [Size, position & one-handed use](/typing/size-position/): the full guide to Size & position, per-screen sizing, one-handed mode, split and floating, with screenshots of each in action.
-- [Key basics](/typing/basics/#number-row-and-numerals): the Number row and Numerals groups, explained alongside the rest of everyday typing.
-- [Switching languages](/languages/switching/#using-the-globe-key) and [Opening the emoji panel](/emoji/picker/): what the two Bottom-row keys toggles change.
-- [Appearance settings](/reference/settings/appearance/): **Key label font size**, the same field this screen's per-screen **Font size** override adjusts.
-- [Accessibility](/reference/settings/accessibility/): the **Key size & spacing** shortcut that also opens this screen, plus its own touch and vision accommodations.
+- [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/typing/size-position): the full guide to Size & position, per-screen sizing, one-handed mode, split and floating, with screenshots of each in action.
+- [Key basics](/wasi-master/wmkeyboard/wiki/typing/basics/#number-row-and-numerals): the Number row and Numerals groups, explained alongside the rest of everyday typing.
+- [Switching languages](/wasi-master/wmkeyboard/wiki/languages/switching/#using-the-globe-key) and [Opening the emoji panel](/wasi-master/wmkeyboard/wiki/emoji/picker): what the two Bottom-row keys toggles change.
+- [Appearance settings](/wasi-master/wmkeyboard/wiki/reference/settings/appearance): **Key label font size**, the same field this screen's per-screen **Font size** override adjusts.
+- [Accessibility](/wasi-master/wmkeyboard/wiki/reference/settings/accessibility): the **Key size & spacing** shortcut that also opens this screen, plus its own touch and vision accommodations.

@@ -9,7 +9,7 @@ so the split that matters is per file rather than per module: the engines
 themselves (tries, transliterators, layout compilers, parsers) avoid
 `android.*`/`androidx.*` entirely and stay unit-testable on the JVM, while the
 stores, the settings DataStore and the whole UI layer sit alongside them and
-do not. See [testing](/development/testing/) for what that means in practice.
+do not. See [testing](/wasi-master/wmkeyboard/wiki/development/testing) for what that means in practice.
 
 ```
 ┌─────────────────────────────────────────────┐
@@ -244,7 +244,7 @@ announce nor explore.
   registry existed. For a bundled word list, drop a `<lang>.txt` (word plus
   frequency per line) into `app/dictionaries-src/`, where
   `compileBundledDictionaries` turns it into a `.wmdict` asset. See
-  [the dictionary pipeline](/development/dictionaries/).
+  [the dictionary pipeline](/wasi-master/wmkeyboard/wiki/development/dictionaries).
 - **Emoji.** Append lines to `emoji/catalog.tsv`. Add synonym rows to
   `EmojiSearch.SYNONYMS` for concept queries.
 - **Transliteration schemes.** Implement one alongside `AvroPhonetic`. The

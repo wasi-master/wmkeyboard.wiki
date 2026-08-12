@@ -10,7 +10,7 @@ This is **off by default** and it needs notification access, which is a broad gr
 
 Turn the switch on. A plain-language disclosure explains what the feature reads and why. The system's notification-listener screen opens next, where you grant the access. If you back out without granting it, an **Allow notification access** row appears under the switch as the way back. That row disappears once access is there.
 
-The grant is the same notification-listener permission the [media control tool](/tools/media/) uses, but the two features are asked for separately, because they read very different things. Media control reads no notification content at all; the code chip reads notification text to find a code. Granting one doesn't turn the other on.
+The grant is the same notification-listener permission the [media control tool](/wasi-master/wmkeyboard/wiki/tools/media) uses, but the two features are asked for separately, because they read very different things. Media control reads no notification content at all; the code chip reads notification text to find a code. Granting one doesn't turn the other on.
 
 Turning **Codes from notifications** off stops the keyboard reading notifications immediately, and drops any code it was holding at the same time.
 
@@ -31,7 +31,7 @@ Four anchored shapes run in precision order, so a message with several numbers g
 - `OTP for account 2310990533 is 4279`, where the code follows the "is" rather than the account number
 - `use 482913 to sign in`, `enter 4829 to verify`
 
-If none of those bites, the [clipboard detector](/tools/clipboard/)'s keyword-proximity pass runs as a recall net, which is also what catches alphanumeric codes like `WX8Q2P`.
+If none of those bites, the [clipboard detector](/wasi-master/wmkeyboard/wiki/tools/clipboard)'s keyword-proximity pass runs as a recall net, which is also what catches alphanumeric codes like `WX8Q2P`.
 
 A few guards apply throughout. A code has to be 4 to 8 characters. A bare four-digit value between 1900 and 2099 is rejected, because that's a year to a person and a code to a regex. Google's `G-` prefix is stripped as branding rather than treated as part of the code. And a deny list on the keyword itself stops "zip code 90210" and friends from ever qualifying.
 
@@ -39,9 +39,9 @@ A few guards apply throughout. A code has to be 4 to 8 characters. A bare four-d
 
 The chip is drawn with a dashed outline, the same visual language the clipboard fragment chips use: this is something lifted out of somewhere else, not text you typed. It shows a small **Code** badge, the code itself, and the posting app's name, so you can see whose code you're about to trust before you trust it. The ✕ on the right dismisses it, which drops the code everywhere rather than just hiding the chip.
 
-It ranks high in the strip, above the clipboard and snippet chips, because the code is usually the whole reason you're in that field and it expires while everything else can wait. Only the [password-manager lane](/smart/autofill/) beats it, since the platform may be offering the same code with more context.
+It ranks high in the strip, above the clipboard and snippet chips, because the code is usually the whole reason you're in that field and it expires while everything else can wait. Only the [password-manager lane](/wasi-master/wmkeyboard/wiki/smart/autofill) beats it, since the platform may be offering the same code with more context.
 
-The chip hides itself, without dropping the code, when the current field doesn't qualify. Two cases do that: **Only in number fields** is on and this field isn't a number field, or you're in [incognito mode](/privacy/incognito/), globally or for this field. It hides rather than drops, because you're often one tap away from the box the code belongs in.
+The chip hides itself, without dropping the code, when the current field doesn't qualify. Two cases do that: **Only in number fields** is on and this field isn't a number field, or you're in [incognito mode](/wasi-master/wmkeyboard/wiki/privacy/incognito), globally or for this field. It hides rather than drops, because you're often one tap away from the box the code belongs in.
 
 ## Typing into a row of boxes
 
@@ -49,7 +49,7 @@ Plenty of apps and websites split a code across a row of single-character boxes 
 
 **Type codes one character at a time** (on by default) handles that. The keyboard sends one character every 40 ms or so, and re-reads the input connection between each one, because the focus moving to the next box is exactly what replaces it. In an ordinary single field the result is identical, just spread over a few frames.
 
-This setting sits outside the rest of the group on purpose. It governs every path that types a code, including a code tapped from a [clipboard chip](/smart/chips/#pulling-fragments-out-of-your-clipboard), which needs no notification access at all.
+This setting sits outside the rest of the group on purpose. It governs every path that types a code, including a code tapped from a [clipboard chip](/wasi-master/wmkeyboard/wiki/smart/chips/#pulling-fragments-out-of-your-clipboard), which needs no notification access at all.
 
 ## Options
 
@@ -74,6 +74,6 @@ This setting sits outside the rest of the group on purpose. It governs every pat
 
 - **The code never leaves the device and is never stored.** It lives in memory until it's used, dismissed, replaced by a newer code, or ages out. There's no history of past codes anywhere in the app.
 - **An app updating the same notification doesn't re-raise a dismissed chip.** Recently processed notifications are remembered by key and post time, so progress ticks and group re-sorts don't bring back a chip you just closed.
-- **The clipboard has its own, separate code path.** Copying a verification text offers a **Code** chip too, covered under [Smart chips](/smart/chips/#pulling-fragments-out-of-your-clipboard). It needs no notification access, and it has its own setting under the Clipboard tool. Pasting a whole clip that is nothing but a code goes in character by character as well, on the same reasoning.
+- **The clipboard has its own, separate code path.** Copying a verification text offers a **Code** chip too, covered under [Smart chips](/wasi-master/wmkeyboard/wiki/smart/chips/#pulling-fragments-out-of-your-clipboard). It needs no notification access, and it has its own setting under the Clipboard tool. Pasting a whole clip that is nothing but a code goes in character by character as well, on the same reasoning.
 - **Turning the feature off is immediate, not on next launch.** The flag the notification listener reads is flipped at the same moment as the setting, and any captured code is dropped with it.
 - **Nothing runs before your first unlock.** Between a restart and the first time you enter your device credential, the feature behaves as off whatever the switch says. The lock screen still redacts notification content at that point, and a chip printing a code out of one would put exactly that on the keyboard.

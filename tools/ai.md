@@ -4,7 +4,7 @@ The AI tool runs a fixed set of one-tap writing actions against whatever text is
 
 ## Using it
 
-Open **AI** from the [toolbar or the toolbox](/tools/overview/). It isn't pinned by default, so the first time you'll probably reach it through the toolbox. Typing its `ai` keyword on the suggestion strip works too. On a hardware keyboard, use the [leader key](/reference/shortcuts/): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>A</KeyCap>.
+Open **AI** from the [toolbar or the toolbox](/wasi-master/wmkeyboard/wiki/tools/overview). It isn't pinned by default, so the first time you'll probably reach it through the toolbox. Typing its `ai` keyword on the suggestion strip works too. On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/reference/shortcuts): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>A</KeyCap>.
 
 The panel opens on a row of action chips. Eight ship with the keyboard, and the list is yours to change: rename them, rewrite their prompts, turn off the ones you never use, reorder them, or add your own. See [Your own actions](#your-own-actions) below.
 
@@ -50,7 +50,7 @@ Nothing is uploaded when you tap it. The report is a draft in your own mail app,
 
 That last one is worth a second look before you hit send, since it quotes whatever was in the field. The button only appears once a result has finished streaming. Half an answer isn't the thing you'd be reporting anyway.
 
-For bugs in the keyboard itself rather than something a model wrote, use the **Feedback** rows in [About](/reference/settings/about/) instead.
+For bugs in the keyboard itself rather than something a model wrote, use the **Feedback** rows in [About](/wasi-master/wmkeyboard/wiki/reference/settings/about) instead.
 
 ## Choosing where it runs
 
@@ -158,7 +158,7 @@ Prompts you'd already customised carry over automatically, and the app checks it
 
 **Tools / AI writing tools / Chat with the model**
 
-The panel's actions all do the same shape of thing: take the text in a field, hand it back changed. When you want an actual conversation instead, **Chat** opens one in the settings app, against any model you've already set up here. It's a separate screen with its own saved conversations, its own model picker, and a launcher shortcut of its own. See [AI chat](/tools/ai-chat/).
+The panel's actions all do the same shape of thing: take the text in a field, hand it back changed. When you want an actual conversation instead, **Chat** opens one in the settings app, against any model you've already set up here. It's a separate screen with its own saved conversations, its own model picker, and a launcher shortcut of its own. See [AI chat](/wasi-master/wmkeyboard/wiki/tools/ai-chat).
 
 ## History
 
@@ -173,7 +173,7 @@ Four things have to be true before anything is written down, and any one of them
 1. You turned the history on.
 2. The device has been unlocked at least once since it restarted.
 3. The field isn't a password box.
-4. [Incognito](/privacy/incognito/) isn't in force, from either the setting or a field that asked for it, like a private browser tab.
+4. [Incognito](/wasi-master/wmkeyboard/wiki/privacy/incognito) isn't in force, from either the setting or a field that asked for it, like a private browser tab.
 
 API keys are never part of a record. It carries the model's name and nothing about the connection.
 
@@ -183,7 +183,7 @@ API keys are never part of a record. It carries the model's name and nothing abo
 
 **Tools / AI writing tools**
 
-Like every tool, AI has an **Enabled** toggle (on by default) and, if [colorful tool icons](/reference/settings/tools/) are on, a per-tool icon color override. Below that:
+Like every tool, AI has an **Enabled** toggle (on by default) and, if [colorful tool icons](/wasi-master/wmkeyboard/wiki/reference/settings/tools) are on, a per-tool icon color override. Below that:
 
 - **Keyword**: the word that offers this tool on the suggestion strip when you type it alone. Defaults to `ai`.
 - **Provider**: which of the nine providers above is active. Defaults to **Claude**, though with no key entered yet a fresh install lands on the empty-state screen until you add one.
@@ -192,7 +192,7 @@ Like every tool, AI has an **Enabled** toggle (on by default) and, if [colorful 
 - **Show model reasoning**: off by default. Turning it on streams a reasoning model's raw `<think>` passages instead of the step-by-step progress readout.
 - **Model picker on the panel**: on by default. Adds a horizontally-scrolling row to the panel itself for switching between every configured provider and downloaded local model in one tap. It's hidden automatically whenever there are fewer than two to choose from.
 - **Show a changes view**: on by default, see [Seeing what changed](#seeing-what-changed). **Open a result on the changes** below it is off.
-- **Chat with the model**: opens the conversation screen, see [AI chat](/tools/ai-chat/).
+- **Chat with the model**: opens the conversation screen, see [AI chat](/wasi-master/wmkeyboard/wiki/tools/ai-chat).
 - **Actions on the panel**: the whole action list, see [Your own actions](#your-own-actions).
 - **History**: off by default, see [History](#history).
 
@@ -200,7 +200,7 @@ Like every tool, AI has an **Enabled** toggle (on by default) and, if [colorful 
 
 **Tools / AI writing tools / History**
 
-One more row lives on the History screen, under a **Downloading models** heading. Model downloads on a metered connection are set in [Data saver](/privacy/data-saver/) now, on the **Downloads** row, which starts at **Ask each time**: the size-keyed prompt (500 MB for a language model, 150 MB for a Whisper one) still fires on top, so a smaller model asks too rather than coming down without a word. Set the row to **Turn off** and no model downloads on mobile data at all.
+One more row lives on the History screen, under a **Downloading models** heading. Model downloads on a metered connection are set in [Data saver](/wasi-master/wmkeyboard/wiki/privacy/data-saver) now, on the **Downloads** row, which starts at **Ask each time**: the size-keyed prompt (500 MB for a language model, 150 MB for a Whisper one) still fires on top, so a smaller model asks too rather than coming down without a word. Set the row to **Turn off** and no model downloads on mobile data at all.
 
 - **How much the AI reads back**: 4,000 characters by default, anywhere from 500 to 32,000. This is how far back from the cursor a carry-on action such as **Continue** reads. More characters give the model more of your writing to follow, and cost more tokens and more time on every run. It has no effect when you've selected something, because a selection is always sent as it is.
 
@@ -227,17 +227,17 @@ Ollama had never been sent a limit at all before this. It gets one now, and **Pr
 The panel itself sends nothing until you actually tap an action chip: opening the tool, or typing in the field behind it, sends nothing anywhere on its own.
 
 - **On-device**: the text you run an action on never leaves the phone. Response length is bounded by the local model's own context window instead of a server-side limit.
-- **Any other provider** (cloud or self-hosted): the text you run an action on is sent to that provider, only at the moment you tap the action. API keys and server addresses are stored on the device, not in any WM Keyboard service. See [Privacy at a glance](/privacy/overview/) for how this fits the keyboard's broader per-tool approach to anything that leaves the device.
+- **Any other provider** (cloud or self-hosted): the text you run an action on is sent to that provider, only at the moment you tap the action. API keys and server addresses are stored on the device, not in any WM Keyboard service. See [Privacy at a glance](/wasi-master/wmkeyboard/wiki/privacy/overview) for how this fits the keyboard's broader per-tool approach to anything that leaves the device.
 - **Report**: builds a draft in your mail app and hands it over. The app has no reporting server and sends nothing itself, so a report only exists if you send the mail. API keys are never part of it.
-- **History**: goes nowhere. It's a file in the app's private storage, off unless you turn it on, never written from a password field or in incognito, and deleted when you turn it off. It's deliberately left out of the backup file too, so it can't ride along in something you export and mail to yourself. There's no section for it to travel in, unlike the learned dictionary, which is a section of its own that you tick or leave alone. See [Your data](/privacy/data/).
+- **History**: goes nowhere. It's a file in the app's private storage, off unless you turn it on, never written from a password field or in incognito, and deleted when you turn it off. It's deliberately left out of the backup file too, so it can't ride along in something you export and mail to yourself. There's no section for it to travel in, unlike the learned dictionary, which is a section of its own that you tick or leave alone. See [Your data](/wasi-master/wmkeyboard/wiki/privacy/data).
 - **The changes view**: is computed on your phone. Comparing two pieces of text is arithmetic, not a request, so nothing is sent to build it.
 
 ## Details & edge cases
 
-- **Not every row here can be reset.** The **Enabled** switch and four of the AI switches (Show model reasoning, Model picker on the panel, Show a changes view, Open a result on the changes) grow a restore button once you move them off the default listed above, and so does the Translate target-language field. See [Putting one setting back](/reference/settings/#putting-one-setting-back). **Keyword** does it differently: change the word and a **Reset to defaults** row appears under the field, naming the word it would put back. The provider row, Max response length and Context size are drawn as chip rows rather than settings rows, so none of them has a button. The shipped value of an API key or address field is an empty box, which you clear yourself.
+- **Not every row here can be reset.** The **Enabled** switch and four of the AI switches (Show model reasoning, Model picker on the panel, Show a changes view, Open a result on the changes) grow a restore button once you move them off the default listed above, and so does the Translate target-language field. See [Putting one setting back](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back). **Keyword** does it differently: change the word and a **Reset to defaults** row appears under the field, naming the word it would put back. The provider row, Max response length and Context size are drawn as chip rows rather than settings rows, so none of them has a button. The shipped value of an API key or address field is an empty box, which you clear yourself.
 - **AI isn't pinned to the toolbar or the onboarding wizard's starter set by default.** You add it yourself from the toolbox once you want it, the same as most non-essential tools.
 - **Not available on the lock screen.** AI needs credentials the direct-boot-safe mirror of your data deliberately doesn't carry, so it's one of the tools that only works after you've unlocked the device once since restart.
-- **The Writing keyboard mode pins AI first** on its toolbar for apps it recognizes as writing-heavy (see [Keyboard modes](/typing/modes/)). The pin shows in both editions, same as the tool itself. Only the On-device provider is Full-only.
+- **The Writing keyboard mode pins AI first** on its toolbar for apps it recognizes as writing-heavy (see [Keyboard modes](/wasi-master/wmkeyboard/wiki/typing/modes)). The pin shows in both editions, same as the tool itself. Only the On-device provider is Full-only.
 - **A reasoning model's guess is a substring match** against the model ID, on strings like "thinking", "-r1", "qwen3", "gpt-5", "grok-4", "deepseek-v4". It can be wrong in either direction. A false positive only costs a larger token ceiling. A false negative risks a response cut off mid-thought.
 - **Custom has no stored default prompt.** Every other action's prompt can be edited and still has a built-in fallback. Custom's instruction only ever exists for the run you type it for.
 - **On-device answers never claim to have been cut off.** The local engine reports no stop reason, so there's nothing to read, and the app says nothing rather than guessing. Every other provider does report it.

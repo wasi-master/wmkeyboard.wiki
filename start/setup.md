@@ -20,7 +20,7 @@ The setup wizard's first page embeds the same card. There it stays put once you'
 
 Enable any third-party keyboard and Android shows its own warning about keyboards being able to see everything you type. That text is the stock OS wording. WM Keyboard doesn't write it and can't customize it, and it reads a little differently on each Android version. The warning exists because *some* keyboards phone data home, which makes it worth knowing what this one does.
 
-Core typing runs entirely on-device: the spelling dictionaries, transliteration, emoji search, prediction, everything you actually type with. All of it works with no network connection at all. A handful of optional toolbox features do reach the network, and only when you open them yourself. Weather, the word-definition lookup, translate, GIF and sticker search, web and image search, Wikipedia, and the AI writing tools pointed at a cloud provider each call their own service, and several want your own API key before they work at all. None of that runs in the background, and none of it runs while you're just typing. See [Privacy at a glance](/privacy/overview/) for the full breakdown.
+Core typing runs entirely on-device: the spelling dictionaries, transliteration, emoji search, prediction, everything you actually type with. All of it works with no network connection at all. A handful of optional toolbox features do reach the network, and only when you open them yourself. Weather, the word-definition lookup, translate, GIF and sticker search, web and image search, Wikipedia, and the AI writing tools pointed at a cloud provider each call their own service, and several want your own API key before they work at all. None of that runs in the background, and none of it runs while you're just typing. See [Privacy at a glance](/wasi-master/wmkeyboard/wiki/privacy/overview) for the full breakdown.
 
 ## Running the setup wizard
 
@@ -32,7 +32,7 @@ The wizard tailors itself to a short quiz on its second page, so not everyone se
 
 2. **Make it yours.** Three quick questions, all optional. How many languages you type in, whether you want a simple or a fully loaded keyboard, and how private it should be. Each answer's subtitle spells out what picking it changes. Answers apply their defaults on the spot, and the rest of the wizard trims itself to match. Leave all three alone and you get the short version. [What the quiz changes](#what-the-quiz-changes) below lists every setting each answer writes.
 
-3. **Your languages** *(hidden if you answered "just one" language and only one is enabled)*. Your currently enabled languages come first, each with its layouts individually switchable, then a short **Suggested for you** list, then a search box for the other 840-odd. The suggestions come from your phone's own language settings and region. See [Suggested languages](/languages/overview/#suggested-languages) for exactly what's read. A language that ships one layout is added on the spot. A language that ships several (Bangla ships Avro, Probhat and National) opens a picker first, with its first layout already checked and a miniature of each key grid. Check as many as you want, but at least one.
+3. **Your languages** *(hidden if you answered "just one" language and only one is enabled)*. Your currently enabled languages come first, each with its layouts individually switchable, then a short **Suggested for you** list, then a search box for the other 840-odd. The suggestions come from your phone's own language settings and region. See [Suggested languages](/wasi-master/wmkeyboard/wiki/languages/overview/#suggested-languages) for exactly what's read. A language that ships one layout is added on the spot. A language that ships several (Bangla ships Avro, Probhat and National) opens a picker first, with its first layout already checked and a miniature of each key grid. Check as many as you want, but at least one.
 
 4. **Look & feel.** Two controls only: theme mode (Auto/Light/Dark/AMOLED), then a grid of keyboard themes that match the mode you picked. Choose Auto and the grid splits into a Light tab and a Dark tab, so you pick one theme for each half.
 
@@ -105,7 +105,7 @@ The option below lists WM Keyboard's languages individually in Android's own swi
 
 - **Learn from typing** (on by default). Personalizes suggestions from what you type, entirely on-device.
 
-See [Privacy at a glance](/privacy/overview/) and the [Privacy settings reference](/reference/settings/privacy/) for the rest of that screen.
+See [Privacy at a glance](/wasi-master/wmkeyboard/wiki/privacy/overview) and the [Privacy settings reference](/wasi-master/wmkeyboard/wiki/reference/settings/privacy) for the rest of that screen.
 
 ## Running it again
 
@@ -115,5 +115,5 @@ The wizard isn't a one-shot. **About / Run setup again** replays it whenever you
 
 - Whether the wizard appears has nothing to do with whether the keyboard is enabled. A "have you finished onboarding" flag drives it, not a check of Android's input-method state. Enable and select WM Keyboard entirely from system Settings, without ever opening the app, and the wizard still appears on first launch. Its Welcome page just already shows the "done" state and lets you move straight past it.
 - Skipping the wizard early still lands a sane tool set. Finishing it, or skipping over the untouched everything-enabled default, replaces that default with the recommended set. Answer "keep it simple" first and you get the smaller essential set instead.
-- On a Lite build, the Tools page doesn't offer handwriting, OCR, QR/barcode scanning, document scanning, or grammar checking as options at all, since those features aren't built into that edition. See [Full vs Lite](/start/editions/).
-- Installing over an existing WM Keyboard install (same signing key) keeps the wizard from running again. `onboardingDone` is a regular setting, so it carries over like any other. A clean reinstall, or a new phone with no settings backup, shows the wizard again. See [Installation](/start/installation/) for what does and doesn't carry over.
+- On a Lite build, the Tools page doesn't offer handwriting, OCR, QR/barcode scanning, document scanning, or grammar checking as options at all, since those features aren't built into that edition. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/start/editions).
+- Installing over an existing WM Keyboard install (same signing key) keeps the wizard from running again. `onboardingDone` is a regular setting, so it carries over like any other. A clean reinstall, or a new phone with no settings backup, shows the wizard again. See [Installation](/wasi-master/wmkeyboard/wiki/start/installation) for what does and doesn't carry over.

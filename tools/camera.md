@@ -4,7 +4,7 @@ The Camera tool swaps the key rows for a live viewfinder, so you can snap a phot
 
 ## Taking a photo
 
-Open **Camera** from the [toolbar, or the toolbox](/tools/overview/) if you haven't pinned it. Camera isn't in the toolbar's default pinned set on a phone, where only Emoji, Clipboard, and Settings are. So the first time, you'll probably reach it through the toolbox or by typing its trigger keyword. See [smart suggestion chips](/smart/chips/).
+Open **Camera** from the [toolbar, or the toolbox](/wasi-master/wmkeyboard/wiki/tools/overview) if you haven't pinned it. Camera isn't in the toolbar's default pinned set on a phone, where only Emoji, Clipboard, and Settings are. So the first time, you'll probably reach it through the toolbox or by typing its trigger keyword. See [smart suggestion chips](/wasi-master/wmkeyboard/wiki/smart/chips).
 
 The viewfinder fills the width of the panel and behaves like any camera app:
 
@@ -42,7 +42,7 @@ Tapping **Send** inserts the photo the same way clipboard images, GIFs, and stic
 
 Either way, the send closes the panel and hands you back the keys.
 
-By default that's the *only* copy that persists anywhere. The private file used to hand the image off is scratch storage, not a saved photo. On each panel open, anything beyond the four most recent capture files is deleted, which only matters if the app was killed mid-confirm. Want a permanent copy? Turn on **Save to the gallery**, off by default, and every capture is also written to `Pictures/WM Keyboard` in your device's shared gallery. See [your data on device](/privacy/data/) for how WM Keyboard's on-device storage is organized more generally. The camera tool never touches the network in any of this: capture, crop, save, and send are all local. [Network policy](/privacy/network/) has the wider picture.
+By default that's the *only* copy that persists anywhere. The private file used to hand the image off is scratch storage, not a saved photo. On each panel open, anything beyond the four most recent capture files is deleted, which only matters if the app was killed mid-confirm. Want a permanent copy? Turn on **Save to the gallery**, off by default, and every capture is also written to `Pictures/WM Keyboard` in your device's shared gallery. See [your data on device](/wasi-master/wmkeyboard/wiki/privacy/data) for how WM Keyboard's on-device storage is organized more generally. The camera tool never touches the network in any of this: capture, crop, save, and send are all local. [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) has the wider picture.
 
 ## Granting camera access
 
@@ -54,7 +54,7 @@ The first time you open Camera, you'll likely see a short message instead of a l
 
 Tapping **Allow camera** starts a small trampoline activity that exists for one reason. An IME service cannot show Android's runtime permission dialog itself, so this activity comes up instead. It shows a disclosure first, headed "Camera access for the camera tool", spelling out that the camera only runs while the tool is on screen and that no photo is uploaded anywhere. **Continue** hands you Android's own permission prompt. **Not now** leaves without asking for anything. Either way the activity closes the moment you answer, and the keyboard re-checks the permission as soon as it regains focus. You don't need to reopen the panel.
 
-This same trampoline is shared by the [OCR and QR scanner tools](/tools/scanner/): granting camera access from any one of the three covers all three, since they all request the same `android.permission.CAMERA`.
+This same trampoline is shared by the [OCR and QR scanner tools](/wasi-master/wmkeyboard/wiki/tools/scanner): granting camera access from any one of the three covers all three, since they all request the same `android.permission.CAMERA`.
 
 :::note[If you've permanently denied the permission]
 Android stops showing its own prompt once you've denied camera access twice ("Don't ask again"). The disclosure still appears if that has happened, with a line saying so, and its button reads **Open system settings** instead of Continue. That takes you to WM Keyboard's permission page, which is the only place left to grant it.
@@ -68,11 +68,11 @@ On a device with no camera at all, the panel shows "Your device has no camera." 
 
   ![Camera's Options screen: selfie camera, mirroring, gallery saving, shutter sound and haptics.](@assets/screens/tools/camera-options.webp)
 
-Like every tool on the [full tool list](/reference/settings/tools/), this screen opens with a **Turn on** switch. An **Icon colour** override follows it, but only while [colorful tool icons](/tools/overview/) are on globally. It's pink by default, and it becomes two rows instead of one if gradient tool colours are on as well.
+Like every tool on the [full tool list](/wasi-master/wmkeyboard/wiki/reference/settings/tools), this screen opens with a **Turn on** switch. An **Icon colour** override follows it, but only while [colorful tool icons](/wasi-master/wmkeyboard/wiki/tools/overview) are on globally. It's pink by default, and it becomes two rows instead of one if gradient tool colours are on as well.
 
 Under those sits the **Keyword shortcut** group, which every tool that ships a built-in keyword gets:
 
-- **Trigger words**: a text field pre-filled with "camera". Type that word on its own and the suggestion strip offers to open the tool, dropping the word (see [smart suggestion chips](/smart/chips/)). Commas separate more than one word. Clear the field and the tool stops offering itself this way.
+- **Trigger words**: a text field pre-filled with "camera". Type that word on its own and the suggestion strip offers to open the tool, dropping the word (see [smart suggestion chips](/wasi-master/wmkeyboard/wiki/smart/chips)). Commas separate more than one word. Clear the field and the tool stops offering itself this way.
 - **Match capitals**: off by default, so "camera", "Camera" and "CAMERA" all match. Turn it on and only the exact spelling in the field above counts. That's worth doing for a short trigger word that's also ordinary text.
 - **Reset to defaults**: only appears once you've edited the trigger words, and puts them back to "camera". Its subtitle shows what you'd be going back to.
 
@@ -88,7 +88,7 @@ The tool's own settings, split into two groups:
 
 **Feedback**
 - **Shutter sound**: on by default. Plays the camera click when a photo is taken.
-- **Haptics**: on by default. Vibrates on the shutter, the controls, and the timer countdown. It only gates feedback inside the panel itself. The final vibration when you tap Send is the keyboard's regular key-press haptic, controlled separately under [Typing → Feedback](/typing/feedback/).
+- **Haptics**: on by default. Vibrates on the shutter, the controls, and the timer countdown. It only gates feedback inside the panel itself. The final vibration when you tap Send is the keyboard's regular key-press haptic, controlled separately under [Typing → Feedback](/wasi-master/wmkeyboard/wiki/typing/feedback).
 
 ## Details & edge cases
 

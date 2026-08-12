@@ -22,7 +22,7 @@ Because each install gets a freshly generated local ID, an update is really dele
 
   
 
-Checksums (`sha256`) are optional for every addon type but one. A [plugin](/plugins/overview/) is executable code, so its manifest entry must carry a checksum or the install is refused outright. "Unverified" isn't a state code gets to be in the way a theme or a word list can.
+Checksums (`sha256`) are optional for every addon type but one. A [plugin](/wasi-master/wmkeyboard/wiki/plugins/overview) is executable code, so its manifest entry must carry a checksum or the install is refused outright. "Unverified" isn't a state code gets to be in the way a theme or a word list can.
 
 ## When things change underneath you
 
@@ -73,7 +73,7 @@ The Addons screen holds the addon subsystem's own settings, and they live in its
 Two related settings live elsewhere:
 
 - **Backup → Addon repositories** (on by default) controls whether your list of repository URLs is included when you export your settings. It only carries the addresses. The addons you've actually installed travel inside whichever section owns that content instead: a custom theme in the Themes section, an icon pack in the Icon packs section, and so on. Restoring a backup elsewhere brings your repositories back, but never a separate "installed addons" list.
-- **Tools › Plugins › Allow plugins** (off by default) gates plugin addons specifically. See [WM Keyboard plugins](/plugins/overview/). It's the one addon type where this setting blocks the *install* itself rather than only using the thing afterward. A `.wmplugin` downloaded while it's off is rejected, with a message pointing you to turn the setting on and try again.
+- **Tools › Plugins › Allow plugins** (off by default) gates plugin addons specifically. See [WM Keyboard plugins](/wasi-master/wmkeyboard/wiki/plugins/overview). It's the one addon type where this setting blocks the *install* itself rather than only using the thing afterward. A `.wmplugin` downloaded while it's off is rejected, with a message pointing you to turn the setting on and try again.
 
 ## How big an addon can be
 
@@ -94,7 +94,7 @@ Before any download starts, WM Keyboard also checks that your device has enough 
 
 - **Previews don't require installing.** Seven addon types can be previewed straight from the catalogue before you commit to installing: snippets, dictionaries, emoji keyword packs, key sounds, sound packs, sticker packs, and plugins. A plugin's preview exists for a different reason than the rest. It isn't there to help you judge the content. It's there so you can read what the thing is allowed to do before its code runs anywhere near your keyboard.
 - **Count caps are shared with locally-added content, not addon-specific.** The ceiling on how many fonts, icon packs, sticker packs, sounds, or plugins you can have applies to everything you've added, whether it came from an addon repository or was imported by hand. A plugin additionally has its own small cap on how much it can persist through its own storage, separate from the size of the plugin file itself.
-- **Repository files carry no executable code, with one exception.** Everything a repository publishes is read as data: a theme's colors, a dictionary's words, a sticker's image. The exception is a plugin, which is a script the [plugin sandbox](/plugins/security/) runs. Installing a non-plugin addon never runs anything.
-- **A killed download can resume.** The transfer asks the server for a byte range, so a partial file left behind when the app was killed mid-download is continued rather than refetched. It's the same range-request-and-partial-file approach the on-device AI model downloads use elsewhere in the app. An attempt that ends inside the app (finished, failed, or cancelled) deletes its partial file on the way out, so retrying after an error starts over. [Downloadable wordlists](/languages/dictionaries/) never resume at all: a dictionary download restarts from the top, since it's a capped stream that's deliberately cut off early and can't be resumed midway.
+- **Repository files carry no executable code, with one exception.** Everything a repository publishes is read as data: a theme's colors, a dictionary's words, a sticker's image. The exception is a plugin, which is a script the [plugin sandbox](/wasi-master/wmkeyboard/wiki/plugins/security) runs. Installing a non-plugin addon never runs anything.
+- **A killed download can resume.** The transfer asks the server for a byte range, so a partial file left behind when the app was killed mid-download is continued rather than refetched. It's the same range-request-and-partial-file approach the on-device AI model downloads use elsewhere in the app. An attempt that ends inside the app (finished, failed, or cancelled) deletes its partial file on the way out, so retrying after an error starts over. [Downloadable wordlists](/wasi-master/wmkeyboard/wiki/languages/dictionaries) never resume at all: a dictionary download restarts from the top, since it's a capped stream that's deliberately cut off early and can't be resumed midway.
 
-See [What are addons?](/addons/overview/) for the full list of addon types and the trust model behind them, and [Installing addons](/addons/installing/) for adding a repository and installing something for the first time.
+See [What are addons?](/wasi-master/wmkeyboard/wiki/addons/overview) for the full list of addon types and the trust model behind them, and [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing) for adding a repository and installing something for the first time.

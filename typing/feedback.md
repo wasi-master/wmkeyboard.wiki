@@ -76,7 +76,7 @@ All seven chips are on the settings screen. On the keyboard's own Sound & haptic
 
 Pick the Custom chip to reveal your installed sound library and an **Import a sound file (.mp3)** button that also accepts `.ogg` and `.wav`. A sound you haven't chosen falls back to the system click rather than staying silent, so a key press never goes unheard because a file went missing.
 
-You can grow that library two ways: import a file directly here, or install a key sound addon from an addon repository. Both land in the same list. See [Installing addons](/addons/installing/) for the general install flow. A key sound addon lands under **Key press → Sound style** and, like themes and layouts, offers to switch to it right after install.
+You can grow that library two ways: import a file directly here, or install a key sound addon from an addon repository. Both land in the same list. See [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing) for the general install flow. A key sound addon lands under **Key press → Sound style** and, like themes and layouts, offers to switch to it right after install.
 
 ## Sound packs
 
@@ -125,7 +125,7 @@ Sound and haptics settings are reachable straight from the keyboard, without ope
 
   ![The Sound & haptics toolbar panel, with the ringer warning banner shown.](@assets/screens/typing/sound-haptics-toolbar-panel.webp)
 
-No onboarding answer switches it on, not even "Show me everything", so if you finished the setup wizard you'll need to enable it from **Tools** first. Either way, drag it from the toolbox up onto the toolbar to pin it. See [The toolbar](/tools/overview/) for how pinning works.
+No onboarding answer switches it on, not even "Show me everything", so if you finished the setup wizard you'll need to enable it from **Tools** first. Either way, drag it from the toolbox up onto the toolbar to pin it. See [The toolbar](/wasi-master/wmkeyboard/wiki/tools/overview) for how pinning works.
 
 ## Options
 
@@ -149,13 +149,13 @@ No onboarding answer switches it on, not even "Show me everything", so if you fi
 | Sound style | Click |
 | Sound volume | 50% |
 
-Open the **Key press** tile on the settings home grid, or search "Key press" in settings search. For the field-by-field breakdown, including the key popup and the long-press editing shortcuts that share this screen, see [Key press settings](/reference/settings/keypress/).
+Open the **Key press** tile on the settings home grid, or search "Key press" in settings search. For the field-by-field breakdown, including the key popup and the long-press editing shortcuts that share this screen, see [Key press settings](/wasi-master/wmkeyboard/wiki/reference/settings/keypress).
 
 ## Details & edge cases
 
 - **You'll see a slimmed-down version of this during setup.** The onboarding wizard's "Typing feedback" page is three plain on/off switches: Key press haptics, Key press sound and Key popup. Turning either of the first two on plays what you just chose. Everything finer (the style chips, strength, per-event toggles, DND) lives only on the full settings screen.
 - **Fast typing won't feel like a smear.** Rapid presses coalesce with a short minimum gap between vibrations, so rollover typing still reads as distinct taps rather than one continuous buzz. The key sound skips that coalescing deliberately, since two clicks overlapping is not the problem two vibrations overlapping is.
-- **Power saving turns both off out of the box.** While [Power saving](/typing/power-saving/) is active, its **Key vibration** and **Key sounds** switches override whatever you've set here, and your choices come back the moment it deactivates. Both of those switches ship on, and each can be turned off on its own under **Tools / Power saving** if you would rather keep the buzz or the click while the battery is low.
+- **Power saving turns both off out of the box.** While [Power saving](/wasi-master/wmkeyboard/wiki/typing/power-saving) is active, its **Key vibration** and **Key sounds** switches override whatever you've set here, and your choices come back the moment it deactivates. Both of those switches ship on, and each can be turned off on its own under **Tools / Power saving** if you would rather keep the buzz or the click while the battery is low.
 - **Nothing on this page is edition-gated.** Haptics, key sounds and sound addons all work identically on the full and lite builds.
 
-See [Accessibility](/accessibility/overview/) for how touch feedback interacts with screen-reader use, and [Installing addons](/addons/installing/) for the general addon install flow that key sound packs go through.
+See [Accessibility](/wasi-master/wmkeyboard/wiki/accessibility/overview) for how touch feedback interacts with screen-reader use, and [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing) for the general addon install flow that key sound packs go through.

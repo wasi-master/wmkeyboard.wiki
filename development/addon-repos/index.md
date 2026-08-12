@@ -2,12 +2,12 @@ The format WM Keyboard uses to install themes, layouts, dictionaries, emoji keyw
 snippets, sticker packs, icon packs, fonts, emoji fonts, key sounds, sound packs and plugins
 from a URL the user pastes in.
 
-[Repository format](/development/addon-repos/repo-format/) - The published spec: what a repository author writes.
-[JSON Schema](/schemas/wmkeyboard-repo.schema.json) - Draft 2020-12 schema for wmkeyboard-repo.json. Point $schema at it for IDE validation.
-[Client design](/development/addon-repos/client-design/) - How this app fetches, verifies and installs an addon, on the client side.
+[Repository format](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/development/addon-repos/repo-format) - The published spec: what a repository author writes.
+[JSON Schema](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/schemas/wmkeyboard-repo.schema.json) - Draft 2020-12 schema for wmkeyboard-repo.json. Point $schema at it for IDE validation.
+[Client design](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/development/addon-repos/client-design) - How this app fetches, verifies and installs an addon, on the client side.
 
 For the user-facing view of the same system, see the
-[Addons section](/addons/overview/).
+[Addons section](/wasi-master/wmkeyboard/wiki/addons/overview).
 
 ## Where the canonical copies live
 
@@ -36,5 +36,5 @@ The mirror exists so the spec is readable alongside the code that implements it
 ## Implementation
 
 Client code lives in [`:core:addons`](https://github.com/wasi-master/wmkeyboard/tree/main/core/addons) (data layer) and [`:feature:addons`](https://github.com/wasi-master/wmkeyboard/tree/main/feature/addons) (install/reconcile/download).
-The install dispatch table in [Client design §5](/development/addon-repos/client-design/) maps each addon type to the importer that
+The install dispatch table in [Client design §5](/wasi-master/wmkeyboard/wiki/development/addon-repos/client-design) maps each addon type to the importer that
 handles it. Most of those importers already existed for local file import.

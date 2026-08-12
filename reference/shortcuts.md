@@ -1,4 +1,4 @@
-This is the flattened, all-in-one-table version of what a physical keyboard can do in WM Keyboard: the leader key that opens tools, every default letter binding, and the keys that drive an open panel. For the walkthrough with explanations of each setting, see [Hardware keyboards](/typing/hardware-keyboard/).
+This is the flattened, all-in-one-table version of what a physical keyboard can do in WM Keyboard: the leader key that opens tools, every default letter binding, and the keys that drive an open panel. For the walkthrough with explanations of each setting, see [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard).
 
   
 
@@ -70,7 +70,7 @@ Letters against digits, so the two pools cannot collide and editing one row neve
 | <KeyCap>Ctrl</KeyCap>+<KeyCap>Shift</KeyCap>+<KeyCap>Space</KeyCap> | Step back |
 | The dedicated 🌐 / language key, if your keyboard has one | Switch to the next layout |
 
-Keep <KeyCap>Ctrl</KeyCap> held and each press of <KeyCap>Space</KeyCap> walks a list on screen. Release <KeyCap>Ctrl</KeyCap> to commit whatever is highlighted, or press <KeyCap>Esc</KeyCap> to cancel. A quick tap and release is just a one-step switch. With only one layout enabled the chord falls through to the app untouched, so nothing is stolen for a switch that has nowhere to go. <KeyCap>Meta</KeyCap>+<KeyCap>Space</KeyCap> is left alone on purpose: that one belongs to Android's own keyboard rotation. The dedicated language key is claimed whatever this setting says, since no app wants it. See [Hardware keyboards](/typing/hardware-keyboard/) for the walkthrough.
+Keep <KeyCap>Ctrl</KeyCap> held and each press of <KeyCap>Space</KeyCap> walks a list on screen. Release <KeyCap>Ctrl</KeyCap> to commit whatever is highlighted, or press <KeyCap>Esc</KeyCap> to cancel. A quick tap and release is just a one-step switch. With only one layout enabled the chord falls through to the app untouched, so nothing is stolen for a switch that has nowhere to go. <KeyCap>Meta</KeyCap>+<KeyCap>Space</KeyCap> is left alone on purpose: that one belongs to Android's own keyboard rotation. The dedicated language key is claimed whatever this setting says, since no app wants it. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard) for the walkthrough.
 
 ## macOS shortcuts
 
@@ -141,7 +141,7 @@ WM Keyboard doesn't reimplement the app's editing shortcuts. Any <KeyCap>Ctrl</K
 
 Three settings are the exceptions, and each says so on its own row. **Ctrl + number opens a toolbar tool** claims <KeyCap>Ctrl</KeyCap>+<KeyCap>1</KeyCap> through <KeyCap>Ctrl</KeyCap>+<KeyCap>0</KeyCap>, on by default. **Ctrl+Space changes the language** claims <KeyCap>Ctrl</KeyCap>+<KeyCap>Space</KeyCap> and <KeyCap>Ctrl</KeyCap>+<KeyCap>Shift</KeyCap>+<KeyCap>Space</KeyCap>, on by default, and only while you have two or more layouts enabled. **macOS shortcuts** claims the Command and Option chords in the table above, off by default. Nothing else is intercepted.
 
-The physical-key behavior WM Keyboard adds on top is all on this page: the leader and its picker, <KeyCap>Esc</KeyCap> closing an open panel, the focus ring, and the suggestion hotkeys. They work regardless of the **Process the physical keys** toggle, since none of them touch typed text. That toggle only governs typing itself. See [Hardware keyboards](/typing/hardware-keyboard/#typing-on-a-physical-keyboard) for what typing on a physical keyboard does and doesn't intercept.
+The physical-key behavior WM Keyboard adds on top is all on this page: the leader and its picker, <KeyCap>Esc</KeyCap> closing an open panel, the focus ring, and the suggestion hotkeys. They work regardless of the **Process the physical keys** toggle, since none of them touch typed text. That toggle only governs typing itself. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard/#typing-on-a-physical-keyboard) for what typing on a physical keyboard does and doesn't intercept.
 
 ## Options
 
@@ -182,4 +182,4 @@ With **Volume keys move the cursor** on, volume down and up move the text cursor
 - **No edition split for the mechanism itself.** The leader, the default 25-letter table and panel navigation work identically on full and lite builds. Only the five tools gated to  (handwriting, the three scanners, and grammar checking) are absent from the picker on lite, the same as everywhere else in the app.
 - **Presence detection is automatic.** WM Keyboard notices a physical keyboard attaching and detaching through the system's own configuration; nothing here needs to be told which mode it's in.
 
-For the full explanation of every setting on this page, plus what typing itself does and doesn't do on a physical keyboard, see [Hardware keyboards](/typing/hardware-keyboard/). For the toolbar setting that hides the key grid whenever a keyboard is attached, see [Appearance settings](/reference/settings/appearance/).
+For the full explanation of every setting on this page, plus what typing itself does and doesn't do on a physical keyboard, see [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard). For the toolbar setting that hides the key grid whenever a keyboard is attached, see [Appearance settings](/wasi-master/wmkeyboard/wiki/reference/settings/appearance).

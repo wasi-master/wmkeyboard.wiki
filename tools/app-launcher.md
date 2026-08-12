@@ -6,7 +6,7 @@ It's handy mid-conversation: someone asks for a booking reference, you hop to th
 
 ## Opening the panel
 
-Open **Apps** from the [toolbar, or the toolbox](/tools/overview/) if you haven't pinned it. Typing `apps` or `launch` offers the tool on the suggestion strip too. On a hardware keyboard, use the [leader key](/reference/shortcuts/): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>J</KeyCap>.
+Open **Apps** from the [toolbar, or the toolbox](/wasi-master/wmkeyboard/wiki/tools/overview) if you haven't pinned it. Typing `apps` or `launch` offers the tool on the suggestion strip too. On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/reference/shortcuts): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>J</KeyCap>.
 
 ## The grid
 
@@ -29,7 +29,7 @@ This works without any special permission. The keyboard sees the same launcher l
 The screen opens with the two rows every tool has, plus the keyword group that only the tools you can summon by typing carry. The app launcher is one of them:
 
 - **Enabled**: which way this starts depends on how you answered the setup wizard. The app launcher is only in the "show me everything" starter set, so the two simpler answers leave it off until you turn it on here.
-- **Icon colour**: only shown while [colorful tool icons](/reference/settings/tools/) is on globally (it is by default). It overrides this tool's icon colour, a deep purple out of the box.
+- **Icon colour**: only shown while [colorful tool icons](/wasi-master/wmkeyboard/wiki/reference/settings/tools) is on globally (it is by default). It overrides this tool's icon colour, a deep purple out of the box.
 - **Trigger words**: "apps, launch" to begin with, under a **Keyword shortcut** heading. A **Match capitals** toggle sits below it, off by default, and a **Reset to defaults** row turns up once you've edited the words.
 
 Then the launcher's own group:

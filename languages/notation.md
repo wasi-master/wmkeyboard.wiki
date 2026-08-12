@@ -1,4 +1,4 @@
-Four entries in the language catalogue are notation systems rather than spoken languages: musical notation, chorded braille, Morse code, and the International Phonetic Alphabet. Each behaves exactly like a language (its own layout, its own switch-ring slot, its own settings screen), but what you're typing is notation, not prose. [Fancy text](/languages/fancy-text/) is the one other entry that isn't a language, and it gets its own page.
+Four entries in the language catalogue are notation systems rather than spoken languages: musical notation, chorded braille, Morse code, and the International Phonetic Alphabet. Each behaves exactly like a language (its own layout, its own switch-ring slot, its own settings screen), but what you're typing is notation, not prose. [Fancy text](/wasi-master/wmkeyboard/wiki/languages/fancy-text) is the one other entry that isn't a language, and it gets its own page.
 
   
 
@@ -45,7 +45,7 @@ The pause between your last signal and the sequence committing is 750&nbsp;ms. I
 :::
 
 :::tip
-Try keying S, O, S as three consecutive letters. The strip has an opinion about it. See [Easter eggs](/reference/easter-eggs/#send-an-sos).
+Try keying S, O, S as three consecutive letters. The strip has an opinion about it. See [Easter eggs](/wasi-master/wmkeyboard/wiki/reference/easter-eggs/#send-an-sos).
 :::
 
 ## IPA
@@ -64,13 +64,13 @@ Unlike Music notation and Braille, IPA doesn't get a pinned font: it rides the L
 
 **Languages / Add language**
 
-None of the four are enabled on a fresh install. What you start with is read off your phone's own language list (see [What ships](/languages/overview/#what-ships)), and no phone language maps to a notation. To add one, open **Languages**. Tap **Add language**. Search for it by name: "music", "braille", "morse", or "ipa" each find their entry directly. You can also scroll to their native-glyph names (♪, ⠃⠗⠇, · − ·, IPA). Tap an unadded entry and its one layout is enabled immediately, then its own language screen opens. That's the same generic screen every language gets, with a **Layouts** toggle (just the one here) and an **Also suggest from** picker for blending in another enabled language's suggestions.
+None of the four are enabled on a fresh install. What you start with is read off your phone's own language list (see [What ships](/wasi-master/wmkeyboard/wiki/languages/overview/#what-ships)), and no phone language maps to a notation. To add one, open **Languages**. Tap **Add language**. Search for it by name: "music", "braille", "morse", or "ipa" each find their entry directly. You can also scroll to their native-glyph names (♪, ⠃⠗⠇, · − ·, IPA). Tap an unadded entry and its one layout is enabled immediately, then its own language screen opens. That's the same generic screen every language gets, with a **Layouts** toggle (just the one here) and an **Also suggest from** picker for blending in another enabled language's suggestions.
 
 None of the four gets a **Numerals** group. That group only appears for a language whose own digits aren't `0-9`, and all four use plain Latin digits, so there is nothing to choose and the group isn't drawn.
 
   
 
-Once enabled, a notation layout takes a slot in the normal switch ring exactly like any language: cycle to it with the <KeyCap>🌐</KeyCap> key or a spacebar swipe. See [Switching languages](/languages/switching/) for how the cycle itself works. Nothing about it changes for a notation layout. For the language catalogue in general (search, numerals, "also suggest from," and everything else every language screen shares), see [Languages overview](/languages/overview/).
+Once enabled, a notation layout takes a slot in the normal switch ring exactly like any language: cycle to it with the <KeyCap>🌐</KeyCap> key or a spacebar swipe. See [Switching languages](/wasi-master/wmkeyboard/wiki/languages/switching) for how the cycle itself works. Nothing about it changes for a notation layout. For the language catalogue in general (search, numerals, "also suggest from," and everything else every language screen shares), see [Languages overview](/wasi-master/wmkeyboard/wiki/languages/overview).
 
 There's no edition restriction on any of the four: all ship as ordinary bundled layout assets available in both Full and Lite.
 

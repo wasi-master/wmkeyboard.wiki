@@ -44,7 +44,7 @@ These are the sizes GitHub shows on the release page, so they match what you see
 
 4. Copy the APK to your device and install it.
 
-The build produces one APK per CPU architecture only when `wmkb.splitApks` is on, which is how the release APKs above are made. With the flag off, a release build packs all three architectures into one APK, and a debug build carries `arm64-v8a` alone. See [Building from source](/development/building/) for the full set of build flags.
+The build produces one APK per CPU architecture only when `wmkb.splitApks` is on, which is how the release APKs above are made. With the flag off, a release build packs all three architectures into one APK, and a debug build carries `arm64-v8a` alone. See [Building from source](/wasi-master/wmkeyboard/wiki/development/building) for the full set of build flags.
 
   
 
@@ -61,13 +61,13 @@ Both editions are the same keyboard. Same layouts, same prediction, same themes,
 
 Lite leaves out the ML Kit and Harper native libraries those features need, so its APK is far smaller: 8.25 MB against 63.2 MB for Full on `arm64-v8a`. Exact numbers shift as dependencies update. Pick Lite if you're short on storage, or if you don't need handwriting, scanning, grammar checking, offline voice or the local LLM. It gets you everything else for a fraction of the download.
 
-See [Full vs Lite](/start/editions/) for the complete feature comparison and how to tell which edition you're already running.
+See [Full vs Lite](/wasi-master/wmkeyboard/wiki/start/editions) for the complete feature comparison and how to tell which edition you're already running.
 
 ## Installing from the APK
 
 Android blocks installs from outside the Play Store by default. The first time you open the APK, Android shows an "install unknown apps" prompt. Grant the permission to whichever app you opened the file with (Files, a browser download, and so on), then continue. This is standard Android behavior, not anything WM Keyboard adds.
 
-Opening the app for the first time drops you straight into a short setup wizard rather than a home screen. See [Enable the keyboard](/start/setup/) for what each step does. Once you finish the wizard, it won't run again on later launches.
+Opening the app for the first time drops you straight into a short setup wizard rather than a home screen. See [Enable the keyboard](/wasi-master/wmkeyboard/wiki/start/setup) for what each step does. Once you finish the wizard, it won't run again on later launches.
 
 ## Updating and what carries over
 

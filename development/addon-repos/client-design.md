@@ -1,5 +1,5 @@
 How the app should fetch, resolve, validate and install addons from a repository.
-Companion to the [repository format](/development/addon-repos/repo-format/). Status: **implemented**. This page describes what the app does.
+Companion to the [repository format](/wasi-master/wmkeyboard/wiki/development/addon-repos/repo-format). Status: **implemented**. This page describes what the app does.
 
 Guiding principle: **reuse everything.** Every addon payload is already a native import
 format, so install = *download the file, hand it to the existing importer*. The only new
@@ -226,7 +226,7 @@ Rules this type does not share with the others:
   manifest alone. The script is never read to work out what a plugin claims it
   can do.
 
-Full detail: [the plugin sandbox](/plugins/security/).
+Full detail: [the plugin sandbox](/wasi-master/wmkeyboard/wiki/plugins/security).
 
 ## 8. Future work
 

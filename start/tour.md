@@ -8,10 +8,10 @@ The keyboard is built from a small set of stacked bars, plus the key area itself
 
 - **The top bar** does double duty as either the suggestion strip or the toolbar, never both at once. Before you type anything, and whenever there's nothing to suggest, it shows the toolbar. Once there are candidates, it shows those instead.
 - **The key area** fills the rest of the height with the current layout's keys. Opening almost any tool swaps this area out for that tool's panel. See [Panels replace the keys](#panels-replace-the-keys) below.
-- **A symbol row** (a strip of quick symbols like currency or arrows, with a set picker) is available but off by default. Turn it on from **Rows & bars / Symbol row**, and see [Rows & bars](/reference/settings/rows/) for the full set list.
-- **A dedicated emoji row** above the keys is also available but off by default. Switch it on from **Emoji / Emoji row**: **Button** adds a toolbar toggle that flips the top bar over to show emoji in place of suggestions, or **Own row** keeps it permanently visible. See [Emoji settings](/reference/settings/emoji/) for both modes.
+- **A symbol row** (a strip of quick symbols like currency or arrows, with a set picker) is available but off by default. Turn it on from **Rows & bars / Symbol row**, and see [Rows & bars](/wasi-master/wmkeyboard/wiki/reference/settings/rows) for the full set list.
+- **A dedicated emoji row** above the keys is also available but off by default. Switch it on from **Emoji / Emoji row**: **Button** adds a toolbar toggle that flips the top bar over to show emoji in place of suggestions, or **Own row** keeps it permanently visible. See [Emoji settings](/wasi-master/wmkeyboard/wiki/reference/settings/emoji) for both modes.
 
-Don't confuse this opt-in symbol *row* with the `?123` key, which cycles the whole key grid to a symbols layer, or with the Symbols *tool*, which opens a full-screen browser of the entire Unicode symbol catalog from the toolbox. All three are covered on their own pages: [Rows & bars](/reference/settings/rows/) for the row, [Tools overview](/tools/overview/) for the toolbox entry.
+Don't confuse this opt-in symbol *row* with the `?123` key, which cycles the whole key grid to a symbols layer, or with the Symbols *tool*, which opens a full-screen browser of the entire Unicode symbol catalog from the toolbox. All three are covered on their own pages: [Rows & bars](/wasi-master/wmkeyboard/wiki/reference/settings/rows) for the row, [Tools overview](/wasi-master/wmkeyboard/wiki/tools/overview) for the toolbox entry.
 
 ## Using the toolbar
 
@@ -23,13 +23,13 @@ Reading left to right, the toolbar has:
 2. A **Toolbox** button (the grid icon) that opens a grid of every tool you have enabled.
 3. Your **pinned tools**: the small set of tools that live directly on the bar.
 
-Out of the box a phone pins three tools: **Emoji**, **Clipboard**, and **Settings**. A tablet starts wider, with five on a small tablet (adding GIF and Voice) and seven on a large one (adding Translate and Text edit). See [Size & position](/typing/size-position/#on-a-tablet) for the tablet defaults.
+Out of the box a phone pins three tools: **Emoji**, **Clipboard**, and **Settings**. A tablet starts wider, with five on a small tablet (adding GIF and Voice) and seven on a large one (adding Translate and Text edit). See [Size & position](/wasi-master/wmkeyboard/wiki/typing/size-position/#on-a-tablet) for the tablet defaults.
 
 Everything else (GIFs, translation, the calculator, sensors, scanners, and dozens more) lives one tap away in the Toolbox grid, four columns wide and ordered roughly by how often people reach for each tool. The Toolbox's first-run hint explains the gesture. Hold a tool in the grid and drag it onto the toolbar to pin it. Drag a tool inside the grid to reorder it. Drag a pinned tool back down into the grid to unpin it.
 
   
 
-During onboarding you can widen this from a "Recommended" starter set to everything. That only changes which tools are *available* in the Toolbox. It adds nothing to the pinned bar. To keep more tools within one tap, drag them up yourself. See [Tools overview](/tools/overview/) for what each one does, and **Tools** to manage the enabled set later.
+During onboarding you can widen this from a "Recommended" starter set to everything. That only changes which tools are *available* in the Toolbox. It adds nothing to the pinned bar. To keep more tools within one tap, drag them up yourself. See [Tools overview](/wasi-master/wmkeyboard/wiki/tools/overview) for what each one does, and **Tools** to manage the enabled set later.
 
 ### Panels replace the keys
 
@@ -41,7 +41,7 @@ Tap a tool and the key area almost always becomes that tool's panel. The keyboar
 
 Long-press is the keyboard's "there's more here" gesture in a few different places:
 
-- **Keys with alternates** (most letters, and some punctuation) pop up a row of accented or related characters on long-press. A small corner mark hints which keys have alternates. Turn that hint off from [Key press settings](/reference/settings/keypress/).
+- **Keys with alternates** (most letters, and some punctuation) pop up a row of accented or related characters on long-press. A small corner mark hints which keys have alternates. Turn that hint off from [Key press settings](/wasi-master/wmkeyboard/wiki/reference/settings/keypress).
 - **The globe key** cycles to your next enabled layout on a tap. Long-press it instead to jump straight to the full language picker. A fresh install draws an emoji key in that slot rather than the globe. Turn **Emoji key instead of 🌐** off under **Layout & size / Bottom row keys** to get the globe back.
 - **Toolbar tools** respond to three gestures. A tap runs the tool. A hold that doesn't move opens that tool's own settings page. A hold that then drags picks the tool up to reorder, pin, or unpin it.
 - **Emoji** open a popup of skin-tone and gender variants on long-press, along with the emoji's name and a favorite toggle.
@@ -69,10 +69,10 @@ The settings app is a flat list of screens, one per section, grouped into six cl
 - **Data:** Privacy, Backup & restore
 - **About:** About
 
-Each screen is just a title and a back button. There's no deep nesting to get lost in. Every section here has a matching reference page under [Reference → Settings](/reference/settings/) with the exact options and defaults. This tour only covers where things live, not every switch.
+Each screen is just a title and a back button. There's no deep nesting to get lost in. Every section here has a matching reference page under [Reference → Settings](/wasi-master/wmkeyboard/wiki/reference/settings) with the exact options and defaults. This tour only covers where things live, not every switch.
 
 :::tip
 Long-press the WM Keyboard launcher icon on your home screen for shortcuts straight into Tools, Languages, AI chat and Themes. Handy if you tweak settings often.
 :::
 
-Handwriting, OCR, QR/document scanning, and grammar checking need native recognition libraries that only the full build links . Everything else on this tour is available in both editions , including all three default pinned tools, the toolbox, and every settings section. See [Editions](/start/editions/) for the full comparison.
+Handwriting, OCR, QR/document scanning, and grammar checking need native recognition libraries that only the full build links . Everything else on this tour is available in both editions , including all three default pinned tools, the toolbox, and every settings section. See [Editions](/wasi-master/wmkeyboard/wiki/start/editions) for the full comparison.

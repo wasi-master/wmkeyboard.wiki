@@ -1,6 +1,6 @@
 The dictionary behind completion and autocorrect is a `.wmdict` file: a memory-mapped, frequency-ranked trie compiled from a plain-text wordlist. It isn't the only word source (the learned lexicon is JSON, and imported custom lists are packed into a trie in memory at load), but it is the one that ships in the APK and the one every download produces. This page covers the compiler that builds them, the format itself, where the wordlists come from, and how to add or improve one.
 
-For the user-facing side of this (the per-language download screen, size tiers, and custom-dictionary import), see [Downloadable dictionaries](/languages/dictionaries/). This page is about the pipeline behind it.
+For the user-facing side of this (the per-language download screen, size tiers, and custom-dictionary import), see [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/languages/dictionaries). This page is about the pipeline behind it.
 
 ## From text file to binary trie
 
@@ -8,7 +8,7 @@ A `.wmdict` starts life as a plain-text wordlist, one entry per line, `word<spac
 
 `tools/dictc` is the compiler: a small JVM command-line tool, `dictc <srcDir> <outDir>`, that reads every `*.txt` in `srcDir` and writes a matching `<name>.wmdict` to `outDir`. Its own code is just that `Main.kt` entry point. The trie-building logic isn't a separate reimplementation. `build.gradle.kts` adds `core/prediction`'s source directory as an extra Kotlin source directory (Gradle's `srcDir`, not a symlink) and filters it down to the six files it actually needs: `Trie.kt`, `TrieWalker.kt`, `TrieCompleter.kt`, `PackedTrie.kt`, `PackedTrieCodec.kt` and `DictionaryLoader.kt`. So the writer and the runtime reader are literally the same code. The build's own comment on this: "one implementation, so the emitted bytes can never drift from what `MappedTrie`/`PackedTrieCodec` read."
 
-You never invoke `dictc` by hand for a normal build. `app/build.gradle.kts` registers it as the `compileBundledDictionaries` task, which runs `dictc` over `app/dictionaries-src/*.txt` through `javaexec` and wires its output into **every build variant's** generated assets. That includes both `full` and `lite`, since the dictionary source doesn't change between flavors. The result lands under the APK's assets at `dictionaries/<name>.wmdict`, which is what `DictionaryStore` opens by name at runtime. See [building from source](/development/building/#details--edge-cases) for the rest of the build wiring.
+You never invoke `dictc` by hand for a normal build. `app/build.gradle.kts` registers it as the `compileBundledDictionaries` task, which runs `dictc` over `app/dictionaries-src/*.txt` through `javaexec` and wires its output into **every build variant's** generated assets. That includes both `full` and `lite`, since the dictionary source doesn't change between flavors. The result lands under the APK's assets at `dictionaries/<name>.wmdict`, which is what `DictionaryStore` opens by name at runtime. See [building from source](/wasi-master/wmkeyboard/wiki/development/building/#details--edge-cases) for the rest of the build wiring.
 
 Only two languages are bundled this way today: `app/dictionaries-src/en.txt` (17,217 word entries) and `bn.txt` (20,645 word entries). To add a word or adjust a frequency in either one, edit the `.txt` file and rebuild. No code changes, no manual compile step.
 
@@ -20,7 +20,7 @@ Only two languages are bundled this way today: `app/dictionaries-src/en.txt` (17
 
 The format itself carries no compression. That happens one layer up: the APK deflates bundled `.wmdict` assets the ordinary way, and the download pipeline inflates a `.gz` wordlist before writing it into this format. A `.wmdict` on disk is always raw.
 
-Full byte-level layout: [file formats reference](/reference/file-formats/).
+Full byte-level layout: [file formats reference](/wasi-master/wmkeyboard/wiki/reference/file-formats).
 
 ## The downloadable catalog
 
@@ -38,13 +38,13 @@ There are three distinct paths, depending on which dictionary you mean:
 
 1. **The two bundled lists (English, Bangla).** Edit `app/dictionaries-src/en.txt` or `bn.txt` directly, in the same `word<space>frequency` format as everywhere else. Then rebuild. `compileBundledDictionaries` regenerates the `.wmdict` automatically, so there's no separate compile step to remember.
 2. **The 332-language downloadable catalog.** This data lives in the separate `wmkeyboard-data` repository, not in this codebase. `DictionaryCatalog.kt` only holds the metadata table (id, repo code, sizes) describing it. Regenerating that table against a fresh repo checkout is a manual or scripted process outside this repo.
-3. **Any other language, without touching either repo.** A user can import their own word list, whether a Hunspell `.dic`, a frequency list or a plain word column, from **Typing / Custom dictionaries** (also reachable from a language's own Dictionary screen). Files land at `filesDir/dictionaries/<langId>/<name>.txt`, capped at 32&nbsp;MiB each, and they stack additively. Several imported lists can sit under one language, and for English and Bangla they layer on top of the bundled list rather than replacing it. This is the fastest way to get real completions for a language with no bundled or downloadable dictionary. See [Downloadable dictionaries → Options](/languages/dictionaries/#options) for the user-facing details.
+3. **Any other language, without touching either repo.** A user can import their own word list, whether a Hunspell `.dic`, a frequency list or a plain word column, from **Typing / Custom dictionaries** (also reachable from a language's own Dictionary screen). Files land at `filesDir/dictionaries/<langId>/<name>.txt`, capped at 32&nbsp;MiB each, and they stack additively. Several imported lists can sit under one language, and for English and Bangla they layer on top of the bundled list rather than replacing it. This is the fastest way to get real completions for a language with no bundled or downloadable dictionary. See [Downloadable dictionaries → Options](/wasi-master/wmkeyboard/wiki/languages/dictionaries/#options) for the user-facing details.
 
-There's no `CONTRIBUTING.md` or issue template in this repo yet. See [contributing](/development/contributing/) for what does exist around proposing a change.
+There's no `CONTRIBUTING.md` or issue template in this repo yet. See [contributing](/wasi-master/wmkeyboard/wiki/development/contributing) for what does exist around proposing a change.
 
 ## Emoji keyword pack generation
 
-Emoji search and suggestions have their own per-language dictionary pipeline: same shape, different codec (`EmojiDictCodec`, not `PackedTrieCodec`). See [Emoji customization](/emoji/customization/) for the user-facing download UI. Two scripts in `tools/emoji/` generate that data:
+Emoji search and suggestions have their own per-language dictionary pipeline: same shape, different codec (`EmojiDictCodec`, not `PackedTrieCodec`). See [Emoji customization](/wasi-master/wmkeyboard/wiki/emoji/customization) for the user-facing download UI. Two scripts in `tools/emoji/` generate that data:
 
 - **`export_keyword_pack.py`** converts a CLDR language's hand-translated emoji annotations into the app's importable keyword-pack TSV format (`emoji<TAB>keyword,keyword,...<TAB>name`). It cross-references the app's own emoji catalog, so it only emits entries for emoji the app actually carries. CLDR already has annotations for roughly 100 languages, so producing a pack for any of them is a format conversion rather than a translation job.
 - **`generate_dict_catalog.py`** regenerates `EmojiDictCatalog.kt` from the `wmkeyboard-data` repo tree. It walks the tree for `data/<code>/<code>_emoji.json.gz` files and writes the Kotlin table between two markers. (`--check` verifies without writing; `--tree` reads a saved API tree to dodge GitHub rate limits.)
@@ -59,5 +59,5 @@ The rest of the directory does a different job from anything else on this page: 
 - **One compile task feeds both flavors.** `compileBundledDictionaries` isn't per-variant. It runs once and its output is wired into every build variant's generated assets, since `full` and `lite` read identical dictionary data.
 - **A corrupt or partial `.wmdict` degrades silently.** `MappedTrie.open()` returns `null` on a bad magic number, wrong version or truncated file instead of throwing, so a failed or interrupted download leaves that word source empty rather than crashing the input method.
 - **Downloaded and custom dictionaries are additive, never exclusive.** They live in separate on-disk trees (`filesDir/dict/` and `filesDir/dictionaries/`), and `CompositeWordSource` reads from all of them at once for a language, keeping each word's highest frequency across sources.
-- **Direct boot only ever sees the bundled pair.** The `dict/bundled/` copies are extracted from the APK into device-protected storage, which exposes nothing user-specific, so they're available before the user unlocks the device. Downloaded and custom dictionaries live behind the credential, so they aren't there yet in that window. See [architecture → direct boot](/development/architecture/#direct-boot) for the fuller picture.
+- **Direct boot only ever sees the bundled pair.** The `dict/bundled/` copies are extracted from the APK into device-protected storage, which exposes nothing user-specific, so they're available before the user unlocks the device. Downloaded and custom dictionaries live behind the credential, so they aren't there yet in that window. See [architecture → direct boot](/wasi-master/wmkeyboard/wiki/development/architecture/#direct-boot) for the fuller picture.
 - **Catalog sizes and counts are hints, not checksums.** `DictionaryCatalog`'s word counts and compressed sizes are display and progress values, generated against a point-in-time snapshot of the data repo. Drift against a newer repo state is expected and harmless.

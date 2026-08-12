@@ -14,7 +14,7 @@ features run on Google's ML Kit, which reports its own diagnostics to Google.
 
 If you installed from **F-Droid**, you have the lite edition, which ships none
 of those, and no ML Kit, Play library or Google sign-in code at all. Read
-[Privacy policy (F-Droid edition)](/privacy/policy-fdroid/) instead. The app
+[Privacy policy (F-Droid edition)](/wasi-master/wmkeyboard/wiki/privacy/policy-fdroid) instead. The app
 tells you which one you have under About: the version line names the edition.
 :::
 
@@ -86,9 +86,9 @@ only while you are actively using it:
 
 Three of these can fire without you opening a tool under default settings: the
 currency smart chip, automatic language data downloads, and the dictionary
-tool's look-up-at-cursor. Each has its own switch. [Network policy](/privacy/network/)
+tool's look-up-at-cursor. Each has its own switch. [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network)
 documents every one of these in full, including what is cached and for how
-long, and [Permissions](/privacy/permissions/) covers what each Android
+long, and [Permissions](/wasi-master/wmkeyboard/wiki/privacy/permissions) covers what each Android
 permission is for.
 
 When you use one of these tools, your data is handled by that service under
@@ -102,7 +102,7 @@ local storage, a cloud drive you connect, or a WebDAV server you run. By
 default the file is plain JSON. Turn on a backup passphrase and it is
 encrypted with AES-GCM under a PBKDF2-derived key. Nothing is uploaded
 anywhere by default and no copy is sent to the developer. See
-[Backup and restore](/privacy/backup/).
+[Backup and restore](/wasi-master/wmkeyboard/wiki/privacy/backup).
 
 ## Children
 
@@ -141,7 +141,7 @@ The first and the third are specific to this edition: the F-Droid build has no
 ML Kit, no Play libraries and no Google sign-in compiled into it at all.
 Downloadable fonts are the exception, since that request goes to a system
 provider rather than to code the app bundles, so the lite build makes it too.
-See [Privacy policy (F-Droid edition)](/privacy/policy-fdroid/).
+See [Privacy policy (F-Droid edition)](/wasi-master/wmkeyboard/wiki/privacy/policy-fdroid).
 
 ## Other third-party components
 

@@ -38,18 +38,18 @@ it.
 The AI panel's **Report** button is the one row that quotes your own text
 without any network of its own. It opens a draft in your mail app holding
 the generation and the text it ran on, and you read and send it, or don't.
-See [Reporting a result](/tools/ai/#reporting-a-result).
+See [Reporting a result](/wasi-master/wmkeyboard/wiki/tools/ai/#reporting-a-result).
 
 A few of these are worth calling out. GIF and sticker search fetch a
 trending feed the instant you open the panel, before you've typed anything.
-See [GIFs](/emoji/gifs/) for that behavior in full. Currency and weather are
+See [GIFs](/wasi-master/wmkeyboard/wiki/emoji/gifs) for that behavior in full. Currency and weather are
 the two tools that touch the network without you typing a query first.
 Neither sends anything you typed. Currency pulls a public rate table and
 converts locally, and weather sends only the location you already saved or
 searched. Voice typing's network path isn't literally WM Keyboard's own HTTP
 code, since it's Android's `SpeechRecognizer` used as a silent fallback, but
-audio still leaves the device that way. See [Voice typing](/tools/voice/)
-for the full breakdown, or [Offline voice (Whisper)](/tools/whisper/) for
+audio still leaves the device that way. See [Voice typing](/wasi-master/wmkeyboard/wiki/tools/voice)
+for the full breakdown, or [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/tools/whisper) for
 the fully on-device alternative.
 
 **Photo backgrounds** are not a toolbox tool, but they do reach the network,
@@ -64,14 +64,14 @@ background** is the one part that fetches without you watching. It tops up a
 small set of photos as the keyboard closes, never while you type, and skips
 that entirely while the device is locked, under power saving, on mobile data
 unless you allow it, and when High contrast keys is on. See
-[Online photos and rotation](/themes/online-photos/).
+[Online photos and rotation](/wasi-master/wmkeyboard/wiki/themes/online-photos).
 
 Everything else in the toolbox is offline by design: OCR, QR/barcode
 scanning, document scanning, the calculator, unit converter, symbols picker,
 password generator, QR code generation, grammar and spell-check, the camera
 tool, and every calendar/alt-calendar/qibla/moon-phase/solar-time feature.
-See [Scanner](/tools/scanner/#options) and
-[Utility tools](/tools/utilities/#details--edge-cases) for their own
+See [Scanner](/wasi-master/wmkeyboard/wiki/tools/scanner/#options) and
+[Utility tools](/wasi-master/wmkeyboard/wiki/tools/utilities/#details--edge-cases) for their own
 confirmations of that.
 
 ## The services behind them
@@ -84,7 +84,7 @@ precise about which one you're using. With no key, WM Keyboard calls
 translate extensions use. That's fine for personal volumes, but it's
 rate-limited and carries no uptime guarantee. Add a Cloud Translation API
 key and it switches to `translation.googleapis.com`, the official, billed
-Google Cloud API. See [Translate](/tools/translate/#options) for that switch
+Google Cloud API. See [Translate](/wasi-master/wmkeyboard/wiki/tools/translate/#options) for that switch
 in detail.
 
 The full set of third-party hosts a WM Keyboard install can reach, beyond
@@ -110,7 +110,7 @@ what's already in the table above:
   to loop in the popup, then fetches the full GIF when you tap Send. Nothing
   about you goes with either request. It only happens when Animated emoji is
   on and you're in a field that accepts images. See
-  [Animated emoji](/emoji/picker/#animated-emoji).
+  [Animated emoji](/wasi-master/wmkeyboard/wiki/emoji/picker/#animated-emoji).
 - **Google's downloadable-font provider (`com.google.android.gms.fonts`)**
   supplies the Noto face the keyboard draws every non-Latin script in, and
   the **Noto Color Emoji** font choice arrives the same way. Play services
@@ -126,15 +126,15 @@ what's already in the table above:
   `graph.microsoft.com`), or the S3, WebDAV or FTP server whose address you
   typed in yourself. Backups are off until you pick a destination, so none of
   these are contacted on a fresh install. What travels is your settings file
-  and nothing else. See [Backup & restore](/privacy/backup/).
+  and nothing else. See [Backup & restore](/wasi-master/wmkeyboard/wiki/privacy/backup).
 - **Whatever addon repository you add.** Two are pre-added the first time you
   open the Addons screen, the two named above, but adding a reference doesn't
-  fetch anything by itself. See [Installing addons](/addons/installing/) for
+  fetch anything by itself. See [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing) for
   when a repo actually gets contacted.
 - **Ollama and LM Studio** are whatever address you point them at, with no
   fixed host. Traffic to a self-hosted server is plain HTTP, and the app
   allows cleartext traffic app-wide to support it, so keep that server on a
-  network you trust. See [AI tools](/tools/ai/#self-hosted-servers) for the
+  network you trust. See [AI tools](/wasi-master/wmkeyboard/wiki/tools/ai/#self-hosted-servers) for the
   full setup.
 
 None of these services receive anything from WM Keyboard beyond the single
@@ -155,7 +155,7 @@ OpenAI-compatible service you pointed it at wants) plus its Hugging Face
 token for gated on-device models. Leave any of them blank and that tool
 either falls back to a free endpoint (Translate) or shows a "needs an API
 key" state (GIF, search, AI). See each tool's own page under
-[Tools](/tools/overview/) for exactly where its field lives.
+[Tools](/wasi-master/wmkeyboard/wiki/tools/overview) for exactly where its field lives.
 
 Every key you enter lives in the same place as the rest of your settings: a
 plain, unencrypted Android DataStore preferences file, protected by Android's
@@ -165,7 +165,7 @@ adds on top.
 Keys are excluded from a manual backup export unless you turn on **Include
 API keys**, and from Android's own device backup path they're excluded
 unconditionally. See
-[Secrets stay out by default](/privacy/backup/#secrets-stay-out-by-default)
+[Secrets stay out by default](/wasi-master/wmkeyboard/wiki/privacy/backup/#secrets-stay-out-by-default)
 for the full export mechanics, including the exact warning text the app
 shows you.
 
@@ -185,11 +185,11 @@ some are.
 
 | Download | Source | Integrity check | Confirms before using mobile data? |
 |---|---|---|---|
-| Dictionaries and wordlists | the project's GitHub data repository | none beyond the gzip stream's own format check | Only from the "download everything for this language" button, which asks while [Data saver](/privacy/data-saver/)'s **Downloads** row is set to *Ask each time* (the default) |
+| Dictionaries and wordlists | the project's GitHub data repository | none beyond the gzip stream's own format check | Only from the "download everything for this language" button, which asks while [Data saver](/wasi-master/wmkeyboard/wiki/privacy/data-saver)'s **Downloads** row is set to *Ask each time* (the default) |
 | Emoji keyword packs | same data repository | none beyond decode success | Same button, same setting |
 | CJK conversion tables (pinyin, kana, stroke, cangjie, jyutping) | same data repository | **SHA-256 verified** before the file is used | No |
-| Offline Whisper speech models | Hugging Face | no checksum, a file-size floor only | Yes, around 150 MB. See [Offline voice (Whisper)](/tools/whisper/#downloading-and-managing-models) |
-| On-device AI models | Hugging Face, per model | no checksum, a file-size floor only | Yes, at 500 MB. See [AI tools](/tools/ai/#local-models) |
+| Offline Whisper speech models | Hugging Face | no checksum, a file-size floor only | Yes, around 150 MB. See [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/tools/whisper/#downloading-and-managing-models) |
+| On-device AI models | Hugging Face, per model | no checksum, a file-size floor only | Yes, at 500 MB. See [AI tools](/wasi-master/wmkeyboard/wiki/tools/ai/#local-models) |
 | Addons (themes, icon packs, plugins, sounds, layouts, sticker packs) | whichever repository you added | **SHA-256 verified when the manifest supplies one**, and mandatory for plugins specifically, since they run code | No |
 | Addon repository manifests themselves | the repository URL you added | none: it's the trust root, so there's nothing to check it against. Capped at a fixed size instead | No |
 
@@ -198,7 +198,7 @@ verification. Wordlists, emoji packs, Whisper models, and on-device AI
 models rely on HTTPS transport integrity plus a basic size check rather than
 a checksum. That's worth knowing if you're deciding how much to trust a
 third-party addon repository versus the project's own data feed. See
-[Installing addons](/addons/installing/#where-each-type-lands) for how
+[Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing/#where-each-type-lands) for how
 that mandatory plugin checksum is enforced.
 
 ## Google components, and what they report
@@ -244,7 +244,7 @@ never asks anybody anything.
   happen without you asking for them: clipboard link previews, QR scan link
   previews, and the dictionary's look-up-on-selection. Every tool you open
   by hand keeps working normally, translate, search and AI included. See
-  [Power saving](/typing/power-saving/#what-gets-dropped) for the complete
+  [Power saving](/wasi-master/wmkeyboard/wiki/typing/power-saving/#what-gets-dropped) for the complete
   list of what else it drops.
 
 **Data saver**
@@ -256,7 +256,7 @@ never asks anybody anything.
   happen on their own default to off, and the ones you start yourself
   default to asking, so a GIF grid on mobile data explains itself and offers
   a **Use mobile data** button rather than coming up empty. See
-  [Data saver](/privacy/data-saver/) for the full table.
+  [Data saver](/wasi-master/wmkeyboard/wiki/privacy/data-saver) for the full table.
 
 There's no single "airplane mode for the keyboard" switch beyond those.
 The closest equivalent is turning off every networked tool individually, or
@@ -273,7 +273,7 @@ place.
   the moment you press one. That covers the deliberate half. It leaves out
   the things that fetch on their own (currency chips, language data, link
   previews) and the download screens, which is what this page adds. See
-  [Data collection](/privacy/data/#details--edge-cases) for the same note
+  [Data collection](/wasi-master/wmkeyboard/wiki/privacy/data/#details--edge-cases) for the same note
   read from the storage side.
 - **AI's default provider needs a key before it does anything.** Claude
   (Anthropic) is the pre-selected provider chip, but with a blank key, so
@@ -303,6 +303,6 @@ place.
   quietly upgraded. The two places a plain address is your own choice are the
   self-hosted AI server and an S3 backup endpoint you type with `http://`.
 
-See [Data collection](/privacy/data/) for what the keyboard learns from you
-locally, and [Backup & restore](/privacy/backup/) for how API keys and the
+See [Data collection](/wasi-master/wmkeyboard/wiki/privacy/data) for what the keyboard learns from you
+locally, and [Backup & restore](/wasi-master/wmkeyboard/wiki/privacy/backup) for how API keys and the
 rest of your settings move between devices.

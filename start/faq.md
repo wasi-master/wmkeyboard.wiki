@@ -2,21 +2,21 @@ Quick answers to the questions people ask before they've read anything else. Eac
 
 ## Is anything sent to the cloud?
 
-No, not by default, and not for typing itself. WM Keyboard's prediction, autocorrect, gesture typing, and dictionaries all run entirely on your device, and there's no analytics SDK anywhere in the app. The one exception worth knowing is Google's ML Kit, which handwriting, OCR and QR/document scanning are built on: it reports its own diagnostics to Google while you use those features, never anything you typed. See [Privacy at a glance](/privacy/overview/).
+No, not by default, and not for typing itself. WM Keyboard's prediction, autocorrect, gesture typing, and dictionaries all run entirely on your device, and there's no analytics SDK anywhere in the app. The one exception worth knowing is Google's ML Kit, which handwriting, OCR and QR/document scanning are built on: it reports its own diagnostics to Google while you use those features, never anything you typed. See [Privacy at a glance](/wasi-master/wmkeyboard/wiki/privacy/overview).
 
-What does need the internet is a handful of optional toolbar tools that are online services by nature: weather (Open‑Meteo), the dictionary look‑up, translate, currency conversion, Wikipedia, GIF/sticker search (KLIPY, GIPHY), and web/image search (Brave, Google), plus any AI tool you set up with your own API key. Almost all of them make a request only when you open and use the tool. Link previews are the one opt‑in exception. Turn that on and copying a URL anywhere on the device, or scanning a QR code, fetches the page title in the background without any WM Keyboard tool being open. It's off by default, and Power saving can drop it along with the other background network fetches. See [Network policy](/privacy/network/) for the full tool‑by‑tool breakdown of what gets sent where.
+What does need the internet is a handful of optional toolbar tools that are online services by nature: weather (Open‑Meteo), the dictionary look‑up, translate, currency conversion, Wikipedia, GIF/sticker search (KLIPY, GIPHY), and web/image search (Brave, Google), plus any AI tool you set up with your own API key. Almost all of them make a request only when you open and use the tool. Link previews are the one opt‑in exception. Turn that on and copying a URL anywhere on the device, or scanning a QR code, fetches the page title in the background without any WM Keyboard tool being open. It's off by default, and Power saving can drop it along with the other background network fetches. See [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for the full tool‑by‑tool breakdown of what gets sent where.
 
   
 
 **Privacy**
 
-This screen also controls learning, incognito, and Android's own backup. See [Where are my learned words stored?](#where-are-my-learned-words-stored-and-how-do-i-wipe-them) below, and [Your data on device](/privacy/data/) for the complete inventory of what's stored and where.
+This screen also controls learning, incognito, and Android's own backup. See [Where are my learned words stored?](#where-are-my-learned-words-stored-and-how-do-i-wipe-them) below, and [Your data on device](/wasi-master/wmkeyboard/wiki/privacy/data) for the complete inventory of what's stored and where.
 
 ## Why does Android warn me when I enable the keyboard?
 
 Because that warning is standard Android behavior for *any* third‑party keyboard. WM Keyboard doesn't add it and can't turn it off. Every input method has to see everything you type in order to work at all, Gboard and SwiftKey included, so the system shows a generic "this input method may be able to collect the text you type" notice the first time you turn on a keyboard that didn't come with the phone. None of that dialog's wording is WM Keyboard's. It belongs to Android's own Settings app.
 
-Tapping "Enable keyboard" during setup opens Android's input method settings directly, which is where that warning lives. See [Enable the keyboard](/start/setup/) for the full setup flow. What happens to your typing once the keyboard *is* enabled is the previous question's answer. Your typing never leaves the device, and the rest is limited to the optional online tools and the opt-in link-preview fetch already covered above.
+Tapping "Enable keyboard" during setup opens Android's input method settings directly, which is where that warning lives. See [Enable the keyboard](/wasi-master/wmkeyboard/wiki/start/setup) for the full setup flow. What happens to your typing once the keyboard *is* enabled is the previous question's answer. Your typing never leaves the device, and the rest is limited to the optional online tools and the opt-in link-preview fetch already covered above.
 
 ## Does it use much battery or memory?
 
@@ -26,7 +26,7 @@ Nothing runs in the background out of the box. The keyboard is a normal Android 
 
 If you're on a storage- or RAM-constrained device, two things help further:
 
-- **Lite edition** drops the ML Kit, Harper, and LiteRT native libraries behind handwriting, OCR/document scanning, grammar checking, offline Whisper, and the local LLM. See [Full vs Lite](/start/editions/) for the full comparison.
+- **Lite edition** drops the ML Kit, Harper, and LiteRT native libraries behind handwriting, OCR/document scanning, grammar checking, offline Whisper, and the local LLM. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/start/editions) for the full comparison.
 - **Power saving** is a dedicated mode that trims the costliest per-keystroke work: vibration, key sounds, animations, the glide trail, emoji prediction, smart chips, background network look-ups, screenshot watching, and the on-device voice/handwriting models, either by hand or automatically.
 
 **Tools / Power saving**
@@ -57,7 +57,7 @@ Learning itself can be switched off entirely, or paused for a while, from the sa
 - **Incognito mode.** Off by default. Pauses learning and clipboard capture until you turn it back off. Existing learned words are left alone either way.
 - **Follow private browsing.** On by default. Turns incognito on by itself in apps and fields that mark themselves private, like Chrome's incognito tabs and most password managers, for as long as that field has focus.
 
-See [Your data on device](/privacy/data/) and [Incognito mode](/privacy/incognito/) for the complete inventory and behavior of each.
+See [Your data on device](/wasi-master/wmkeyboard/wiki/privacy/data) and [Incognito mode](/wasi-master/wmkeyboard/wiki/privacy/incognito) for the complete inventory and behavior of each.
 
 ## How do I report a bug or request a feature?
 
@@ -69,7 +69,7 @@ This screen shows what the keyboard has recorded since it last started, plus any
 
 **About → Source code** opens the project's GitHub repository, where you can open an issue or start a discussion the same way you would for any open-source project.
 
-If what went wrong is something the [AI tool](/tools/ai/#reporting-a-result) generated rather than the keyboard misbehaving, use the **Report** button on the AI panel instead. It builds a draft that quotes the generation itself, which a bug report wouldn't.
+If what went wrong is something the [AI tool](/wasi-master/wmkeyboard/wiki/tools/ai/#reporting-a-result) generated rather than the keyboard misbehaving, use the **Report** button on the AI panel instead. It builds a draft that quotes the generation itself, which a bug report wouldn't.
 
 ## Details & edge cases
 

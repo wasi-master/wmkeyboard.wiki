@@ -12,7 +12,7 @@ You aren't locked into the one you picked. The panel and the compact bar each ca
 
 Tap the mic to start listening. Tap it again to finish. The full panel adds **walkie-talkie dictation** on a long press: holding the mic past the **Hold to talk** threshold (200 to 1500&nbsp;ms, default 600) starts listening only while your finger stays down, and releasing stops it immediately. A quick tap-and-release still toggles listening on, same as before. Neither bar has the gesture. Both bar mics are plain tap-to-toggle buttons.
 
-Recognized words stream into the text field live as you talk. That's the system recognizer only. [Offline voice](/tools/whisper/) covers how Whisper's panel differs. WM Keyboard works out the spacing around what you dictate from the characters already next to the cursor, so starting mid-sentence or dictating over a selection doesn't leave a double space or a missing one.
+Recognized words stream into the text field live as you talk. That's the system recognizer only. [Offline voice](/wasi-master/wmkeyboard/wiki/tools/whisper) covers how Whisper's panel differs. WM Keyboard works out the spacing around what you dictate from the characters already next to the cursor, so starting mid-sentence or dictating over a selection doesn't leave a double space or a missing one.
 
 Every word you dictate is learned the same way a typed word is, so frequent dictated vocabulary starts showing up in suggestions and autocorrect too.
 
@@ -92,15 +92,15 @@ On Android 13 and up, a chip offers to download a model that's available for you
 | Keep listening | On | Starts the next sentence automatically after each one commits. |
 | Spoken punctuation | On | Saying "comma", "question mark" or "দাঁড়ি" types the mark. |
 
-All four sit in a group headed **Voice typing**, on the Voice typing tool's own screen. An edition with the offline engine built in adds an **Engine** group above it, holding the **Recognition engine** choice (see [Offline voice (Whisper)](/tools/whisper/) for what that adds). With the system recognizer in use, the screen ends with this note about what it sends:
+All four sit in a group headed **Voice typing**, on the Voice typing tool's own screen. An edition with the offline engine built in adds an **Engine** group above it, holding the **Recognition engine** choice (see [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/tools/whisper) for what that adds). With the system recognizer in use, the screen ends with this note about what it sends:
 
 > Recognition uses the speech recognizer of your device. On Android 12 and later it runs on your device when the language model is installed. If it is not, the audio goes to the recognizer service while you speak. Press and hold the microphone to speak in walkie-talkie style. It stops when you let go.
 
 ## Privacy: what leaves your device
 
-On-device recognition (Android 12+, once the language's model is installed) never sends audio anywhere. Without that model installed, dictating with the system recognizer sends your audio to the OS's speech recognition service while you talk (the same behavior any app using Android's standard speech APIs has). See [Network policy](/privacy/network/) for the fuller picture of what WM Keyboard can and can't send.
+On-device recognition (Android 12+, once the language's model is installed) never sends audio anywhere. Without that model installed, dictating with the system recognizer sends your audio to the OS's speech recognition service while you talk (the same behavior any app using Android's standard speech APIs has). See [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for the fuller picture of what WM Keyboard can and can't send.
 
-Want a hard guarantee that audio never leaves the device, whichever model is installed? [Offline voice typing with Whisper](/tools/whisper/) is a second dictation engine that transcribes entirely on-device. It's a bigger download and it doesn't stream words live the way the system recognizer does. In exchange it makes no network calls at all, beyond the one-time model download.
+Want a hard guarantee that audio never leaves the device, whichever model is installed? [Offline voice typing with Whisper](/wasi-master/wmkeyboard/wiki/tools/whisper) is a second dictation engine that transcribes entirely on-device. It's a bigger download and it doesn't stream words live the way the system recognizer does. In exchange it makes no network calls at all, beyond the one-time model download.
 
 ## Details & edge cases
 
@@ -108,8 +108,8 @@ Want a hard guarantee that audio never leaves the device, whichever model is ins
 
 **Switching tools closes dictation.** Opening any other panel (Handwriting, Clipboard, Emoji, and so on) ends the current dictation session first.
 
-**Every row carries the usual restore button** once you move it off the default listed above. See [Putting one setting back](/reference/settings/#putting-one-setting-back). Where the collapsed bar last rested isn't one of those rows. It has no control on the settings screen, and you reset it by dragging the bar somewhere else.
+**Every row carries the usual restore button** once you move it off the default listed above. See [Putting one setting back](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back). Where the collapsed bar last rested isn't one of those rows. It has no control on the settings screen, and you reset it by dragging the bar somewhere else.
 
 **The three views aren't full equivalents.** Continuous mode, spoken punctuation, and undo behave the same way whichever one you're in, because they live in the dictation session rather than in the view. Two things are panel-only: hold-to-talk, and the offline-model download chip. The **EN** / **বাং** language-switch chip sits on the panel and, behind the hamburger, on the collapsed bar. The compact bar doesn't get one. Dictation still follows your active layout's language there. You just switch layouts some other way, with a spacebar swipe or the language picker, instead of tapping a chip. Neither bar prompts you to download an offline model.
 
-Related: [Offline voice (Whisper)](/tools/whisper/) covers the second dictation engine, including its model catalog, per-language routing, downloads, and the full offline privacy guarantee.
+Related: [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/tools/whisper) covers the second dictation engine, including its model catalog, per-language routing, downloads, and the full offline privacy guarantee.

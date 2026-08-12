@@ -23,7 +23,7 @@ There are twelve addon types, and every one of them maps onto something the app 
 
 Some types you judge by wearing rather than by looking at in isolation. A theme or a font only makes sense on the keyboard itself, so its detail page has no content preview to offer, just whatever screenshots the publisher chose to include. Dictionaries, emoji keyword packs, sticker packs, snippet packs, key sounds, sound packs and plugins preview their actual content, because the content is the thing you're deciding on.
 
-For the type-by-type walkthrough of what each one looks like once installed, see [Installing addons](/addons/installing/) and [Managing addons](/addons/managing/).
+For the type-by-type walkthrough of what each one looks like once installed, see [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing) and [Managing addons](/wasi-master/wmkeyboard/wiki/addons/managing).
 
 ## How installing works
 
@@ -64,7 +64,7 @@ WM Keyboard ships pointed at two repositories, so the Addons screen isn't empty 
 
 If you remove either one, the app won't add it back on its own. The seeding pass remembers which addresses it has already offered, so a repository you removed stays gone, and a new default shipped in a later version still turns up on your next visit.
 
-For the technical side of writing your own (the manifest schema, hosting requirements, and what each addon type's payload format looks like), see the [addon repository format](/development/addon-repos/repo-format/) reference.
+For the technical side of writing your own (the manifest schema, hosting requirements, and what each addon type's payload format looks like), see the [addon repository format](/wasi-master/wmkeyboard/wiki/development/addon-repos/repo-format) reference.
 
 ## Options
 
@@ -82,7 +82,7 @@ The **Plugins tool** you can add to the toolbar is a separate setting from this 
 - A repository's manifest is capped at 1 MB to fetch, so a repository that's mostly index and little payload stays cheap to add and refresh.
 - You can add up to 30 repositories at once.
 - A `github.com/user/repo` link resolves to that repository's `wmkeyboard-repo.json` automatically (from its default branch, or a specific branch if the link points at one), so you don't need to type the raw file path yourself.
-- Removing every repository doesn't uninstall anything you've already installed from them. Installed content and the repository list are tracked separately. See [Managing addons](/addons/managing/) for uninstalling and update checks.
-- Config backup and restore includes your repository list, though not the addons you've installed from it. Restoring merges the list into whatever you already have rather than replacing it. See [Backup & restore](/reference/settings/backup/) for the full picture.
+- Removing every repository doesn't uninstall anything you've already installed from them. Installed content and the repository list are tracked separately. See [Managing addons](/wasi-master/wmkeyboard/wiki/addons/managing) for uninstalling and update checks.
+- Config backup and restore includes your repository list, though not the addons you've installed from it. Restoring merges the list into whatever you already have rather than replacing it. See [Backup & restore](/wasi-master/wmkeyboard/wiki/reference/settings/backup) for the full picture.
 
-Related reading: [Installing addons](/addons/installing/) for the browse-and-install flow, [Managing addons](/addons/managing/) for updates and uninstalling, the [Addons settings reference](/reference/settings/addons/) for a screen-by-screen breakdown, and [Addon repositories](/development/addon-repos/) for publishing your own.
+Related reading: [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing) for the browse-and-install flow, [Managing addons](/wasi-master/wmkeyboard/wiki/addons/managing) for updates and uninstalling, the [Addons settings reference](/wasi-master/wmkeyboard/wiki/reference/settings/addons) for a screen-by-screen breakdown, and [Addon repositories](/wasi-master/wmkeyboard/wiki/development/addon-repos) for publishing your own.

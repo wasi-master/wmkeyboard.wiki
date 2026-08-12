@@ -41,16 +41,16 @@ Tap that row. A disclosure sheet explains what the service does and what it can'
 
 **Bold key labels** thickens the letters drawn on each key.
 
-**Readable font** is a one-tap shortcut to Atkinson Hyperlegible, a typeface the Braille Institute designed to keep easily-confused characters visually distinct: capital I, lowercase l and the digit 1, or capital O and zero. Turning it off restores the keyboard's default font. To pick a different face entirely, or import your own, use the **Keyboard font** row below it. That row opens the same font browser covered in [Fonts](/themes/fonts/).
+**Readable font** is a one-tap shortcut to Atkinson Hyperlegible, a typeface the Braille Institute designed to keep easily-confused characters visually distinct: capital I, lowercase l and the digit 1, or capital O and zero. Turning it off restores the keyboard's default font. To pick a different face entirely, or import your own, use the **Keyboard font** row below it. That row opens the same font browser covered in [Fonts](/wasi-master/wmkeyboard/wiki/themes/fonts).
 
-**Text size** scales the labels on the keys from 70% to 200% of normal, defaulting to 100%. It affects the glyphs only. To make the keys themselves bigger, use [Size, position & one-handed use](/typing/size-position/) instead.
+**Text size** scales the labels on the keys from 70% to 200% of normal, defaulting to 100%. It affects the glyphs only. To make the keys themselves bigger, use [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/typing/size-position) instead.
 
   ![High contrast keys turned on: a flat board with maximum-contrast labels.](@assets/screens/accessibility/high-contrast-live.webp)
 
   ![The Deutan colour vision filter applied to a keyboard theme.](@assets/screens/accessibility/color-vision-live.webp)
 
 :::note
-High contrast keys strips background images, gradients and animation from whatever theme is active while it's on. See [Image backgrounds](/themes/backgrounds/) for what that means for a photo background specifically.
+High contrast keys strips background images, gradients and animation from whatever theme is active while it's on. See [Image backgrounds](/wasi-master/wmkeyboard/wiki/themes/backgrounds) for what that means for a photo background specifically.
 :::
 
 ## Reducing motion
@@ -61,7 +61,7 @@ High contrast keys strips background images, gradients and animation from whatev
 
 It deliberately leaves in place any feedback that tells you something: the key-preview bubble, the pressed-key color, the glide-typing trail. Removing those would make the keyboard harder to use, not easier. The cursor and microphone ring stay visible. They just hold still instead of animating.
 
-[Power saving mode](/typing/power-saving/) can turn this same behavior on as a side effect of its own "Animations" toggle, in its "What to drop" group. Motion can therefore end up reduced even if you never touched this toggle yourself. Check there too if you're expecting animation and not seeing it.
+[Power saving mode](/wasi-master/wmkeyboard/wiki/typing/power-saving) can turn this same behavior on as a side effect of its own "Animations" toggle, in its "What to drop" group. Motion can therefore end up reduced even if you never touched this toggle yourself. Check there too if you're expecting animation and not seeing it.
 
 The keyboard also follows the device's own **Remove animations** (Android's Accessibility screen, or `Animator duration scale` in developer options). While that is on, the keyboard behaves as if Reduce motion were on, and it writes nothing to this switch. Turn the system setting back off and your own choice returns untouched.
 
@@ -73,7 +73,7 @@ The keyboard also follows the device's own **Remove animations** (Android's Acce
 
 **Press and hold delay** controls how long you hold a key before its alternate-character popup opens, from 150 ms up to 800 ms, defaulting to 300 ms. Raise it if you trigger the popups by accident. Lower it if holding a key feels sluggish.
 
-Two links round out the group. **Key size and spacing** opens [Size, position & one-handed use](/typing/size-position/) for taller keys and wider gaps. **Haptics and sound** opens the Key press screen, covered on [Sound & vibration](/typing/feedback/), for feedback on every press.
+Two links round out the group. **Key size and spacing** opens [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/typing/size-position) for taller keys and wider gaps. **Haptics and sound** opens the Key press screen, covered on [Sound & vibration](/wasi-master/wmkeyboard/wiki/typing/feedback), for feedback on every press.
 
   ![The Touch group: ignore repeated presses and press and hold delay.](@assets/screens/accessibility/touch-group.webp)
 
@@ -83,7 +83,7 @@ Two links round out the group. **Key size and spacing** opens [Size, position & 
 
 Shrinking or repositioning the keyboard is also a motor-accessibility tool, even though the controls live on the **Layout & size** screen rather than here. One-handed mode shrinks the whole keyboard toward the left or right edge, and it's off by default. Portrait and landscape each keep their own width and height. Portrait defaults to 78% width and landscape to 55%, both at 100% height, docked to the right. Landscape starts narrower because a landscape keyboard is wide enough that 78% would barely help. A floating keyboard detaches into a resizable, draggable panel instead, starting at 320dp wide. Split keyboard pushes the two halves apart with a gap between them, for two-thumb reach on a wide screen.
 
-Full detail on all three, plus their sliders, lives on [Size, position & one-handed use](/typing/size-position/).
+Full detail on all three, plus their sliders, lives on [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/typing/size-position).
 
 ## Details and edge cases
 
@@ -93,4 +93,4 @@ Full detail on all three, plus their sliders, lives on [Size, position & one-han
 - **High contrast keys overrides the active theme's colours while it's on**, including gradients, background images and animation. Turning it off restores the theme exactly as it was.
 - **Text size here is separate from the key-preview popup's font scale.** Scaling one doesn't scale the other.
 - **Ignore repeated presses only ever blocks a repeat of the same key.** It can't slow down typing by blocking different keys pressed close together.
-- **Reduced motion can be on even if you never touched the toggle.** Two things switch it on from outside: [Power saving mode](/typing/power-saving/) dropping animations, and the device's own **Remove animations** setting. Neither one writes to the Reduce motion switch, so turning either off gives you your own choice back.
+- **Reduced motion can be on even if you never touched the toggle.** Two things switch it on from outside: [Power saving mode](/wasi-master/wmkeyboard/wiki/typing/power-saving) dropping animations, and the device's own **Remove animations** setting. Neither one writes to the Reduce motion switch, so turning either off gives you your own choice back.

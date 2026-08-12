@@ -1,4 +1,4 @@
-**Keyboard modes** is a single screen with two levels: a list of modes, and a per-mode editor that decides what a mode changes and when it turns on. This page walks the settings screen itself. For the concepts behind modes, including how activation is resolved and how the on-keyboard Modes tool overrides the pick by hand, see [Modes & the symbol row](/typing/modes/).
+**Keyboard modes** is a single screen with two levels: a list of modes, and a per-mode editor that decides what a mode changes and when it turns on. This page walks the settings screen itself. For the concepts behind modes, including how activation is resolved and how the on-keyboard Modes tool overrides the pick by hand, see [Modes & the symbol row](/wasi-master/wmkeyboard/wiki/typing/modes).
 
   
 
@@ -63,7 +63,7 @@ Every override here defaults to **Inherit** (unset, so the mode falls through to
 
 Below that is the app list. One row per bound app, resolved to its display name and falling back to the raw package name, each removable. An **Add app** row at the end opens a searchable picker of every launcher app on the device.
 
-Set apps and field types together and both have to match, so a mode bound to your chat apps and the Text field type stays off their search boxes. Set only one and it matches on that alone. Set neither and the mode is manual-only, reachable from the Modes tool. Notification replies is the single exception to the AND, as above. When several modes match at once, one that names a field type beats one that only names apps. A mode picked by hand from the Modes tool beats both, for as long as **A mode you pick by hand** says. See [How a mode gets picked](/typing/modes/#how-a-mode-gets-picked) for the full resolution order.
+Set apps and field types together and both have to match, so a mode bound to your chat apps and the Text field type stays off their search boxes. Set only one and it matches on that alone. Set neither and the mode is manual-only, reachable from the Modes tool. Notification replies is the single exception to the AND, as above. When several modes match at once, one that names a field type beats one that only names apps. A mode picked by hand from the Modes tool beats both, for as long as **A mode you pick by hand** says. See [How a mode gets picked](/wasi-master/wmkeyboard/wiki/typing/modes/#how-a-mode-gets-picked) for the full resolution order.
 
 ### Reset and delete
 
@@ -149,7 +149,7 @@ Tool order can differ per app: whichever mode an app resolves to decides the arr
 
 ## Related pages
 
-- [Modes & the symbol row](/typing/modes/): the concepts. How activation is resolved, the on-keyboard Modes tool for manual overrides, and the symbol row these modes can also control.
-- [Rows & bars](/reference/settings/rows/): the global symbol row, row order and symbol-set editor that a mode's overrides sit on top of.
-- [Themes](/reference/settings/themes/): the theme picker a mode's Theme override opens.
-- [Tools](/reference/settings/tools/): the toolbar tools and toolbox a mode's pinned-tools and toolbox-order overrides rearrange.
+- [Modes & the symbol row](/wasi-master/wmkeyboard/wiki/typing/modes): the concepts. How activation is resolved, the on-keyboard Modes tool for manual overrides, and the symbol row these modes can also control.
+- [Rows & bars](/wasi-master/wmkeyboard/wiki/reference/settings/rows): the global symbol row, row order and symbol-set editor that a mode's overrides sit on top of.
+- [Themes](/wasi-master/wmkeyboard/wiki/reference/settings/themes): the theme picker a mode's Theme override opens.
+- [Tools](/wasi-master/wmkeyboard/wiki/reference/settings/tools): the toolbar tools and toolbox a mode's pinned-tools and toolbox-order overrides rearrange.

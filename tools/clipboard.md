@@ -4,7 +4,7 @@ The clipboard tool keeps a running history of what you copy: text, images, files
 
 ## Opening the panel
 
-Tap **Clipboard** on the toolbar. If you unpinned it, open the toolbox and tap it there. See [the toolbar](/tools/overview/) for how pinning works. On a hardware keyboard, use the [leader key](/reference/shortcuts/): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>C</KeyCap>.
+Tap **Clipboard** on the toolbar. If you unpinned it, open the toolbox and tap it there. See [the toolbar](/wasi-master/wmkeyboard/wiki/tools/overview) for how pinning works. On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/reference/shortcuts): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>C</KeyCap>.
 
 Cards lay out in a staggered two-column grid rather than a fixed one, so a short text clip doesn't get stretched to match a tall image beside it. Pinned clips sort first by default ([flip that](#options) to put them last instead). Tap any card to insert it. Copying the same content again moves the existing card back to the top rather than adding a duplicate.
 
@@ -16,7 +16,7 @@ To see a clip's info popup instead, press and hold its card. The popup gives the
 
 ## What gets captured
 
-Turning [clipboard history](#options) off stops capture entirely. Even with it on, two things skip a copy: incognito being active and [set to pause the clipboard](/privacy/incognito/), and a copy taken from a password field. Neither one reaches history, whatever else you have configured.
+Turning [clipboard history](#options) off stops capture entirely. Even with it on, two things skip a copy: incognito being active and [set to pause the clipboard](/wasi-master/wmkeyboard/wiki/privacy/incognito), and a copy taken from a password field. Neither one reaches history, whatever else you have configured.
 
 Clips are stored under seven kinds. The panel groups them like this:
 
@@ -52,9 +52,9 @@ Detection is conservative on purpose. A 4-digit year is never mistaken for a cod
 
 Phone numbers are the one fragment with no shape of their own, so they get an extra setting. Without it, anything with 7 to 15 digits counts, which is how an invoice total or a tracking number ends up wearing a phone chip. The list starts with one format for your own country, worked out from your phone's region. Open **Phone number formats** from the clipboard settings to change it, or to add the second country you copy numbers from. Give it a number you copy often. The screen turns that into a format like `+880 1XXX-XXXXXX`: it keeps the dial code and makes the rest wildcards, and you can type digits back over a wildcard to pin it. After that, only numbers matching one of your formats become chips.
 
-The matching is forgiving about the things people vary and strict about the things they don't. Spaces, hyphens, brackets and dots are ignored on both sides. The same format accepts the number with its country code, without it, or with a leading 0 in its place. What it won't accept is the wrong length, the wrong leading digit, or an explicit `+` naming a different country. There's a test field on the screen, so you can paste a number in and see the answer before you trust it. Add as many formats as you like, one per country you deal with, and delete them all to go back to catching everything. [Phone number formats](/reference/settings/phone-formats/) is the field reference for that screen: the mask characters, the length bounds, and every bit of leeway spelled out.
+The matching is forgiving about the things people vary and strict about the things they don't. Spaces, hyphens, brackets and dots are ignored on both sides. The same format accepts the number with its country code, without it, or with a leading 0 in its place. What it won't accept is the wrong length, the wrong leading digit, or an explicit `+` naming a different country. There's a test field on the screen, so you can paste a number in and see the answer before you trust it. Add as many formats as you like, one per country you deal with, and delete them all to go back to catching everything. [Phone number formats](/wasi-master/wmkeyboard/wiki/reference/settings/phone-formats) is the field reference for that screen: the mask characters, the length bounds, and every bit of leeway spelled out.
 
-This entity strip is a different mechanism from [Smart chips](/smart/chips/), which reacts to what you're currently typing rather than to what you've copied. The two look alike, both dashed outlines, but they share no code.
+This entity strip is a different mechanism from [Smart chips](/wasi-master/wmkeyboard/wiki/smart/chips), which reacts to what you're currently typing rather than to what you've copied. The two look alike, both dashed outlines, but they share no code.
 
 ## Passwords are handled deliberately
 
@@ -67,7 +67,7 @@ A hidden clip shows as a row of dots and a character count in the panel, and it'
 **At paste time**, turn on forgetting after a password paste. The clip is then deleted from history the moment you paste into a password field, and from the system clipboard too if that still holds exactly what you pasted. Every paste route fires it: a tap on a card, the strip's paste chip, a pasted entity chip, a long-pressed <KeyCap>V</KeyCap>, the text-editing panel's Paste, and a hardware <KeyCap>Ctrl</KeyCap>+<KeyCap>V</KeyCap>. So the rest of an SMS can't sit on the clipboard after you've pasted only its code.
 
 :::note
-The clipboard is already out of reach while the lock screen is showing, and no setting controls that. History reads as empty, the paste chip is cleared, and the panel refuses to open. Hiding the whole top strip there, suggestions and toolbar together, is a separate [Appearance](/reference/settings/appearance/) setting and not part of this group.
+The clipboard is already out of reach while the lock screen is showing, and no setting controls that. History reads as empty, the paste chip is cleared, and the panel refuses to open. Hiding the whole top strip there, suggestions and toolbar together, is a separate [Appearance](/wasi-master/wmkeyboard/wiki/reference/settings/appearance) setting and not part of this group.
 :::
 
 ## Options
@@ -90,7 +90,7 @@ The clipboard is already out of reach while the lock screen is showing, and no s
 - **Pinned entries last**: moves pinned clips to the end of the panel instead of the top; off by default.
 - **Search bar**: enables the [search pill](#finding-a-clip-again) described above; off by default.
 - **Detect codes, numbers and links**: enables the [entity chips](#pulling-codes-and-links-out-of-a-clip); on by default. Detection runs entirely on the device.
-- **Phone number formats**: a nav row, shown only while detection is on, opening the mask editor covered in [Phone number formats](/reference/settings/phone-formats/). Its subtitle counts your saved formats, and says every number becomes a chip once you have deleted them all.
+- **Phone number formats**: a nav row, shown only while detection is on, opening the mask editor covered in [Phone number formats](/wasi-master/wmkeyboard/wiki/reference/settings/phone-formats). Its subtitle counts your saved formats, and says every number becomes a chip once you have deleted them all.
 - **Forget after you paste a password**: the paste-time purge described [above](#passwords-are-handled-deliberately); on by default.
 - **Link previews**: fetches a copied link's page title and description directly from the linked site; off by default, and the toggle's own description says so plainly.
 - **Your screenshots**: shows device screenshots in the panel alongside copied text and images; off by default. While it's on without the photos permission granted, a row appears underneath to open system settings.
@@ -104,14 +104,14 @@ The clipboard is already out of reach while the lock screen is showing, and no s
 
 ## Backups and exports
 
-The whole-app [config backup](/privacy/backup/) has its own Clipboard section, off by default when you export. It only ever includes pinned and recent *text* clips. Images and files are deliberately left out, since they live on the device they were copied on and wouldn't open anywhere else. Sensitive clips are excluded from an export regardless of that toggle.
+The whole-app [config backup](/wasi-master/wmkeyboard/wiki/privacy/backup) has its own Clipboard section, off by default when you export. It only ever includes pinned and recent *text* clips. Images and files are deliberately left out, since they live on the device they were copied on and wouldn't open anywhere else. Sensitive clips are excluded from an export regardless of that toggle.
 
 ## Details & edge cases
 
-- Every toggle and slider on this screen carries the usual [restore button](/reference/settings/#putting-one-setting-back) once you've moved it off its shipped value, so the rows that grew one are the ones you've changed.
+- Every toggle and slider on this screen carries the usual [restore button](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back) once you've moved it off its shipped value, so the rows that grew one are the ones you've changed.
 - The clipboard tool needs the device to have been unlocked at least once since restart. Its history lives in credential-encrypted storage, so it sits out any lock-screen or pre-unlock typing until then.
 - Ships the same way in the full and lite editions. Nothing about this tool is edition-gated.
 - Link previews make a direct, unauthenticated request to whichever site you copied a link from, not through any of the app's own network services. Turn that setting on and the site sees a request from your device the moment you open the panel with a fresh link in history.
 - A file or folder clip is only as good as the URI permission grant behind it. If that's lapsed by the time you tap it (the source app cleared its cache, for instance), pasting puts the URI back on the system clipboard with an explanatory toast rather than failing silently.
-- "Pop-up when you copy" appears in this same screen's History group but is actually a [feedback](/typing/feedback/) setting. It's about the keyboard's own copy shortcuts (<KeyCap>A</KeyCap>/<KeyCap>C</KeyCap>/<KeyCap>V</KeyCap>/<KeyCap>X</KeyCap> and the text-editing panel's copy button), not clipboard history. It only fires in fields that give no copy feedback of their own, and it's off by default.
-- Pausing capture while [incognito](/privacy/incognito/) is on is a separate Incognito setting, not part of this screen.
+- "Pop-up when you copy" appears in this same screen's History group but is actually a [feedback](/wasi-master/wmkeyboard/wiki/typing/feedback) setting. It's about the keyboard's own copy shortcuts (<KeyCap>A</KeyCap>/<KeyCap>C</KeyCap>/<KeyCap>V</KeyCap>/<KeyCap>X</KeyCap> and the text-editing panel's copy button), not clipboard history. It only fires in fields that give no copy feedback of their own, and it's off by default.
+- Pausing capture while [incognito](/wasi-master/wmkeyboard/wiki/privacy/incognito) is on is a separate Incognito setting, not part of this screen.

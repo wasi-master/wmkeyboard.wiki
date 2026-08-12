@@ -4,7 +4,7 @@ Past tapping and long-pressing single keys, WM Keyboard has a few drag gestures 
 
 **Typing / Gestures**
 
-The spacebar has two independent swipe slots: **Quick swipe on the spacebar** (default **Language**) and **Press and hold, then swipe** (default **Cursor**). Which one a drag resolves to depends on *when* it starts relative to the long-press delay, not on how far it travels. The full timing engine, the language-switch behavior and the hold-drag picker list all live on [Switching languages](/languages/switching/). This page covers the other two things a slot can be set to: **Cursor** and **Numpad**.
+The spacebar has two independent swipe slots: **Quick swipe on the spacebar** (default **Language**) and **Press and hold, then swipe** (default **Cursor**). Which one a drag resolves to depends on *when* it starts relative to the long-press delay, not on how far it travels. The full timing engine, the language-switch behavior and the hold-drag picker list all live on [Switching languages](/wasi-master/wmkeyboard/wiki/languages/switching). This page covers the other two things a slot can be set to: **Cursor** and **Numpad**.
 
 Each slot's options are **Nothing**, **Language**, **Cursor** or **Numpad**. A tap with no movement always types a space, whatever either slot is set to.
 
@@ -32,13 +32,13 @@ There's a second, separate **Swipe down to hide** toggle for the toolbar strip, 
 
 ## Opening the numpad with a swipe
 
-Set a slot to **Numpad** and the [numeric keypad panel](/tools/text-editing/#the-numeric-keypad) opens the moment your drag crosses the initial touch slop. There's no further distance to cover. The swipe triggers the panel and then goes inert until you release, and the release types nothing. It's the same panel that <KeyCap>?123</KeyCap>'s long-press and the toolbar's Numpad tool open. See [Text editing](/tools/text-editing/) for what's on it.
+Set a slot to **Numpad** and the [numeric keypad panel](/wasi-master/wmkeyboard/wiki/tools/text-editing/#the-numeric-keypad) opens the moment your drag crosses the initial touch slop. There's no further distance to cover. The swipe triggers the panel and then goes inert until you release, and the release types nothing. It's the same panel that <KeyCap>?123</KeyCap>'s long-press and the toolbar's Numpad tool open. See [Text editing](/wasi-master/wmkeyboard/wiki/tools/text-editing) for what's on it.
 
 ## Deleting whole words with backspace
 
 **Typing / Backspace**
 
-**Swipe to delete words** (on by default) lets a leftward drag on <KeyCap>⌫</KeyCap> take out a word at a time instead of a character per press. Backspace treats tap, hold-to-repeat and this swipe as one gesture. A press that stays still starts the normal hold-to-repeat once **Time before a key repeats** has elapsed, exactly as described on [Keys & typing basics](/typing/basics/#multi-touch-and-key-repeat). Moving left past a small slop cancels that repeat and switches to word deletion.
+**Swipe to delete words** (on by default) lets a leftward drag on <KeyCap>⌫</KeyCap> take out a word at a time instead of a character per press. Backspace treats tap, hold-to-repeat and this swipe as one gesture. A press that stays still starts the normal hold-to-repeat once **Time before a key repeats** has elapsed, exactly as described on [Keys & typing basics](/wasi-master/wmkeyboard/wiki/typing/basics/#multi-touch-and-key-repeat). Moving left past a small slop cancels that repeat and switches to word deletion.
 
   
 
@@ -52,7 +52,7 @@ A few things a word-delete step does specially, rather than falling back to plai
 - If a word is still mid-composition (a transliteration buffer, for a phonetic layout), one step clears the entire composing word in one go.
 - Inside a panel's own search box (emoji, clipboard or dictionary search, a plugin's text field, the typing-test box) or mid-stroke on a handwriting panel, word deletion steps down to one character at a time. Word-deleting the field hidden behind the overlay would be invisible and wrong, so it doesn't try.
 
-See [Sound & vibration](/typing/feedback/) for the **Vibrate on delete swipe** haptic that ticks on each word this gesture removes.
+See [Sound & vibration](/wasi-master/wmkeyboard/wiki/typing/feedback) for the **Vibrate on delete swipe** haptic that ticks on each word this gesture removes.
 
 ## Volume keys as a cursor control
 
@@ -68,10 +68,10 @@ See [Sound & vibration](/typing/feedback/) for the **Vibrate on delete swipe** h
 
 A few more drags belong to features big enough to have their own page, so they're only linked here:
 
-- **Language switching** (the spacebar's Language swipe, the hold-drag picker list, and the globe key's tap-vs-long-press) is fully covered on [Switching languages](/languages/switching/).
-- **Swiping across the letters** to write a whole word, or to draw handwriting instead, is one setting with two outcomes. See [Glide typing](/typing/glide-typing/) for the default word-swipe mode and [Handwriting](/tools/handwriting/#handwriting-without-opening-the-panel) for drawing ink over the keys.
+- **Language switching** (the spacebar's Language swipe, the hold-drag picker list, and the globe key's tap-vs-long-press) is fully covered on [Switching languages](/wasi-master/wmkeyboard/wiki/languages/switching).
+- **Swiping across the letters** to write a whole word, or to draw handwriting instead, is one setting with two outcomes. See [Glide typing](/wasi-master/wmkeyboard/wiki/typing/glide-typing) for the default word-swipe mode and [Handwriting](/wasi-master/wmkeyboard/wiki/tools/handwriting/#handwriting-without-opening-the-panel) for drawing ink over the keys.
 
-A printable table of every gesture on one page lives at [Gesture cheat sheet](/reference/gestures/).
+A printable table of every gesture on one page lives at [Gesture cheat sheet](/wasi-master/wmkeyboard/wiki/reference/gestures).
 
 ## Options
 
@@ -92,7 +92,7 @@ A printable table of every gesture on one page lives at [Gesture cheat sheet](/r
 | Volume keys move the cursor | Off |
 | Release the keys while audio plays | On |
 
-Open the **Typing** tile in settings, or search "Gestures", "Backspace" or "Volume keys". Cursor speed only appears while a swipe slot is set to Cursor, and Word delete distance only while Swipe to delete words is on. The Gestures group's language-switching settings (Arrows on the spacebar, The spacebar shows, Spacebar text) are covered on [Switching languages](/languages/switching/#swiping-the-spacebar) instead of here. For the field-by-field breakdown see [Typing settings](/reference/settings/typing/).
+Open the **Typing** tile in settings, or search "Gestures", "Backspace" or "Volume keys". Cursor speed only appears while a swipe slot is set to Cursor, and Word delete distance only while Swipe to delete words is on. The Gestures group's language-switching settings (Arrows on the spacebar, The spacebar shows, Spacebar text) are covered on [Switching languages](/wasi-master/wmkeyboard/wiki/languages/switching/#swiping-the-spacebar) instead of here. For the field-by-field breakdown see [Typing settings](/wasi-master/wmkeyboard/wiki/reference/settings/typing).
 
 ## Details & edge cases
 
@@ -103,4 +103,4 @@ Open the **Typing** tile in settings, or search "Gestures", "Backspace" or "Volu
 - **Volume-key cursor control re-checks "is audio playing" on every key press**, not once at the start of the drag, so control passes back and forth live as playback starts and stops.
 - **Word deletion falls back to character-by-character inside overlay search boxes** (emoji, clipboard or dictionary search, a plugin text field, the typing-test box, or an in-progress handwriting stroke), since word-deleting the real field hidden behind the overlay would be invisible and wrong.
 
-See [Keys & typing basics](/typing/basics/) for tap and long-press behavior on single keys, [Switching languages](/languages/switching/) for the spacebar's Language swipe and the hold-drag picker, [Glide typing](/typing/glide-typing/) for swiping across the letters, and [Text editing](/tools/text-editing/) for the numpad panel and the other cursor tools.
+See [Keys & typing basics](/wasi-master/wmkeyboard/wiki/typing/basics) for tap and long-press behavior on single keys, [Switching languages](/wasi-master/wmkeyboard/wiki/languages/switching) for the spacebar's Language swipe and the hold-drag picker, [Glide typing](/wasi-master/wmkeyboard/wiki/typing/glide-typing) for swiping across the letters, and [Text editing](/wasi-master/wmkeyboard/wiki/tools/text-editing) for the numpad panel and the other cursor tools.

@@ -1,7 +1,7 @@
 The Data saver screen is three groups: what turns data saving on, the
 fetches the keyboard makes on its own, and the ones you start yourself. This
 page is the field reference. For what it's for and how the ask-first answer
-behaves in practice, start at [Data saver](/privacy/data-saver/).
+behaves in practice, start at [Data saver](/wasi-master/wmkeyboard/wiki/privacy/data-saver).
 
 Every row in the last two groups is a choice, not a switch. The full set of
 answers is **Allow**, **Ask each time** and **Turn off**. The middle one is
@@ -80,7 +80,7 @@ holds an on-device model, which costs nothing to reach.
 ## Details & edge cases
 
 - **Any row you've changed grows a restore button.** Same as everywhere else
-  in Settings; see [Putting one setting back](/reference/settings/#putting-one-setting-back).
+  in Settings; see [Putting one setting back](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back).
 - **The keyboard and the settings app ask separately.** A yes given to a
   panel doesn't carry into a download you start from a settings screen, and
   the other way round.

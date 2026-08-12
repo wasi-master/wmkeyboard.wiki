@@ -1,4 +1,4 @@
-The emoji panel itself (search, skin tones, favourites) is covered in [Emoji picker & search](/emoji/picker/). This page is about the settings that shape it: which font draws the emoji, which languages emoji search understands, when emoji get suggested while you type, and whether a dedicated row of them sits above the keys.
+The emoji panel itself (search, skin tones, favourites) is covered in [Emoji picker & search](/wasi-master/wmkeyboard/wiki/emoji/picker). This page is about the settings that shape it: which font draws the emoji, which languages emoji search understands, when emoji get suggested while you type, and whether a dedicated row of them sits above the keys.
 
   ![The Emoji settings screen, with the live font preview row.](@assets/screens/emoji/settings-overview.webp)
 
@@ -10,7 +10,7 @@ WM Keyboard ships no emoji font of its own. It draws emoji with whichever one yo
 
 - **System** (default): your phone's own emoji pack. On Samsung phones that's Samsung's set, not Google's.
 - **Google**: fetches Noto Color Emoji, the stock-Android look, once through the system font provider and caches it on the device.
-- **Installed**: an emoji font from [Addons](/addons/installing/), such as Twemoji or OpenMoji, picked from a list of whatever you've installed. Deleting the font you currently have selected falls back to System automatically.
+- **Installed**: an emoji font from [Addons](/wasi-master/wmkeyboard/wiki/addons/installing), such as Twemoji or OpenMoji, picked from a list of whatever you've installed. Deleting the font you currently have selected falls back to System automatically.
 - **Custom**: a single font file you import yourself, kept separate from the addon library.
 
 Text you send is always plain Unicode, whichever font you pick. The app or phone on the other end draws it with its own emoji font. This setting only changes how emoji look while you're composing them.
@@ -29,7 +29,7 @@ Older phones and some OEM skins ship an emoji font that predates the newest emoj
 
 A card sits under the font picker offering the current Noto Color Emoji, around 10 MB, from WM Keyboard's own addon repository. Tap **Download**. The font installs into the font library and selects itself, so the panel and the keys redraw with a face that actually has the new emoji in it. The card then disappears. It comes back as **New emoji are available**, with an **Update** button, when the repository publishes a newer build.
 
-Switching **Emoji font** to Google is not the same thing, and that's the part that catches people out. A downloadable font is requested by family name with no version attached. The system font provider answers with whichever build of Noto it already has, which on a phone with a recent system emoji font is usually the older of the two, so the boxes stay. Installing a complete addon font like Twemoji or OpenMoji from [Addons](/addons/installing/) works as well, and a **Download more** row right below the picker opens the catalogue filtered to emoji fonts. The download card is the shortcut to the font most people are after.
+Switching **Emoji font** to Google is not the same thing, and that's the part that catches people out. A downloadable font is requested by family name with no version attached. The system font provider answers with whichever build of Noto it already has, which on a phone with a recent system emoji font is usually the older of the two, so the boxes stay. Installing a complete addon font like Twemoji or OpenMoji from [Addons](/wasi-master/wmkeyboard/wiki/addons/installing) works as well, and a **Download more** row right below the picker opens the catalogue filtered to emoji fonts. The download card is the shortcut to the font most people are after.
 
 ### Hiding the ones that are left
 
@@ -120,6 +120,6 @@ Where the row sits relative to the toolbar and the symbol row (above them, below
 - **The font preview is exact, not illustrative.** The eight-emoji preview row on the Emoji font setting runs through the same shaping code the keyboard itself uses, including the ❤️ variation-selector workaround, so what you see there is what you'll get on the keys.
 - **Installed emoji fonts share storage with text fonts**, but are listed separately in the picker. A colour emoji font would make an odd choice for key labels, so the two lists never cross over.
 - **Bundled Unicode data, not user data.** Keyword packs, shortcode names, and the trigger words behind emoji suggestions are all static files. They ship with the app or download from WM Keyboard's own data repository, and none of it depends on what you type.
-- **Emoji predictions can drop under battery pressure.** Power Saving mode has its own setting that can suppress emoji predictions to save cycles. See [Power saving](/typing/power-saving/) for that behavior.
-- **Kaomoji and ASCII emoticons are a separate system.** They live behind their own two panel tabs, ignore the emoji font setting entirely (they're plain text), and aren't searchable or favoritable the way real emoji are. See [Kaomoji & text art](/emoji/kaomoji/).
+- **Emoji predictions can drop under battery pressure.** Power Saving mode has its own setting that can suppress emoji predictions to save cycles. See [Power saving](/wasi-master/wmkeyboard/wiki/typing/power-saving) for that behavior.
+- **Kaomoji and ASCII emoticons are a separate system.** They live behind their own two panel tabs, ignore the emoji font setting entirely (they're plain text), and aren't searchable or favoritable the way real emoji are. See [Kaomoji & text art](/wasi-master/wmkeyboard/wiki/emoji/kaomoji).
 - **Two other keys can open the emoji panel directly.** The language-switch key can be replaced with an emoji key (on by default, under Layout & size), and the comma key can be too (off by default). Both are separate from the emoji row and the toolbar button described above.

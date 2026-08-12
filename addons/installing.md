@@ -34,7 +34,7 @@ opens the existing one, so following the same link twice is harmless.
 A `wmkeyboard://` link from a README or a chat message can pre-fill this
 dialog or jump straight to one addon's detail page, but it never adds a
 repository or installs anything on its own. You still tap **Add**, and then
-**Install**. See [Deep links](/reference/deep-links/) for the full set.
+**Install**. See [Deep links](/wasi-master/wmkeyboard/wiki/reference/deep-links) for the full set.
 :::
 
 ## Browsing the catalogue
@@ -143,7 +143,7 @@ Even with the switch on, a plugin installed from a repository always lands
 disabled. You still turn it on yourself, through the prompt above or from the
 plugins list. A plugin is also the one type where the manifest's checksum
 isn't optional: without one to verify against, the install is refused
-outright. See [Plugin permissions](/plugins/permissions/) for what a plugin
+outright. See [Plugin permissions](/wasi-master/wmkeyboard/wiki/plugins/permissions) for what a plugin
 can and can't reach once it's running.
 
 An addon can also declare a minimum app version. If your build is older than
@@ -180,8 +180,8 @@ on this one screen and the ones you navigate to from it. Two addon-related
 switches sit elsewhere: the plugin subsystem switch above, and **Add-on
 repositories** on the Backup screen, which decides whether your repository
 list rides along in a settings export. See the
-[Addons settings reference](/reference/settings/addons/) for a full
-screen-by-screen breakdown, and [Updates & management](/addons/managing/#options)
+[Addons settings reference](/wasi-master/wmkeyboard/wiki/reference/settings/addons) for a full
+screen-by-screen breakdown, and [Updates & management](/wasi-master/wmkeyboard/wiki/addons/managing/#options)
 for the repository cap and what backup covers.
 
 ## Details & edge cases
@@ -202,8 +202,8 @@ for the repository cap and what backup covers.
 - **The catalogue card's install button and the detail page's Install button
   do the same thing.** You never have to open an addon just to install it.
 
-See [What are addons?](/addons/overview/) for the trust model and the full
-addon-type table, [Updates & management](/addons/managing/) for update checks
+See [What are addons?](/wasi-master/wmkeyboard/wiki/addons/overview) for the trust model and the full
+addon-type table, [Updates & management](/wasi-master/wmkeyboard/wiki/addons/managing) for update checks
 and uninstalling, and the
-[addon repository format](/development/addon-repos/repo-format/) reference if
+[addon repository format](/wasi-master/wmkeyboard/wiki/development/addon-repos/repo-format) reference if
 you want to publish your own.

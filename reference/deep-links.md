@@ -61,7 +61,7 @@ link on a website or in a chat app can't open a settings screen this way.
 ## Opening addon links
 
 A repository's README, a forum post, or a message can link straight into the
-[addon store](/addons/overview/) with three link forms:
+[addon store](/wasi-master/wmkeyboard/wiki/addons/overview) with three link forms:
 
 | Link | Opens |
 |---|---|
@@ -72,7 +72,7 @@ A repository's README, a forum post, or a message can link straight into the
 The `url` and `repo` values go through the same address resolution as pasting
 one by hand: a bare `github.com/user/repo` becomes a raw-content URL, a
 plain address gets `wmkeyboard-repo.json` appended, and so on. See
-[Installing addons](/addons/installing/#adding-a-repository) for the full
+[Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing/#adding-a-repository) for the full
 resolution table rather than duplicating it here. If the address doesn't
 resolve, or an `addon` link is missing its `repo` or `id` parameter, the link
 goes nowhere rather than opening a broken screen.
@@ -89,7 +89,7 @@ twice, or the same link the app already handled, is harmless.
 :::note[Links open, they don't install]
 A link only ever navigates. It never adds a repository and never installs an
 addon by itself: you still tap **Add**, and then **Install**, on the screen
-it lands you on. See [Installing addons](/addons/installing/) for what
+it lands you on. See [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing) for what
 happens after that.
 :::
 
@@ -185,7 +185,7 @@ it's gated twice:
 
 The Plugins subsystem is off by default. This is the only setting that
 changes how a deep link or file import behaves: every other link and
-shortcut on this page works unconditionally. See [Plugins overview](/plugins/overview/)
+shortcut on this page works unconditionally. See [Plugins overview](/wasi-master/wmkeyboard/wiki/plugins/overview)
 for what the sandbox allows once it's on. Opening a `.wmplugin` file goes
 through the exact same sandbox and the same toggle as installing one from an
 addon repository.
@@ -220,9 +220,9 @@ addon repository.
 
 ## Related pages
 
-- [Installing addons](/addons/installing/): what happens after an addon
+- [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing): what happens after an addon
   link lands you on a screen.
-- [Addons overview](/addons/overview/): the broader safety model behind
+- [Addons overview](/wasi-master/wmkeyboard/wiki/addons/overview): the broader safety model behind
   everything an addon can and can't do.
-- [File formats](/reference/file-formats/): the structure of each exported
+- [File formats](/wasi-master/wmkeyboard/wiki/reference/file-formats): the structure of each exported
   file.

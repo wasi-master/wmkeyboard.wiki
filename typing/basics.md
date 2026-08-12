@@ -30,7 +30,7 @@ Auto-capitalization arms Shift for you at the start of a sentence, but only when
 
 **Typing / Automatic corrections**
 
-That toggle lives on the Typing screen rather than here. See [Autocorrect](/smart/autocorrect/) for the rest of the automatic-corrections group it sits in.
+That toggle lives on the Typing screen rather than here. See [Autocorrect](/wasi-master/wmkeyboard/wiki/smart/autocorrect) for the rest of the automatic-corrections group it sits in.
 
 ## Hold a letter for a quick edit
 
@@ -43,7 +43,7 @@ Those six keys are `a c v x z y` only because that is the QWERTY answer. Switch 
   ![With Press and hold C to copy turned on, holding C copies the selection instead of opening its accent popup.](@assets/screens/typing/hold-letter-clipboard.webp)
 
 :::note
-This is a different mechanism from <KeyCap>Ctrl</KeyCap>+letter on a physical keyboard, which has its own toggle for whether it sends the same clipboard action or a raw key event (some apps, like terminals, need the raw event). See [Hardware keyboards](/typing/hardware-keyboard/).
+This is a different mechanism from <KeyCap>Ctrl</KeyCap>+letter on a physical keyboard, which has its own toggle for whether it sends the same clipboard action or a raw key event (some apps, like terminals, need the raw event). See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard).
 :::
 
 ## The Enter key
@@ -66,7 +66,7 @@ The key's icon and behavior follow whatever the focused field asks for: Search, 
 
 **Layout & size / Numerals**
 
-Separately, **numeral system** decides which *glyphs* the number row and keypad show, per language: Arabic can display ٠-٩ while English next to it stays on 0-9. Every language starts on **Auto**, which follows that language's own convention (Arabic → Arabic-Indic, Persian/Urdu → Persian, Bangla → Bengali, Devanagari-script languages → Devanagari, everything else → Latin). Override it per language on that language's own screen rather than here (see [Languages](/languages/overview/)).
+Separately, **numeral system** decides which *glyphs* the number row and keypad show, per language: Arabic can display ٠-٩ while English next to it stays on 0-9. Every language starts on **Auto**, which follows that language's own convention (Arabic → Arabic-Indic, Persian/Urdu → Persian, Bangla → Bengali, Devanagari-script languages → Devanagari, everything else → Latin). Override it per language on that language's own screen rather than here (see [Languages](/wasi-master/wmkeyboard/wiki/languages/overview)).
 
 This screen's **Type native digits in** setting answers a different question: whether those native glyphs are what actually gets *committed* when you type them. **Text fields**, the default, types the native glyphs everywhere except number, phone and date/time fields, which keep plain 0-9. **Everywhere** commits the native glyphs unconditionally. **Display only** always types plain ASCII digits, whatever the keys show.
 
@@ -74,19 +74,19 @@ This screen's **Type native digits in** setting answers a different question: wh
 
 **Typing / Suggestions**
 
-**Smart detection of key hits** (on by default) quietly widens a key's touch target toward whichever letter the dictionary expects next as you type a word. A tap that lands just inside a neighboring key can still commit the letter you meant, but only near the shared edge. A deliberate press in the middle of a key is never second-guessed. It applies to the letters layer only, and it needs [Suggestions](/smart/suggestions/) turned on to have anything to predict from. See [Autocorrect](/smart/autocorrect/#reducing-typos-before-they-happen) for how it sits alongside autocorrect as an earlier line of defense against typos.
+**Smart detection of key hits** (on by default) quietly widens a key's touch target toward whichever letter the dictionary expects next as you type a word. A tap that lands just inside a neighboring key can still commit the letter you meant, but only near the shared edge. A deliberate press in the middle of a key is never second-guessed. It applies to the letters layer only, and it needs [Suggestions](/wasi-master/wmkeyboard/wiki/smart/suggestions) turned on to have anything to predict from. See [Autocorrect](/wasi-master/wmkeyboard/wiki/smart/autocorrect/#reducing-typos-before-they-happen) for how it sits alongside autocorrect as an earlier line of defense against typos.
 
 ## Multi-touch and key repeat
 
 Every finger on the keyboard is tracked on its own, so pressing a second key before you release the first works correctly. Both register, whether that's rollover typing across the letters or two fast taps on the very same key.
 
-On the default layout, <KeyCap>⌫</KeyCap> and <KeyCap>Space</KeyCap> are the two keys that auto-repeat on a hold. Repeating has its own wait, **Time before a key repeats** (300&nbsp;ms by default, adjustable 150–800&nbsp;ms), separate from the long-press delay above. The two used to be one number, which meant lengthening the wait before accent popups also slowed backspace down. Past that wait each key fires again on its own cadence, **Delete repeat interval** and **Space repeat interval** (50&nbsp;ms and 100&nbsp;ms by default, both adjustable 20–200&nbsp;ms), because a runaway row of spaces costs more to undo than a fast delete does. A held backspace stops on its own once there's nothing left to delete. A forward-delete key (<KeyCap>⌦</KeyCap>) repeats the same way if you add one to a [custom layout](/languages/custom-layouts/). No built-in layout places one, and a physical keyboard's Delete-forward key goes straight to the system rather than through this engine. Every other key long-presses into its popup or shortcut instead of repeating.
+On the default layout, <KeyCap>⌫</KeyCap> and <KeyCap>Space</KeyCap> are the two keys that auto-repeat on a hold. Repeating has its own wait, **Time before a key repeats** (300&nbsp;ms by default, adjustable 150–800&nbsp;ms), separate from the long-press delay above. The two used to be one number, which meant lengthening the wait before accent popups also slowed backspace down. Past that wait each key fires again on its own cadence, **Delete repeat interval** and **Space repeat interval** (50&nbsp;ms and 100&nbsp;ms by default, both adjustable 20–200&nbsp;ms), because a runaway row of spaces costs more to undo than a fast delete does. A held backspace stops on its own once there's nothing left to delete. A forward-delete key (<KeyCap>⌦</KeyCap>) repeats the same way if you add one to a [custom layout](/wasi-master/wmkeyboard/wiki/languages/custom-layouts). No built-in layout places one, and a physical keyboard's Delete-forward key goes straight to the system rather than through this engine. Every other key long-presses into its popup or shortcut instead of repeating.
 
 **Accessibility / Touch**
 
 **Ignore repeated presses** (off by default) filters out the accidental double-taps a hand tremor causes. Auto-repeat deliberately bypasses that filter: the software repeat is already deterministic, so filtering it would only cap how fast delete or space can go.
 
-Backspace also has a drag-to-delete-whole-words gesture, on by default, separate from this hold-and-repeat. [Gestures](/typing/gestures/) covers it.
+Backspace also has a drag-to-delete-whole-words gesture, on by default, separate from this hold-and-repeat. [Gestures](/wasi-master/wmkeyboard/wiki/typing/gestures) covers it.
 
 ## Options
 
@@ -111,16 +111,16 @@ Backspace also has a drag-to-delete-whole-words gesture, on by default, separate
 | Currency keys | ৳ € £ ¥ ₹ ₿ |
 | Press and hold A/C/X/V/Z/Y for select all/copy/cut/paste/undo/redo | Off (each) |
 
-Open the **Key press** tile on the settings home grid, or search "Key press" in settings search. This table covers the Key popup, Timing and Press and hold shortcuts groups. The same screen's Haptic feedback and Key press sound groups are covered on [Sound & vibration](/typing/feedback/). For the field-by-field breakdown see [Key press settings](/reference/settings/keypress/).
+Open the **Key press** tile on the settings home grid, or search "Key press" in settings search. This table covers the Key popup, Timing and Press and hold shortcuts groups. The same screen's Haptic feedback and Key press sound groups are covered on [Sound & vibration](/wasi-master/wmkeyboard/wiki/typing/feedback). For the field-by-field breakdown see [Key press settings](/wasi-master/wmkeyboard/wiki/reference/settings/keypress).
 
 A handful of related settings live elsewhere:
 
 - **Automatic capital letters** is on by default, under **Typing / Automatic corrections**.
 - **Smart detection of key hits** (**Typing / Suggestions**) is on by default; **Shift and Enter type a new line** (**Typing / Enter key**) is off.
 - **Swipe to delete words** is on by default, under **Typing / Backspace**.
-- **Number row** (**Layout & size / Number row**) is on, and the numeral commit scope (**Layout & size / Numerals**) starts on "Text fields". Full breakdown at [Layout & size settings](/reference/settings/layout/).
-- **Numeral system per language** starts on Auto, under **Languages / (a language) / Numerals**. See [Languages](/languages/overview/).
-- **Ignore repeated presses** is off by default, under **Accessibility / Touch**. See also [Accessibility](/accessibility/overview/).
+- **Number row** (**Layout & size / Number row**) is on, and the numeral commit scope (**Layout & size / Numerals**) starts on "Text fields". Full breakdown at [Layout & size settings](/wasi-master/wmkeyboard/wiki/reference/settings/layout).
+- **Numeral system per language** starts on Auto, under **Languages / (a language) / Numerals**. See [Languages](/wasi-master/wmkeyboard/wiki/languages/overview).
+- **Ignore repeated presses** is off by default, under **Accessibility / Touch**. See also [Accessibility](/wasi-master/wmkeyboard/wiki/accessibility/overview).
 
 ## Details & edge cases
 
@@ -131,4 +131,4 @@ A handful of related settings live elsewhere:
 - **Number row height is independent of key height.** Shrinking the digit row doesn't touch the letter keys below it, so you can get quick number access without paying for a full extra row of keyboard height.
 - **Ignore repeated presses only filters repeats of the *same* key.** Two different keys typed quickly are never blocked, so the setting can be raised without slowing normal typing down.
 
-See [Gestures](/typing/gestures/) for spacebar swipes, cursor control and the backspace word-delete drag. [Hardware keyboards](/typing/hardware-keyboard/) covers how physical Ctrl and Shift shortcuts differ from the on-screen ones here, and [Sound & vibration](/typing/feedback/) covers the rest of the Key press screen.
+See [Gestures](/wasi-master/wmkeyboard/wiki/typing/gestures) for spacebar swipes, cursor control and the backspace word-delete drag. [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard) covers how physical Ctrl and Shift shortcuts differ from the on-screen ones here, and [Sound & vibration](/wasi-master/wmkeyboard/wiki/typing/feedback) covers the rest of the Key press screen.

@@ -19,10 +19,10 @@ That is a complete plugin, minus its `plugin.json`.
 
 ## Start here
 
-[Getting started](/plugins/getting-started/) - Build a working cipher tool from an empty folder. Assumes you have never written Lua.
-[API reference](/plugins/api-reference/) - The manifest, every widget, every event, every wm.* function, and every limit.
-[Permissions](/plugins/permissions/) - The one thing a plugin can ask for, and the many it cannot.
-[Security](/plugins/security/) - What the sandbox does, what it leaves out on purpose, and where the limits really are.
+[Getting started](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/plugins/getting-started) - Build a working cipher tool from an empty folder. Assumes you have never written Lua.
+[API reference](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/plugins/api-reference) - The manifest, every widget, every event, every wm.* function, and every limit.
+[Permissions](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/plugins/permissions) - The one thing a plugin can ask for, and the many it cannot.
+[Security](/wasi-master/wmkeyboard/wiki/wasi-master/wmkeyboard/wiki/plugins/security) - What the sandbox does, what it leaves out on purpose, and where the limits really are.
 
 ## What a plugin can do
 
@@ -41,7 +41,7 @@ Compute things, and draw its own panel. That is genuinely the whole list.
 
 :::note[These are absences, not settings]
 No version of a plugin gets around them. The sandbox has no function for any of
-it. See [Security](/plugins/security/) for how that is enforced, and what the
+it. See [Security](/wasi-master/wmkeyboard/wiki/plugins/security) for how that is enforced, and what the
 residual risks honestly are.
 :::
 

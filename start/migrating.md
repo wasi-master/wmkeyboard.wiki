@@ -17,9 +17,9 @@ If a term below doesn't match what your old keyboard called it, this is where to
 | Emoji suggestions replacing the typed word | Emoji insert mode set to replace the word, with a long press on the suggestion keeping the word instead | On |
 | "Virtual key" haptic feel | A Haptic style picker. **Tap**, the default, asks the platform for its keyboard-tap effect, which is the one an OEM tunes for its own keyboard. **Key** is the generic virtual-key buzz | On, style Tap |
 
-Voice typing, glide typing, and several tools are covered in their own pages: [Voice typing](/tools/voice/), [Glide typing](/typing/glide-typing/), [Clipboard](/tools/clipboard/), and [Themes](/themes/overview/). Autocorrect and gesture settings live under [Typing settings](/reference/settings/typing/). Tune the confidence multiplier there if the default feels too eager or too quiet.
+Voice typing, glide typing, and several tools are covered in their own pages: [Voice typing](/wasi-master/wmkeyboard/wiki/tools/voice), [Glide typing](/wasi-master/wmkeyboard/wiki/typing/glide-typing), [Clipboard](/wasi-master/wmkeyboard/wiki/tools/clipboard), and [Themes](/wasi-master/wmkeyboard/wiki/themes/overview). Autocorrect and gesture settings live under [Typing settings](/wasi-master/wmkeyboard/wiki/reference/settings/typing). Tune the confidence multiplier there if the default feels too eager or too quiet.
 
-Did your old keyboard cover handwriting, OCR text scanning, QR scanning, document scanning, offline dictation, or an on-device AI model? Check that you're running the  build.  leaves those out to save space. See [Full vs Lite](/start/editions/) for the complete comparison.
+Did your old keyboard cover handwriting, OCR text scanning, QR scanning, document scanning, offline dictation, or an on-device AI model? Check that you're running the  build.  leaves those out to save space. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/start/editions) for the complete comparison.
 
 :::note[Coming from FUTO Keyboard or something similar?]
 There's no built-in comparison against FUTO Keyboard here, because the two projects share no code and no settings. If offline-first, no-telemetry behavior is what drew you to it, read [What WM Keyboard does differently](#what-wm-keyboard-does-differently) below. It covers what this keyboard does and doesn't send anywhere, checked against its own source rather than restated from memory.
@@ -40,7 +40,7 @@ For seeding a large vocabulary at once (brand names, jargon, a whole word list y
 - Words imported this way are never autocorrected away.
 - Files are capped at 32 MiB per import.
 
-So if your old keyboard can export a plain word list, reformat it this way and import it here. WM Keyboard ships no converter for any other keyboard's proprietary export format. That reformatting step is on you. See [Dictionaries & words](/reference/settings/dictionaries/) for the full screen reference.
+So if your old keyboard can export a plain word list, reformat it this way and import it here. WM Keyboard ships no converter for any other keyboard's proprietary export format. That reformatting step is on you. See [Dictionaries & words](/wasi-master/wmkeyboard/wiki/reference/settings/dictionaries) for the full screen reference.
 
 :::note
 Android's own system dictionary (the one some keyboards share words through) isn't a bridge here either. WM Keyboard can optionally *write* learned words into it for other apps to see, but it never *reads* plain words back out of it to seed its own suggestions; only dictionary-shortcut expansions (like "omw" → "on my way") round-trip that way.
@@ -48,11 +48,11 @@ Android's own system dictionary (the one some keyboards share words through) isn
 
 ## Settings worth changing on day one
 
-The first-run wizard covers most of this already (see [Enable the keyboard](/start/setup/) for the full walkthrough). If you skipped or rushed past its pages, these four are worth doing by hand:
+The first-run wizard covers most of this already (see [Enable the keyboard](/wasi-master/wmkeyboard/wiki/start/setup) for the full walkthrough). If you skipped or rushed past its pages, these four are worth doing by hand:
 
 - **Add every language you actually type in.** A fresh install enables only what your phone's own language list told it to, plus English. Add the rest from Settings → Languages, where a **Suggested for you** group offers the likely ones first.
 - **Trim the toolbox.** Every tool ships switched on by default, 63 of them on a  build. Setup narrows that for you, and the persona quiz's "how much do you want" answer is what picks the size: "Keep it simple" lands 8 tools, "A good middle" 21, "Show me everything" 35. Answering applies the set on the spot, before the Tools page shows up, and that page's **Recommended** button puts the same set back if you've been toggling. On the Settings → Tools screen there's no bulk switch at all, so flip off the ones you don't want one at a time. To get the buttons back, replay the wizard from **About / Run setup again**.
-- **Check your spacebar swipe directions**, if cursor-on-a-quick-swipe is what you're used to. Untouched, a quick swipe switches language and a hold-and-swipe moves the cursor. The wizard's gesture page offers four pairings and puts a "Recommended" badge on whichever one matches your persona answer: say you type several languages and it marks Language on both slots, say you type one and it marks Cursor on both. That answer has already written the pairing by the time you reach the page, so the badge is a description rather than an offer. Set it to what your thumbs expect. See [Gestures](/typing/gestures/).
+- **Check your spacebar swipe directions**, if cursor-on-a-quick-swipe is what you're used to. Untouched, a quick swipe switches language and a hold-and-swipe moves the cursor. The wizard's gesture page offers four pairings and puts a "Recommended" badge on whichever one matches your persona answer: say you type several languages and it marks Language on both slots, say you type one and it marks Cursor on both. That answer has already written the pairing by the time you reach the page, so the badge is a description rather than an offer. Set it to what your thumbs expect. See [Gestures](/wasi-master/wmkeyboard/wiki/typing/gestures).
 - **Revisit autocorrect strength** if your old keyboard's felt looser or tighter. WM Keyboard's confidence multiplier defaults to ×4 out of a ×1.5–×10 range. That sits nearer the eager end than the conservative one, but well short of the most aggressive setting.
 
   ![Settings → Tools: one switch per tool, grouped, with no bulk shortcut.](@assets/screens/start/migrating-tools-recommended.webp)
@@ -61,7 +61,7 @@ The first-run wizard covers most of this already (see [Enable the keyboard](/sta
 
 WM Keyboard is MIT-licensed, ships no analytics or crash-reporting SDK, and its core (dictionaries, prediction, transliteration, emoji search) runs fully on-device with no network connection required at all. That's the part that doesn't change no matter what you toggle.
 
-What does reach the network is a long list of individually optional tools. Each one calls out only when you open it, or when you configure it with your own API key: weather, dictionary lookups, translation, GIF and sticker search, web and image search, currency conversion, the AI writing tools, downloadable dictionaries and emoji-keyword packs, addon repositories, and clipboard link previews (off by default). None of it runs in the background, and none of it runs while you're just typing. See [Privacy at a glance](/privacy/overview/) and the full [tool-by-tool network table](/privacy/network/) for exactly what each one sends and when.
+What does reach the network is a long list of individually optional tools. Each one calls out only when you open it, or when you configure it with your own API key: weather, dictionary lookups, translation, GIF and sticker search, web and image search, currency conversion, the AI writing tools, downloadable dictionaries and emoji-keyword packs, addon repositories, and clipboard link previews (off by default). None of it runs in the background, and none of it runs while you're just typing. See [Privacy at a glance](/wasi-master/wmkeyboard/wiki/privacy/overview) and the full [tool-by-tool network table](/wasi-master/wmkeyboard/wiki/privacy/network) for exactly what each one sends and when.
 
 Two more things migrating users tend to look for:
 
@@ -87,7 +87,7 @@ Two more things migrating users tend to look for:
 - **Follow private browsing** (on by default). Engages incognito mode by itself for fields the app flags as private.
 - **Back up with Android** (off by default). Opts into Android's encrypted backup for settings, themes, and learned words.
 
-See the [Privacy settings reference](/reference/settings/privacy/) for the rest of that screen.
+See the [Privacy settings reference](/wasi-master/wmkeyboard/wiki/reference/settings/privacy) for the rest of that screen.
 
 ## Details & edge cases
 

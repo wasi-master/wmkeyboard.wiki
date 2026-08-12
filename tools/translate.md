@@ -2,7 +2,7 @@ Translate opens a small typing window right above the keys. Type a sentence, wat
 
 ## Using it
 
-Open **Translate** from the toolbar, or from the toolbox if you haven't pinned it (it isn't pinned by default). On a hardware keyboard, use the [leader key](/reference/shortcuts/): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>R</KeyCap>.
+Open **Translate** from the toolbar, or from the toolbox if you haven't pinned it (it isn't pinned by default). On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/reference/shortcuts): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>R</KeyCap>.
 
 The panel has its own search bar at the top. What you type there is what gets translated, not the text already in your field. It's the same key-rerouting trick the GIF, sticker, and Wikipedia panels use: while the panel is focused, your keystrokes go to its search bar instead of the app behind the keyboard. Opening Translate over a chat you're mid-way through never touches what you already wrote. The panel always starts empty and pre-fills from nothing.
 
@@ -24,8 +24,8 @@ Hardware-keyboard focus-ring navigation reaches the whole panel: <KeyCap>Tab</Ke
 **Tools / Translate**
 
 - **Turn on**: already on, like every tool. Switching it off removes Translate from both the toolbar and the toolbox.
-- **Icon colour**: only shown if [colorful tool icons](/tools/overview/) are turned on globally. It overrides Translate's icon color.
-- **Keyword shortcut**: a **Trigger words** field pre-filled with "translate", plus a **Match capitals** switch that's off by default. Type the word on its own and the suggestion strip offers to open the tool. See [smart suggestion chips](/smart/chips/).
+- **Icon colour**: only shown if [colorful tool icons](/wasi-master/wmkeyboard/wiki/tools/overview) are turned on globally. It overrides Translate's icon color.
+- **Keyword shortcut**: a **Trigger words** field pre-filled with "translate", plus a **Match capitals** switch that's off by default. Type the word on its own and the suggestion strip offers to open the tool. See [smart suggestion chips](/wasi-master/wmkeyboard/wiki/smart/chips).
 - **Translate into**: the target language, from the same 33-language list as the panel's picker. Defaults to **English**. Changing it here also changes what the panel opens to next time.
 - **Cloud Translation API key (optional)**: blank by default. Paste a Google Cloud Translation API key here to use the official API instead of the free endpoint (see below). The field saves as you type, with no separate save button. Under it you'll read "The app uses your key" once you've typed one, "This field is blank. The app uses the key that is built into the app." if this build ships one, or "Without a key, translation uses the free public endpoint of Google" otherwise.
 
@@ -45,4 +45,4 @@ If you back up your settings with **Include API keys** turned on, a Translate ke
 - **Works the same in both editions.** Translate isn't gated to Full. There's nothing Lite is missing here.
 - If a request fails outright, from no connection, a bad key, or a timeout, the panel shows the raw error message rather than a simplified one. An offline failure can read as a technical exception string instead of "No internet connection."
 
-Looking for something different named "translate"? The [AI tool](/tools/ai/) has its own Translate action, which uses an LLM for more natural phrasing than a literal translation. [Offline voice dictation](/tools/whisper/) has a separate "Translate to English" toggle for what you *say* rather than what you type. Both are configured on their own settings screens, independent of this one. For the full picture of what leaves your device and when, see [network policy](/privacy/network/).
+Looking for something different named "translate"? The [AI tool](/wasi-master/wmkeyboard/wiki/tools/ai) has its own Translate action, which uses an LLM for more natural phrasing than a literal translation. [Offline voice dictation](/wasi-master/wmkeyboard/wiki/tools/whisper) has a separate "Translate to English" toggle for what you *say* rather than what you type. Both are configured on their own settings screens, independent of this one. For the full picture of what leaves your device and when, see [network policy](/wasi-master/wmkeyboard/wiki/privacy/network).

@@ -22,14 +22,14 @@ If your device has no camera, the panel shows a message instead of a blank viewf
 
   
 
-The first code it decodes freezes into a result card with **Scan again**, **Copy** and **Insert**. If the decoded value is a plain URL (`https://…`, `http://…`, or `www.…`), an **Open** button appears above that row. Anything else is text only, so a scanned value like a Wi-Fi network payload inserts as raw text rather than turning into a connect action. Pinch to zoom while scanning, and a small pill reads out the zoom ("1.2x" style) above roughly 1.05x. One particular link gets a little extra recognition on the result card, over on [Easter eggs](/reference/easter-eggs/#scan-the-inevitable-qr-code).
+The first code it decodes freezes into a result card with **Scan again**, **Copy** and **Insert**. If the decoded value is a plain URL (`https://…`, `http://…`, or `www.…`), an **Open** button appears above that row. Anything else is text only, so a scanned value like a Wi-Fi network payload inserts as raw text rather than turning into a connect action. Pinch to zoom while scanning, and a small pill reads out the zoom ("1.2x" style) above roughly 1.05x. One particular link gets a little extra recognition on the result card, over on [Easter eggs](/wasi-master/wmkeyboard/wiki/reference/easter-eggs/#scan-the-inevitable-qr-code).
 
 ## Options
 
 All three scanners have their own settings screen, and all three start with the same header rows before anything tool-specific:
 
 - **Turn on**: Text scan is in the "recommended" and "show me everything" starter sets that setup lands, so it arrives on unless you picked the simplest answer. Neither QR and barcode scanner nor Document scanner is in any starter set, so setup leaves both switched off unless you pressed **Everything** on its tools page. Turn them on here.
-- **Icon colour**: only shown while [colorful tool icons](/reference/settings/tools/) is on globally, which it is by default. Text scan is green, QR and barcode teal, Document scanner a light blue.
+- **Icon colour**: only shown while [colorful tool icons](/wasi-master/wmkeyboard/wiki/reference/settings/tools) is on globally, which it is by default. Text scan is green, QR and barcode teal, Document scanner a light blue.
 - **Trigger words**: under a **Keyword shortcut** heading. It's `ocr` for Text scan, `scan` for QR and barcode, and `docscan` for Document scanner. Type one of them on its own and the suggestion strip offers to open that tool. Commas separate several words, and an empty field means the tool never offers itself.
 - **Match capitals**: off by default on all three, so a trigger word matches however you capitalise it. Turn it on and only the exact spelling counts.
 - **Reset to defaults**: joins the group once you've edited that tool's trigger words, and puts them back.
@@ -38,9 +38,9 @@ All three scanners have their own settings screen, and all three start with the 
 
 - **Insert automatically**: off by default. With it on, the scanned code's text types into your field the instant it's spotted, with no confirm tap.
 - **Vibrate on detection**: on by default. A short buzz when a code is spotted.
-- **Load link details**: off by default. When a scanned value is a web link, it fetches the page's title and description to show above the result. That needs a network connection. [Power Saving mode](/typing/power-saving/) force-disables this row while its background-network toggle is on.
+- **Load link details**: off by default. When a scanned value is a web link, it fetches the page's title and description to show above the result. That needs a network connection. [Power Saving mode](/wasi-master/wmkeyboard/wiki/typing/power-saving) force-disables this row while its background-network toggle is on.
 
-Decoding for both OCR and the QR/barcode scanner runs entirely on-device with ML Kit, so nothing is uploaded and both work offline. Link previews are the one exception, since fetching a page's title needs the network. See [network policy](/privacy/network/) for what else does and doesn't touch the network.
+Decoding for both OCR and the QR/barcode scanner runs entirely on-device with ML Kit, so nothing is uploaded and both work offline. Link previews are the one exception, since fetching a page's title needs the network. See [network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for what else does and doesn't touch the network.
 
 **Tools / Text scan (OCR) / Options**
 
@@ -60,11 +60,11 @@ Once you're back in your app, each captured page is inserted exactly like a Came
 
 ## Details & edge cases
 
-- **Camera permission** works differently across the three tools. OCR and QR/barcode check for it themselves, and when it isn't granted they offer an **Allow the camera** button. That opens the same disclosure-then-system-prompt trampoline the [Camera tool](/tools/camera/#granting-camera-access) uses, and returns you to the panel. The document scanner skips that prompt entirely. Google's scanner activity manages its own camera permission internally.
+- **Camera permission** works differently across the three tools. OCR and QR/barcode check for it themselves, and when it isn't granted they offer an **Allow the camera** button. That opens the same disclosure-then-system-prompt trampoline the [Camera tool](/wasi-master/wmkeyboard/wiki/tools/camera/#granting-camera-access) uses, and returns you to the panel. The document scanner skips that prompt entirely. Google's scanner activity manages its own camera permission internally.
 - None of the three scanners work before you've unlocked your device once after a restart (no direct-boot support), unlike some other tools that do work at the lock screen.
-- The trigger words in [Options](#options) are what make a standalone `ocr`, `scan` or `docscan` surface a chip into the matching tool. [Smart chips](/smart/chips/) covers that mechanism in full.
+- The trigger words in [Options](#options) are what make a standalone `ocr`, `scan` or `docscan` surface a chip into the matching tool. [Smart chips](/wasi-master/wmkeyboard/wiki/smart/chips) covers that mechanism in full.
 - Open any of the three from Settings → **Tools** → **Scanners**, or by typing its keyword as described above.
 
 ## Why full only
 
-OCR and QR/barcode scanning depend on ML Kit's text-recognition and barcode-scanning libraries. Document scanning depends on Google Play services' document scanner module. All three are compiled into the full build and left out of lite entirely, rather than hidden behind a toggle, so the Scanners group doesn't appear in the lite toolbox or toolbar at all. See [Full vs Lite](/start/editions/) if you're deciding between builds.
+OCR and QR/barcode scanning depend on ML Kit's text-recognition and barcode-scanning libraries. Document scanning depends on Google Play services' document scanner module. All three are compiled into the full build and left out of lite entirely, rather than hidden behind a toggle, so the Scanners group doesn't appear in the lite toolbox or toolbar at all. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/start/editions) if you're deciding between builds.

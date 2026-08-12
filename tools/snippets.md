@@ -4,11 +4,11 @@ Snippets are reusable pieces of text (a mailing address, a canned reply, a sign-
 
 ## Opening the panel
 
-Open **Snippets** from the toolbar if you've pinned it there, or from the toolbox. Snippets isn't pinned by default on any device. A phone starts with Emoji, Clipboard and Settings, and a tablet starts with five or seven pins, none of them Snippets. So the first few times you'll likely reach it through the toolbox, or by typing its [keyword](#options). On a hardware keyboard, double-tap <KeyCap>Ctrl</KeyCap> to arm the leader key, then press <KeyCap>S</KeyCap> (see [hardware shortcuts](/reference/shortcuts/) for the full letter-to-tool map).
+Open **Snippets** from the toolbar if you've pinned it there, or from the toolbox. Snippets isn't pinned by default on any device. A phone starts with Emoji, Clipboard and Settings, and a tablet starts with five or seven pins, none of them Snippets. So the first few times you'll likely reach it through the toolbox, or by typing its [keyword](#options). On a hardware keyboard, double-tap <KeyCap>Ctrl</KeyCap> to arm the leader key, then press <KeyCap>S</KeyCap> (see [hardware shortcuts](/wasi-master/wmkeyboard/wiki/reference/shortcuts) for the full letter-to-tool map).
 
 Each snippet shows as a card in a two-column grid: its label in bold on top, the snippet text underneath. That text is the raw template rather than an expanded preview, so a card containing `{date}` shows the literal token instead of today's date. Tap a card to insert it. Anything you were mid-typing gets committed first, so a half-finished word can't get swallowed into the snippet. With nothing saved yet, the panel shows the same variable hint plus a shortcut straight to Snippets settings.
 
-The panel re-reads the snippet file every time you open it. Settings and the keyboard share that file, so an edit you make in Settings shows up the next time you switch to this panel, not while it's already open. Unlike [Clipboard](/tools/clipboard/), there's no search inside the panel, so keep labels short and distinct if your list grows.
+The panel re-reads the snippet file every time you open it. Settings and the keyboard share that file, so an edit you make in Settings shows up the next time you switch to this panel, not while it's already open. Unlike [Clipboard](/wasi-master/wmkeyboard/wiki/tools/clipboard), there's no search inside the panel, so keep labels short and distinct if your list grows.
 
 ## Auto-expanding as you type
 
@@ -16,7 +16,7 @@ Give a snippet a trigger word and it expands on its own. Type the trigger by its
 
 Trigger expansion is skipped while you're mid-transliteration or mid-conversion. For phonetic composers like Bangla-style transliteration, or Pinyin/Japanese-style conversion, the composing buffer holds an input spelling rather than the literal word you meant as a trigger, so expansion would misfire.
 
-This is a different mechanism from the **Keyword shortcut** field on the Snippets settings screen (see [Options](#options)), which is a [smart chip](/smart/chips/) that offers to *open the Snippets panel* when you type "snippet" or "snippets." It has nothing to do with any individual snippet's own trigger word.
+This is a different mechanism from the **Keyword shortcut** field on the Snippets settings screen (see [Options](#options)), which is a [smart chip](/wasi-master/wmkeyboard/wiki/smart/chips) that offers to *open the Snippets panel* when you type "snippet" or "snippets." It has nothing to do with any individual snippet's own trigger word.
 
 ### Pattern triggers
 
@@ -60,7 +60,7 @@ The chip shares the suggestion bar with your word candidates, so turning an offe
 
 One cost worth knowing: an asking *pattern* is checked on every keystroke rather than once a word, so it reads a little of the text in front of your cursor each time you type. The check is debounced and runs off the typing path, and it doesn't happen at all unless you have an asking pattern installed. Plain word triggers are free either way, because matching one is a dictionary lookup on the word you're typing, with nothing to read.
 
-This is what the **Pattern Replies** pack in the [addon repository](/addons/overview/) uses. Canned replies written by somebody else are exactly the case where silent rewriting is unwelcome: "hello John" turning itself into a paragraph you didn't ask for is a worse outcome than one extra tap. Every pack's preview says which way each of its snippets goes, so you can see it before installing.
+This is what the **Pattern Replies** pack in the [addon repository](/wasi-master/wmkeyboard/wiki/addons/overview) uses. Canned replies written by somebody else are exactly the case where silent rewriting is unwelcome: "hello John" turning itself into a paragraph you didn't ask for is a worse outcome than one extra tap. Every pack's preview says which way each of its snippets goes, so you can see it before installing.
 
 ## Template variables
 
@@ -112,7 +112,7 @@ Snippets have a stored order. New ones append to the end, and the **Snippet orde
 
 ### Import and export
 
-**Export** writes every current snippet to a `.wmsnippets.json` file (see [file formats](/reference/file-formats/)). **Import** always adds alongside what's already there rather than replacing it, so importing the same file twice leaves you with two copies.
+**Export** writes every current snippet to a `.wmsnippets.json` file (see [file formats](/wasi-master/wmkeyboard/wiki/reference/file-formats)). **Import** always adds alongside what's already there rather than replacing it, so importing the same file twice leaves you with two copies.
 
 Rows are repaired rather than rejected when something's off. A snippet with no text is dropped. Text over 20,000 characters is trimmed. A blank label is filled in from the snippet's own first line. A trigger pattern that won't compile, or that runs past 200 characters, is removed while the snippet itself is kept. Only the first 500 snippets of an oversized file are kept. Once the import finishes you get a summary of everything that changed.
 
@@ -121,16 +121,16 @@ Rows are repaired rather than rejected when something's off. A snippet with no t
 **Tools / Snippets**
 
 - **Enabled**: which way this starts depends on how you answered the setup wizard. Snippets is in the "recommended" and "show me everything" starter sets, so only the simplest answer leaves it switched off. Turning it off removes Snippets from both the toolbar and the toolbox.
-- **Icon colour**: only shown if [colorful tool icons](/tools/overview/) is turned on globally. Overrides just this tool's icon color.
-- **Keyword shortcut**: the words that make the [Smart chips](/smart/chips/) suggestion offer to open this panel. "Snippet" and "snippets" out of the box, editable or clearable here. This only controls opening the panel, and it's unrelated to a snippet's own trigger word (above).
+- **Icon colour**: only shown if [colorful tool icons](/wasi-master/wmkeyboard/wiki/tools/overview) is turned on globally. Overrides just this tool's icon color.
+- **Keyword shortcut**: the words that make the [Smart chips](/wasi-master/wmkeyboard/wiki/smart/chips) suggestion offer to open this panel. "Snippet" and "snippets" out of the box, editable or clearable here. This only controls opening the panel, and it's unrelated to a snippet's own trigger word (above).
 
 Beyond that, there's nothing global to configure about expansion. There's no on/off switch separate from the tool. How matching works is set per snippet instead, in the add/edit dialog: word or pattern, how far back a pattern may reach, and whether it expands on its own or asks first. Having no pattern snippets at all is what keeps the matching machinery out of the typing path entirely.
 
 ## Snippet packs and backups
 
-Someone can package a set of snippets as an installable addon: a `.wmsnippets.json` file up to 4&nbsp;MB. You can preview it before installing, so you see the actual snippets it contains rather than installing blind. Installing a pack adds its snippets alongside anything you already have. Uninstalling it removes exactly the snippets that pack added and leaves your own snippets and any other installed pack untouched. See [installing addons](/addons/installing/) for the general install/preview/uninstall flow.
+Someone can package a set of snippets as an installable addon: a `.wmsnippets.json` file up to 4&nbsp;MB. You can preview it before installing, so you see the actual snippets it contains rather than installing blind. Installing a pack adds its snippets alongside anything you already have. Uninstalling it removes exactly the snippets that pack added and leaves your own snippets and any other installed pack untouched. See [installing addons](/wasi-master/wmkeyboard/wiki/addons/installing) for the general install/preview/uninstall flow.
 
-That's a different mechanism from the whole-app [config backup](/privacy/backup/) (`.wmconfig.json`). That backup has its own optional Snippets section you can include or leave out when backing up everything at once, alongside themes, dictionary, clipboard, stickers and your settings. The plain settings backup (`.wmsettings.json`) is different again: it deliberately leaves snippets out, since these two flows already cover them.
+That's a different mechanism from the whole-app [config backup](/wasi-master/wmkeyboard/wiki/privacy/backup) (`.wmconfig.json`). That backup has its own optional Snippets section you can include or leave out when backing up everything at once, alongside themes, dictionary, clipboard, stickers and your settings. The plain settings backup (`.wmsettings.json`) is different again: it deliberately leaves snippets out, since these two flows already cover them.
 
 ## Details & edge cases
 

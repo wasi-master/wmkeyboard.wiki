@@ -6,7 +6,7 @@ Plenty of people type two languages into the same box, on the same keyboard, in 
 
 ## What it needs to work at all
 
-Detection is on by default, but it is inert unless the language you're typing has other languages to lean toward. That means **Also suggest from** has to name at least one other language on the language's own screen (see [Languages overview](/languages/overview/)).
+Detection is on by default, but it is inert unless the language you're typing has other languages to lean toward. That means **Also suggest from** has to name at least one other language on the language's own screen (see [Languages overview](/wasi-master/wmkeyboard/wiki/languages/overview)).
 
 Romanised languages get that link for free. Enable Banglish (`bn_rom`) alongside English and the two are paired both ways automatically, because a romanised language and its Latin-script neighbour are exactly the pair this feature exists for. A hand-made link you added yourself is never overwritten or duplicated by that pairing.
 
@@ -45,11 +45,11 @@ Whichever strength is set, the swing scales with the evidence. One classified wo
 | Detect the language you type | On | Autocorrect on |
 | Detection strength | Balanced | Autocorrect on, and Detect the language you type on |
 
-Both rows sit under Automatic corrections rather than Suggestions, because detection moves autocorrect's targets as well as the strip's order. That also means both are hidden by the **Autocorrect** master switch: turn autocorrect off and the two rows disappear from the screen. The switch you set stays set, though, so detection carries on reordering the strip. It's only autocorrect's half of the effect that goes away, and that goes away with autocorrect anyway. See [Typing settings](/reference/settings/typing/#automatic-corrections) for the rest of that group.
+Both rows sit under Automatic corrections rather than Suggestions, because detection moves autocorrect's targets as well as the strip's order. That also means both are hidden by the **Autocorrect** master switch: turn autocorrect off and the two rows disappear from the screen. The switch you set stays set, though, so detection carries on reordering the strip. It's only autocorrect's half of the effect that goes away, and that goes away with autocorrect anyway. See [Typing settings](/wasi-master/wmkeyboard/wiki/reference/settings/typing/#automatic-corrections) for the rest of that group.
 
 ## Details & edge cases
 
-- **It is per field, and per field only.** Switching apps, or just tapping into a different box, starts the reading from scratch. There is no memory of "you write Banglish to this person". That's a different feature, the long-run per-language weighting described under [Suggestions & prediction](/smart/suggestions/#learning-from-what-you-type).
-- **Detection never changes the keyboard.** The layout, the language name on the spacebar and the script you're typing all stay exactly where you put them. Only ranking and autocorrect targets move. To actually switch language, see [Switching languages](/languages/switching/).
+- **It is per field, and per field only.** Switching apps, or just tapping into a different box, starts the reading from scratch. There is no memory of "you write Banglish to this person". That's a different feature, the long-run per-language weighting described under [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart/suggestions/#learning-from-what-you-type).
+- **Detection never changes the keyboard.** The layout, the language name on the spacebar and the script you're typing all stay exactly where you put them. Only ranking and autocorrect targets move. To actually switch language, see [Switching languages](/wasi-master/wmkeyboard/wiki/languages/switching).
 - **A language has to clearly lead before it counts as the field's language.** For the learned-word weighting in particular, the detected language needs about a third more share than the language you're on before it takes over. A genuinely mixed field stays with the keyboard's own.
 - **It's a different question from "which languages do you use".** The long-run mix moves over weeks and would never notice that this message switched to Banglish three words ago. This one is the fast signal, and the two run side by side.

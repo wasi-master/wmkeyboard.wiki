@@ -1,4 +1,4 @@
-The Rows & bars screen controls the strip of rows that can stack above the key grid. You turn the symbol row on here, reorder the rows, and edit which characters each symbol set offers. This page is the field reference. For the reasoning behind each option, read [Modes & the symbol row](/typing/modes/) instead.
+The Rows & bars screen controls the strip of rows that can stack above the key grid. You turn the symbol row on here, reorder the rows, and edit which characters each symbol set offers. This page is the field reference. For the reasoning behind each option, read [Modes & the symbol row](/wasi-master/wmkeyboard/wiki/typing/modes) instead.
 
   
 
@@ -17,9 +17,9 @@ The screen has three groups, top to bottom: Symbol row, Row order, and Symbol se
 | Symbol row | Toggle | Off |
 | Symbol row height *(shown only while Symbol row is on)* | Slider, 28–64 dp | 40 dp |
 
-**Symbol row** is off out of the box. Its info button explains what the row does: it shows one symbol set at a time, and a chip at the row's left edge switches between whichever sets you've enabled. A keyboard mode can pick a set automatically per app as well. See [The symbol row](/typing/modes/#the-symbol-row) for how the row behaves once it's on.
+**Symbol row** is off out of the box. Its info button explains what the row does: it shows one symbol set at a time, and a chip at the row's left edge switches between whichever sets you've enabled. A keyboard mode can pick a set automatically per app as well. See [The symbol row](/wasi-master/wmkeyboard/wiki/typing/modes/#the-symbol-row) for how the row behaves once it's on.
 
-**Symbol row height** appears under the toggle once the row is on. It ships at 40 dp and runs 28–64 dp. The number row's own **Number row height** slider on [Layout & size](/reference/settings/layout/) covers a wider 32–100 dp, so the two rows can be brought to the same height, or the symbol row shortened to give the keys below it more room.
+**Symbol row height** appears under the toggle once the row is on. It ships at 40 dp and runs 28–64 dp. The number row's own **Number row height** slider on [Layout & size](/wasi-master/wmkeyboard/wiki/reference/settings/layout) covers a wider 32–100 dp, so the two rows can be brought to the same height, or the symbol row shortened to give the keys below it more room.
 
 One thing about the row has no setting behind it, so it's worth saying here rather than leaving you to look for a control that isn't there. **The row takes itself off screen while the Symbols panel is open**, and while any panel running full-bleed has claimed the strip above the keys. A row of symbols on top of a panel of symbols is just noise. The height it gives up goes to the panel rather than shrinking the window, so nothing jumps as the panel opens or closes, and the row comes straight back when you close the panel.
 
@@ -33,7 +33,7 @@ One thing about the row has no setting behind it, so it's worth saying here rath
 | Suggestions & toolbar | No (always shown) | Always shown |
 | Symbol row | Yes | On / Off, depending on the Symbol row toggle above |
 
-**Default order: Emoji row, Suggestions & toolbar, Symbol row.** Each row's status line is read-only here. The emoji row's line is driven by the **Emoji row** setting on the [Emoji](/reference/settings/emoji/) screen, and the symbol row's by the toggle above. This list controls the stacking order and nothing else. The toolbar has no up/down buttons of its own, since it's always on, but a tap on the emoji or symbol row's arrow swaps it with whichever row is in the neighboring slot, the toolbar included, so the toolbar still moves when a swap lands next to it. A hidden row keeps its slot empty rather than collapsing the stack, so turning it back on doesn't change where it lands.
+**Default order: Emoji row, Suggestions & toolbar, Symbol row.** Each row's status line is read-only here. The emoji row's line is driven by the **Emoji row** setting on the [Emoji](/wasi-master/wmkeyboard/wiki/reference/settings/emoji) screen, and the symbol row's by the toggle above. This list controls the stacking order and nothing else. The toolbar has no up/down buttons of its own, since it's always on, but a tap on the emoji or symbol row's arrow swaps it with whichever row is in the neighboring slot, the toolbar included, so the toolbar still moves when a swap lands next to it. A hidden row keeps its slot empty rather than collapsing the stack, so turning it back on doesn't change where it lands.
 
 ### Symbol sets
 
@@ -68,7 +68,7 @@ Editing a built-in set doesn't overwrite the shipped version. Your edit is store
 
 ## Details & edge cases
 
-- **Row order only orders: it doesn't enable.** The emoji row's line in Row order is a live read-out of the [Emoji](/reference/settings/emoji/) screen's own setting, not something you can flip from here. The symbol row's line mirrors the toggle at the top of this screen the same way.
+- **Row order only orders: it doesn't enable.** The emoji row's line in Row order is a live read-out of the [Emoji](/wasi-master/wmkeyboard/wiki/reference/settings/emoji) screen's own setting, not something you can flip from here. The symbol row's line mirrors the toggle at the top of this screen the same way.
 - **Reordering is adjacent-swap, not drag.** Unlike the reorderable lists elsewhere in settings, the up/down arrows here trade the tapped row with whichever row currently sits next to it. There's no drag handle on this screen.
 - **A hidden row keeps its slot.** Turning the emoji or symbol row back on after hiding it drops it back into the same position in the stack, not the top or bottom.
 - **You can't uncheck the last enabled symbol set.** The checkbox for the only remaining checked set silently does nothing when tapped: there's no error message, it just won't go to zero.
@@ -80,6 +80,6 @@ Editing a built-in set doesn't overwrite the shipped version. Your edit is store
 
 ## Related pages
 
-- [Modes & the symbol row](/typing/modes/): the why behind these settings. How the symbol row's picker chip works, what "hidden rows keep their slot" means in practice, and how a keyboard mode can override the symbol row per app.
-- [Emoji settings](/reference/settings/emoji/): the **Emoji row** setting that Row order displays but doesn't control.
-- [Keyboard modes](/reference/settings/modes/): where a mode pins its own symbol row state and symbol sets, on top of the global settings documented here.
+- [Modes & the symbol row](/wasi-master/wmkeyboard/wiki/typing/modes): the why behind these settings. How the symbol row's picker chip works, what "hidden rows keep their slot" means in practice, and how a keyboard mode can override the symbol row per app.
+- [Emoji settings](/wasi-master/wmkeyboard/wiki/reference/settings/emoji): the **Emoji row** setting that Row order displays but doesn't control.
+- [Keyboard modes](/wasi-master/wmkeyboard/wiki/reference/settings/modes): where a mode pins its own symbol row state and symbol sets, on top of the global settings documented here.

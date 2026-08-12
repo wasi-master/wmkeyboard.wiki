@@ -4,7 +4,7 @@ Power saving drops the parts of WM Keyboard that cost the most battery: vibratio
 
 ## Turning it on
 
-The quickest way is the **Power saving** toolbar tile. One tap flips it on or off, and a toast confirms which ("Power saving is on", "Power saving is off"). Nothing ever pins it to the toolbar for you, so drag it up from the toolbox yourself, or reach it from **Tools** in settings the way you'd reach any other tool. On a physical keyboard, double-tap <KeyCap>Ctrl</KeyCap> and press <KeyCap>B</KeyCap> to do the same without touching the screen. See [Hardware keyboards](/typing/hardware-keyboard/) for the rest of the leader-key shortcuts.
+The quickest way is the **Power saving** toolbar tile. One tap flips it on or off, and a toast confirms which ("Power saving is on", "Power saving is off"). Nothing ever pins it to the toolbar for you, so drag it up from the toolbox yourself, or reach it from **Tools** in settings the way you'd reach any other tool. On a physical keyboard, double-tap <KeyCap>Ctrl</KeyCap> and press <KeyCap>B</KeyCap> to do the same without touching the screen. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard) for the rest of the leader-key shortcuts.
 
 However you flip it, the manual switch is sticky. It survives the keyboard being torn down and rebuilt between fields, and neither a full battery nor the charger going in turns it back off. Once you've turned it on by hand, it stays on until you turn it off by hand.
 
@@ -38,21 +38,21 @@ Power saving is twelve independent switches rather than one bundle of "reduce ev
 | Switch | Default | What it drops |
 |---|---|---|
 | Key vibration | On | The vibration motor on every keystroke (the single biggest per-key power draw). |
-| Key sounds | On | The key click sound. See [Sound & vibration](/typing/feedback/). |
-| Animations | On | Every transition and motion effect (the same flag [Reduce motion](/accessibility/overview/#reducing-motion) uses), so it can end up on even if you never touched that toggle. |
-| Glide trail | On | Only the comet trail drawn behind a swipe. The swipe itself keeps decoding: see [Glide typing](/typing/glide-typing/). |
+| Key sounds | On | The key click sound. See [Sound & vibration](/wasi-master/wmkeyboard/wiki/typing/feedback). |
+| Animations | On | Every transition and motion effect (the same flag [Reduce motion](/wasi-master/wmkeyboard/wiki/accessibility/overview/#reducing-motion) uses), so it can end up on even if you never touched that toggle. |
+| Glide trail | On | Only the comet trail drawn behind a swipe. The swipe itself keeps decoding: see [Glide typing](/wasi-master/wmkeyboard/wiki/typing/glide-typing). |
 | Key popup | Off | The character bubble over a pressed key. Off by default, since it's cheap to draw. |
 | Glide typing | Off | Swipe-to-type entirely. Left off by default: decoding a swipe is the most expensive thing the keyboard does, but it's also why many people installed it, so only the trail is dropped unless you opt into this too. |
 | Emoji suggestions | On | Scanning what you type for emoji to suggest. |
-| Smart chips | On | The calc, currency, unit and keyword chip family: see [Smart chips](/smart/chips/). Clipboard's own entity detection (pulling codes, numbers and links out of what you copy) isn't affected. |
+| Smart chips | On | The calc, currency, unit and keyword chip family: see [Smart chips](/wasi-master/wmkeyboard/wiki/smart/chips). Clipboard's own entity detection (pulling codes, numbers and links out of what you copy) isn't affected. |
 | Background network | On | Unrequested fetches only: link previews for copied URLs and scanned QR codes, and the dictionary's look-up-on-selection. Tools you open by hand (translate, search, GIFs) still work. |
 | Screenshot watching | On | Watching the screenshot folder for new images to offer in the clipboard. |
-| On-device models | On | Whisper dictation falls back to the system recognizer, and the letter-swipe action falls back to gesture typing if it was set to handwriting. See [Offline voice](/tools/whisper/) and [Handwriting](/tools/handwriting/). |
+| On-device models | On | Whisper dictation falls back to the system recognizer, and the letter-swipe action falls back to gesture typing if it was set to handwriting. See [Offline voice](/wasi-master/wmkeyboard/wiki/tools/whisper) and [Handwriting](/wasi-master/wmkeyboard/wiki/tools/handwriting). |
 | Typing statistics | Off | Counting your keystrokes, words and speed. Off by default: the counters are a few integer bumps per keystroke, so the saving is speculative. Days spent saving power record nothing, and they never drag your speed averages down. |
 
 Power saving only does anything *useful* if at least one of these is on. Turn every switch off and the tile's toast admits it plainly: "Power saving is on. No feature is set to stop yet."
 
-If what you're protecting is a data allowance rather than a battery, [Data saver](/privacy/data-saver/) is the same idea pointed at the network, with a per-feature ask-first answer power saving has no use for. Both can be on at once, and either one holding a fetch back is enough.
+If what you're protecting is a data allowance rather than a battery, [Data saver](/wasi-master/wmkeyboard/wiki/privacy/data-saver) is the same idea pointed at the network, with a per-feature ask-first answer power saving has no use for. Both can be on at once, and either one holding a fetch back is enough.
 
 ## Options
 
@@ -77,4 +77,4 @@ The **What to drop** group below it is the twelve switches from the table above,
 - **Never pinned for you.** Power saving is in none of the shipped toolbars, phone or tablet, so it's always yours to pin. Whether it arrives *switched on* depends on setup: the wizard's "Show me everything" answer turns it on, "A good middle" and "Keep it simple" don't, and it's also topped up into a shorter set when something else in that set can't run on your device (the lite build's missing handwriting and text scanning, or a phone with no Google services).
 - **Works before you unlock your device once after a restart**, and behaves identically on the full and lite editions.
 
-Related: [Sound & vibration](/typing/feedback/) for haptics and key-click tuning on their own, [Glide typing](/typing/glide-typing/) for how the trail and the decoder split apart, [Accessibility](/accessibility/overview/) for Reduce motion outside of power saving, and [Network policy](/privacy/network/) for the fuller picture of what WM Keyboard can and can't send.
+Related: [Sound & vibration](/wasi-master/wmkeyboard/wiki/typing/feedback) for haptics and key-click tuning on their own, [Glide typing](/wasi-master/wmkeyboard/wiki/typing/glide-typing) for how the trail and the decoder split apart, [Accessibility](/wasi-master/wmkeyboard/wiki/accessibility/overview) for Reduce motion outside of power saving, and [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for the fuller picture of what WM Keyboard can and can't send.

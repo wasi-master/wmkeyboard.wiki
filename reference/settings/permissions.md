@@ -1,6 +1,6 @@
 The Permissions screen is an inventory, not a setup wizard. Every feature that needs a permission still asks for it where the feature lives, so nothing funnels you through here. What this screen answers is "what can this keyboard reach, and what does it hold right now?", without you having to read a manifest. It's also the one place you can grant something ahead of the feature that wants it.
 
-This page is the field reference. For what each permission is actually used for, and what refusing costs you, see [Permissions](/privacy/permissions/).
+This page is the field reference. For what each permission is actually used for, and what refusing costs you, see [Permissions](/wasi-master/wmkeyboard/wiki/privacy/permissions).
 
   
 
@@ -8,7 +8,7 @@ This page is the field reference. For what each permission is actually used for,
 
 **Privacy / Permissions**
 
-The top row of the [Privacy](/reference/settings/privacy/) screen opens it. Settings search finds it too, under "permissions".
+The top row of the [Privacy](/wasi-master/wmkeyboard/wiki/reference/settings/privacy) screen opens it. Settings search finds it too, under "permissions".
 
 The screen opens on a caption. The keyboard works without all of these, and each one unlocks a single optional feature. Press a row to give the permission. Press a granted row to open the system settings, where you can take it back. Then come three groups, none of which holds a toggle. Every row is either a link out or a plain label.
 
@@ -64,17 +64,17 @@ The screen closes on a caption saying as much. Android gives that last group out
 
 ## Details & edge cases
 
-- **The Fingerprint row is not a reader of your fingerprint.** `USE_BIOMETRIC` asks Android to run its own prompt and report a yes or a no. The fingerprint never reaches the app. Nothing requests the prompt unless you turn the [Fingerprint lock](/reference/settings/app-lock/) on.
+- **The Fingerprint row is not a reader of your fingerprint.** `USE_BIOMETRIC` asks Android to run its own prompt and report a yes or a no. The fingerprint never reaches the app. Nothing requests the prompt unless you turn the [Fingerprint lock](/wasi-master/wmkeyboard/wiki/reference/settings/app-lock) on.
 - **The "Included with the app" group lists four rows, not every install-time permission in the APK.** These are the four the app declares for itself. A full build carries three more that never show up here and never produce a prompt: `WAKE_LOCK`, `RECEIVE_BOOT_COMPLETED` and `FOREGROUND_SERVICE`. They arrive in the merged manifest from androidx.work, which ML Kit pulls in, and the app schedules no WorkManager job of its own. Lite builds don't declare them at all.
 - **The labels re-read themselves every time the screen comes back.** Both directions of a change happen on a system screen this one sends you to, so a row would otherwise be stale the moment you pressed Back. Grant something in Android's Settings, return to the keyboard, and the row already says **Granted**.
-- **Nothing on this screen is a setting**, so no row grows the usual restore button. What a row reflects is a grant held by Android, not a value stored by the app; see [Putting one setting back](/reference/settings/#putting-one-setting-back) for where that button does apply.
-- **Contacts is one permission behind two features.** Contact-name suggestions and contact-email suggestions both read the same grant. This screen asks for it once, with the name-suggestions wording. The two settings on the [Typing](/reference/settings/typing/) screen each have their own.
-- **The notification row's explanation covers both of its features.** It says the listener reads nothing at all for media controls. The optional one-time-code chip is the only thing that ever reads notification text, on the device, looking for a code. Turning that chip on is a separate decision on the Typing screen. See [One-time codes](/smart/one-time-codes/).
-- **A permission Android has stopped prompting for still works from here.** Refuse the same one twice and Android quietly stops showing the dialog. The disclosure notices, and turns the button into **Open settings** rather than firing a request that would do nothing visible. See [If Android stops asking](/privacy/permissions/#if-android-stops-asking).
+- **Nothing on this screen is a setting**, so no row grows the usual restore button. What a row reflects is a grant held by Android, not a value stored by the app; see [Putting one setting back](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back) for where that button does apply.
+- **Contacts is one permission behind two features.** Contact-name suggestions and contact-email suggestions both read the same grant. This screen asks for it once, with the name-suggestions wording. The two settings on the [Typing](/wasi-master/wmkeyboard/wiki/reference/settings/typing) screen each have their own.
+- **The notification row's explanation covers both of its features.** It says the listener reads nothing at all for media controls. The optional one-time-code chip is the only thing that ever reads notification text, on the device, looking for a code. Turning that chip on is a separate decision on the Typing screen. See [One-time codes](/wasi-master/wmkeyboard/wiki/smart/one-time-codes).
+- **A permission Android has stopped prompting for still works from here.** Refuse the same one twice and Android quietly stops showing the dialog. The disclosure notices, and turns the button into **Open settings** rather than firing a request that would do nothing visible. See [If Android stops asking](/wasi-master/wmkeyboard/wiki/privacy/permissions/#if-android-stops-asking).
 - **No edition differences.** The same rows appear on both the full and lite builds, even though a few of the features behind them are  only.
 
 ## Related pages
 
-- [Permissions](/privacy/permissions/): the guide. What each permission is for, what refusing does, and the three grants that aren't permissions.
-- [Privacy](/reference/settings/privacy/): the screen this one hangs off, and the rest of its rows.
-- [Privacy at a glance](/privacy/overview/): why a fresh install asks for nothing.
+- [Permissions](/wasi-master/wmkeyboard/wiki/privacy/permissions): the guide. What each permission is for, what refusing does, and the three grants that aren't permissions.
+- [Privacy](/wasi-master/wmkeyboard/wiki/reference/settings/privacy): the screen this one hangs off, and the rest of its rows.
+- [Privacy at a glance](/wasi-master/wmkeyboard/wiki/privacy/overview): why a fresh install asks for nothing.

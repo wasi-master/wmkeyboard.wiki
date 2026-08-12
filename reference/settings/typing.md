@@ -31,13 +31,13 @@ The Typing screen is the largest single screen in Settings. Nine groups cover ev
 | Wrap the selection with brackets | Toggle | On | always |
 | Shift changes the case of the selection | Toggle | On | always |
 
-**Autocorrect** is this group's master switch, and eleven rows hang off it: the confidence slider, the two rows that tune how hard it tries (Adaptive confidence, Typing rhythm), and everything down to Fix number row slips. Two of those eleven carry a second condition. Detection strength needs Detect the language you type on. Fix number row slips shows up only while the [number row](/reference/settings/layout/) is actually on screen, since it corrects a digit to the letter below it. From **Adapt to app tone** downwards the rows stay put whether autocorrect is on or off.
+**Autocorrect** is this group's master switch, and eleven rows hang off it: the confidence slider, the two rows that tune how hard it tries (Adaptive confidence, Typing rhythm), and everything down to Fix number row slips. Two of those eleven carry a second condition. Detection strength needs Detect the language you type on. Fix number row slips shows up only while the [number row](/wasi-master/wmkeyboard/wiki/reference/settings/layout) is actually on screen, since it corrects a digit to the letter below it. From **Adapt to app tone** downwards the rows stay put whether autocorrect is on or off.
 
 **Double space for a tab** takes priority over **Double space for a full stop** when both are on, and the **Double space speed** slider they share only appears once one of them is. **Space after a suggestion** lives in this group even though it governs the suggestion strip, not autocorrect. That's where the app's own settings screen files it, so that's where it is here.
 
 Three of these rows rank candidates rather than correct them, and they sit here because that's where the app puts them. **Context-aware suggestions** reorders the strip using the words before what you're typing. **Adapt to app tone** nudges chat-speak up in messaging apps and down in email. **Typing rhythm** lets a fast, sloppy burst make autocorrect fire more eagerly than slow deliberate typing does. Rhythm ships at 0%, so it does nothing until you move the slider.
 
-Full writeup: [Autocorrect](/smart/autocorrect/) covers the confidence math, what a word is never corrected to, and reverting a correction with backspace. [Mixed-language typing](/smart/mixed-language/) covers Detect the language you type and its three strengths. [Suggestions & prediction](/smart/suggestions/) covers auto-space-after-suggestion, context reranking and app tone, and [Gestures](/typing/gestures/) and [Text editing](/tools/text-editing/) cover selection-wrap and shift-recase.
+Full writeup: [Autocorrect](/wasi-master/wmkeyboard/wiki/smart/autocorrect) covers the confidence math, what a word is never corrected to, and reverting a correction with backspace. [Mixed-language typing](/wasi-master/wmkeyboard/wiki/smart/mixed-language) covers Detect the language you type and its three strengths. [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart/suggestions) covers auto-space-after-suggestion, context reranking and app tone, and [Gestures](/wasi-master/wmkeyboard/wiki/typing/gestures) and [Text editing](/wasi-master/wmkeyboard/wiki/tools/text-editing) cover selection-wrap and shift-recase.
 
 ## Suggestions
 
@@ -61,19 +61,19 @@ Full writeup: [Autocorrect](/smart/autocorrect/) covers the confidence math, wha
 | Password manager suggestions | Toggle | On | Android 11+ only |
 | Smart replies | Toggle | On | Android 11+ only |
 | Smart detection of key hits | Toggle | On | always (needs Suggestions on to bias toward anything) |
-| Personal dictionary | Nav row | n/a | always (opens the [Personal dictionary](/smart/personal-dictionary/) screen) |
+| Personal dictionary | Nav row | n/a | always (opens the [Personal dictionary](/wasi-master/wmkeyboard/wiki/smart/personal-dictionary) screen) |
 | Custom dictionaries | Nav row | n/a | always (opens the Custom dictionaries screen) |
-| Suggestion blacklist | Nav row | n/a | always (opens the [Suggestion blacklist](/smart/blacklist/) screen) |
+| Suggestion blacklist | Nav row | n/a | always (opens the [Suggestion blacklist](/wasi-master/wmkeyboard/wiki/smart/blacklist) screen) |
 
 **Suggestions** is the master switch for the whole strip: word completions, typo corrections offered as candidates, and next-word prediction. **Punctuation marks** sets which marks the punctuation chips offer, one per character, in the order you want them. Leave it blank and it falls back to the shipped `.,?!'`. **Number of suggestions** splits the strip evenly, so raising it on a narrow screen buys candidates at the cost of reading each one.
 
 **Learn a word after** is how many times you have to type a word before autocorrect leaves it alone. At the default of 1 the slider reads "Once", so one typing is enough to protect a name or a piece of slang. It also protects a typo you commit once. Raise the slider and the keyboard waits until it has seen the word that many times. Suggestions are untouched either way: a word under the count can still be offered, it just isn't shielded from correction.
 
-The three navigation rows at the bottom open their own screens rather than an inline setting. The subtitle on **Suggestion blacklist** starts as "Words to never suggest or autocorrect to" and becomes a running count ("3 words never suggested") once you've added something. All three are documented in full on [Dictionaries & words](/reference/settings/dictionaries/).
+The three navigation rows at the bottom open their own screens rather than an inline setting. The subtitle on **Suggestion blacklist** starts as "Words to never suggest or autocorrect to" and becomes a running count ("3 words never suggested") once you've added something. All three are documented in full on [Dictionaries & words](/wasi-master/wmkeyboard/wiki/reference/settings/dictionaries).
 
   ![The Suggestions group, including the three dictionary and blacklist navigation rows.](@assets/screens/reference/settings/typing-suggestions-group.webp)
 
-Full writeup: [Suggestions & prediction](/smart/suggestions/) for the strip itself, [Contact-aware typing](/smart/contacts/) for the three permission-gated toggles, [Password manager chips & smart replies](/smart/autofill/) for the two Android-11 toggles, and [Autocorrect](/smart/autocorrect/#reducing-typos-before-they-happen) for smart key-hit detection.
+Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart/suggestions) for the strip itself, [Contact-aware typing](/wasi-master/wmkeyboard/wiki/smart/contacts) for the three permission-gated toggles, [Password manager chips & smart replies](/wasi-master/wmkeyboard/wiki/smart/autofill) for the two Android-11 toggles, and [Autocorrect](/wasi-master/wmkeyboard/wiki/smart/autocorrect/#reducing-typos-before-they-happen) for smart key-hit detection.
 
 ## Smart chips
 
@@ -92,11 +92,11 @@ Full writeup: [Suggestions & prediction](/smart/suggestions/) for the strip itse
 | Translate hints | Toggle | On | Smart chips on |
 | GIFs for celebrations | Toggle | On | Smart chips on |
 
-**Convert currencies**' own subtitle ends with your live target currency code instead of describing the setting, so out of the box it reads "…offers the amount in BDT". It updates the moment you change that currency inside the Currency converter tool. The same three calculate/currency/unit toggles are mirrored inside each tool's own Options screen. See [Smart chips](/smart/chips/#options) for where. The bottom five rows are the phrase-triggered chips: "next friday" offers a date, "will it rain" the forecast, "define serendipity" a dictionary lookup, "in spanish" the translator, and "happy birthday" a GIF search.
+**Convert currencies**' own subtitle ends with your live target currency code instead of describing the setting, so out of the box it reads "…offers the amount in BDT". It updates the moment you change that currency inside the Currency converter tool. The same three calculate/currency/unit toggles are mirrored inside each tool's own Options screen. See [Smart chips](/wasi-master/wmkeyboard/wiki/smart/chips/#options) for where. The bottom five rows are the phrase-triggered chips: "next friday" offers a date, "will it rain" the forecast, "define serendipity" a dictionary lookup, "in spanish" the translator, and "happy birthday" a GIF search.
 
   ![The Smart chips group: the master switch and its per-family toggles.](@assets/screens/reference/settings/typing-smart-chips-group.webp)
 
-Full writeup: [Smart chips](/smart/chips/).
+Full writeup: [Smart chips](/wasi-master/wmkeyboard/wiki/smart/chips).
 
 ## One-time codes
 
@@ -115,7 +115,7 @@ Full writeup: [Smart chips](/smart/chips/).
 
 **Type codes one character at a time** sits outside the enabled block on purpose. It governs how *every* code is typed, including one tapped from a clipboard chip, which needs no notification access at all.
 
-Full writeup: [One-time codes](/smart/one-time-codes/), and [Permissions](/privacy/permissions/) for the grant itself.
+Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/smart/one-time-codes), and [Permissions](/wasi-master/wmkeyboard/wiki/privacy/permissions) for the grant itself.
 
 ## Gestures
 
@@ -144,7 +144,7 @@ Full writeup: [One-time codes](/smart/one-time-codes/), and [Permissions](/priva
 | Spacebar text | Text field | Blank (falls back to the live spacebar label) | always |
 
 :::note
-**Two settings are named almost the same thing.** This one, "Swipe down to hide the keyboard" under Typing → Gestures, dismisses the keyboard on a downward swipe of the **spacebar**. A separate, independent toggle under **Appearance / Toolbar / Swipe down to hide** does the same for a downward flick on the **toolbar** strip instead. Search results for "swipe down" bring back both. See [Gestures](/typing/gestures/#swiping-down-to-hide-the-keyboard) for the full disambiguation.
+**Two settings are named almost the same thing.** This one, "Swipe down to hide the keyboard" under Typing → Gestures, dismisses the keyboard on a downward swipe of the **spacebar**. A separate, independent toggle under **Appearance / Toolbar / Swipe down to hide** does the same for a downward flick on the **toolbar** strip instead. Search results for "swipe down" bring back both. See [Gestures](/wasi-master/wmkeyboard/wiki/typing/gestures/#swiping-down-to-hide-the-keyboard) for the full disambiguation.
 :::
 
 **Handwrite with swipes** is a two-option picker rather than a toggle. It decides what a letter-area swipe *means*, and it only appears in the full edition, which is the one that bundles the ML Kit handwriting model. **Extra time for a dot or a cross** is the mirror image of **Delay after typing**. One guards against reading a tap as the start of a glide, the other against reading a tap as a handwriting dot. Only one of the pair is ever on screen, since they hang off opposite `Handwrite with swipes` choices.
@@ -153,7 +153,7 @@ Full writeup: [One-time codes](/smart/one-time-codes/), and [Permissions](/priva
 
   ![The Gestures group: the spacebar's Quick swipe and Hold + swipe pickers.](@assets/screens/reference/settings/typing-gestures-group.webp)
 
-Full writeup: [Gestures](/typing/gestures/) for the spacebar/backspace/volume-key drags, [Glide typing](/typing/glide-typing/) for the glide sub-settings, and [Handwriting](/tools/handwriting/#handwriting-without-opening-the-panel) for handwrite mode.
+Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/typing/gestures) for the spacebar/backspace/volume-key drags, [Glide typing](/wasi-master/wmkeyboard/wiki/typing/glide-typing) for the glide sub-settings, and [Handwriting](/wasi-master/wmkeyboard/wiki/tools/handwriting/#handwriting-without-opening-the-panel) for handwrite mode.
 
 ## Backspace
 
@@ -164,7 +164,7 @@ Full writeup: [Gestures](/typing/gestures/) for the spacebar/backspace/volume-ke
 | Swipe to delete words | Toggle | On | always |
 | Word delete distance | Slider, 32–120 dp | 72 dp | Swipe to delete words on |
 
-A leftward drag on <KeyCap>⌫</KeyCap> deletes a word at a time instead of one character per press, and **Word delete distance** is how far you drag before the first word goes. Later words come off faster on a fixed curve, so that one number tunes the whole gesture. Full writeup: [Gestures](/typing/gestures/#deleting-whole-words-with-backspace).
+A leftward drag on <KeyCap>⌫</KeyCap> deletes a word at a time instead of one character per press, and **Word delete distance** is how far you drag before the first word goes. Later words come off faster on a fixed curve, so that one number tunes the whole gesture. Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/typing/gestures/#deleting-whole-words-with-backspace).
 
 ## Enter key
 
@@ -189,7 +189,7 @@ With **Volume keys move the cursor** on, volume down/up step the text cursor lef
 
   ![Volume cursor control and its media-aware release toggle.](@assets/screens/reference/settings/typing-volume-keys-group.webp)
 
-Full writeup: [Gestures](/typing/gestures/#volume-keys-as-a-cursor-control).
+Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/typing/gestures/#volume-keys-as-a-cursor-control).
 
 ## Physical keyboard
 
@@ -219,31 +219,31 @@ Three rows decide how much the keyboard takes from your apps. Check them first i
 
   ![The Physical keyboard group, with Tool shortcuts list showing the current shortcut key.](@assets/screens/reference/settings/typing-physical-keyboard-group.webp)
 
-Full writeup: [Hardware keyboards](/typing/hardware-keyboard/).
+Full writeup: [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard).
 
 ### The Tool shortcuts list screen
 
 Tapping **Tool shortcuts list** opens a dedicated screen (route `hwshortcuts`) with no reference page of its own, so it's documented here instead. It has two groups:
 
 - **Shortcut key**: one nav row showing the current trigger, a double-tapped modifier or a captured chord, defaulting to **Double-tap Ctrl**. Tap it to open a capture dialog and record a different double-tap, or an arbitrary chord live from an attached keyboard. A chord apps commonly claim for themselves (Ctrl+C, Ctrl+V, Ctrl+S, Ctrl+Tab) is still accepted, with a warning rather than a block.
-- **Tools**: one row per supported tool, bound ones first sorted by letter, then unbound ones. Each row shows the tool's icon, its name, and its assigned letter, or "None" where nothing is bound. A tool turned off under [Tools](/reference/settings/tools/) shows a "This tool is off in Tools" caption instead. Tap a row to open a dialog with a one-character field. Type a letter or a digit there, since the field works with no keyboard plugged in. If that character is already taken, the dialog says which tool loses it and the button reads **Move the letter**.
+- **Tools**: one row per supported tool, bound ones first sorted by letter, then unbound ones. Each row shows the tool's icon, its name, and its assigned letter, or "None" where nothing is bound. A tool turned off under [Tools](/wasi-master/wmkeyboard/wiki/reference/settings/tools) shows a "This tool is off in Tools" caption instead. Tap a row to open a dialog with a one-character field. Type a letter or a digit there, since the field works with no keyboard plugged in. If that character is already taken, the dialog says which tool loses it and the button reads **Move the letter**.
 
 A **Reset to defaults** button at the bottom restores every letter and the shortcut key itself, behind a confirmation dialog.
 
   ![The Tool shortcuts list screen: every tool with its assigned letter.](@assets/screens/reference/settings/typing-hwshortcuts-screen.webp)
 
-<KeyCap>T</KeyCap> (toolbox) and <KeyCap>?</KeyCap> (cheat sheet) are reserved and can never be bound to a tool. Every one of the other 25 letters ships bound to something, close to each tool's own initial. This page only covers the settings screen. The full binding table lives on [Hardware keyboards](/typing/hardware-keyboard/#opening-tools-with-the-leader-key), and the printable cheat sheet on [Hardware shortcuts](/reference/shortcuts/).
+<KeyCap>T</KeyCap> (toolbox) and <KeyCap>?</KeyCap> (cheat sheet) are reserved and can never be bound to a tool. Every one of the other 25 letters ships bound to something, close to each tool's own initial. This page only covers the settings screen. The full binding table lives on [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard/#opening-tools-with-the-leader-key), and the printable cheat sheet on [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/reference/shortcuts).
 
 ## Details & edge cases
 
 - **"Space after a suggestion" sits in the wrong-sounding group on purpose.** It reads like a Suggestions setting, but the app itself files it under Automatic corrections, alongside the other space-insertion rules (double-space period/tab, auto-space after punctuation) it shares logic with.
 - **Structured and secure fields gate autocorrect, suggestions and the smart key-hit bias together. Smart chips use a related but separate check.** Those first three share one check keyed on field kind: plain text only. Password fields, the two structured letter fields (email, URL) and every keypad field (number, phone, date, time, date-time) lose all three, whatever each toggle says. Smart chips instead follow whether the app has asked to hide the suggestion strip. So with **Suggestions in every field** on (the default), a calc or currency chip can still appear in an email or URL field where autocorrect and suggestions stay off. Number, phone, date and password fields block chips either way.
 - **Three separate settings each add a space, and none of them covers the others.** "Automatic space after punctuation" spaces what follows a mark. "Space after a suggestion" spaces a word tapped from the strip. "Space after a glided word" spaces a word a swipe committed. All three treat that space as the keyboard's to take back, so punctuation typed next removes it and a space press is spent on it. Each has its own switch, and turning one off leaves the other two alone.
-- **The two swipe-down settings are genuinely independent**: "Swipe down to hide the keyboard" here under Gestures, and "Swipe down to hide" for the toolbar under [Appearance](/reference/settings/appearance/). Turning one on has no effect on the other.
+- **The two swipe-down settings are genuinely independent**: "Swipe down to hide the keyboard" here under Gestures, and "Swipe down to hide" for the toolbar under [Appearance](/wasi-master/wmkeyboard/wiki/reference/settings/appearance). Turning one on has no effect on the other.
 - **Handwrite with swipes only exists in the full edition**, since it needs the bundled ML Kit handwriting model. On lite, the Gestures group goes straight from Glide typing to Glide across the spacebar.
 - **The Tool shortcuts list route isn't reachable by deep link.** Unlike Typing itself, it doesn't appear in the app's `wmkeyboard://settings/` allowlist, so getting there means opening Typing first and tapping through.
 - **Smart detection of key hits needs Suggestions on**, not Autocorrect. It biases boundary taps toward whichever letter the suggestion engine's own prediction favours, so with Suggestions off there's nothing for it to bias toward.
 - **Three rows sit in Automatic corrections without being corrections.** Context-aware suggestions, Adapt to app tone and Typing rhythm all reorder or reweight candidates. Two of them still hang off the Autocorrect switch, Context-aware suggestions and Typing rhythm, so turn autocorrect off and the reranking goes with it. Adapt to app tone stays.
-- **Every row with a control carries the [per-setting reset](/reference/settings/#putting-one-setting-back)**, sliders, pickers and the two text fields included. A restore button next to a control means that row no longer matches the shipped default listed above. The navigation rows (Personal dictionary, Custom dictionaries, Suggestion blacklist, Tool shortcuts list) have nothing to reset, since they only open another screen.
+- **Every row with a control carries the [per-setting reset](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back)**, sliders, pickers and the two text fields included. A restore button next to a control means that row no longer matches the shipped default listed above. The navigation rows (Personal dictionary, Custom dictionaries, Suggestion blacklist, Tool shortcuts list) have nothing to reset, since they only open another screen.
 
-For dictionary and blacklist screens opened from this page, see [Dictionaries & words](/reference/settings/dictionaries/). For the toolbar and key-appearance settings that sit next to this screen, see [Appearance](/reference/settings/appearance/). For the printable shortcut and gesture tables, see [Hardware shortcuts](/reference/shortcuts/) and [Gesture cheat sheet](/reference/gestures/).
+For dictionary and blacklist screens opened from this page, see [Dictionaries & words](/wasi-master/wmkeyboard/wiki/reference/settings/dictionaries). For the toolbar and key-appearance settings that sit next to this screen, see [Appearance](/wasi-master/wmkeyboard/wiki/reference/settings/appearance). For the printable shortcut and gesture tables, see [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/reference/shortcuts) and [Gesture cheat sheet](/wasi-master/wmkeyboard/wiki/reference/gestures).

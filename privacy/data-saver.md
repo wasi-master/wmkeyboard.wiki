@@ -2,7 +2,7 @@ Data saver is the switch for people who pay by the megabyte. It doesn't
 change a single one of your settings. While the connection is metered, it
 hides the fetches you've told it to hide, and the moment you're back on
 Wi-Fi everything you chose is back, untouched. Same trick as
-[Power saving](/typing/power-saving/), pointed at the network instead of the
+[Power saving](/wasi-master/wmkeyboard/wiki/typing/power-saving), pointed at the network instead of the
 battery.
 
 **Data saver**
@@ -95,7 +95,7 @@ Add-ons screen. Either one holding is enough to skip the automatic refresh.
   never touched it.
 - **Power saving still applies on top.** If both are on, either one is
   enough to hold a fetch back. See
-  [Power saving](/typing/power-saving/#what-gets-dropped).
+  [Power saving](/wasi-master/wmkeyboard/wiki/typing/power-saving/#what-gets-dropped).
 - **An unknown connection counts as free.** In the second before the first
   network reading lands, nothing is held. It's better to fetch one photo too
   many than to have every panel come up refusing to work on a cold start.
@@ -103,5 +103,5 @@ Add-ons screen. Either one holding is enough to skip the automatic refresh.
   panels show their own offline errors. Data saver doesn't claim credit for
   a fetch the radio was never going to make.
 
-See [Network policy](/privacy/network/) for the full list of what each
+See [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for the full list of what each
 feature fetches and where it goes.

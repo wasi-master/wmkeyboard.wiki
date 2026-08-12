@@ -1,4 +1,4 @@
-The Tools screen is the enable switch and the settings entry point for all 63 of WM Keyboard's tools. Turn a tool on or off, tint its icon, or tap through to its own options. This page is the field reference for that one screen. For how the toolbar and toolbox actually work, including pinning, dragging, groups and direct boot, see [The toolbar](/tools/overview/) instead.
+The Tools screen is the enable switch and the settings entry point for all 63 of WM Keyboard's tools. Turn a tool on or off, tint its icon, or tap through to its own options. This page is the field reference for that one screen. For how the toolbar and toolbox actually work, including pinning, dragging, groups and direct boot, see [The toolbar](/wasi-master/wmkeyboard/wiki/tools/overview) instead.
 
   ![The Tools screen: Colorful tool icons, then every tool grouped by what it does.](@assets/screens/reference/settings/tools-list.webp)
 
@@ -17,7 +17,7 @@ Once you've recoloured at least one tool (either end of a gradient counts), a **
 Below that, every tool gets one row: icon, name, a one-line description, an optional tune icon, and a switch. Tap the switch to enable or disable the tool. Tap anywhere else on the row to open that tool's own settings screen.
 
 :::note[This screen doesn't control toolbar or toolbox placement]
-Disabling a tool here removes it from the toolbar, the toolbox, and its hardware leader-key letter all at once, and that part is this screen's job. But *which* enabled tools are pinned to the toolbar itself, versus waiting in the toolbox, is a separate mechanism. You drag tools between the two on the keyboard's own toolbox. And the toolbar's display options live under **Appearance / Toolbar**: height, spread vs. scroll, labels, grid size, and "Reset pinned tools". See [The toolbar](/tools/overview/) for all of that.
+Disabling a tool here removes it from the toolbar, the toolbox, and its hardware leader-key letter all at once, and that part is this screen's job. But *which* enabled tools are pinned to the toolbar itself, versus waiting in the toolbox, is a separate mechanism. You drag tools between the two on the keyboard's own toolbox. And the toolbar's display options live under **Appearance / Toolbar**: height, spread vs. scroll, labels, grid size, and "Reset pinned tools". See [The toolbar](/wasi-master/wmkeyboard/wiki/tools/overview) for all of that.
 :::
 
 ### Groups
@@ -38,7 +38,7 @@ Tools are grouped by what they do, in this order:
 
 A tool that a future group forgets to claim still shows. It falls into the trailing **Other** catch-all, which is why Media controls and Plugins land there rather than in a group of their own. Nothing ever goes missing from the list.
 
-A tune icon marks the tools with settings beyond the switch. Six are toggle-only here, because their real options live somewhere else: **Settings** (shortcut), **Themes**, **Sound & haptics**, **One-handed mode**, **Media controls**, and **[Resize](/tools/resize/)**, whose values are all sliders under **Layout & size** anyway.
+A tune icon marks the tools with settings beyond the switch. Six are toggle-only here, because their real options live somewhere else: **Settings** (shortcut), **Themes**, **Sound & haptics**, **One-handed mode**, **Media controls**, and **[Resize](/wasi-master/wmkeyboard/wiki/tools/resize)**, whose values are all sliders under **Layout & size** anyway.
 
  hides the **Scanners** group entirely. Text scan, QR scan, and Document scanner are all unavailable, so the group has nothing left to show and doesn't render. **Panels** shrinks by two rows when Handwriting and Grammar check drop out, but it keeps its name and the rest of its tools. See [Lite edition](#lite-edition) below for the complete gating rule.
 
@@ -48,7 +48,7 @@ Every tool's detail screen, reached by tapping its row above, starts with the sa
 
 1. **Turn on**: the identical switch from the list screen, just repeated here. Its subtitle reads "Show this tool on the toolbar and in the toolbox".
 2. **Icon colour**: only shown while **Colorful tool icons** is on. Tap it to open a colour picker for just this tool's icon. The swatch reads "Default" until you customise it, then "Custom." With **Gradient tool colors** on as well, this one row becomes two: **Icon colour, top left** and **Icon colour, bottom right**, one per end of the gradient. Leave the bottom-right one alone and it keeps tracking whatever you pick for the top left.
-3. **Keyword shortcut**: a group, shown only for the tools that ship a built-in keyword. It holds a "Trigger words" field and a **Match capitals** switch, plus a "Reset to defaults" row once you've edited the words. Type one of a tool's words on its own (`wiki`, `calc`, `qr`, and so on) and a chip appears that opens the tool. [Smart chips](/smart/chips/#keyword-chips-open-a-tool) documents the feature in full. This screen only lets you edit or clear the words for one tool at a time.
+3. **Keyword shortcut**: a group, shown only for the tools that ship a built-in keyword. It holds a "Trigger words" field and a **Match capitals** switch, plus a "Reset to defaults" row once you've edited the words. Type one of a tool's words on its own (`wiki`, `calc`, `qr`, and so on) and a chip appears that opens the tool. [Smart chips](/wasi-master/wmkeyboard/wiki/smart/chips/#keyword-chips-open-a-tool) documents the feature in full. This screen only lets you edit or clear the words for one tool at a time.
 
   ![A tool's own detail screen: Turn on, Icon colour, and its keyword shortcut field above the tool's own settings.](@assets/screens/reference/settings/tool-detail-top.webp)
 
@@ -60,14 +60,14 @@ A handful of tools carry something bigger than a row of toggles: a model downloa
 
 | Tool | What's there | Notes |
 |---|---|---|
-| Voice typing | Recognition engine choice, plus the Whisper model manager | Only appears . Default engine is **System recognizer**; switching to **Offline Whisper** reveals a **Translate to English** toggle (off by default) and the model list. Full details: [Voice typing](/tools/voice/), [Offline voice (Whisper)](/tools/whisper/). |
-| AI writing tools | Provider chips (Claude, OpenAI, Gemini, Grok, DeepSeek, Ollama, LM Studio, Other service, On your device) with per-provider API key or server fields, a local-model manager when On your device is selected, plus the action list, the changes view and the history | On your device is the only provider hidden on . See [AI tools](/tools/ai/). |
-| Handwriting | A recognition-model manager, one entry per typed language | Each model is an on-demand ML Kit download of about 20&nbsp;MB. See [Handwriting](/tools/handwriting/). |
-| Snippets | Full add/edit/delete list, plus import and export | Stored as a JSON file the tool manages itself. See [Snippets & text expansion](/tools/snippets/). |
-| Weather | A location picker, plus a Fahrenheit toggle (off by default) | See [Instruments](/tools/instruments/). |
-| Typing speed test | A Records group (tests completed, recent average, best score per test length, and a "Clear records" row once there's something to clear), then an Achievements group | See [Utility tools](/tools/utilities/). |
-| Plugins | A "Manage plugins" row | **This one opens a separate screen.** **Tools / Plugins** is just an entry point into [Plugins overview](/plugins/overview/), not an inline manager. |
-| Stickers | A "Sticker packs" row alongside the tool's own settings | **Also a separate screen.** See [Stickers](/emoji/stickers/). |
+| Voice typing | Recognition engine choice, plus the Whisper model manager | Only appears . Default engine is **System recognizer**; switching to **Offline Whisper** reveals a **Translate to English** toggle (off by default) and the model list. Full details: [Voice typing](/wasi-master/wmkeyboard/wiki/tools/voice), [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/tools/whisper). |
+| AI writing tools | Provider chips (Claude, OpenAI, Gemini, Grok, DeepSeek, Ollama, LM Studio, Other service, On your device) with per-provider API key or server fields, a local-model manager when On your device is selected, plus the action list, the changes view and the history | On your device is the only provider hidden on . See [AI tools](/wasi-master/wmkeyboard/wiki/tools/ai). |
+| Handwriting | A recognition-model manager, one entry per typed language | Each model is an on-demand ML Kit download of about 20&nbsp;MB. See [Handwriting](/wasi-master/wmkeyboard/wiki/tools/handwriting). |
+| Snippets | Full add/edit/delete list, plus import and export | Stored as a JSON file the tool manages itself. See [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/tools/snippets). |
+| Weather | A location picker, plus a Fahrenheit toggle (off by default) | See [Instruments](/wasi-master/wmkeyboard/wiki/tools/instruments). |
+| Typing speed test | A Records group (tests completed, recent average, best score per test length, and a "Clear records" row once there's something to clear), then an Achievements group | See [Utility tools](/wasi-master/wmkeyboard/wiki/tools/utilities). |
+| Plugins | A "Manage plugins" row | **This one opens a separate screen.** **Tools / Plugins** is just an entry point into [Plugins overview](/wasi-master/wmkeyboard/wiki/plugins/overview), not an inline manager. |
+| Stickers | A "Sticker packs" row alongside the tool's own settings | **Also a separate screen.** See [Stickers](/wasi-master/wmkeyboard/wiki/emoji/stickers). |
 
 ## Lite edition
 
@@ -89,51 +89,51 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 
 | Guide page | Tools covered |
 |---|---|
-| [The toolbar](/tools/overview/) | Pinning, toolbox groups, direct boot, hardware leader key (mechanics for all 63) |
-| [Clipboard manager](/tools/clipboard/) | Clipboard |
-| [Snippets & text expansion](/tools/snippets/) | Snippets |
-| [Text editing & cursor tools](/tools/text-editing/) | Text editing, all twelve cursor tools, Undo, Redo, Numpad |
-| [Handwriting](/tools/handwriting/) | Handwriting |
-| [Camera tool](/tools/camera/) | Camera |
-| [Voice typing](/tools/voice/) | Voice typing |
-| [Offline voice (Whisper)](/tools/whisper/) | Whisper (part of Voice typing) |
-| [Scanner](/tools/scanner/) | Text scan (OCR), QR & barcode scanner, Document scanner |
-| [Translate](/tools/translate/) | Translate |
-| [Search & Wikipedia](/tools/search/) | Web search, Image search, Wikipedia, Dictionary |
-| [AI tools](/tools/ai/) | AI writing tools |
-| [Utility tools](/tools/utilities/) | Calculator, Unit converter, Currency converter, Special symbols, QR code generator, Password generator, Typing speed test |
-| [Instruments](/tools/instruments/) | Flashlight, Compass, Bubble level, Moon phase, Weather |
-| [Media controls](/tools/media/) | Media controls |
-| [Calendar](/tools/calendar/) | Calendar |
-| [Emoji picker](/emoji/picker/) | Emoji |
-| [GIFs](/emoji/gifs/) | GIFs |
-| [Stickers](/emoji/stickers/) | Stickers |
-| [Plugins overview](/plugins/overview/) | Plugins |
-| [Size & position](/typing/size-position/) | One-handed mode, Split keyboard, Floating keyboard |
-| [Resize the keyboard](/tools/resize/) | Resize |
-| [App launcher](/tools/app-launcher/) | App launcher |
-| [Power saving](/typing/power-saving/) | Power saving |
-| [Modes & the symbol row](/typing/modes/) | Keyboard modes |
-| [Sound & haptics](/typing/feedback/) | Sound & haptics |
-| [Autocorrect](/smart/autocorrect/) | Autocorrect |
-| [Grammar](/smart/grammar/) | Grammar check |
-| [Themes overview](/themes/overview/) | Themes |
-| [Incognito & secure fields](/privacy/incognito/) | Incognito |
+| [The toolbar](/wasi-master/wmkeyboard/wiki/tools/overview) | Pinning, toolbox groups, direct boot, hardware leader key (mechanics for all 63) |
+| [Clipboard manager](/wasi-master/wmkeyboard/wiki/tools/clipboard) | Clipboard |
+| [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/tools/snippets) | Snippets |
+| [Text editing & cursor tools](/wasi-master/wmkeyboard/wiki/tools/text-editing) | Text editing, all twelve cursor tools, Undo, Redo, Numpad |
+| [Handwriting](/wasi-master/wmkeyboard/wiki/tools/handwriting) | Handwriting |
+| [Camera tool](/wasi-master/wmkeyboard/wiki/tools/camera) | Camera |
+| [Voice typing](/wasi-master/wmkeyboard/wiki/tools/voice) | Voice typing |
+| [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/tools/whisper) | Whisper (part of Voice typing) |
+| [Scanner](/wasi-master/wmkeyboard/wiki/tools/scanner) | Text scan (OCR), QR & barcode scanner, Document scanner |
+| [Translate](/wasi-master/wmkeyboard/wiki/tools/translate) | Translate |
+| [Search & Wikipedia](/wasi-master/wmkeyboard/wiki/tools/search) | Web search, Image search, Wikipedia, Dictionary |
+| [AI tools](/wasi-master/wmkeyboard/wiki/tools/ai) | AI writing tools |
+| [Utility tools](/wasi-master/wmkeyboard/wiki/tools/utilities) | Calculator, Unit converter, Currency converter, Special symbols, QR code generator, Password generator, Typing speed test |
+| [Instruments](/wasi-master/wmkeyboard/wiki/tools/instruments) | Flashlight, Compass, Bubble level, Moon phase, Weather |
+| [Media controls](/wasi-master/wmkeyboard/wiki/tools/media) | Media controls |
+| [Calendar](/wasi-master/wmkeyboard/wiki/tools/calendar) | Calendar |
+| [Emoji picker](/wasi-master/wmkeyboard/wiki/emoji/picker) | Emoji |
+| [GIFs](/wasi-master/wmkeyboard/wiki/emoji/gifs) | GIFs |
+| [Stickers](/wasi-master/wmkeyboard/wiki/emoji/stickers) | Stickers |
+| [Plugins overview](/wasi-master/wmkeyboard/wiki/plugins/overview) | Plugins |
+| [Size & position](/wasi-master/wmkeyboard/wiki/typing/size-position) | One-handed mode, Split keyboard, Floating keyboard |
+| [Resize the keyboard](/wasi-master/wmkeyboard/wiki/tools/resize) | Resize |
+| [App launcher](/wasi-master/wmkeyboard/wiki/tools/app-launcher) | App launcher |
+| [Power saving](/wasi-master/wmkeyboard/wiki/typing/power-saving) | Power saving |
+| [Modes & the symbol row](/wasi-master/wmkeyboard/wiki/typing/modes) | Keyboard modes |
+| [Sound & haptics](/wasi-master/wmkeyboard/wiki/typing/feedback) | Sound & haptics |
+| [Autocorrect](/wasi-master/wmkeyboard/wiki/smart/autocorrect) | Autocorrect |
+| [Grammar](/wasi-master/wmkeyboard/wiki/smart/grammar) | Grammar check |
+| [Themes overview](/wasi-master/wmkeyboard/wiki/themes/overview) | Themes |
+| [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/privacy/incognito) | Incognito |
 
 **Settings** (the shortcut tool) has no guide page of its own. It just opens this settings app, and there's nothing more to say about it.
 
 ## Details & edge cases
 
-- **Setup decides what starts enabled, not the shipped default.** The default really is all 63 tools on, but you only ever see it after a settings reset. The [setup wizard](/start/setup/) overwrites it the moment you answer its "how much keyboard do you want" question: 8 tools for "keep it simple", 21 for the middle answer, 35 for "show me everything", or all 63 if you tap **Everything** on its Tools page. Answering "extra strict" on privacy adds Incognito. A set that loses tools this build or device can't run (grammar, handwriting, the scanners) gets Wikipedia and Power saving in their place, so the exact count moves a little. The wizard only writes over an untouched default, so a reinstall with your settings intact keeps your selection.
+- **Setup decides what starts enabled, not the shipped default.** The default really is all 63 tools on, but you only ever see it after a settings reset. The [setup wizard](/wasi-master/wmkeyboard/wiki/start/setup) overwrites it the moment you answer its "how much keyboard do you want" question: 8 tools for "keep it simple", 21 for the middle answer, 35 for "show me everything", or all 63 if you tap **Everything** on its Tools page. Answering "extra strict" on privacy adds Incognito. A set that loses tools this build or device can't run (grammar, handwriting, the scanners) gets Wikipedia and Power saving in their place, so the exact count moves a little. The wizard only writes over an untouched default, so a reinstall with your settings intact keeps your selection.
 - **Disabling a tool is one switch, not three.** The tool disappears from the toolbar, the toolbox, and its hardware leader-key letter at the same moment. You can't keep one of those and drop the others.
 - **The tune icon is a hint, not a guarantee of depth.** Some tools with a tune icon add only one or two settings past the shared Turn on, Icon colour and Keyword shortcut rows. The icon means "there's at least one more setting," not "there's a lot here."
 - **A tool's icon colour override survives disabling and re-enabling it.** Turning a tool off and back on doesn't reset any customisation made on its detail screen.
 - **Build-gated tools leave no trace.** A tool hidden by the lite edition never appears as a disabled row: not in this list, not in settings search, not in the toolbox. The five lite-hidden tools are absent, and so is Document scanner on a device with no Play services.
-- **Rows here get the same restore button as everywhere else.** Any switch or colour you've moved off its shipped value grows a small reset icon. See [putting one setting back](/reference/settings/#putting-one-setting-back) for how it behaves.
+- **Rows here get the same restore button as everywhere else.** Any switch or colour you've moved off its shipped value grows a small reset icon. See [putting one setting back](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back) for how it behaves.
 
 ## Related pages
 
-- [The toolbar](/tools/overview/): pinning, dragging, toolbox groups, direct boot, and the hardware leader key.
-- [Appearance](/reference/settings/appearance/): toolbar display options such as height, labels and grid size, plus where pinning itself is configured.
-- [Smart chips](/smart/chips/): keyword chips, including the "Tool keywords" toggle that turns this screen's per-tool trigger words on or off globally.
-- [Full vs Lite](/start/editions/): the complete edition comparison, tools included.
+- [The toolbar](/wasi-master/wmkeyboard/wiki/tools/overview): pinning, dragging, toolbox groups, direct boot, and the hardware leader key.
+- [Appearance](/wasi-master/wmkeyboard/wiki/reference/settings/appearance): toolbar display options such as height, labels and grid size, plus where pinning itself is configured.
+- [Smart chips](/wasi-master/wmkeyboard/wiki/smart/chips): keyword chips, including the "Tool keywords" toggle that turns this screen's per-tool trigger words on or off globally.
+- [Full vs Lite](/wasi-master/wmkeyboard/wiki/start/editions): the complete edition comparison, tools included.

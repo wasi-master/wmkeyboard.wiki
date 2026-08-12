@@ -15,7 +15,7 @@ Each issue also lints against a specific English dialect: **American** (the defa
 
 ## Using the panel
 
-Open **Grammar check** from the toolbox to check whatever's in the field you're writing in. It isn't pinned to the toolbar by default, but two built-in [keyboard modes](/typing/modes/) (**Chat** and **Writing**) promote it to the front of the toolbox, since it's one of the first things worth reaching for in either.
+Open **Grammar check** from the toolbox to check whatever's in the field you're writing in. It isn't pinned to the toolbar by default, but two built-in [keyboard modes](/wasi-master/wmkeyboard/wiki/typing/modes) (**Chat** and **Writing**) promote it to the front of the toolbox, since it's one of the first things worth reaching for in either.
 
   
 
@@ -40,7 +40,7 @@ Harper is a Rust engine compiled into `libharper_jni.so` and loaded directly int
 Re-checks are debounced. After you stop typing, the panel waits before re-linting rather than running on every keystroke (see the **Re-check delay** setting below). Opening the panel or switching dialects skips the wait and checks right away.
 
 :::note
-The very first check after opening the panel can take a beat longer, since building Harper's linter costs roughly 100&nbsp;ms the first time. That cost is already paid by the time you open the panel if [Harper is also set as your system spell checker](/smart/spell-checker/). Its own service warms the linter up on its own. Opening the Grammar tool alone doesn't pre-warm it.
+The very first check after opening the panel can take a beat longer, since building Harper's linter costs roughly 100&nbsp;ms the first time. That cost is already paid by the time you open the panel if [Harper is also set as your system spell checker](/wasi-master/wmkeyboard/wiki/smart/spell-checker). Its own service warms the linter up on its own. Opening the Grammar tool alone doesn't pre-warm it.
 :::
 
 ## Options
@@ -54,7 +54,7 @@ The very first check after opening the panel can take a beat longer, since build
 | English dialect | American | American, British, Canadian, Australian |
 | Re-check delay | 350&nbsp;ms | 100–1500&nbsp;ms |
 
-A **System-wide** group sits below these two, with a **Use Harper everywhere** button and (on Android 12 and up) an **Underline only, no fix popup** toggle. Those set up Harper as Android's system spell checker, so the same engine underlines typos in other apps too. See [System spell checker](/smart/spell-checker/) for what that covers and how it differs from this in-keyboard tool.
+A **System-wide** group sits below these two, with a **Use Harper everywhere** button and (on Android 12 and up) an **Underline only, no fix popup** toggle. Those set up Harper as Android's system spell checker, so the same engine underlines typos in other apps too. See [System spell checker](/wasi-master/wmkeyboard/wiki/smart/spell-checker) for what that covers and how it differs from this in-keyboard tool.
 
 ## Details & edge cases
 
@@ -64,6 +64,6 @@ A **System-wide** group sits below these two, with a **Use Harper everywhere** b
 - **A fix only touches the words it flagged.** Applying a chip (or "Fix all") replaces the flagged spans and nothing else, so the rest of what you wrote isn't re-typed into the field. That's what keeps formatting alive in apps that have any: bold, colour, a checklist item in Google Keep. The one exception is an editor that won't tell the keyboard where its text starts. There's no way to address a span in one of those, so the fix falls back to rewriting the whole field, which flattens any styling it was carrying.
 - **Dismissing an issue is temporary.** A dismissed card comes back if you edit the text again and it re-lints to the same issue. There's no permanent "ignore this" list.
 - **"Fix all" only uses each issue's first suggestion.** For an issue with several possible fixes, use its individual fix chips instead if you want a different one applied.
-- **Re-check delay only paces this panel.** It has no effect on [the system spell checker](/smart/spell-checker/), which always answers synchronously when another app's text field asks it to.
+- **Re-check delay only paces this panel.** It has no effect on [the system spell checker](/wasi-master/wmkeyboard/wiki/smart/spell-checker), which always answers synchronously when another app's text field asks it to.
 
-For contact-aware, dictionary-based red squiggles in every other app on your phone, not only WM Keyboard's own writing surface, see [System spell checker](/smart/spell-checker/). For the everyday typo-fixing that runs on every language and every edition, see [Autocorrect](/smart/autocorrect/).
+For contact-aware, dictionary-based red squiggles in every other app on your phone, not only WM Keyboard's own writing surface, see [System spell checker](/wasi-master/wmkeyboard/wiki/smart/spell-checker). For the everyday typo-fixing that runs on every language and every edition, see [Autocorrect](/wasi-master/wmkeyboard/wiki/smart/autocorrect).

@@ -15,7 +15,7 @@ Everything a plugin can use. If it is not here, it does not exist.
 | `description` | no | One or two sentences. |
 | `apiVersion` | no | The API level you need. `1`. A higher number than the app knows is refused. |
 | `entry` | no | The script inside the archive. Defaults to `main.lua`. |
-| `permissions` | no | See [Permissions](/plugins/permissions/). Usually `[]`. |
+| `permissions` | no | See [Permissions](/wasi-master/wmkeyboard/wiki/plugins/permissions). Usually `[]`. |
 
 :::note[Refused, not repaired]
 A manifest this build does not fully understand is **refused**. That includes any
@@ -176,7 +176,7 @@ If the manifest did not declare `storage`, `wm.storage` is `nil`.
 
 `wm.text`, `wm.clipboard`, `wm.http`, `wm.net`, `wm.files`. None of these exists.
 There is no API for reading what the user types, reading the field, reading the
-clipboard, or reaching the network. See [Security](/plugins/security/).
+clipboard, or reaching the network. See [Security](/wasi-master/wmkeyboard/wiki/plugins/security).
 
 ## The Lua you get
 

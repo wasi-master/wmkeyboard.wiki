@@ -1,4 +1,4 @@
-The **Addons** screen is where WM Keyboard reaches past what ships in the app. Themes, layouts, dictionaries, fonts, sounds and more get browsed and installed straight from a repository URL. This page is the field reference for every screen in that tree, plus the separate sticker-pack and plugin managers that live alongside it. For the reasoning behind any of it, start with [What are addons?](/addons/overview/) and [WM Keyboard plugins](/plugins/overview/) instead.
+The **Addons** screen is where WM Keyboard reaches past what ships in the app. Themes, layouts, dictionaries, fonts, sounds and more get browsed and installed straight from a repository URL. This page is the field reference for every screen in that tree, plus the separate sticker-pack and plugin managers that live alongside it. For the reasoning behind any of it, start with [What are addons?](/wasi-master/wmkeyboard/wiki/addons/overview) and [WM Keyboard plugins](/wasi-master/wmkeyboard/wiki/plugins/overview) instead.
 
   
 
@@ -35,7 +35,7 @@ If a repository has changed or gone offline since you installed something from i
 
 ### After installing
 
-For types with an obvious slot to fill, finishing an install shows a prompt asking whether to switch to it now (see [Installing addons](/addons/installing/#installing-an-addon) for the full question-and-button wording per type). Fonts, dictionaries, emoji keyword packs, snippet packs and sticker packs skip the prompt; they're live the moment they land.
+For types with an obvious slot to fill, finishing an install shows a prompt asking whether to switch to it now (see [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing/#installing-an-addon) for the full question-and-button wording per type). Fonts, dictionaries, emoji keyword packs, snippet packs and sticker packs skip the prompt; they're live the moment they land.
 
 | Type | Max size | Preview button | "Use" opens |
 |---|---|---|---|
@@ -54,7 +54,7 @@ For types with an obvious slot to fill, finishing an install shows a prompt aski
 
 **Sound** and **Sound pack** are two different types. A sound is one recording the whole keyboard uses. A pack is a set of them, one keyboard's worth of individually recorded keys, which is why it gets four times the size budget. Each recording inside a pack is still held to the same 4 MB a lone sound gets. Both offer a preview, and both land in Key press, just in different rows.
 
-A repository manifest can declare an "Unknown" type too, but the app filters those entries out before they're ever shown. It's a defensive fallback, not something you'll see as an installable card. See [Deep links](/reference/deep-links/#opening-addon-links) for the `wmkeyboard://addons`, `wmkeyboard://repo` and `wmkeyboard://addon` links that can open any of these screens directly. None of them install anything or add a repository on their own.
+A repository manifest can declare an "Unknown" type too, but the app filters those entries out before they're ever shown. It's a defensive fallback, not something you'll see as an installable card. See [Deep links](/wasi-master/wmkeyboard/wiki/reference/deep-links/#opening-addon-links) for the `wmkeyboard://addons`, `wmkeyboard://repo` and `wmkeyboard://addon` links that can open any of these screens directly. None of them install anything or add a repository on their own.
 
 ## Managing sticker packs
 
@@ -123,4 +123,4 @@ Unlike most of this app's settings, both of these are stored in the plugin subsy
 - **A plugin is the one addon type that must carry a checksum.** Every other type's `sha256` is optional and only checked when present. A plugin manifest entry without one is refused outright, because it's the only type that runs code rather than just being read.
 - **No edition differences.** Nothing in the Addons, sticker-pack, or plugin screens is gated to the full or lite build, and neither are the caps above. Both editions install and run the same twelve addon types.
 
-See [What are addons?](/addons/overview/) for the trust model behind repositories. [Installing addons](/addons/installing/) and [Updates & management](/addons/managing/) cover the install and update flow in narrative form. For what a plugin can build and what stops it from doing anything else, read [WM Keyboard plugins](/plugins/overview/) with [Plugin permissions](/plugins/permissions/) and [Plugin security](/plugins/security/).
+See [What are addons?](/wasi-master/wmkeyboard/wiki/addons/overview) for the trust model behind repositories. [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing) and [Updates & management](/wasi-master/wmkeyboard/wiki/addons/managing) cover the install and update flow in narrative form. For what a plugin can build and what stops it from doing anything else, read [WM Keyboard plugins](/wasi-master/wmkeyboard/wiki/plugins/overview) with [Plugin permissions](/wasi-master/wmkeyboard/wiki/plugins/permissions) and [Plugin security](/wasi-master/wmkeyboard/wiki/plugins/security).

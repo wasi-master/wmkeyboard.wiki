@@ -15,13 +15,13 @@ Within a plain text field, how hard a word is taught depends on how it was commi
 - **Tapped from the suggestion strip.** Twice the weight of a plain commit, since choosing a candidate deliberately counts for more than just typing it out.
 - **Typed and committed normally.** The default weight.
 - **Autocorrected into place.** The corrected word itself is *not* added, because an autocorrect target earns no credit for being typed. The word pair around it is still recorded for next-word prediction either way.
-- **Backspaced right after an autocorrect fires.** Restoring your original spelling teaches that original word a weight of 5, the equivalent of typing it five times over. That's the strongest of these four signals, ahead of even tapping a suggestion, because deleting a fix is the clearest possible "I meant what I typed." See [Autocorrect](/smart/autocorrect/#undoing-a-correction) for the rest of that flow.
+- **Backspaced right after an autocorrect fires.** Restoring your original spelling teaches that original word a weight of 5, the equivalent of typing it five times over. That's the strongest of these four signals, ahead of even tapping a suggestion, because deleting a fix is the clearest possible "I meant what I typed." See [Autocorrect](/wasi-master/wmkeyboard/wiki/smart/autocorrect/#undoing-a-correction) for the rest of that flow.
 
 A word needs at least two letters to be auto-learned this way. Adding one yourself (see below) has no such floor.
 
 ## Why a learned word matters
 
-Once a word has been learned even a single time, it's exempt from autocorrect. The correction engine treats anything in your personal dictionary the same as a word from the bundled dictionary, and never "fixes" it away. It also carries a heavy weight in suggestion ranking, so it competes with genuinely common words in the strip almost immediately rather than needing to be typed dozens of times first. See [Autocorrect](/smart/autocorrect/) and [Suggestions & prediction](/smart/suggestions/) for how those two mechanisms work in full.
+Once a word has been learned even a single time, it's exempt from autocorrect. The correction engine treats anything in your personal dictionary the same as a word from the bundled dictionary, and never "fixes" it away. It also carries a heavy weight in suggestion ranking, so it competes with genuinely common words in the strip almost immediately rather than needing to be typed dozens of times first. See [Autocorrect](/wasi-master/wmkeyboard/wiki/smart/autocorrect) and [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart/suggestions) for how those two mechanisms work in full.
 
 One sighting is the default, not a law. **Learn a word after** under **Typing / Suggestions** runs from Once up to 5, and raising it asks the keyboard to see a word two or three times before it shields it. That is the knob for the cost of the default: a typo you commit once is protected forever at Once. Ranking is unaffected either way, so a word below the threshold is still offered on the strip, it just isn't shielded from correction.
 
@@ -41,7 +41,7 @@ Words are capped at 32 characters, counted after the word is lowercased. Anythin
 
 Every add or remove here updates a version marker the running keyboard watches. If the keyboard is open in another app while you edit the list, it reloads your change instead of silently overwriting it the next time it saves. Before you've typed or added anything, the screen reads "Nothing here yet. Words appear as you type, if 'Learn from typing' is on in Privacy. You can also add a word above."
 
-Two related screens are easy to confuse with this one but do something different. The [suggestion blacklist](/smart/blacklist/) is a separate never-suggest list with no link to this one. **Custom dictionaries** is for importing a bulk word list per language rather than words you've typed (see [Downloadable dictionaries](/languages/dictionaries/) for that).
+Two related screens are easy to confuse with this one but do something different. The [suggestion blacklist](/wasi-master/wmkeyboard/wiki/smart/blacklist) is a separate never-suggest list with no link to this one. **Custom dictionaries** is for importing a bulk word list per language rather than words you've typed (see [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/languages/dictionaries) for that).
 
 ## Clearing everything at once
 
@@ -70,7 +70,7 @@ Your personal dictionary is a single JSON file in the app's private storage, nev
 
   
 
-See [Incognito & secure fields](/privacy/incognito/) for the rest of how incognito and secure fields work, and [Backup & restore](/privacy/backup/) for the full export/restore and Android-backup picture.
+See [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/privacy/incognito) for the rest of how incognito and secure fields work, and [Backup & restore](/wasi-master/wmkeyboard/wiki/privacy/backup) for the full export/restore and Android-backup picture.
 
 ## Options
 
@@ -94,9 +94,9 @@ The dictionary screen itself has no settings beyond the word list. Every toggle 
 
 - **The in-app description undersells the gate.** "Learn from typing" describes itself as skipping "password fields," but the real gate is broader. Every structured field (email, web address, number, phone, date, time, datetime) opts out too, not only the secured ones.
 - **The backspace-revert path checks slightly different conditions than ordinary learning.** Restoring a word by backspacing right after an autocorrect checks only the setting, incognito, and that the field isn't a secure one. It doesn't ask for a plain text field the way normal learning does. In practice that costs you nothing, because the autocorrect it undoes could only have fired in a plain text field in the first place.
-- **A blacklisted word can still be learned.** The personal dictionary and the [suggestion blacklist](/smart/blacklist/) are independent stores. The blacklist wins as a *candidate*, so the word is never offered or autocorrected to. Type that exact word yourself and learning it here doesn't fight the blacklist. It's never offered back either way.
+- **A blacklisted word can still be learned.** The personal dictionary and the [suggestion blacklist](/wasi-master/wmkeyboard/wiki/smart/blacklist) are independent stores. The blacklist wins as a *candidate*, so the word is never offered or autocorrected to. Type that exact word yourself and learning it here doesn't fight the blacklist. It's never offered back either way.
 - **Manually-added words and heavily-reinforced ones can look identical.** The list shows "You added this word" once a word's weight crosses the same 200 that **Add word** hands out, so a word that reached that weight purely through repeated typing reads the same way. Adding a word that's already well reinforced just stacks another 200 on top, which changes nothing you can see.
-- **The list is capped, and stale words go first.** It holds 10,000 words before it starts trimming, and words you added by hand outlast the ones the keyboard picked up on its own. See [Dictionaries & words](/reference/settings/dictionaries/#the-list-is-capped-at-10000-words) for how it chooses.
+- **The list is capped, and stale words go first.** It holds 10,000 words before it starts trimming, and words you added by hand outlast the ones the keyboard picked up on its own. See [Dictionaries & words](/wasi-master/wmkeyboard/wiki/reference/settings/dictionaries/#the-list-is-capped-at-10000-words) for how it chooses.
 - **A backspace-revert word doesn't read "You added this word," even though it's just as protected.** Its weight of 5 shows as "Seen 5 times". It's fully exempt from autocorrect the moment it's learned, and the on-screen label reflects the weight rather than the protection.
 
-For the rest of the suggestion strip (completions, corrections and next-word prediction), see [Suggestions & prediction](/smart/suggestions/). To keep a word out of suggestions entirely instead of teaching it, see the [suggestion blacklist](/smart/blacklist/). For how contact names interact with this same learning path, see [Contact-aware typing](/smart/contacts/).
+For the rest of the suggestion strip (completions, corrections and next-word prediction), see [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart/suggestions). To keep a word out of suggestions entirely instead of teaching it, see the [suggestion blacklist](/wasi-master/wmkeyboard/wiki/smart/blacklist). For how contact names interact with this same learning path, see [Contact-aware typing](/wasi-master/wmkeyboard/wiki/smart/contacts).

@@ -49,20 +49,20 @@ Turning incognito on does eight things:
    and Most used tabs, under the same **Pause learning** switch as the
    lexicon. Emoji favourites and the skin tone you picked for each are
    unaffected.
-4. **Stops the typing counters.** [Typing statistics](/reference/settings/statistics/)
+4. **Stops the typing counters.** [Typing statistics](/wasi-master/wmkeyboard/wiki/reference/settings/statistics)
    record nothing while incognito is on, and the paused stretch is kept out
    of the active-time sums rather than counted as idle. Same **Pause
    learning** switch again.
 5. **Blocks inline chips, both kinds.** The saved-login chips a password
    manager can draw above the keyboard don't appear, and neither do the
-   system's [smart replies](/smart/autofill/). A proposed reply means the
+   system's [smart replies](/wasi-master/wmkeyboard/wiki/smart/autofill). A proposed reply means the
    system read the conversation, which is what incognito is there to stop.
-6. **Pauses AI history.** If you've turned [AI history](/tools/ai/#history)
+6. **Pauses AI history.** If you've turned [AI history](/wasi-master/wmkeyboard/wiki/tools/ai/#history)
    on, nothing is recorded while incognito is: not the text you send, not
    the answer. This one has no switch of its own, because a record of what
    you wrote in incognito is the exact thing incognito exists to prevent.
 7. **Holds back the code chips.** Neither the
-   [one-time-code chip](/smart/one-time-codes/) read out of a notification
+   [one-time-code chip](/wasi-master/wmkeyboard/wiki/smart/one-time-codes) read out of a notification
    nor the "you just copied a code" chip is offered while incognito is on.
    Both put a code on screen without being asked for it.
 8. **Shows a badge.** A small icon appears next to the toolbar, and the
@@ -99,7 +99,7 @@ the field's declared input type.
 A secure field switches off, for as long as it has focus:
 
 - The suggestion strip. This is the one thing the
-  [Suggestions in every field](/typing/field-adaptation/) override can never
+  [Suggestions in every field](/wasi-master/wmkeyboard/wiki/typing/field-adaptation) override can never
   bring back.
 - Autocorrect and gesture typing.
 - Autocapitalization for handwritten words.
@@ -175,7 +175,7 @@ worth knowing specifically:
   whether incognito is on or off, and it holds inside a password field too,
   since only voice dictation is blocked there. If you don't want a
   particular tool touching the network, disable that tool. Incognito won't
-  do it for you. See [Network policy](/privacy/network/) for the full
+  do it for you. See [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for the full
   rundown of what each tool sends.
 - **Voice dictation can leave the device even when it isn't blocked.** By
   default it uses Android's own speech recognizer, which prefers an
@@ -227,8 +227,8 @@ incognito or secure fields at all.
   password field.
 
 For every other clipboard and tool setting, see the
-[tool settings reference](/reference/settings/tools/) and
-[Privacy settings reference](/reference/settings/privacy/).
+[tool settings reference](/wasi-master/wmkeyboard/wiki/reference/settings/tools) and
+[Privacy settings reference](/wasi-master/wmkeyboard/wiki/reference/settings/privacy).
 
 ## Details & edge cases
 
@@ -242,7 +242,7 @@ For every other clipboard and tool setting, see the
   turning off "Learn from typing" entirely, only stops *new* words and
   patterns from being recorded. Nothing already learned is deleted. Wiping
   what's already stored is a separate action; see
-  [Your data on device](/privacy/data/).
+  [Your data on device](/wasi-master/wmkeyboard/wiki/privacy/data).
 - **"Add words to the system dictionary"** follows the same learning and
   incognito gate as the keyboard's own lexicon, so it pauses alongside it
   rather than needing incognito awareness of its own.
@@ -255,6 +255,6 @@ For every other clipboard and tool setting, see the
   incognito is to leave the field. "Follow private browsing" reads that
   flag, and there's nothing you can override per-field.
 
-See [Network policy](/privacy/network/) for what leaves the device outside
-of typing itself, and [Your data on device](/privacy/data/) for the full
+See [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for what leaves the device outside
+of typing itself, and [Your data on device](/wasi-master/wmkeyboard/wiki/privacy/data) for the full
 inventory of what's stored locally and how to clear it.

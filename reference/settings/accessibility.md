@@ -1,4 +1,4 @@
-The Accessibility screen collects every vision, motion, screen-reader, and touch accommodation WM Keyboard offers in one place, grouped exactly as they appear on screen. This page is the field reference. For the reasoning behind each option, read [Accessibility overview](/accessibility/overview/) instead.
+The Accessibility screen collects every vision, motion, screen-reader, and touch accommodation WM Keyboard offers in one place, grouped exactly as they appear on screen. This page is the field reference. For the reasoning behind each option, read [Accessibility overview](/wasi-master/wmkeyboard/wiki/accessibility/overview) instead.
 
   ![The Vision group at the top of the Accessibility screen.](@assets/screens/reference/settings/accessibility-vision-group.webp)
 
@@ -24,9 +24,9 @@ The Accessibility screen collects every vision, motion, screen-reader, and touch
 
 **High contrast keys** flattens the active theme to a plain black-or-white board with maximum-contrast labels, but keeps the theme's accent colour, so <KeyCap>Shift</KeyCap> and an active toolbar tool still stand out.
 
-**Readable font** is a derived toggle rather than its own stored setting. It reads as on only when the keyboard's font is already Atkinson Hyperlegible. Switching it writes straight to the same font setting **Keyboard font** below uses, and that [Fonts](/themes/fonts/) under Appearance uses. There's no separate default to track. It starts off because the keyboard's font starts at its system default.
+**Readable font** is a derived toggle rather than its own stored setting. It reads as on only when the keyboard's font is already Atkinson Hyperlegible. Switching it writes straight to the same font setting **Keyboard font** below uses, and that [Fonts](/wasi-master/wmkeyboard/wiki/themes/fonts) under Appearance uses. There's no separate default to track. It starts off because the keyboard's font starts at its system default.
 
-**Text size** scales only the labels drawn on the keys, from 70% up to 200% of normal. To change the size of the keys themselves, use [Size, position & one-handed use](/typing/size-position/). The two are easy to confuse, and they live on different screens.
+**Text size** scales only the labels drawn on the keys, from 70% up to 200% of normal. To change the size of the keys themselves, use [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/typing/size-position). The two are easy to confuse, and they live on different screens.
 
   
 
@@ -40,7 +40,7 @@ The Accessibility screen collects every vision, motion, screen-reader, and touch
 
 **Reduce motion** turns off non-essential animation across the toolbar, animated theme backgrounds, and this settings app's own transitions. Feedback that tells you something stays: the key-preview bubble, the pressed-key colour, the glide-typing trail. Removing those would make typing harder rather than easier.
 
-[Power saving mode](/typing/power-saving/) can flip this same behaviour on as a side effect of its own "Animations" toggle, without touching this switch. Check there too if animation is off and you didn't turn it off here.
+[Power saving mode](/wasi-master/wmkeyboard/wiki/typing/power-saving) can flip this same behaviour on as a side effect of its own "Animations" toggle, without touching this switch. Check there too if animation is off and you didn't turn it off here.
 
 ### Screen reader
 
@@ -77,9 +77,9 @@ Tap the row and a disclosure appears first, explaining what the service reads (n
 | Key size & spacing | Opens **Layout & size** | n/a | n/a |
 | Haptics & sound | Opens **Key press** | n/a | n/a |
 
-**Ignore repeated presses** is the on-screen name for what the [overview guide](/accessibility/overview/) calls debouncing. The word "debounce" itself never appears in the app. It discards a second press of the *same* key that lands within the chosen window after the first. Two different keys pressed close together are never affected.
+**Ignore repeated presses** is the on-screen name for what the [overview guide](/wasi-master/wmkeyboard/wiki/accessibility/overview) calls debouncing. The word "debounce" itself never appears in the app. It discards a second press of the *same* key that lands within the chosen window after the first. Two different keys pressed close together are never affected.
 
-**Key size & spacing** and **Haptics & sound** are plain navigation rows, not settings stored on this screen. They open [Layout & size](/reference/settings/layout/) and [Key press](/reference/settings/keypress/) respectively.
+**Key size & spacing** and **Haptics & sound** are plain navigation rows, not settings stored on this screen. They open [Layout & size](/wasi-master/wmkeyboard/wiki/reference/settings/layout) and [Key press](/wasi-master/wmkeyboard/wiki/reference/settings/keypress) respectively.
 
   
 
@@ -95,8 +95,8 @@ Tap the row and a disclosure appears first, explaining what the service reads (n
 
 ## Related pages
 
-- [Accessibility overview](/accessibility/overview/): the why behind every option here, plus one-handed and floating-keyboard accommodations that live on the [Layout & size](/reference/settings/layout/) screen instead.
-- [Fonts](/themes/fonts/): the full font browser the **Keyboard font** row opens into. **Readable font** is a toggle, not a navigation row, and it writes the same setting without opening anything.
-- [Size, position & one-handed use](/typing/size-position/): for making the keys themselves bigger, not just their labels.
-- [Sound & vibration](/typing/feedback/): the destination of the **Haptics & sound** row.
-- [Power saving mode](/typing/power-saving/): another path to reduced motion, independent of the toggle on this screen.
+- [Accessibility overview](/wasi-master/wmkeyboard/wiki/accessibility/overview): the why behind every option here, plus one-handed and floating-keyboard accommodations that live on the [Layout & size](/wasi-master/wmkeyboard/wiki/reference/settings/layout) screen instead.
+- [Fonts](/wasi-master/wmkeyboard/wiki/themes/fonts): the full font browser the **Keyboard font** row opens into. **Readable font** is a toggle, not a navigation row, and it writes the same setting without opening anything.
+- [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/typing/size-position): for making the keys themselves bigger, not just their labels.
+- [Sound & vibration](/wasi-master/wmkeyboard/wiki/typing/feedback): the destination of the **Haptics & sound** row.
+- [Power saving mode](/wasi-master/wmkeyboard/wiki/typing/power-saving): another path to reduced motion, independent of the toggle on this screen.

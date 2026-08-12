@@ -19,7 +19,7 @@ Word lists are never in this set, whatever the switches say. They're the big one
 
 | Download | Where | Rough size |
 |---|---|---|
-| Word list, per size tier | Languages → *(a language)* → Dictionary | Not named on the row, which counts words instead. The full remote files run from a few KB to about 41 MB, and a size tier stops the transfer well short of that. [Downloadable dictionaries](/languages/dictionaries/) lists every one |
+| Word list, per size tier | Languages → *(a language)* → Dictionary | Not named on the row, which counts words instead. The full remote files run from a few KB to about 41 MB, and a size tier stops the transfer well short of that. [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/languages/dictionaries) lists every one |
 | **Download language data?** prompt (word list, emoji keywords and word-pair data in one go) | Shown as you add a language | Named on the dialog |
 | **Download all data** | Languages → *(a language)* → Language data | Named on the button |
 | Pinyin table | Languages → Chinese → Chinese options | About 2.5 MB |
@@ -28,11 +28,11 @@ Word lists are never in this set, whatever the switches say. They're the big one
 | Jyutping table | Languages → Cantonese → Cantonese options | About 3.4 MB |
 | Kana to kanji table | Languages → Japanese → Japanese options | **About 42 MB** |
 
-Pressing the button is the consent, and nothing here starts on its own. Some of these name a size first and some don't. The add-language dialog and the **Download all data** button each name the whole set they're about to fetch, and the Japanese pack's row says "about 42 MB" because it's the one worth warning about. The word-list row counts words rather than bytes, and the Pinyin, Stroke, Cangjie and Jyutping rows describe what the table holds rather than what it weighs, so the column above is the place to check those. The only thing that can come between is the mobile-data question below. The add-language prompt is the one with a way out: **Download** fetches the set, **Not now** adds the language with nothing, and **Cancel** backs out of the language too. Word-list tiers and how downloaded and imported lists combine are covered on [Downloadable dictionaries](/languages/dictionaries/). The CJK tables and what each one is for are on [Chinese, Japanese & Korean](/languages/cjk/).
+Pressing the button is the consent, and nothing here starts on its own. Some of these name a size first and some don't. The add-language dialog and the **Download all data** button each name the whole set they're about to fetch, and the Japanese pack's row says "about 42 MB" because it's the one worth warning about. The word-list row counts words rather than bytes, and the Pinyin, Stroke, Cangjie and Jyutping rows describe what the table holds rather than what it weighs, so the column above is the place to check those. The only thing that can come between is the mobile-data question below. The add-language prompt is the one with a way out: **Download** fetches the set, **Not now** adds the language with nothing, and **Cancel** backs out of the language too. Word-list tiers and how downloaded and imported lists combine are covered on [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/languages/dictionaries). The CJK tables and what each one is for are on [Chinese, Japanese & Korean](/wasi-master/wmkeyboard/wiki/languages/cjk).
 
 ## The one that checks your connection
 
-The **Downloads** row in [Data saver](/privacy/data-saver/)
+The **Downloads** row in [Data saver](/wasi-master/wmkeyboard/wiki/privacy/data-saver)
 (**Data saver / Downloads**, default **Ask each time**)
 puts a size-naming confirmation in front of **Download all data** whenever
 you're not on Wi-Fi. That's the one tap that fetches a word list, emoji
@@ -50,7 +50,7 @@ If your plan is tight, three habits keep it that way:
 - Answer **Not now** to the add-language prompt. Come back to **Download all data** when you're on Wi-Fi.
 - Leave the CJK tables, the Japanese one above all, for a Wi-Fi moment. Nothing else about a language comes close to it except a word list taken at the Everything tier.
 
-Nothing here downloads in the background when the keyboard isn't running, and nothing resumes on a schedule. No job queue sits waiting for a better connection. See [Network policy](/privacy/network/) for the full accounting of what this keyboard contacts and when.
+Nothing here downloads in the background when the keyboard isn't running, and nothing resumes on a schedule. No job queue sits waiting for a better connection. See [Network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for the full accounting of what this keyboard contacts and when.
 
 ## What asks elsewhere in the app
 
@@ -62,7 +62,7 @@ Three downloads outside the language screens treat a metered connection differen
 | On-device AI models  | Metered connection **and** the model is 500 MB or larger | The same dialog |
 | Rotating photo backgrounds | Never asks. It's a setting instead: **Use mobile data**, off by default, in a theme's Online photos group | A rotation waits for Wi-Fi rather than prompting |
 
-Models under those thresholds go through without a word, as long as Data saver is set to allow downloads. The smallest Whisper model is about 42&nbsp;MB and the smallest on-device AI model about 143&nbsp;MB. One setting overrides the size line for both: the **Downloads** row in [Data saver](/privacy/data-saver/), which is **Ask each time** by default, so on a metered connection every model raises the same dialog whatever its size. Set it to **Turn off** and no model downloads on mobile data at all. Full detail on those two is on [Offline voice (Whisper)](/tools/whisper/) and [AI writing tools](/tools/ai/).
+Models under those thresholds go through without a word, as long as Data saver is set to allow downloads. The smallest Whisper model is about 42&nbsp;MB and the smallest on-device AI model about 143&nbsp;MB. One setting overrides the size line for both: the **Downloads** row in [Data saver](/wasi-master/wmkeyboard/wiki/privacy/data-saver), which is **Ask each time** by default, so on a metered connection every model raises the same dialog whatever its size. Set it to **Turn off** and no model downloads on mobile data at all. Full detail on those two is on [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/tools/whisper) and [AI writing tools](/wasi-master/wmkeyboard/wiki/tools/ai).
 
 ## Options
 

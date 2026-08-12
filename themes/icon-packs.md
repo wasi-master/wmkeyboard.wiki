@@ -19,7 +19,7 @@ One thing icon packs deliberately don't touch: the per-key glyphs a language lay
 
 **Colour.** An icon that sets no colour of its own (`none`, `currentColor`, or nothing at all) is drawn in the current theme's colour, and picks up that tool's own accent colour if **Colorful tool icons** (under **Tools**) is on. An icon that sets real colours draws exactly as authored and stops following the theme. Most packs should lean on the first behaviour; only go colourful on purpose.
 
-These are ordinary SVGs, read by a small built-in parser rather than a full SVG engine. It supports paths, basic shapes, and simple color and transform attributes. Gradients, filters, embedded images, and `<use>` references are skipped quietly rather than rejected. A `<!DOCTYPE>` is the one thing that isn't forgiven: that file is refused, dropped from the pack with a note saying so, and the rest of the pack installs around it. See [Icon packs](/development/addon-repos/repo-format/#icon-packs) in the addon repository format for the exact supported subset, the size limits, and why the declaration is refused.
+These are ordinary SVGs, read by a small built-in parser rather than a full SVG engine. It supports paths, basic shapes, and simple color and transform attributes. Gradients, filters, embedded images, and `<use>` references are skipped quietly rather than rejected. A `<!DOCTYPE>` is the one thing that isn't forgiven: that file is refused, dropped from the pack with a note saying so, and the rest of the pack installs around it. See [Icon packs](/wasi-master/wmkeyboard/wiki/development/addon-repos/repo-format/#icon-packs) in the addon repository format for the exact supported subset, the size limits, and why the declaration is refused.
 
 ## Replacing a single icon
 
@@ -51,7 +51,7 @@ There are two ways to end up with a pack of your own. One suits a pack you're bu
 
 **Build it in the app.** Pick custom SVGs slot by slot from the per-slot picker described above. They accumulate into the reserved "My icons" pack on their own. When you're happy with it, tap the export icon on that pack's row on the Icons screen to save it as a real `.wmicons` file through the system file picker. There's no manifest to write by hand, which makes this the fastest way to get a working pack you can keep or hand on.
 
-**Hand-author a manifest for a repository.** A `.wmicons` file is a renamed ZIP: a `pack.json` manifest plus one SVG per replaced slot, named after the slot id (`icons/tool.clipboard.svg`, `icons/key.shift.svg`, and so on). The full manifest shape, the slot-id table, and the supported SVG subset are documented once, in [Icon packs](/development/addon-repos/repo-format/#icon-packs) under the addon repository format. Follow that spec when you publish a pack into a repository. Export a pack from the app first, as above, and you have a real seed file to edit by hand.
+**Hand-author a manifest for a repository.** A `.wmicons` file is a renamed ZIP: a `pack.json` manifest plus one SVG per replaced slot, named after the slot id (`icons/tool.clipboard.svg`, `icons/key.shift.svg`, and so on). The full manifest shape, the slot-id table, and the supported SVG subset are documented once, in [Icon packs](/wasi-master/wmkeyboard/wiki/development/addon-repos/repo-format/#icon-packs) under the addon repository format. Follow that spec when you publish a pack into a repository. Export a pack from the app first, as above, and you have a real seed file to edit by hand.
 
 ## Options
 

@@ -4,7 +4,7 @@ WM Keyboard ships 63 tools (panels, sensors, generators, and one-tap actions), b
 
 ## Pinning and reordering
 
-The toolbar is a strip of **pinned** tools. The toolbox, behind the grid button on the toolbar, holds every other **enabled** tool that isn't pinned, and a tool never sits in both places at once. Out of the box a phone pins three: **Emoji**, **Clipboard**, and **Settings**. A tablet starts wider, with five on a small tablet (GIF and Voice join the three) and seven on a large one (Translate and Text edit as well); see [Size & position](/typing/size-position/#on-a-tablet). Everything else starts in the toolbox, ranked roughly by how often people reach for it: expressive media first, then everyday text helpers, then keyboard tweaks, with the specialty and sensor tools last.
+The toolbar is a strip of **pinned** tools. The toolbox, behind the grid button on the toolbar, holds every other **enabled** tool that isn't pinned, and a tool never sits in both places at once. Out of the box a phone pins three: **Emoji**, **Clipboard**, and **Settings**. A tablet starts wider, with five on a small tablet (GIF and Voice join the three) and seven on a large one (Translate and Text edit as well); see [Size & position](/wasi-master/wmkeyboard/wiki/typing/size-position/#on-a-tablet). Everything else starts in the toolbox, ranked roughly by how often people reach for it: expressive media first, then everyday text helpers, then keyboard tweaks, with the specialty and sensor tools last.
 
 Open the toolbox and hold-and-drag a tool:
 
@@ -16,7 +16,7 @@ It's the same drag-to-pin model Gboard uses. The first time you open the toolbox
 
 Picking **Recommended** rather than **Everything** during onboarding only decides which tools are *enabled*, meaning visible anywhere at all. It leaves the pinned row alone. The row stays at whatever your device shipped with until you drag something onto it yourself. If a tool you expected isn't in the toolbox, open **Tools** and turn it back on.
 
-A keyboard [mode](/typing/modes/) can carry its own pinned toolbar, separate from this global one. Switching into that mode swaps the whole row. The modes page covers how that works.
+A keyboard [mode](/wasi-master/wmkeyboard/wiki/typing/modes) can carry its own pinned toolbar, separate from this global one. Switching into that mode swaps the whole row. The modes page covers how that works.
 
 ## Two ways to draw the toolbox
 
@@ -49,9 +49,9 @@ Every tool has a settings screen under `Settings → Tools`, with its own **Enab
 
 Below that, the list is grouped by what the tools do: **Panels**, **Scanners**, **Online tools**, **Create and convert**, **Keyboard modes**, **Cursor**, **Quick actions**, and **Utilities**. Any tool a future group forgets to claim lands in an **Other** catch-all, so nothing goes invisible.
 
-A row's switch enables or disables the tool everywhere at once: toolbar, toolbox, and hardware leader key. Tapping the row itself opens that tool's own settings. A small tune icon marks the tools with settings beyond the switch. Most have them. Six don't, because their real options live on other screens: Settings, Themes, Sound & haptics, One-handed, Media controls, and [Resize](/tools/resize/).
+A row's switch enables or disables the tool everywhere at once: toolbar, toolbox, and hardware leader key. Tapping the row itself opens that tool's own settings. A small tune icon marks the tools with settings beyond the switch. Most have them. Six don't, because their real options live on other screens: Settings, Themes, Sound & haptics, One-handed, Media controls, and [Resize](/wasi-master/wmkeyboard/wiki/tools/resize).
 
-Related pages cover most of these tools in depth: [Clipboard manager](/tools/clipboard/), [Snippets & text expansion](/tools/snippets/), [Text editing & cursor tools](/tools/text-editing/), [Handwriting](/tools/handwriting/), [Camera tool](/tools/camera/), [Voice typing](/tools/voice/), [Offline voice (Whisper)](/tools/whisper/), [Scanner (OCR, QR, documents)](/tools/scanner/), [Translate](/tools/translate/), [Search & Wikipedia](/tools/search/), [AI tools](/tools/ai/), [Utility tools](/tools/utilities/), [Media controls](/tools/media/), [Calendar](/tools/calendar/), [App launcher](/tools/app-launcher/), [Resize](/tools/resize/), and [Instruments](/tools/instruments/) (flashlight, compass, level, moon phase, weather). The master tool list is being built out on [Reference → Tools](/reference/settings/tools/).
+Related pages cover most of these tools in depth: [Clipboard manager](/wasi-master/wmkeyboard/wiki/tools/clipboard), [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/tools/snippets), [Text editing & cursor tools](/wasi-master/wmkeyboard/wiki/tools/text-editing), [Handwriting](/wasi-master/wmkeyboard/wiki/tools/handwriting), [Camera tool](/wasi-master/wmkeyboard/wiki/tools/camera), [Voice typing](/wasi-master/wmkeyboard/wiki/tools/voice), [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/tools/whisper), [Scanner (OCR, QR, documents)](/wasi-master/wmkeyboard/wiki/tools/scanner), [Translate](/wasi-master/wmkeyboard/wiki/tools/translate), [Search & Wikipedia](/wasi-master/wmkeyboard/wiki/tools/search), [AI tools](/wasi-master/wmkeyboard/wiki/tools/ai), [Utility tools](/wasi-master/wmkeyboard/wiki/tools/utilities), [Media controls](/wasi-master/wmkeyboard/wiki/tools/media), [Calendar](/wasi-master/wmkeyboard/wiki/tools/calendar), [App launcher](/wasi-master/wmkeyboard/wiki/tools/app-launcher), [Resize](/wasi-master/wmkeyboard/wiki/tools/resize), and [Instruments](/wasi-master/wmkeyboard/wiki/tools/instruments) (flashlight, compass, level, moon phase, weather). The master tool list is being built out on [Reference → Tools](/wasi-master/wmkeyboard/wiki/reference/settings/tools).
 
 ## Panels and captured keys
 
@@ -81,7 +81,7 @@ The other 25 sit it out until you unlock. That covers anything backed by a file 
 
 **Typing / Physical keyboard**
 
-With a physical keyboard attached, double-tap <KeyCap>Ctrl</KeyCap>, the default leader. Then press a letter to jump straight to a tool without touching the screen. About two dozen tools have a default letter: Emoji is <KeyCap>E</KeyCap>, Clipboard is <KeyCap>C</KeyCap>, Voice is <KeyCap>V</KeyCap>. Press <KeyCap>T</KeyCap> after the leader to open the full toolbox instead, or <KeyCap>?</KeyCap> to expand the on-screen hint into a two-column legend of every binding. [Hardware keyboards](/typing/hardware-keyboard/) has the full mechanics, plus how to rebind the leader and every letter.
+With a physical keyboard attached, double-tap <KeyCap>Ctrl</KeyCap>, the default leader. Then press a letter to jump straight to a tool without touching the screen. About two dozen tools have a default letter: Emoji is <KeyCap>E</KeyCap>, Clipboard is <KeyCap>C</KeyCap>, Voice is <KeyCap>V</KeyCap>. Press <KeyCap>T</KeyCap> after the leader to open the full toolbox instead, or <KeyCap>?</KeyCap> to expand the on-screen hint into a two-column legend of every binding. [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing/hardware-keyboard) has the full mechanics, plus how to rebind the leader and every letter.
 
 The leader is one switch in a broader hardware-keyboard group. Arrow-key navigation inside an open panel and whether <KeyCap>Esc</KeyCap> closes a panel are separate switches in the same place, each on by default.
 

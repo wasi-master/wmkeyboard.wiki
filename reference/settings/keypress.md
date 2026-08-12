@@ -1,4 +1,4 @@
-The Key press screen collects everything about the physical act of pressing a key: vibration, sound, the preview bubble, timing, and press-and-hold shortcuts. This page lists them in the order they appear on screen. It's the field reference. For the reasoning behind each option, read [Sound & vibration](/typing/feedback/) and [Typing basics](/typing/basics/) instead.
+The Key press screen collects everything about the physical act of pressing a key: vibration, sound, the preview bubble, timing, and press-and-hold shortcuts. This page lists them in the order they appear on screen. It's the field reference. For the reasoning behind each option, read [Sound & vibration](/wasi-master/wmkeyboard/wiki/typing/feedback) and [Typing basics](/wasi-master/wmkeyboard/wiki/typing/basics) instead.
 
   
 
@@ -52,9 +52,9 @@ Seven chips, not six. Click and Standard come from the device's own system sound
 
 Choosing **Custom** reveals your installed sound library and an **Import a sound file (.mp3)** button, and the label undersells it, since it also accepts `.ogg` and `.wav` files. The library holds up to 30 sounds between imports and installed sound addons.
 
-Choosing **Sound pack** reveals a second, separate list with its own **Import a sound pack (.wmsoundpack)** button, holding up to 20 packs. A pack is one keyboard recorded many times over, up to 32 recordings, and the keyboard picks a different one per key press. Each pack's row says what it carries, so "10 recordings • keys sound on the way up" means the pack was recorded with key-up sounds as well. For those packs only, a **Key release sound** toggle appears under the list. It's on by default. Packs without key-up recordings don't show it, because there'd be nothing for it to do. Tap a pack in the list and it plays a full keystroke rather than just the way down. See [Sound & vibration](/typing/feedback/#sound-packs) for the longer version.
+Choosing **Sound pack** reveals a second, separate list with its own **Import a sound pack (.wmsoundpack)** button, holding up to 20 packs. A pack is one keyboard recorded many times over, up to 32 recordings, and the keyboard picks a different one per key press. Each pack's row says what it carries, so "10 recordings • keys sound on the way up" means the pack was recorded with key-up sounds as well. For those packs only, a **Key release sound** toggle appears under the list. It's on by default. Packs without key-up recordings don't show it, because there'd be nothing for it to do. Tap a pack in the list and it plays a full keystroke rather than just the way down. See [Sound & vibration](/wasi-master/wmkeyboard/wiki/typing/feedback/#sound-packs) for the longer version.
 
-Installing a [Sound addon](/addons/overview/) highlights this **Sound style** row and offers to switch to it right after install, the same "Use it now?" flow other addon types use (see [Installing addons](/addons/installing/)).
+Installing a [Sound addon](/wasi-master/wmkeyboard/wiki/addons/overview) highlights this **Sound style** row and offers to switch to it right after install, the same "Use it now?" flow other addon types use (see [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing)).
 
 ### Key popup
 
@@ -136,16 +136,16 @@ The six **Press and hold [letter] to…** toggles are all off by default, and ea
 ## Details & edge cases
 
 - **The six per-event toggles fold away rather than grey out.** With Key press haptics off, Vibrate on space, Vibrate on delete swipe, Vibrate on key repeat, Click on key repeat, Follow the system touch feedback setting and Mute haptics in Do Not Disturb all leave the screen.
-- **Press and hold delay is duplicated in two places.** This Timing slider (150–700 ms) and a second copy under Accessibility → Touch both move the same underlying setting. The second one is framed for hand tremor and runs wider, 150–800 ms. See [Accessibility settings](/reference/settings/accessibility/).
+- **Press and hold delay is duplicated in two places.** This Timing slider (150–700 ms) and a second copy under Accessibility → Touch both move the same underlying setting. The second one is framed for hand tremor and runs wider, 150–800 ms. See [Accessibility settings](/wasi-master/wmkeyboard/wiki/reference/settings/accessibility).
 - **A few rows on this screen aren't reachable from in-app settings search.** Haptic style, Click on key repeat, Follow the system touch feedback setting, Sound style, Key release sound, Time before a key repeats and Shortcut keys are all real, rendered rows here. They're just missing from the search index. Everything else is indexed, Key sound, Sound volume, Maximum popup duration, Popup shape, Popup corner radius and Press and hold ?123 among them.
-- **Most rows here grow a restore button once you move them, but four never do.** Change a toggle, a slider or the Shortcut keys row and a small restore control appears beside it, putting just that setting back. The two chip rows (Haptic style, Sound style), the Popup shape picker and the Currency keys field are hand-built controls with no restore of their own. Clearing Currency keys back to blank is how you get its built-in set again. See [Putting one setting back](/reference/settings/#putting-one-setting-back).
-- **The "Sound & haptics" toolbar tool isn't a separate settings surface.** Its panel reuses the same Key press sound group, plus a nav row into this full screen, so a change on either surface writes to the same settings. See [Sound & vibration](/typing/feedback/#a-toolbar-shortcut).
+- **Most rows here grow a restore button once you move them, but four never do.** Change a toggle, a slider or the Shortcut keys row and a small restore control appears beside it, putting just that setting back. The two chip rows (Haptic style, Sound style), the Popup shape picker and the Currency keys field are hand-built controls with no restore of their own. Clearing Currency keys back to blank is how you get its built-in set again. See [Putting one setting back](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back).
+- **The "Sound & haptics" toolbar tool isn't a separate settings surface.** Its panel reuses the same Key press sound group, plus a nav row into this full screen, so a change on either surface writes to the same settings. See [Sound & vibration](/wasi-master/wmkeyboard/wiki/typing/feedback/#a-toolbar-shortcut).
 - **Currency keys shows the built-in default even though the stored value is empty.** The field only starts writing your own list once you edit it. Clear it back to blank and you get the same default again, not an empty popup.
 - **No edition differences.** Haptics, key sounds, popups, timing and press-and-hold shortcuts all work identically on the full and lite builds.
 
 ## Related pages
 
-- [Sound & vibration](/typing/feedback/): the why behind the Haptic feedback and Key press sound groups, plus the ringer/DND distinction and the toolbar shortcut.
-- [Typing basics](/typing/basics/): the why behind the Key popup, Timing, and Press and hold shortcuts groups, plus multi-touch and key repeat behaviour.
-- [Accessibility settings](/reference/settings/accessibility/): the second copy of Press and hold delay, and Ignore repeated presses, which interacts with this screen's key-repeat timing.
-- [Installing addons](/addons/installing/) and [Addons overview](/addons/overview/): how a Sound addon lands in the Key press sound library.
+- [Sound & vibration](/wasi-master/wmkeyboard/wiki/typing/feedback): the why behind the Haptic feedback and Key press sound groups, plus the ringer/DND distinction and the toolbar shortcut.
+- [Typing basics](/wasi-master/wmkeyboard/wiki/typing/basics): the why behind the Key popup, Timing, and Press and hold shortcuts groups, plus multi-touch and key repeat behaviour.
+- [Accessibility settings](/wasi-master/wmkeyboard/wiki/reference/settings/accessibility): the second copy of Press and hold delay, and Ignore repeated presses, which interacts with this screen's key-repeat timing.
+- [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing) and [Addons overview](/wasi-master/wmkeyboard/wiki/addons/overview): how a Sound addon lands in the Key press sound library.

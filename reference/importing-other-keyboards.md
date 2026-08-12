@@ -10,10 +10,11 @@ Conversion is honest about being lossy. A layout import always ends on a confirm
 | `.txt` layout | HeliBoard | A custom layout |
 | `.flex` theme | FlorisBoard 0.5 and later | One theme, one look per theme in the file |
 | `.keyman-touch-layout` | Keyman | A custom layout, without the keyboard's rules |
+| `.kmp` package | Keyman | A custom layout **and** its typing rules |
 
 HeliBoard's JSON layouts use FlorisBoard's format, so one reader handles both.
 
-**Keyman is a different story.** 862 Keyman key grids are already built into the app, so for most of them there's nothing to import. You can still open a `.keyman-touch-layout` file yourself, which is how you'd add a keyboard that isn't bundled or one you're writing. Full `.kmp` packages aren't read yet. See [Keyman layouts](/languages/keyman/).
+**Keyman is a different story.** 862 Keyman key grids are already built into the app, so for most of them there's nothing to import. You can still open a `.keyman-touch-layout` file or a full `.kmp` package yourself, which is how you'd add a keyboard that isn't bundled or one you're writing. A `.kmp` brings its typing rules with it; a touch layout file does not. See [Keyman layouts](/wasi-master/wmkeyboard/wiki/languages/keyman).
 
 ## Layouts
 
@@ -85,4 +86,4 @@ FlorisBoard changed its style format in 0.5, and the two are not compatible. A 0
 
 WM Keyboard reads these formats from their published descriptions. No code from either project is used: FlorisBoard is Apache-2.0 and HeliBoard is GPL-3.0, while WM Keyboard is MIT.
 
-A `.flex` records its author and its licence, and the confirm dialog reads both out when you open one from a file manager. A theme here has no field to hold them in, so that dialog is where they stop. Write them down while they are in front of you. If you publish a converted theme in an [add-on repository](/development/addon-repos/repo-format/), keep them with it.
+A `.flex` records its author and its licence, and the confirm dialog reads both out when you open one from a file manager. A theme here has no field to hold them in, so that dialog is where they stop. Write them down while they are in front of you. If you publish a converted theme in an [add-on repository](/wasi-master/wmkeyboard/wiki/development/addon-repos/repo-format), keep them with it.

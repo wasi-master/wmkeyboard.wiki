@@ -46,7 +46,7 @@ A pause is a real pause, not a gap that gets filled in afterwards. When counting
 
 **Delete all statistics** sits at the bottom, and it asks first: "This deletes every count and average. You cannot get them back." It's greyed out while there's nothing counted yet. Switching the counting off doesn't hide what's already there, so the tiles, the charts and a working delete button all stay put.
 
-The same data can also go from **About / Storage / Typing statistics**. It's an ordinary section in [Backup & restore](/reference/settings/backup/) too, listed there as **Typing statistics**, so you can include or leave out your counts when you export.
+The same data can also go from **About / Storage / Typing statistics**. It's an ordinary section in [Backup & restore](/wasi-master/wmkeyboard/wiki/reference/settings/backup) too, listed there as **Typing statistics**, so you can include or leave out your counts when you export.
 
 ## Options
 
@@ -56,7 +56,7 @@ The same data can also go from **About / Storage / Typing statistics**. It's an 
 |---|---|---|
 | Count typing statistics | Toggle | **On** |
 
-The row carries an info button repeating the privacy terms. The counts stay on your device, nothing you type is saved, nothing leaves the device, and counting pauses while incognito pauses learning. Turn it off and the screen keeps whatever it already has, with "Statistics are off. Turn them on to start counting." underneath. It's a normal settings row, so it has the restore control described in [Putting one setting back](/reference/settings/#putting-one-setting-back).
+The row carries an info button repeating the privacy terms. The counts stay on your device, nothing you type is saved, nothing leaves the device, and counting pauses while incognito pauses learning. Turn it off and the screen keeps whatever it already has, with "Statistics are off. Turn them on to start counting." underneath. It's a normal settings row, so it has the restore control described in [Putting one setting back](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back).
 
 ## Details & edge cases
 
@@ -66,4 +66,4 @@ The row carries an info button repeating the privacy terms. The counts stay on y
 - **A fresh install starts from zero.** The counts live in the app's own storage, so uninstalling takes them with it. A backup that includes the statistics section is the only thing that carries them to a new phone.
 - **Nothing here is edition-gated.** Counting, the charts and the delete action work identically on full and lite builds.
 
-See [Privacy at a glance](/privacy/overview/) for what does and doesn't leave the device. [Incognito & secure fields](/privacy/incognito/) covers exactly when the pause kicks in, and [About & diagnostics](/reference/settings/about/) covers the rest of the About tree.
+See [Privacy at a glance](/wasi-master/wmkeyboard/wiki/privacy/overview) for what does and doesn't leave the device. [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/privacy/incognito) covers exactly when the pause kicks in, and [About & diagnostics](/wasi-master/wmkeyboard/wiki/reference/settings/about) covers the rest of the About tree.

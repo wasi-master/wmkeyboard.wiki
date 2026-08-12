@@ -1,6 +1,6 @@
 The Fingerprint lock puts a system fingerprint prompt in front of the settings screens and the delete buttons that you choose. You pick which ones. Nothing is locked until you turn the feature on, and the list starts on a small set of sensible picks that you can change.
 
-This page is the field reference. For what the keyboard stores and where, see [Your data on device](/privacy/data/).
+This page is the field reference. For what the keyboard stores and where, see [Your data on device](/wasi-master/wmkeyboard/wiki/privacy/data).
 
   
 
@@ -10,7 +10,7 @@ Read this first. The rest of the page is easier to use once this is clear.
 
 The lock hides screens inside the settings app. It does not encrypt anything, and it does not change how anything is stored. All of the following still read the same data:
 
-- a backup file that you export from [Backup & restore](/reference/settings/backup/)
+- a backup file that you export from [Backup & restore](/wasi-master/wmkeyboard/wiki/reference/settings/backup)
 - the Android backup, if you turned it on
 - a computer with USB debugging enabled
 - a rooted phone
@@ -143,8 +143,8 @@ This is deliberate, and it is the most important rule in the feature. If you rem
 
 ## Related pages
 
-- [Privacy](/reference/settings/privacy/): the screen that holds the way in to this one.
-- [Permissions](/reference/settings/permissions/): the inventory, which lists the fingerprint permission the lock uses.
-- [Your data on device](/privacy/data/): everything stored locally, where it sits, and every way to clear it.
-- [Backup & restore](/privacy/backup/): what an export file holds, including the API keys.
-- [Storage](/reference/settings/about/): the screen behind the delete buttons in the second group.
+- [Privacy](/wasi-master/wmkeyboard/wiki/reference/settings/privacy): the screen that holds the way in to this one.
+- [Permissions](/wasi-master/wmkeyboard/wiki/reference/settings/permissions): the inventory, which lists the fingerprint permission the lock uses.
+- [Your data on device](/wasi-master/wmkeyboard/wiki/privacy/data): everything stored locally, where it sits, and every way to clear it.
+- [Backup & restore](/wasi-master/wmkeyboard/wiki/privacy/backup): what an export file holds, including the API keys.
+- [Storage](/wasi-master/wmkeyboard/wiki/reference/settings/about): the screen behind the delete buttons in the second group.

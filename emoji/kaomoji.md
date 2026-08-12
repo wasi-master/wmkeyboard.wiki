@@ -40,4 +40,4 @@ If **Emoji / Emoji panel / Return to the keyboard after you insert** is on, tapp
 - **Limited to glyphs Android already ships.** The catalog deliberately sticks to characters covered by Android's bundled fonts (Noto Sans CJK and Noto Sans Symbols), so every face renders correctly out of the box instead of risking a tofu box on an exotic character.
 - **Both editions.** Kaomoji and emoticons aren't gated to one edition. The catalog compiles into both.
 
-For the rest of the emoji panel (search, skin tones, favourites, and recents for actual Unicode emoji), see [Emoji picker & search](/emoji/picker/). For the emoji row and emoji fonts, see [Emoji customization](/emoji/customization/).
+For the rest of the emoji panel (search, skin tones, favourites, and recents for actual Unicode emoji), see [Emoji picker & search](/wasi-master/wmkeyboard/wiki/emoji/picker). For the emoji row and emoji fonts, see [Emoji customization](/wasi-master/wmkeyboard/wiki/emoji/customization).

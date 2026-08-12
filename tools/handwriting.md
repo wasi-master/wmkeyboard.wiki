@@ -34,7 +34,7 @@ If the language you're typing in has no downloaded model yet, a one-time notice 
 
 **Tools / Handwriting / Recognition models**
 
-The **Recognition models** section lists one row per enabled language that ML Kit can recognize, with its own status: not downloaded (with a download button), downloading, downloaded and working offline (with a delete/trash icon), or download failed. Recognition runs entirely on-device once a model is on your phone: each language needs a one-time download of about 20 MB, and after that handwriting for that language works without a network connection. See [network policy](/privacy/network/) for what else does and doesn't touch the network.
+The **Recognition models** section lists one row per enabled language that ML Kit can recognize, with its own status: not downloaded (with a download button), downloading, downloaded and working offline (with a delete/trash icon), or download failed. Recognition runs entirely on-device once a model is on your phone: each language needs a one-time download of about 20 MB, and after that handwriting for that language works without a network connection. See [network policy](/wasi-master/wmkeyboard/wiki/privacy/network) for what else does and doesn't touch the network.
 
 The list of available models isn't hardcoded in WM Keyboard. It's read straight out of ML Kit's own digital ink library, then filtered down to the languages you have enabled. So enabling a new keyboard language surfaces its handwriting model on its own, with nothing WM-Keyboard-specific to configure. The flip side: the catalog of *which languages have a model at all* only grows when ML Kit itself grows.
 
@@ -60,8 +60,8 @@ Whatever the Recognition pause slider is set to, Bangla handwriting never commit
 - There's no hover preview, no air-gesture support, and no S Pen side-button handling. The only stylus-specific behavior is palm rejection.
 - Auto-capitalization at the start of a sentence only applies when you're writing in American English with Auto-capitalize on, and never in a password or other secure field. Bangla and other languages without letter case are skipped entirely.
 - The recognizer only sees the last 20 characters of text before your cursor as context (a limit set by ML Kit itself, not WM Keyboard).
-- Handwriting has no direct-boot support: neither the panel nor handwriting-by-swipe works before you've unlocked your device once after a restart, unlike some other tools. If [Power Saving mode](/typing/power-saving/) is set to drop on-device models to save battery, handwriting-by-swipe is switched back to plain gesture typing until you turn it back on.
+- Handwriting has no direct-boot support: neither the panel nor handwriting-by-swipe works before you've unlocked your device once after a restart, unlike some other tools. If [Power Saving mode](/wasi-master/wmkeyboard/wiki/typing/power-saving) is set to drop on-device models to save battery, handwriting-by-swipe is switched back to plain gesture typing until you turn it back on.
 
 ## Why full only
 
-Digital ink recognition depends on `com.google.mlkit:digital-ink-recognition`. That library is compiled into the full build and left out of the lite build entirely, rather than hidden behind a toggle. So the Handwriting tool doesn't appear in the toolbar or toolbox on lite, and the "Handwrite with swipes" choice under Gesture typing is full-only too. See [Full vs Lite](/start/editions/) if you're deciding between builds.
+Digital ink recognition depends on `com.google.mlkit:digital-ink-recognition`. That library is compiled into the full build and left out of the lite build entirely, rather than hidden behind a toggle. So the Handwriting tool doesn't appear in the toolbar or toolbox on lite, and the "Handwrite with swipes" choice under Gesture typing is full-only too. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/start/editions) if you're deciding between builds.

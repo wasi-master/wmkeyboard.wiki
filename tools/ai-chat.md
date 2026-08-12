@@ -1,4 +1,4 @@
-The [AI tool](/tools/ai/) runs one-shot actions against the text in a field. Chat is the other half: a normal back-and-forth conversation with the same model, kept on your device, in the settings app rather than on the keyboard.
+The [AI tool](/wasi-master/wmkeyboard/wiki/tools/ai) runs one-shot actions against the text in a field. Chat is the other half: a normal back-and-forth conversation with the same model, kept on your device, in the settings app rather than on the keyboard.
 
 The keyboard itself never chats. It has no room for a transcript and no reason to hold one, so the whole feature lives in the app, where a conversation gets a proper screen.
 
@@ -37,21 +37,21 @@ Type in the box and hit send. While the answer streams, the send button becomes 
 - **A failed turn** shows the error in its own bubble with a **Retry** button. Only the newest failed message gets one, because retrying something from the middle of a transcript would answer out of order. Retry re-sends the message the failure was answering, so nothing is duplicated.
 - **Leaving doesn't cancel anything.** Navigate away mid-answer and the generation carries on. Come back and it's either still streaming or already in the transcript.
 
-Every finished answer also carries a **Report** button along its bottom edge, the same route the panel offers under [Reporting a result](/tools/ai/#reporting-a-result). It opens a draft in your own mail app holding the provider, the model, the message the answer replied to, and the answer itself, with a blank line at the top for what went wrong. Nothing is uploaded when you tap it, so a report only exists once you send the mail. Your own messages carry no button, and neither does a failed turn, because neither one is a generated answer. With no mail app installed, a message says so instead.
+Every finished answer also carries a **Report** button along its bottom edge, the same route the panel offers under [Reporting a result](/wasi-master/wmkeyboard/wiki/tools/ai/#reporting-a-result). It opens a draft in your own mail app holding the provider, the model, the message the answer replied to, and the answer itself, with a blank line at the top for what went wrong. Nothing is uploaded when you tap it, so a report only exists once you send the mail. Your own messages carry no button, and neither does a failed turn, because neither one is a generated answer. With no mail app installed, a message says so instead.
 
 Reasoning models follow the same **Show model reasoning** setting the keyboard panel uses. With it on, the raw stream renders with the thinking part dimmed. With it off, you get a "Reasoning…" line until real answer text starts arriving.
 
-An on-device model gets a live session per conversation, seeded with the saved transcript, so it keeps the context of what you've already said. Switching conversation, model, [compute backend or context size](/tools/ai/#local-models) closes that session and opens a fresh one, seeded the same way.
+An on-device model gets a live session per conversation, seeded with the saved transcript, so it keeps the context of what you've already said. Switching conversation, model, [compute backend or context size](/wasi-master/wmkeyboard/wiki/tools/ai/#local-models) closes that session and opens a fresh one, seeded the same way.
 
 ## Nothing set up yet
 
-With no downloaded model and no configured provider, the chat screen says **Nothing to chat with yet** and offers one button back to the AI tool settings. That's the same setup you'd do for the keyboard panel: see [Choosing where it runs](/tools/ai/#choosing-where-it-runs).
+With no downloaded model and no configured provider, the chat screen says **Nothing to chat with yet** and offers one button back to the AI tool settings. That's the same setup you'd do for the keyboard panel: see [Choosing where it runs](/wasi-master/wmkeyboard/wiki/tools/ai/#choosing-where-it-runs).
 
-On-device models are , so on a Lite build chat only works once you've configured a cloud or self-hosted provider. See [Full vs Lite](/start/editions/) if you're not sure which one you have.
+On-device models are , so on a Lite build chat only works once you've configured a cloud or self-hosted provider. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/start/editions) if you're not sure which one you have.
 
 ## What's kept, and where
 
-Conversations live in one file in the app's private storage, in the same folder as the [AI history](/tools/ai/#history). It shows up as **AI chats** on the storage screen under **About / Storage**, so you can at least see what it costs you. [Your data](/privacy/data/) covers what else is in there.
+Conversations live in one file in the app's private storage, in the same folder as the [AI history](/wasi-master/wmkeyboard/wiki/tools/ai/#history). It shows up as **AI chats** on the storage screen under **About / Storage**, so you can at least see what it costs you. [Your data](/wasi-master/wmkeyboard/wiki/privacy/data) covers what else is in there.
 
 Two rows decide whether that file exists at all. Both sit on the History screen, under **Tools / AI writing tools / History**, in a group headed **Chats**:
 
@@ -74,15 +74,15 @@ Exactly what the AI tool sends, and only when you hit send:
 
 - **An on-device model** sends nothing. The whole conversation stays on the phone.
 - **Any other provider** gets the conversation so far, because that's what makes a reply follow on from the last one. A fixed instruction rides along with it: answer in plain text, and keep it as short as the question allows. Your API keys stay on the device.
-- **The transcript itself** goes nowhere. It's deliberately left out of settings backups, the same as the [AI history](/tools/ai/#history) and for the same reason: your own conversations shouldn't ride along in a file you export and mail to yourself. See [Your data](/privacy/data/).
+- **The transcript itself** goes nowhere. It's deliberately left out of settings backups, the same as the [AI history](/wasi-master/wmkeyboard/wiki/tools/ai/#history) and for the same reason: your own conversations shouldn't ride along in a file you export and mail to yourself. See [Your data](/wasi-master/wmkeyboard/wiki/privacy/data).
 
 ## Details & edge cases
 
-- **Max response length applies here too.** For a cloud or self-hosted model, the AI tool's ceiling bounds a chat reply the same way it bounds a panel result, reasoning-model multiplier included. See [About "Provider maximum"](/tools/ai/#about-provider-maximum). On-device, the **Context size** row is what bounds it, exactly as on the panel.
-- **The chat prompt isn't one of your actions.** The panel's [action prompts](/tools/ai/#your-own-actions) are for transforming text in a field, which is a different job. Chat has its own fixed prompt and nothing on this screen edits it.
+- **Max response length applies here too.** For a cloud or self-hosted model, the AI tool's ceiling bounds a chat reply the same way it bounds a panel result, reasoning-model multiplier included. See [About "Provider maximum"](/wasi-master/wmkeyboard/wiki/tools/ai/#about-provider-maximum). On-device, the **Context size** row is what bounds it, exactly as on the panel.
+- **The chat prompt isn't one of your actions.** The panel's [action prompts](/wasi-master/wmkeyboard/wiki/tools/ai/#your-own-actions) are for transforming text in a field, which is a different job. Chat has its own fixed prompt and nothing on this screen edits it.
 - **Nothing here is written to the AI history.** That log records panel runs. A conversation is only in the chat file.
-- **The launcher shortcut is one of four.** Long-pressing the app icon offers Tools, Languages, AI chat and Themes, and nothing else. The `wmkeyboard://settings/` scheme behind those four reaches three more screens (Typing, Appearance and Search) that no shortcut points at. See [Deep links & launcher shortcuts](/reference/deep-links/).
+- **The launcher shortcut is one of four.** Long-pressing the app icon offers Tools, Languages, AI chat and Themes, and nothing else. The `wmkeyboard://settings/` scheme behind those four reaches three more screens (Typing, Appearance and Search) that no shortcut points at. See [Deep links & launcher shortcuts](/wasi-master/wmkeyboard/wiki/reference/deep-links).
 - **Deleting a chat mid-answer is handled.** If a generation finishes for a conversation you've already deleted, the answer is dropped rather than resurrecting the row.
 - **Reasoning is stripped from what's saved.** Only the answer lands in the transcript, the same way the keyboard panel only commits the answer.
 
-Related: [AI tools](/tools/ai/) covers the providers, the on-device model catalog, the panel's actions, and the history.
+Related: [AI tools](/wasi-master/wmkeyboard/wiki/tools/ai) covers the providers, the on-device model catalog, the panel's actions, and the history.

@@ -23,7 +23,7 @@ Pressing <KeyCap>?123</KeyCap> to leave letters also drops any in-progress handw
 
 Most trips to ?123 are one character long: a full stop, a question mark, a comma. **Go back to the letters** notices that and returns you to the letter keys as soon as you type one of them, so you don't press <KeyCap>ABC</KeyCap> yourself every time. It's off by default, and the characters that trigger it are yours to edit (they start as `!` `?` `.` `,` `;` `:`) in **Characters that go back** just below the toggle.
 
-Digits stay off the list on purpose, because typing "12" is exactly when you want the symbols to stay. Only single-character keys count either way, so a `.com` key won't send you back, and both symbol pages behave the same. Full detail is in the [Layout & size reference](/reference/settings/layout/#symbols-layer).
+Digits stay off the list on purpose, because typing "12" is exactly when you want the symbols to stay. Only single-character keys count either way, so a `.com` key won't send you back, and both symbol pages behave the same. Full detail is in the [Layout & size reference](/wasi-master/wmkeyboard/wiki/reference/settings/layout/#symbols-layer).
 
 The emoji panel has had the same setting for a while, under Emoji → Return to the keyboard after you insert.
 
@@ -86,7 +86,7 @@ Edits save immediately as you make them, so there's no save button, though a bra
 
 ## How a mode gets picked
 
-WM Keyboard re-checks which mode should be active every time you focus a field. A field can match more than one kind at once, since a password box always adds **Password** on top of whatever else it reports. The built-in field-type categories used here (Password, Email, URL, Number, Phone, Text, Notification replies) are deliberately narrower than the field-kind detection covered in [The keyboard adapts to the field](/typing/field-adaptation/). **Text** in particular means plain free text only. A password field also reports as text-capable at the OS level, but it's explicitly excluded from the Text category, so a mode bound to Text (a chat composer, a document body) can never take over a login form.
+WM Keyboard re-checks which mode should be active every time you focus a field. A field can match more than one kind at once, since a password box always adds **Password** on top of whatever else it reports. The built-in field-type categories used here (Password, Email, URL, Number, Phone, Text, Notification replies) are deliberately narrower than the field-kind detection covered in [The keyboard adapts to the field](/wasi-master/wmkeyboard/wiki/typing/field-adaptation). **Text** in particular means plain free text only. A password field also reports as text-capable at the OS level, but it's explicitly excluded from the Text category, so a mode bound to Text (a chat composer, a document body) can never take over a login form.
 
 A mode's **apps** list and **field-type** chips combine as an AND when both are set: a mode bound to an app and a field type needs both to match. Set only one and that alone is enough. Set neither and the mode never activates on its own. It shows as "Manual only, from the Modes tool" in its settings-list subtitle and is only reachable by picking it yourself.
 
@@ -149,4 +149,4 @@ These settings live on four separate screens.
 - **The manual mode pick is never written to disk.** It lives only in the running keyboard service. On the default **Until you change app** it also clears the instant the focused app's package changes, so closing and reopening the keyboard in the same app keeps it while switching apps doesn't. Set to **Until you change it**, the pick survives an app switch and waits for you to choose another mode.
 - **No edition split.** Symbol pages, the symbol row and keyboard modes all work the same on both the full and lite builds.
 
-For how a field's type is detected in the first place, see [The keyboard adapts to the field](/typing/field-adaptation/). For the full settings screens referenced above, see [Rows & bars](/reference/settings/rows/), [Keyboard modes](/reference/settings/modes/) and [Key press](/reference/settings/keypress/).
+For how a field's type is detected in the first place, see [The keyboard adapts to the field](/wasi-master/wmkeyboard/wiki/typing/field-adaptation). For the full settings screens referenced above, see [Rows & bars](/wasi-master/wmkeyboard/wiki/reference/settings/rows), [Keyboard modes](/wasi-master/wmkeyboard/wiki/reference/settings/modes) and [Key press](/wasi-master/wmkeyboard/wiki/reference/settings/keypress).

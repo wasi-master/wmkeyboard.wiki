@@ -2,15 +2,15 @@ Most keyboard problems trace back to one of a handful of causes: a permission An
 
 ## The keyboard doesn't appear, or won't stay selected
 
-The setup card on the app's Home screen covers this fully. It polls Android's own input-method state and tells you which of three situations you're in: not enabled, enabled but not selected, or active. See [Enable the keyboard](/start/setup/) for the exact steps. Only two buttons are involved, **Turn on keyboard** and **Switch keyboard**, and the card comes back whenever you need it rather than only on first run. Once WM Keyboard *is* the active keyboard the card shrinks to a one-line "WM Keyboard is your active keyboard" with no buttons at all, since there is nothing left to press.
+The setup card on the app's Home screen covers this fully. It polls Android's own input-method state and tells you which of three situations you're in: not enabled, enabled but not selected, or active. See [Enable the keyboard](/wasi-master/wmkeyboard/wiki/start/setup) for the exact steps. Only two buttons are involved, **Turn on keyboard** and **Switch keyboard**, and the card comes back whenever you need it rather than only on first run. Once WM Keyboard *is* the active keyboard the card shrinks to a one-line "WM Keyboard is your active keyboard" with no buttons at all, since there is nothing left to press.
 
 If WM Keyboard *was* selected and something knocked you back to a different keyboard on its own, look for a crash rather than a setting. Android quietly swaps in another input method when an IME's process dies, with no visible error. Open [the Diagnostics screen](#the-diagnostics-screen) below and check the Crashes section.
 
 ## A language's suggestions look empty
 
-This is almost always dictionary state. A language hasn't gone missing, because WM Keyboard can't drop your last enabled layout entirely from the [language settings](/languages/overview/). If suggestions vanish, look at the dictionary first.
+This is almost always dictionary state. A language hasn't gone missing, because WM Keyboard can't drop your last enabled layout entirely from the [language settings](/wasi-master/wmkeyboard/wiki/languages/overview). If suggestions vanish, look at the dictionary first.
 
-Only English and Bangla ship a built-in dictionary. Every other language starts with nothing but what you've typed yourself, until you download a wordlist or import your own. See [Downloadable dictionaries](/languages/dictionaries/) for the four states a language's Dictionary section can be in, the three size tiers, and why a failed download shows **Retry** instead of leaving you guessing.
+Only English and Bangla ship a built-in dictionary. Every other language starts with nothing but what you've typed yourself, until you download a wordlist or import your own. See [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/languages/dictionaries) for the four states a language's Dictionary section can be in, the three size tiers, and why a failed download shows **Retry** instead of leaving you guessing.
 
   
 
@@ -18,15 +18,15 @@ One setting can also hide suggestions everywhere at once, which is worth ruling 
 
 **Typing / Suggestions**
 
-- **Suggestions**, on by default. This is the master switch for the whole strip. Turning it off stops completions, correction candidates and next-word prediction. On an ordinary Latin layout it takes [autocorrect](/smart/autocorrect/) with it, because the keyboard then stops composing the word you're typing and there is nothing left for autocorrect to inspect when you press space. Autocorrect keeps its own toggle, but leave Suggestions on if you want it to fire. A phonetic layout such as Avro still transliterates either way, since its composing buffer is how it types at all. See [Suggestions & prediction](/smart/suggestions/) for the rest of that screen.
+- **Suggestions**, on by default. This is the master switch for the whole strip. Turning it off stops completions, correction candidates and next-word prediction. On an ordinary Latin layout it takes [autocorrect](/wasi-master/wmkeyboard/wiki/smart/autocorrect) with it, because the keyboard then stops composing the word you're typing and there is nothing left for autocorrect to inspect when you press space. Autocorrect keeps its own toggle, but leave Suggestions on if you want it to fire. A phonetic layout such as Avro still transliterates either way, since its composing buffer is how it types at all. See [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart/suggestions) for the rest of that screen.
 
 Password fields and structured keypads (number, phone, and similar) never show suggestions, regardless of this setting.
 
 ## A permission prompt stopped appearing
 
-Camera, microphone, and calendar access all work the same way, because an IME service can't show Android's runtime-permission dialog itself. Tap **Allow** in a tool's panel and a small, invisible activity opens just long enough to show the system prompt. It closes itself the instant you answer. The keyboard then rechecks the grant the next time it's in the foreground, so you never need to reopen the panel. Each tool documents the pattern on its own page: [Camera](/tools/camera/), [Voice typing](/tools/voice/), and [Calendar](/tools/calendar/).
+Camera, microphone, and calendar access all work the same way, because an IME service can't show Android's runtime-permission dialog itself. Tap **Allow** in a tool's panel and a small, invisible activity opens just long enough to show the system prompt. It closes itself the instant you answer. The keyboard then rechecks the grant the next time it's in the foreground, so you never need to reopen the panel. Each tool documents the pattern on its own page: [Camera](/wasi-master/wmkeyboard/wiki/tools/camera), [Voice typing](/wasi-master/wmkeyboard/wiki/tools/voice), and [Calendar](/wasi-master/wmkeyboard/wiki/tools/calendar).
 
-Contacts access is different, because the Settings app asks for it rather than a tool's panel. Turn on **Suggest contact names** or **Suggest contact emails** under **Typing / Suggestions** and the Contacts prompt appears right there, the ordinary way any Android app would ask. No invisible activity is involved, since the Settings app is already a regular activity and can show the system prompt itself. Granting it for one of the two toggles covers the other automatically. See [Contact-aware typing](/smart/contacts/) for what each toggle does.
+Contacts access is different, because the Settings app asks for it rather than a tool's panel. Turn on **Suggest contact names** or **Suggest contact emails** under **Typing / Suggestions** and the Contacts prompt appears right there, the ordinary way any Android app would ask. No invisible activity is involved, since the Settings app is already a regular activity and can show the system prompt itself. Granting it for one of the two toggles covers the other automatically. See [Contact-aware typing](/wasi-master/wmkeyboard/wiki/smart/contacts) for what each toggle does.
 
 The one case where nothing happens when you tap **Allow**, or turn one of these toggles on, is a permanently denied permission. Android stops showing its own prompt once you've denied a permission twice ("Don't ask again"). The fix is then the same regardless of how the permission was first requested. Grant it from your device's own app settings, outside the keyboard.
 
@@ -36,9 +36,9 @@ Open your device's Settings → Apps → WM Keyboard → Permissions. Turn on th
 Contacts is the one exception, because its toggle only checks permission at the moment you tap it. Go back to **Suggest contact names** or **Suggest contact emails** under **Typing / Suggestions** and turn it on again. It succeeds silently this time, with no prompt.
 :::
 
-Granting Camera access from the Camera tool also covers [text scan and the QR scanner](/tools/scanner/), since those two ask for the same permission. The document scanner is the odd one out: it hands the job to Google's own scanning activity, which asks for whatever it needs on its own account, so WM Keyboard's camera grant has nothing to do with it.
+Granting Camera access from the Camera tool also covers [text scan and the QR scanner](/wasi-master/wmkeyboard/wiki/tools/scanner), since those two ask for the same permission. The document scanner is the odd one out: it hands the job to Google's own scanning activity, which asks for whatever it needs on its own account, so WM Keyboard's camera grant has nothing to do with it.
 
-Media controls use a different mechanism: notification-listener access rather than a runtime permission. Grant it from **Settings → Apps → Special app access → Notification access**, where WM Keyboard is listed as **"WM Keyboard media controls and one-time codes."** One service backs both features, so that single grant covers the media transport and the [one-time-code chips](/smart/one-time-codes/) together. The same rule applies afterward. Revoke or re-grant it there, and [Media controls](/tools/media/) picks up the change the next time the keyboard comes to the foreground.
+Media controls use a different mechanism: notification-listener access rather than a runtime permission. Grant it from **Settings → Apps → Special app access → Notification access**, where WM Keyboard is listed as **"WM Keyboard media controls and one-time codes."** One service backs both features, so that single grant covers the media transport and the [one-time-code chips](/wasi-master/wmkeyboard/wiki/smart/one-time-codes) together. The same rule applies afterward. Revoke or re-grant it there, and [Media controls](/wasi-master/wmkeyboard/wiki/tools/media) picks up the change the next time the keyboard comes to the foreground.
 
 None of the Camera, Voice typing, Calendar, or Media controls grants above are keyboard settings in their own right. Each of those tools has its own **Turn on** switch on its page under **Tools**, which is a separate thing from whether the OS has granted the tool the access it asked for. Contacts is the exception once more: **Suggest contact names** and **Suggest contact emails** are both the setting and the permission trigger in one, with no separate Tools entry.
 
@@ -58,7 +58,7 @@ Three ways back out of any open panel:
 - Press the system **Back** button or gesture. It closes the panel and leaves the keyboard up.
 - On a hardware keyboard, press <KeyCap>Esc</KeyCap>, if "Esc closes the tool" is on (it is by default).
 
-See [The toolbar](/tools/overview/#panels-and-captured-keys) for the full explanation, including which tools are panels and which replace the key rows.
+See [The toolbar](/wasi-master/wmkeyboard/wiki/tools/overview/#panels-and-captured-keys) for the full explanation, including which tools are panels and which replace the key rows.
 
 ## The Diagnostics screen
 
@@ -81,12 +81,12 @@ The report itself always opens with the build version, edition, Android release 
 
 ## Filing a useful bug report
 
-The **Feedback** group on the [About screen](/reference/settings/about/#reporting-a-bug) has both routes: **Report a bug** opens the GitHub issue tracker, and **Email the developer** opens a pre-filled draft to `arianmollik323@gmail.com` for anything you'd rather not post publicly. Export a report from Diagnostics first and take it along. See [the FAQ](/start/faq/#how-do-i-report-a-bug-or-request-a-feature) for the short version.
+The **Feedback** group on the [About screen](/wasi-master/wmkeyboard/wiki/reference/settings/about/#reporting-a-bug) has both routes: **Report a bug** opens the GitHub issue tracker, and **Email the developer** opens a pre-filled draft to `arianmollik323@gmail.com` for anything you'd rather not post publicly. Export a report from Diagnostics first and take it along. See [the FAQ](/wasi-master/wmkeyboard/wiki/start/faq/#how-do-i-report-a-bug-or-request-a-feature) for the short version.
 
 A couple of things worth knowing beyond that quick answer:
 
 - The report already includes version, edition, Android, and device info in its header. You don't need to hand-type any of that alongside it.
-- If a model wrote something wrong or offensive, don't file that as a bug. Use the **Report** button on the AI panel instead, described in [Reporting a result](/tools/ai/#reporting-a-result). It quotes the generation itself, which an issue about the keyboard wouldn't.
+- If a model wrote something wrong or offensive, don't file that as a bug. Use the **Report** button on the AI panel instead, described in [Reporting a result](/wasi-master/wmkeyboard/wiki/tools/ai/#reporting-a-result). It quotes the generation itself, which an issue about the keyboard wouldn't.
 - Whether to turn on **Include the system log** before sharing is your call. It's the most useful thing you can attach for a bug that's hard to reproduce, but it's also the one part of the report whose contents the keyboard doesn't control. Skim it first.
 - If the keyboard crashed, the Crashes section of Diagnostics is usually more useful on its own than a description of what happened: it already has the stack trace and the log leading up to it.
 
@@ -97,14 +97,14 @@ A couple of things worth knowing beyond that quick answer:
 - The app log and crash file are two different stores for a reason: the in-memory log is cheap enough to always be on (no switch to remember to flip before reproducing a bug), while the crash file is the one thing written to disk, because the in-memory log dies along with the process that crashed.
 
 :::danger[Clearing app storage is destructive]
-Clearing storage from Android's own app settings wipes downloaded dictionaries, addons, and themes, along with learned words and everything else covered in [Your data on device](/privacy/data/). There's no undo. Treat it as a last resort rather than a routine fix. Android's own settings screen does it, not WM Keyboard.
+Clearing storage from Android's own app settings wipes downloaded dictionaries, addons, and themes, along with learned words and everything else covered in [Your data on device](/wasi-master/wmkeyboard/wiki/privacy/data). There's no undo. Treat it as a last resort rather than a routine fix. Android's own settings screen does it, not WM Keyboard.
 :::
 
 ## Related pages
 
-- [Enable the keyboard](/start/setup/): the full walkthrough for getting WM Keyboard selected as your active input method.
-- [Downloadable dictionaries](/languages/dictionaries/) and [Suggestions & prediction](/smart/suggestions/): what controls whether a language shows completions at all.
-- [The toolbar](/tools/overview/): pinning, panels, and everything else about how tools behave.
-- [Camera](/tools/camera/), [Voice typing](/tools/voice/), [Calendar](/tools/calendar/), and [Media controls](/tools/media/): the individual permission flows referenced above.
-- [Contact-aware typing](/smart/contacts/): the two contact-suggestion toggles and how their permission request differs from a tool panel's.
-- [FAQ](/start/faq/): quick answers, including how to report a bug.
+- [Enable the keyboard](/wasi-master/wmkeyboard/wiki/start/setup): the full walkthrough for getting WM Keyboard selected as your active input method.
+- [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/languages/dictionaries) and [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/smart/suggestions): what controls whether a language shows completions at all.
+- [The toolbar](/wasi-master/wmkeyboard/wiki/tools/overview): pinning, panels, and everything else about how tools behave.
+- [Camera](/wasi-master/wmkeyboard/wiki/tools/camera), [Voice typing](/wasi-master/wmkeyboard/wiki/tools/voice), [Calendar](/wasi-master/wmkeyboard/wiki/tools/calendar), and [Media controls](/wasi-master/wmkeyboard/wiki/tools/media): the individual permission flows referenced above.
+- [Contact-aware typing](/wasi-master/wmkeyboard/wiki/smart/contacts): the two contact-suggestion toggles and how their permission request differs from a tool panel's.
+- [FAQ](/wasi-master/wmkeyboard/wiki/start/faq): quick answers, including how to report a bug.

@@ -1,7 +1,7 @@
-**Key layouts** is where you manage the key grids themselves for every layout you've switched on: which key sits where, what it types, what its long-press alternates are. This page is the field reference for its three screens. For the reasoning behind any of it, and a worked example, see [Custom layouts & the layout editor](/languages/custom-layouts/) instead.
+**Key layouts** is where you manage the key grids themselves for every layout you've switched on: which key sits where, what it types, what its long-press alternates are. This page is the field reference for its three screens. For the reasoning behind any of it, and a worked example, see [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/languages/custom-layouts) instead.
 
 :::note
-Don't confuse this with [Layout & size](/reference/settings/layout/), a different screen (key/row height sliders, number row, split & floating) that shares part of its name but none of its screens.
+Don't confuse this with [Layout & size](/wasi-master/wmkeyboard/wiki/reference/settings/layout), a different screen (key/row height sliders, number row, split & floating) that shares part of its name but none of its screens.
 :::
 
   
@@ -12,12 +12,12 @@ Don't confuse this with [Layout & size](/reference/settings/layout/), a differen
 
 Reach it from Settings home's Keyboard group, from the **Key layouts** row at the foot of **Languages / Your layouts**, or by searching "Key layouts" in settings search. The screen opens with a one-line caption: a layout types the language it's based on, so a rearranged Bangla grid still uses the Bangla dictionary. Below that sit two named groups, with a pair of import rows between them:
 
-- **Your layouts**: leads with a **Start a new layout** row ("Begin from an empty grid with the usual rows"), which makes a layout called "My layout" from the default letters grid with every character key blanked out, then opens it. Enter, shift, space and delete are left in place, since re-adding them is nobody's idea of a start. Below that row sits every layout you've made or edited yourself, on or off. Addon-installed layouts stay out of this group even when enabled. They're grids you installed rather than grids you built here, so they live under [Languages](/languages/switching/) instead. With nothing of your own yet, one row reads "No layouts of your own yet," with "Copy a layout below to start from a grid that already works" underneath.
+- **Your layouts**: leads with a **Start a new layout** row ("Begin from an empty grid with the usual rows"), which makes a layout called "My layout" from the default letters grid with every character key blanked out, then opens it. Enter, shift, space and delete are left in place, since re-adding them is nobody's idea of a start. Below that row sits every layout you've made or edited yourself, on or off. Addon-installed layouts stay out of this group even when enabled. They're grids you installed rather than grids you built here, so they live under [Languages](/wasi-master/wmkeyboard/wiki/languages/switching) instead. With nothing of your own yet, one row reads "No layouts of your own yet," with "Copy a layout below to start from a grid that already works" underneath.
 - **Import a layout**: an ungrouped row that opens a file picker for a `.wmlayout.json` file.
-- **Import from another keyboard**: a second ungrouped row directly below it, for a FlorisBoard or HeliBoard layout file (`.json` or `.txt`). Subtitle: "Read a layout file from FlorisBoard or HeliBoard." See [Importing from other keyboards](/reference/importing-other-keyboards/) for what survives the conversion.
+- **Import from another keyboard**: a second ungrouped row directly below it, for a FlorisBoard or HeliBoard layout file (`.json` or `.txt`). Subtitle: "Read a layout file from FlorisBoard or HeliBoard." See [Importing from other keyboards](/wasi-master/wmkeyboard/wiki/reference/importing-other-keyboards) for what survives the conversion.
 - **Built in**: the enabled shipped layouts, only shown at all once at least one is on.
 
-**Built in** is the only filtered group. A shipped layout appears there once you've switched it on under [Languages → Switching](/languages/switching/). Your own layouts are listed whether they're on or off, and that's deliberate. Duplicate and Import both leave their result switched off, so filtering by enabled state made the copy you'd just built vanish the moment you came back to the list. Whether a layout is on is a word in its summary line, not a reason to hide it.
+**Built in** is the only filtered group. A shipped layout appears there once you've switched it on under [Languages → Switching](/wasi-master/wmkeyboard/wiki/languages/switching). Your own layouts are listed whether they're on or off, and that's deliberate. Duplicate and Import both leave their result switched off, so filtering by enabled state made the copy you'd just built vanish the moment you came back to the list. Whether a layout is on is a word in its summary line, not a reason to hide it.
 
 Each row shows the layout's name, then a summary line: on/off state, language, layout name, row and key counts, and how many layers this layout has authored its own copy of, e.g. "On · বাংলা · Bangla · Avro phonetic · 4 rows · 34 keys", plus three trailing icon buttons:
 
@@ -119,7 +119,7 @@ Of the four keys the Letters layer is checked for, shift is the one that only wa
 
 This list is also the gate. Turning a layout on under Languages runs the same check, and a layout with any blocking finding refuses. You get a "Cannot turn on *name*" dialog, headed "Fix these problems in the layout editor first:" and listing every blocking reason, and the switch stays off. It's the same list the editor shows, so the two can never disagree. Turning a layout *off* is never gated.
 
-Behind that sits a second, separate pass that repairs rather than reports. It force-adds a delete, space or enter key and drops keys this build doesn't recognise. It runs on import, on activation, and again when the keyboard draws the grid, so even a layout you're mid-edit on stays typeable. See [Details & edge cases](/languages/custom-layouts/#details--edge-cases) on the guide page for how the two relate.
+Behind that sits a second, separate pass that repairs rather than reports. It force-adds a delete, space or enter key and drops keys this build doesn't recognise. It runs on import, on activation, and again when the keyboard draws the grid, so even a layout you're mid-edit on stays typeable. See [Details & edge cases](/wasi-master/wmkeyboard/wiki/languages/custom-layouts/#details--edge-cases) on the guide page for how the two relate.
 
 ## The raw JSON editor
 
@@ -147,7 +147,7 @@ The list screen itself holds no toggles: it manages a layout registry, not prefe
 
 | Setting | Default |
 |---|---|
-| Enabled layouts | Seeded on first run from your phone's language list, plus QWERTY, at most four (see [Languages overview](/languages/overview/#what-ships)) |
+| Enabled layouts | Seeded on first run from your phone's language list, plus QWERTY, at most four (see [Languages overview](/wasi-master/wmkeyboard/wiki/languages/overview/#what-ships)) |
 | Your own layouts | None |
 
 **Key layouts / Edit layout**
@@ -172,16 +172,16 @@ No separate settings: it edits the same stored layout the visual editor does, ju
 
 - **Editing a shipped layout doesn't create a new one.** A change to the built-in QWERTY or to a shipped regional grid is stored as an override under that same layout's id. That's why its delete button reads "Reset" rather than "Delete": there's nothing to delete, only an override to drop.
 - **Duplicating never switches to the copy.** The new copy opens for editing and never becomes the active grid, and that holds for a shipped layout and one of your own alike.
-- **Addon-installed layouts don't appear under "Your layouts."** A layout you installed from an [addon repository](/addons/installing/) lives under Languages, and it's uninstalled from Addons rather than from this screen. Editing it here would only produce changes a future update silently discards.
+- **Addon-installed layouts don't appear under "Your layouts."** A layout you installed from an [addon repository](/wasi-master/wmkeyboard/wiki/addons/installing) lives under Languages, and it's uninstalled from Addons rather than from this screen. Editing it here would only produce changes a future update silently discards.
 - **What the JSON screen shows you is shorter than what's stored.** Its caption says re-opening it leaves out the values that match the default, and it means it. The editor uses its own encoder with defaults omitted. Storage uses the other one, writing every field every time, which is what lets a downgrade read what an upgrade wrote. The difference isn't small. A plain four-row QWERTY comes to about 33 kB stored, almost all of it `"output":null,"shiftLabel":null` repeated a few hundred times, and roughly a tenth of that on screen. Nothing is lost either way, since every omitted field has a default. Re-opening also reformats, so your own spacing doesn't survive.
-- **No per-setting restore button here.** The [restore control](/reference/settings/#putting-one-setting-back) that appears on a settings row once its value differs from the shipped default isn't wired up on these screens. "Show the shift plane" and "Preview at your key height" are editor state rather than preferences, and "Add tablet keys automatically" and "Typing method" are stored on the layout itself, so none of them declares a default to its row and none grows the icon. The way back on a layout is Reset this layer, or Reset on the row of an edited built-in.
+- **No per-setting restore button here.** The [restore control](/wasi-master/wmkeyboard/wiki/reference/settings/#putting-one-setting-back) that appears on a settings row once its value differs from the shipped default isn't wired up on these screens. "Show the shift plane" and "Preview at your key height" are editor state rather than preferences, and "Add tablet keys automatically" and "Typing method" are stored on the layout itself, so none of them declares a default to its row and none grows the icon. The way back on a layout is Reset this layer, or Reset on the row of an edited built-in.
 - **No edition restriction.** Everything on all three screens behaves the same on both editions of the app.
 
 ## Related pages
 
-- [Custom layouts & the layout editor](/languages/custom-layouts/): the full guide, covering editing, sharing, installing layouts from addons, and every edge case in narrative form.
-- [Switching languages](/languages/switching/): where a layout actually gets turned on or off. This screen only ever edits.
-- [Importing from other keyboards](/reference/importing-other-keyboards/): what the second import row does with a FlorisBoard or HeliBoard file.
-- [Installing addons](/addons/installing/) and [Updates & management](/addons/managing/): layout as an installable addon type.
-- [Languages overview](/languages/overview/#what-ships): how a fresh install picks which layouts start enabled.
-- [Layout & size](/reference/settings/layout/): the differently-named screen for key/row sizing, the number row, and split & floating mode.
+- [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/languages/custom-layouts): the full guide, covering editing, sharing, installing layouts from addons, and every edge case in narrative form.
+- [Switching languages](/wasi-master/wmkeyboard/wiki/languages/switching): where a layout actually gets turned on or off. This screen only ever edits.
+- [Importing from other keyboards](/wasi-master/wmkeyboard/wiki/reference/importing-other-keyboards): what the second import row does with a FlorisBoard or HeliBoard file.
+- [Installing addons](/wasi-master/wmkeyboard/wiki/addons/installing) and [Updates & management](/wasi-master/wmkeyboard/wiki/addons/managing): layout as an installable addon type.
+- [Languages overview](/wasi-master/wmkeyboard/wiki/languages/overview/#what-ships): how a fresh install picks which layouts start enabled.
+- [Layout & size](/wasi-master/wmkeyboard/wiki/reference/settings/layout): the differently-named screen for key/row sizing, the number row, and split & floating mode.
