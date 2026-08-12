@@ -1,3 +1,5 @@
+# Emoji picker & search
+
 The emoji panel does more than lay emoji out in a grid. Search understands synonyms and typos in English and Bangla, every toned emoji remembers the variant you last picked for it, and your favourites and recents ride at the front of their own tab.
 
   

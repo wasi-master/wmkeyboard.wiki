@@ -1,3 +1,5 @@
+# Dictionaries & words
+
 WM Keyboard keeps your words in four separate screens, reached from two different corners of Settings: what it has learned from your typing, dictionaries you import yourself, words it must never suggest, and emoji search keywords for languages beyond English and Bangla. This page is the field reference for all four. For the reasoning and full mechanics behind each, see the guide pages linked in every section.
 
 ## Personal dictionary

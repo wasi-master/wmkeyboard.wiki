@@ -1,3 +1,5 @@
+# Music, braille & Morse
+
 Four entries in the language catalogue are notation systems rather than spoken languages: musical notation, chorded braille, Morse code, and the International Phonetic Alphabet. Each behaves exactly like a language (its own layout, its own switch-ring slot, its own settings screen), but what you're typing is notation, not prose. [Fancy text](/wasi-master/wmkeyboard/wiki/languages-fancy-text) is the one other entry that isn't a language, and it gets its own page.
 
   

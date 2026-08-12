@@ -1,3 +1,5 @@
+# Key layouts
+
 **Key layouts** is where you manage the key grids themselves for every layout you've switched on: which key sits where, what it types, what its long-press alternates are. This page is the field reference for its three screens. For the reasoning behind any of it, and a worked example, see [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/languages-custom-layouts) instead.
 
 :::note

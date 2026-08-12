@@ -1,3 +1,5 @@
+# Keyboard themes
+
 Two screens live behind **Keyboard themes**. One is a gallery for picking, creating, and managing themes. The other is an editor for building one from scratch. This page is the field reference for both. For the reasoning and the bigger picture, read [Theming overview](/wasi-master/wmkeyboard/wiki/themes-overview) and [Theme editor](/wasi-master/wmkeyboard/wiki/themes-editor) instead.
 
 ![The theme gallery: Mode, Auto (light + dark), and the Themes grid.](@assets/screens/reference/settings/themes-gallery-overview.webp)

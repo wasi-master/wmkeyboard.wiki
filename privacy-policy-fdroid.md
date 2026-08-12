@@ -1,3 +1,5 @@
+# Privacy policy (F-Droid edition)
+
 **Effective 11 August 2026.** This policy covers the WM Keyboard Android app
 (`com.wasimaster.wmkeyboard`) as built and distributed by F-Droid, and this
 documentation site. WM Keyboard is written and published by Wasi Master, an

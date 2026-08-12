@@ -1,3 +1,5 @@
+# Theming overview
+
 WM Keyboard's look is driven by a theme: a full set of colors, gradients, key shapes and corner radii bundled together. Pick a built-in theme, let it follow your wallpaper, switch it automatically between day and night, or [build your own](/wasi-master/wmkeyboard/wiki/themes-editor) from scratch.
 
 ## Choosing a theme

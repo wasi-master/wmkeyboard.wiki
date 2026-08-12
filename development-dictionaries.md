@@ -1,3 +1,5 @@
+# Dictionary pipeline
+
 The dictionary behind completion and autocorrect is a `.wmdict` file: a memory-mapped, frequency-ranked trie compiled from a plain-text wordlist. It isn't the only word source (the learned lexicon is JSON, and imported custom lists are packed into a trie in memory at load), but it is the one that ships in the APK and the one every download produces. This page covers the compiler that builds them, the format itself, where the wordlists come from, and how to add or improve one.
 
 For the user-facing side of this (the per-language download screen, size tiers, and custom-dictionary import), see [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/languages-dictionaries). This page is about the pipeline behind it.

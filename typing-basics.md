@@ -1,3 +1,5 @@
+# Keys & typing basics
+
 Every key does more than the letter printed on it. A tap commits that letter. A hold opens accents, digits, symbols, or an editing command on six letters you can arm yourself. This page covers what one key does under your finger, before the gestures that travel across several.
 
 ## Tapping and long-pressing a key

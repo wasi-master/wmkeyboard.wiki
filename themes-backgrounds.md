@@ -1,3 +1,5 @@
+# Image backgrounds
+
 Any keyboard theme can carry a photo behind its keys instead of a flat color or gradient. You crop it to the keyboard's shape, dial in opacity and blur so keys stay readable, and optionally swap in a different image for landscape.
 
 This page covers a picture from your own device. A photo from Unsplash or Pexels, the collection they go into, and the background that changes on a schedule are all in [Online photos and rotation](/wasi-master/wmkeyboard/wiki/themes-online-photos).

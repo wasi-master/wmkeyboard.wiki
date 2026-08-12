@@ -1,3 +1,5 @@
+# Statistics
+
 **About / Statistics**
 
 **Statistics** is the running tally of how much you type: characters, words, backspaces, time spent typing, and a speed figure worked out from those. It's counted on the device and stored on the device. Nothing you actually typed is kept, only the totals.

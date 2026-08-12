@@ -1,3 +1,5 @@
+# Data saver
+
 Data saver is the switch for people who pay by the megabyte. It doesn't
 change a single one of your settings. While the connection is metered, it
 hides the fetches you've told it to hide, and the moment you're back on

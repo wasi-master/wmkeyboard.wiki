@@ -1,3 +1,5 @@
+# Settings A–Z
+
 WM Keyboard's settings app opens on a Home screen: fifteen rows, sorted into six groups. Tap a row to open its screen. Tap the magnifier at the top to search across almost everything in one field.
 
   ![The Home screen: Typing, Keyboard, Features, Accessibility, Data and About, each its own card.](@assets/screens/reference/settings/home-screen.webp)

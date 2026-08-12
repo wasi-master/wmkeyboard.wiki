@@ -1,3 +1,5 @@
+# Your data on device
+
 Everything WM Keyboard remembers about you goes into the app's own private storage on this phone. That means words you've typed, things you've copied, and dictionaries you chose to download. None of it syncs anywhere unless you turn on a backup yourself, which has a page of its own: see [Backup & restore](/wasi-master/wmkeyboard/wiki/privacy-backup).
 
   ![The Privacy screen: on-device learning toggles above, the Clear learned words button below.](@assets/screens/privacy/on-device-learning-toggles.webp)

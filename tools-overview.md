@@ -1,3 +1,5 @@
+# The toolbar
+
 WM Keyboard ships 63 tools (panels, sensors, generators, and one-tap actions), but only a handful sit on the toolbar at once. The rest wait one tap away in the toolbox, and you decide which is which by dragging tools between the two.
 
   

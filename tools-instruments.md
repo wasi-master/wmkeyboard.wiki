@@ -1,3 +1,5 @@
+# Instruments
+
 "Instruments" is this site's name for five small utility tools that Settings groups together as "Utilities," alongside [Calendar](/wasi-master/wmkeyboard/wiki/tools-calendar): **Flashlight**, **Compass**, **Bubble level**, **Moon phase** and **Weather**. None of them makes you leave the keyboard to check something. Four open as a panel that replaces the key rows. Flashlight is the odd one out, a single tap with no panel at all.
 
   ![The Utilities group under Settings → Tools: Flashlight, Compass, Bubble level, Calendar, Weather and Moon phase.](@assets/screens/tools/instruments-settings-utilities-group.webp)

@@ -1,3 +1,5 @@
+# Kaomoji & text art
+
 Kaomoji are Japanese-style faces built from CJK and box-drawing characters, like `(╯°□°）╯︵ ┻━┻`. Western ASCII emoticons like `:-D` and `<3` are the simpler cousin. Both live behind two optional tabs at the end of the emoji panel, off by default until you turn them on.
 
   

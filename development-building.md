@@ -1,3 +1,5 @@
+# Building from source
+
 WM Keyboard is an ordinary Gradle/AGP Android project. There's no bootstrap script to run first, and everything from the dictionary compiler to the two build flavors goes through normal Gradle tasks. This page covers what you need installed, what `assembleFullDebug` and `assembleLiteDebug` differ on, and the things that catch people out the first time.
 
 ## Setting up your toolchain

@@ -1,3 +1,5 @@
+# Icons
+
 The Icons screen lists every glyph the keyboard draws, grouped by where it appears, with the active pack's controls above the list. This page walks the screen top to bottom. For why you'd swap icons and how to build a pack of your own, see [Icon packs](/wasi-master/wmkeyboard/wiki/themes-icon-packs) instead.
 
   

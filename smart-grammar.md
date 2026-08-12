@@ -1,3 +1,5 @@
+# Grammar check
+
 Grammar check runs your writing past Harper, the same open-source engine behind `harper-ls`, and surfaces fixable issues right above the keys as you type.  Everything happens on-device. Nothing you type leaves the phone to get checked.
 
   

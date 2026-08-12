@@ -1,3 +1,5 @@
+# Gesture cheat sheet
+
 Every drag, long-press, and hold on WM Keyboard, flattened onto one page: what it does, where it lives, and the setting that controls it. Each family gets its own short table here. For the reasoning and the numbers behind each one, follow the link into its full page.
 
   ![The Gestures group on the Typing settings screen, home to most of the spacebar and backspace gestures below.](@assets/screens/reference/gestures-typing-screen.webp)

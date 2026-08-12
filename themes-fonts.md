@@ -1,3 +1,5 @@
+# Keyboard fonts
+
 The keyboard doesn't have to draw its key labels in the system font. Pick from a curated set of Google Fonts (20 for Latin, a handful for each other script), import your own `.ttf`/`.otf` file, or install one from an addon repository, and do it separately for Latin keys, Bengali keys, and each other script your enabled languages use.
 
   ![The Keyboard font screen: curated Google Fonts, each row previewed in its own face.](@assets/screens/themes/font-picker-english.webp)

@@ -1,3 +1,5 @@
+# Keyboard modes
+
 **Keyboard modes** is a single screen with two levels: a list of modes, and a per-mode editor that decides what a mode changes and when it turns on. This page walks the settings screen itself. For the concepts behind modes, including how activation is resolved and how the on-keyboard Modes tool overrides the pick by hand, see [Modes & the symbol row](/wasi-master/wmkeyboard/wiki/typing-modes).
 
   

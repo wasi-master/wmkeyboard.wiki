@@ -1,3 +1,5 @@
+# Releasing
+
 WM Keyboard ships through three channels, and they are not the same build. The
 differences are real: a Play build carries Google libraries that an F-Droid
 build must not have. But a handful of boolean flags and one flavor drive all

@@ -1,3 +1,5 @@
+# Enable the keyboard
+
 Installing WM Keyboard doesn't make it your keyboard. Android keeps every installed input method switched off until you enable it and then pick it as the active one. The app's Home screen has a card that walks you through both steps, and it disappears the moment you're done.
 
   

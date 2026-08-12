@@ -1,3 +1,5 @@
+# Suggestion blacklist
+
 The suggestion blacklist is a list of words you never want offered back to you. A nickname you don't want autocompleted for a stranger, a correction you're tired of seeing, anything at all. Add a word to it and the keyboard keeps it out of the suggestion strip and out of autocorrect for good, while still letting you type and send it yourself whenever you choose to.
 
   ![The suggestion blacklist editor, reached from Typing settings.](@assets/screens/smart/blacklist-editor.webp)

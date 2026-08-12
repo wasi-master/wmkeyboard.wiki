@@ -1,3 +1,5 @@
+# Fingerprint lock
+
 The Fingerprint lock puts a system fingerprint prompt in front of the settings screens and the delete buttons that you choose. You pick which ones. Nothing is locked until you turn the feature on, and the list starts on a small set of sensible picks that you can change.
 
 This page is the field reference. For what the keyboard stores and where, see [Your data on device](/wasi-master/wmkeyboard/wiki/privacy-data).

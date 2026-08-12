@@ -1,3 +1,5 @@
+# Emoji customization
+
 The emoji panel itself (search, skin tones, favourites) is covered in [Emoji picker & search](/wasi-master/wmkeyboard/wiki/emoji-picker). This page is about the settings that shape it: which font draws the emoji, which languages emoji search understands, when emoji get suggested while you type, and whether a dedicated row of them sits above the keys.
 
   ![The Emoji settings screen, with the live font preview row.](@assets/screens/emoji/settings-overview.webp)

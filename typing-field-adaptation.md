@@ -1,3 +1,5 @@
+# The keyboard adapts to the field
+
 WM Keyboard reads what kind of field you've tapped into, email or phone number or password or five others, straight from the app's own field description. Then it quietly changes the keys on offer to match. None of this needs a setting. It's the same keyboard reacting to what's under your thumb.
 
   ![An email field: the bottom-row comma has become @, and the period key's long-press offers .com, .net, .org, .edu, .co.](@assets/screens/typing/field-adaptation-email.webp)

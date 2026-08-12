@@ -1,3 +1,5 @@
+# Addon repositories
+
 The format WM Keyboard uses to install themes, layouts, dictionaries, emoji keyword packs,
 snippets, sticker packs, icon packs, fonts, emoji fonts, key sounds, sound packs and plugins
 from a URL the user pastes in.

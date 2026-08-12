@@ -1,3 +1,5 @@
+# Key press
+
 The Key press screen collects everything about the physical act of pressing a key: vibration, sound, the preview bubble, timing, and press-and-hold shortcuts. This page lists them in the order they appear on screen. It's the field reference. For the reasoning behind each option, read [Sound & vibration](/wasi-master/wmkeyboard/wiki/typing-feedback) and [Typing basics](/wasi-master/wmkeyboard/wiki/typing-basics) instead.
 
   

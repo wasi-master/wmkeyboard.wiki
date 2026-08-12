@@ -1,3 +1,5 @@
+# Incognito & secure fields
+
 WM Keyboard has two separate ways of not learning from you. Incognito mode is
 a switch that you, or a private-browsing tab, control. Secure fields are
 declared outright by the app you're typing into. They pause different things,

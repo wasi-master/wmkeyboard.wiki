@@ -1,3 +1,5 @@
+# Voice typing
+
 Voice typing turns speech into text using your device's own speech recognizer: no setup, works in any language your device supports. Tap the mic, talk, and words appear as you speak.
 
 ## Starting dictation

@@ -1,3 +1,5 @@
+# Rows & bars
+
 The Rows & bars screen controls the strip of rows that can stack above the key grid. You turn the symbol row on here, reorder the rows, and edit which characters each symbol set offers. This page is the field reference. For the reasoning behind each option, read [Modes & the symbol row](/wasi-master/wmkeyboard/wiki/typing-modes) instead.
 
   

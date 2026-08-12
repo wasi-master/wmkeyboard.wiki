@@ -1,3 +1,5 @@
+# Custom layouts & the layout editor
+
 A layout is the key grid itself: which key sits where, what it types, what its long-press alternates are. WM Keyboard ships 1,274 of them, and every one is editable: rearrange a few keys, add a Ctrl key for a terminal app, or build a language layout from scratch, then share the result as a file.
 
   

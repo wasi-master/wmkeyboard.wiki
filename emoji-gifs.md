@@ -1,3 +1,5 @@
+# GIFs
+
 The GIF tool searches Klipy and GIPHY from a panel inside the keyboard, then sends the result straight into the field you're typing in. No switching apps, no copy-paste. It needs a free API key from at least one provider before it can search anything.
 
   

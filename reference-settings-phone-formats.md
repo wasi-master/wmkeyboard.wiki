@@ -1,3 +1,5 @@
+# Phone number formats
+
 **Tools / Clipboard / Phone number formats**
 
 The clipboard's [entity chips](/wasi-master/wmkeyboard/wiki/tools-clipboard-#pulling-codes-and-links-out-of-a-clip) pull one-time codes, links and phone numbers out of what you copy. A code has a shape and a link has a scheme, but a phone number is just digits, so with nothing to go on the detector keeps every run of 7 to 15 of them. That's how an invoice total, an order reference or a column out of a spreadsheet ends up wearing a phone chip. This screen is where you tell it what your numbers look like, and it stops guessing.

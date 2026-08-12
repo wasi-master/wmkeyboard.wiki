@@ -1,3 +1,5 @@
+# Scanner (OCR, QR, documents)
+
 Three camera-driven tools live under one Scanners group. **Text scan (OCR)** reads printed words into your field. **QR and barcode scanner** decodes a code and inserts or opens its value. **Document scanner** captures a paper document as a cropped, cleaned-up image. : all three run on Google ML Kit and only ship in the full build.
 
   

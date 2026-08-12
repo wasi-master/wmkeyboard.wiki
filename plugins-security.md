@@ -1,3 +1,5 @@
+# The plugin sandbox
+
 What plugins can do, how that is enforced, and where the limits honestly are.
 
 Written for three audiences: users deciding whether to trust the feature,

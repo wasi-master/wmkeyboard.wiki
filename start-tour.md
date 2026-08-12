@@ -1,3 +1,5 @@
+# A two-minute tour
+
 WM Keyboard looks like a normal keyboard until you need more. Then a toolbar, a panel, or a long-press gets you there. This page walks the layout so nothing feels hidden.
 
 ## The anatomy

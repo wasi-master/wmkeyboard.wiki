@@ -1,3 +1,5 @@
+# Camera tool
+
 The Camera tool swaps the key rows for a live viewfinder, so you can snap a photo and send it into whatever you're typing in without ever leaving the keyboard. : it's built on plain CameraX, not ML Kit, so it ships in both editions.
 
   

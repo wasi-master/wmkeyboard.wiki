@@ -1,3 +1,5 @@
+# Backup & restore
+
 WM Keyboard backs itself up two ways. One is a config file you export and
 move yourself. The other is Android's own backup system, off until you turn
 it on. Both exist so a reinstall or a new phone doesn't mean retyping every

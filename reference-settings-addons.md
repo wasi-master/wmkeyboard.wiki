@@ -1,3 +1,5 @@
+# Addons & plugins
+
 The **Addons** screen is where WM Keyboard reaches past what ships in the app. Themes, layouts, dictionaries, fonts, sounds and more get browsed and installed straight from a repository URL. This page is the field reference for every screen in that tree, plus the separate sticker-pack and plugin managers that live alongside it. For the reasoning behind any of it, start with [What are addons?](/wasi-master/wmkeyboard/wiki/addons-overview) and [WM Keyboard plugins](/wasi-master/wmkeyboard/wiki/plugins-overview) instead.
 
   

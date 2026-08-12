@@ -1,3 +1,5 @@
+# Privacy policy (Google Play edition)
+
 **Effective 10 August 2026.** This policy covers the WM Keyboard Android app
 (`com.wasimaster.wmkeyboard`) and this documentation site. WM Keyboard is
 written and published by Wasi Master, an individual developer.

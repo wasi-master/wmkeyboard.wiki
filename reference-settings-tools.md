@@ -1,3 +1,5 @@
+# Tools
+
 The Tools screen is the enable switch and the settings entry point for all 63 of WM Keyboard's tools. Turn a tool on or off, tint its icon, or tap through to its own options. This page is the field reference for that one screen. For how the toolbar and toolbox actually work, including pinning, dragging, groups and direct boot, see [The toolbar](/wasi-master/wmkeyboard/wiki/tools-overview) instead.
 
   ![The Tools screen: Colorful tool icons, then every tool grouped by what it does.](@assets/screens/reference/settings/tools-list.webp)

@@ -1,3 +1,5 @@
+# Deleting your data
+
 **WM Keyboard**, by **Wasi Master**, has no account and no server. There is no
 request to send and nobody to send it to, because nothing about you is ever
 transmitted to this project in the first place. Everything the keyboard

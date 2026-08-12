@@ -1,3 +1,5 @@
+# Stickers
+
 The sticker tool searches Klipy and GIPHY. Where the app on the other end supports them, results go out as real stickers, and you can build your own packs from photos already on your phone. It sits right next to [GIFs](/wasi-master/wmkeyboard/wiki/emoji-gifs) in the toolbox and shares most of its settings.
 
   

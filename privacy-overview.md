@@ -1,3 +1,5 @@
+# Privacy at a glance
+
 Typing never touches the network on this keyboard, in any language and on any layout. That covers composing, prediction, autocorrect, gesture typing, spell check and learning. A short list of optional tools does reach the network. This page names every one of them, what sets it off, and how to switch it off.
 
   ![The Privacy screen: On-device learning, Android backup, and Your data groups.](@assets/screens/privacy/privacy-screen-groups.webp)

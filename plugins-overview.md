@@ -1,3 +1,5 @@
+# WM Keyboard plugins
+
 A plugin is a small Lua script that adds a tool to the keyboard. It draws a
 panel (some text, a few buttons, maybe a text box) and does whatever you write
 it to do.

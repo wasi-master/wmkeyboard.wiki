@@ -1,3 +1,5 @@
+# About & diagnostics
+
 About has its own group on the Settings home screen: one tap gets you the build you're running, every licence bundled into the app, and a diagnostics screen for pulling a shareable report when something needs debugging.
 
   

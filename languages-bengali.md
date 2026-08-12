@@ -1,3 +1,5 @@
+# Bangla
+
 Bangla is one of only two languages that ship a dictionary and emoji keywords inside the app itself. English is the other, and Bangla is the only one of the two with a purpose-built phonetic engine on top. It ships three layouts: Avro phonetic, Probhat, and Jatiya. Adding Bangla turns on Avro, and the other two are a tap away on its own screen. A phone whose Android language list already includes Bangla gets it enabled from the first run. Type romanized Bangla and the keyboard converts it to script as you go, or pick one of the two fixed keyboards if you'd rather type the script directly.
 
   

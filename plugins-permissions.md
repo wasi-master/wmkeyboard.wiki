@@ -1,3 +1,5 @@
+# Permissions
+
 There is one.
 
 ```json title="plugin.json (excerpt)"

@@ -1,3 +1,5 @@
+# Sound & vibration
+
 Every key press can confirm itself two ways: a short vibration and a click sound. Both are tunable on their own, down to which events buzz and which don't. Haptics are on by default. The sound is off.
 
   ![The Key press screen: haptic style chips above the key press sound group.](@assets/screens/typing/keypress-settings-overview.webp)

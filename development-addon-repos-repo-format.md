@@ -1,3 +1,5 @@
+# Addon repository format
+
 Version 1 · status: **implemented** and shipping in WM Keyboard
 
 WM Keyboard can install extra **themes, layouts, dictionaries, emoji keyword packs, snippet packs, sticker packs, icon packs, fonts, emoji fonts, key sounds, sound packs and plugins** from the web. Anyone can publish these by putting a small **manifest** and the addon files in a public Git repository (GitHub, GitLab, a raw host, or anything else that serves files over `https`). Users add a repository by pasting its URL into the app.

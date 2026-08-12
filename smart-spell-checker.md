@@ -1,3 +1,5 @@
+# System spell checker
+
 WM Keyboard can also stand in as Android's own spell-check service, the one that draws the red underline in any app's text field, no matter which on-screen keyboard is active at the time.  It's built on Harper, the same offline grammar engine behind the in-keyboard [Grammar check](/wasi-master/wmkeyboard/wiki/smart-grammar) tool. Turn it on and the same fixes reach every app, not only WM Keyboard's own suggestion strip.
 
   

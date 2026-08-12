@@ -1,3 +1,5 @@
+# Search, Wikipedia & dictionary
+
 This page covers four separate tools, each with its own panel and its own settings screen: **Web search** and **Image search** (both backed by Brave), a three-tab **Wikipedia** reader, and an **English dictionary**. Web search, Image search, and Wikipedia never read what's already in your field. You type a query into the panel's own search bar, and nothing out of the field you're typing in is sent anywhere. Dictionary is the one exception. With its auto-lookup setting on, which is the default, opening the tool reads your current selection or the word at the cursor and looks that up. See [Looking up definitions](#looking-up-definitions) below.
 
 ## Web and image search

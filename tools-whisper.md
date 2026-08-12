@@ -1,3 +1,5 @@
+# Offline voice (Whisper)
+
 Offline Whisper is a second dictation engine that runs entirely on your phone. Instead of streaming audio to a speech-recognition service, it records what you say and transcribes it locally with an OpenAI Whisper model, so nothing ever leaves the device.
 
 ![Recognition engine choice on the Voice typing screen.](@assets/screens/tools/whisper-engine-choice.webp)

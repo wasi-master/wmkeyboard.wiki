@@ -1,3 +1,5 @@
+# Personal dictionary
+
 WM Keyboard quietly builds a private, on-device vocabulary out of what you actually type: names, slang, abbreviations, anything the bundled dictionary doesn't know. Every word in it becomes safe from autocorrect, out of the box from the very first time you type it. You can review that vocabulary, add to it or remove from it by hand, and wipe it entirely, all from Settings.
 
   ![The Personal dictionary screen: learned and manually-added words, most-used first.](@assets/screens/smart/personal-dictionary-list.webp)

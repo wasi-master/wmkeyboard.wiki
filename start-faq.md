@@ -1,3 +1,5 @@
+# FAQ
+
 Quick answers to the questions people ask before they've read anything else. Each one links to a fuller page if you want the details.
 
 ## Is anything sent to the cloud?

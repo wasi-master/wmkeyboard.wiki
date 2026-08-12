@@ -1,3 +1,5 @@
+# Installing addons
+
 An addon repository is just a URL (a GitHub repo or any `https://` host) that
 points at a small JSON index of themes, layouts, dictionaries and the rest.
 You add the repository once, browse what it offers in a searchable grid, and

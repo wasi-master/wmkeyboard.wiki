@@ -1,3 +1,5 @@
+# Network policy
+
 The core typing engine has no network code anywhere in it. Prediction,
 autocorrect, gesture typing and layouts all behave the same with the radio
 off. A set of optional tools do reach the internet, each one only while

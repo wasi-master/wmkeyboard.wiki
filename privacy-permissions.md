@@ -1,3 +1,5 @@
+# Permissions
+
 A fresh install asks for nothing. Every permission on this page belongs to exactly one optional feature, and none is requested until the first time you use that feature. Typing needs no permission at all, and neither do prediction, autocorrect, gesture typing, emoji search or learning. Point the keyboard at no tool and you'll never see a single prompt.
 
 ## The explanation always comes first

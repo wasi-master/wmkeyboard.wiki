@@ -1,3 +1,5 @@
+# Deep links & launcher shortcuts
+
 WM Keyboard opens straight to a specific screen from three different starting
 points: a long-press on the app icon, a `wmkeyboard://` link, or a file you
 tap in a file manager. This page lists every form each one takes.

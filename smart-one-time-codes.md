@@ -1,3 +1,5 @@
+# One-time codes
+
 Typing a verification code normally means pulling down the shade, reading six digits, going back to the app and hoping you remembered them. WM Keyboard can skip that: when a code arrives in a notification, a chip appears above the keys with the code and the name of the app that sent it, and one tap types it.
 
 This is **off by default** and it needs notification access, which is a broad grant. The rest of this page is what the keyboard does with it, and what it deliberately doesn't.

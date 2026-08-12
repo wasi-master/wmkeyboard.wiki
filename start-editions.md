@@ -1,3 +1,5 @@
+# Full vs Lite
+
 WM Keyboard builds as two APKs from the same source.  bundles on-device machine learning for handwriting, scanning, grammar checking, offline voice, and a local AI model.  drops all of it for a much smaller download. Everything else (typing, prediction, themes, languages, privacy) is identical between them.
 
   

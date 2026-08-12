@@ -1,3 +1,5 @@
+# Contributing
+
 WM Keyboard has CI but no formal contribution process, issue templates or
 `CODEOWNERS` yet. Mostly there's just a codebase to fit into cleanly. This page
 covers how the repository is organized and styled, and where a first change is

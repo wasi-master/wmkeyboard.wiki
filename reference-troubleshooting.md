@@ -1,3 +1,5 @@
+# Troubleshooting
+
 Most keyboard problems trace back to one of a handful of causes: a permission Android never granted, a dictionary that never downloaded, or a tool panel doing exactly what it's supposed to. This page walks through the usual suspects and where to go next when the fix isn't here.
 
 ## The keyboard doesn't appear, or won't stay selected

@@ -1,3 +1,5 @@
+# Gestures
+
 Past tapping and long-pressing single keys, WM Keyboard has a few drag gestures that move across or along a key. The spacebar, backspace and the volume rocker each do something different when you swipe instead of tap. This page covers what those drags do once they're moving. Where a gesture belongs to another page, it links there rather than repeating it.
 
 ## Which swipe fires: quick vs hold

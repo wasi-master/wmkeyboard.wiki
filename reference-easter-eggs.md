@@ -1,3 +1,5 @@
+# Easter eggs
+
 WM Keyboard hides a few small surprises. This page spoils all of them, so turn back now if you'd rather stumble into them yourself.
 
 None of them ever touch the text you're typing: every egg is a card, a caption, or a badge that sits *beside* your typing, never inside it. They all run entirely on the device, and none of them phones home about being found.

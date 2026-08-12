@@ -1,3 +1,5 @@
+# Privacy
+
 The Privacy screen is four groups, in this order: the way into the permissions inventory, learning on this device and incognito, Android's own backup opt-in, and the one button that clears learned data. Nothing else. This page is the field reference. For the reasoning and the rest of the privacy story, start at [Privacy at a glance](/wasi-master/wmkeyboard/wiki/privacy-overview).
 
   

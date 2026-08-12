@@ -1,3 +1,5 @@
+# Appearance
+
 The Appearance screen is where the keyboard's look comes together. It's the hub for the theme, font, and icon pickers, and it holds the sliders that shape the keys themselves and the toolbar above them.
 
 ## Style

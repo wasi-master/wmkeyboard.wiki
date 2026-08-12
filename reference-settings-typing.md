@@ -1,3 +1,5 @@
+# Typing
+
 The Typing screen is the largest single screen in Settings. Nine groups cover everything from autocorrect confidence to physical-keyboard shortcuts, plus one sub-screen a tap deeper (the tool-shortcuts letter list). Most of what's here has its own task-focused guide too, linked from each group below. This page is the field-by-field reference, for checking a default or finding a setting by name.
 
   ![The Typing settings screen, scrolled to the Automatic corrections group.](@assets/screens/reference/settings/typing-overview.webp)

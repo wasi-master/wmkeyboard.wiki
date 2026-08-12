@@ -1,3 +1,5 @@
+# Addon repositories: client handling design
+
 How the app should fetch, resolve, validate and install addons from a repository.
 Companion to the [repository format](/wasi-master/wmkeyboard/wiki/development-addon-repos-repo-format). Status: **implemented**. This page describes what the app does.
 

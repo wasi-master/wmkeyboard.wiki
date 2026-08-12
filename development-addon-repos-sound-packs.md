@@ -1,3 +1,5 @@
+# Sound packs
+
 A **sound pack** is a key-press sound with more than one recording in it.
 
 A plain key sound addon (`type: "sound"`) is one audio file, and for a

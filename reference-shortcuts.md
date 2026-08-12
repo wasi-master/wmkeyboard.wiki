@@ -1,3 +1,5 @@
+# Hardware shortcuts
+
 This is the flattened, all-in-one-table version of what a physical keyboard can do in WM Keyboard: the leader key that opens tools, every default letter binding, and the keys that drive an open panel. For the walkthrough with explanations of each setting, see [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing-hardware-keyboard).
 
   

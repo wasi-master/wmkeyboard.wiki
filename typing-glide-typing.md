@@ -1,3 +1,5 @@
+# Glide typing
+
 Glide typing lets you write a word by sliding one finger from letter to letter without lifting it. WM Keyboard watches the shape of the stroke rather than which keys it happens to cross, so a loose, fast swipe still lands the right word.
 
   

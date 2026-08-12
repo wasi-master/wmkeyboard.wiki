@@ -1,3 +1,5 @@
+# Permissions
+
 The Permissions screen is an inventory, not a setup wizard. Every feature that needs a permission still asks for it where the feature lives, so nothing funnels you through here. What this screen answers is "what can this keyboard reach, and what does it hold right now?", without you having to read a manifest. It's also the one place you can grant something ahead of the feature that wants it.
 
 This page is the field reference. For what each permission is actually used for, and what refusing costs you, see [Permissions](/wasi-master/wmkeyboard/wiki/privacy-permissions).

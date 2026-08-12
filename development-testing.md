@@ -1,3 +1,5 @@
+# Testing
+
 WM Keyboard's tests span three runners: plain JVM unit tests, Compose and instrumented tests that need a real device or emulator, and a small Rust suite for the offline grammar engine. Which one a piece of code gets depends on whether it touches the Android framework at all.
 
 ## Running the JVM suite

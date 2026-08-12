@@ -1,3 +1,5 @@
+# Backup & restore
+
 The Backup & restore screen is where you write your keyboard to a file and read one back in. This page is the field reference for every switch, button, and message on it. For the reasoning behind the merge-vs-replace split and a walkthrough of moving to a new phone, see [Backup & restore](/wasi-master/wmkeyboard/wiki/privacy-backup) instead.
 
   ![The Backup & restore screen: what to include, plus the export and import buttons.](@assets/screens/reference/settings/backup-screen.webp)

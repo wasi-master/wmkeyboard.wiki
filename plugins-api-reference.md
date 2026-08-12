@@ -1,3 +1,5 @@
+# Plugin API reference
+
 Everything a plugin can use. If it is not here, it does not exist.
 
 ## The manifest

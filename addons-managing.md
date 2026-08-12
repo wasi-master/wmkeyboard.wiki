@@ -1,3 +1,5 @@
+# Updates & management
+
 Installing an addon isn't the end of the story. Repositories publish new versions, get removed, or occasionally disappear out from under you. This page covers how WM Keyboard notices any of that, and exactly what an update or an uninstall does and doesn't touch.
 
   

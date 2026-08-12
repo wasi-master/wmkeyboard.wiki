@@ -1,3 +1,5 @@
+# Accessibility
+
 The Accessibility screen gathers the options into four groups: vision, motion, screen reader and touch. Turn on only what you need, whether that's a colour filter, a screen-reader mode or a slower press-and-hold delay. Two related settings live on their own screens, key size on **Layout & size** and feedback on **Key press**, and this screen has a link straight to each.
 
   ![The Vision group at the top of the Accessibility screen.](@assets/screens/accessibility/vision-group.webp)

@@ -1,3 +1,5 @@
+# Emoji
+
 The Emoji screen collects every setting behind emoji access, suggestions, the panel, and emoji fonts in one place, grouped exactly as they appear on screen. This page is the field reference. For the emoji panel itself, with search, skin tones and favourites, see [Emoji picker & search](/wasi-master/wmkeyboard/wiki/emoji-picker). For the reasoning behind fonts, keyword packs, suggestions, and the emoji row, see [Emoji customization](/wasi-master/wmkeyboard/wiki/emoji-customization).
 
   

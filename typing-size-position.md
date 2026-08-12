@@ -1,3 +1,5 @@
+# Size, position & one-handed use
+
 Every height, width and gap on WM Keyboard is a slider rather than a fixed number. Shrink the keyboard toward one thumb, split it down the middle for a wide screen, or detach it into a floating panel. Sizing you set for portrait carries everywhere by default, and landscape and unfolded screens can each override it, right down to scaling the whole keyboard at once.
 
   ![The Size & position group: key height, key spacing, width and position sliders.](@assets/screens/typing/size-position-settings-overview.webp)

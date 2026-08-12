@@ -1,3 +1,5 @@
+# Password manager chips & smart replies
+
 Two different things can show up as chips inside the suggestion strip, and they arrive over the same Android API.
 
 The first is your password manager. Tap into a login field and it can offer its saved entries as chips instead of popping up its own dropdown over the keyboard. Tap one and the field fills. The keyboard itself never sees the username or password that went into it.

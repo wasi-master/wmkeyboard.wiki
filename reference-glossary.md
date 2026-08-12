@@ -1,3 +1,5 @@
+# Glossary
+
 Every other page defines its own jargon on first use, then leans on this page instead of repeating itself. If a term shows up here, its full write-up (with screenshots, settings, and edge cases) lives on the guide page linked from that entry.
 
 ## Keyboard and input basics

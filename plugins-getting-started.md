@@ -1,3 +1,5 @@
+# Writing your first plugin
+
 By the end of this you will have built the Cipher Tool: a keyboard panel with
 two tabs that encodes and decodes text. No Lua experience assumed. If you have
 written any programming language at all, you already know enough.

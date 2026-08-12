@@ -1,3 +1,5 @@
+# Languages
+
 The Languages screen is where you enable languages and layouts, reorder the switch ring, and open each language's own screen for its numeral system, secondary suggestions, dictionary, and (for a few) CJK options. This page walks every group and row on it in order. For how switching and adding actually feel to use, see [Languages overview](/wasi-master/wmkeyboard/wiki/languages-overview) and [Switching languages](/wasi-master/wmkeyboard/wiki/languages-switching); this page cross-links to both throughout instead of repeating them.
 
   

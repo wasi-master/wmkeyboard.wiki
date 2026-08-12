@@ -1,3 +1,5 @@
+# AI chat
+
 The [AI tool](/wasi-master/wmkeyboard/wiki/tools-ai) runs one-shot actions against the text in a field. Chat is the other half: a normal back-and-forth conversation with the same model, kept on your device, in the settings app rather than on the keyboard.
 
 The keyboard itself never chats. It has no room for a transcript and no reason to hold one, so the whole feature lives in the app, where a conversation gets a proper screen.

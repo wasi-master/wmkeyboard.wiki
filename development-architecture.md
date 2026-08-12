@@ -1,3 +1,5 @@
+# Architecture
+
 ## Overview
 
 WM Keyboard is a multi-module Gradle build with strict layering: `:app` on
