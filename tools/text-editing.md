@@ -1,0 +1,113 @@
+Fixing a typo three lines up, selecting a whole paragraph, or nudging the cursor one character at a time is fiddly on a touchscreen with no physical arrow keys. WM Keyboard adds a dedicated text-editing panel, a set of one-tap cursor tools for the toolbar, and one-tap undo/redo. Together they stand in for the arrow keys and Ctrl-shortcuts a hardware keyboard would give you.
+
+  {/* shot: tools/text-edit-panel */}
+
+## Moving and selecting text
+
+Open **Text editing** from the toolbar, or from the toolbox if you haven't pinned it there (see [the toolbar](/tools/overview/) for pinning and the toolbox in general). On a hardware keyboard, use the [leader key](/reference/shortcuts/): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>X</KeyCap>.
+
+The panel is a d-pad cluster: <KeyCap>◀</KeyCap> and <KeyCap>▶</KeyCap> span the full height on either side, with <KeyCap>▲</KeyCap>, a <KeyCap>Select</KeyCap> toggle, and <KeyCap>▼</KeyCap> stacked in the middle. A bottom row adds <KeyCap>Home</KeyCap>, <KeyCap>End</KeyCap>, and <KeyCap>Backspace</KeyCap>. Each of those keys sends the field a real key event, the same one a hardware arrow key would send, rather than a movement the keyboard computed itself. So the cursor behaves exactly as it would with a physical keyboard plugged in.
+
+Tap <KeyCap>Select</KeyCap> to turn selection mode on. The key lights up while it's active. With Select on, every arrow, Home, or End move extends the selection instead of just moving the caret. The panel wraps each move in a real Shift press rather than a background modifier flag, since some editors only pick up Shift state from the key events themselves. Tap <KeyCap>Select</KeyCap> again to turn it off, or see below for the two actions that flip it automatically.
+
+Holding <KeyCap>◀</KeyCap>, <KeyCap>▶</KeyCap>, <KeyCap>▲</KeyCap>, <KeyCap>▼</KeyCap>, or <KeyCap>Backspace</KeyCap> auto-repeats after a fixed 400 ms delay, then keeps repeating at an interval you can tune (see [Options](#options) below).
+
+## Copying, pasting, and cutting
+
+The panel's second column holds <KeyCap>Select all</KeyCap>, <KeyCap>Copy</KeyCap>, and <KeyCap>Paste</KeyCap>. There's no Cut button in the panel: cutting lives elsewhere, as a press-and-hold letter shortcut (see [below](#press-and-hold-shortcuts)).
+
+- **Select all** selects the whole field and turns selection mode on, so a follow-up arrow key shrinks the selection from whichever end you move.
+- **Copy** copies the current selection and turns selection mode back off.
+- **Paste** inserts the clipboard content at the cursor (replacing any selection) and doesn't touch selection mode either way.
+
+Copy and paste run through the target field's own handling, the same as if you'd triggered them from that app's text-selection menu. What exactly gets copied, and whether a "Copied" system toast appears, therefore follows the app you're typing into. WM Keyboard can add its own **"Copied"** confirmation on top, off by default, under **Tools / Clipboard / History** (see [Clipboard manager](/tools/clipboard/)).
+
+Pasting into a password field clears the system clipboard afterward by default, so a copied password doesn't linger (also configured on the [Clipboard manager](/tools/clipboard/) page, not here).
+
+## One-tap cursor tools for the toolbar
+
+The panel above costs one tap to open and another to act. If you reach for the same cursor move often, pin its toolbar tool instead and skip the panel entirely. They call the same underlying handler, so behavior is identical either way.
+
+| Tool | What it does |
+|---|---|
+| Cursor left / Cursor right | Move the cursor one character |
+| Word left / Word right | Jump a whole word (Ctrl+Arrow) |
+| Cursor up / Cursor down | Move the cursor a line |
+| Line start / Line end | Jump to the start or end of the line |
+| Page up / Page down | Scroll the cursor a page |
+| Select word | Select the word at the cursor |
+| Select line | Select the entire line at the cursor |
+
+**Select word** and **Select line** don't send Ctrl+Shift+Arrow. The keyboard works out the word or line boundaries around the cursor itself and sets the selection directly. Both turn selection mode on afterward. Both do nothing if the cursor sits on whitespace or punctuation with no word to grab, or on an empty line.
+
+A **Hide keyboard** tool (one tap dismisses the keyboard) shares the **Cursor** section with these on the **Tools** screen, but it isn't a cursor move itself.
+
+None of the cursor tools is pinned to the toolbar out of the box, and Text editing is pinned only on a large tablet. A phone's default row is Emoji, Clipboard and Settings, a small tablet adds GIF and Voice, and a large tablet adds Translate and Text edit on top of those. A pinned tool that setup left switched off is dropped from the row rather than drawn dead, so the "keep it simple" answer on a large tablet gets five of the seven. Everything else waits in the toolbox. The onboarding answer matters too. "Recommended" turns on Text editing, Undo and Redo, but leaves out the numpad, Hide keyboard and every cursor tool above. If you don't see one, open **Tools** and turn it on.
+
+## Undo and redo
+
+The toolbar's **Undo** and **Redo** tools fire immediately, with no panel: one tap sends the field's own undo or redo keyboard shortcut. Undo always sends Ctrl+Z. Redo sends Ctrl+Shift+Z by default, or Ctrl+Y if you flip the [redo shortcut setting](#options).
+
+This isn't a typing history WM Keyboard keeps of its own. It has no way to reach into another app's private undo stack. It sends the same shortcut a hardware keyboard would, and relies entirely on the app you're typing in supporting it: an editor with no undo shortcut just ignores the tap.
+
+## The numeric keypad
+
+**Numpad** opens a dedicated 4×4 number pad over whatever field you're in. Don't confuse it with the keyboard switching to a numeric layout on its own, which happens in a field already typed as a phone or number field. Numpad is a panel you open by hand, and it works over any field, numeric or not.
+
+  {/* shot: tools/numpad-panel */}
+
+It comes in two layouts, switched under [Options](#options):
+
+- **Phone-style** (default): `1 2 3 ⌫` / `4 5 6 +` / `7 8 9 −` / `. 0 , ⏎`
+- **Calculator-style**: `7 8 9 ⌫` / `4 5 6 +` / `1 2 3 −` / `. 0 , ⏎`
+
+Backspace repeats on hold like the rest of the keyboard, and Enter sends a normal Enter key.
+
+## The quick alternative: spacebar cursor swipe
+
+You don't have to open a panel at all for the most common move: sliding the cursor a short distance. By default, a **long** swipe on the spacebar moves the cursor (a **short** swipe switches language instead), and there's an optional 2-D touchpad mode that adds vertical line movement to the same gesture. Full mechanics, including how to reassign what each swipe length does, live on [Gestures](/typing/gestures/).
+
+## Options
+
+### Text-edit panel repeat speed
+
+**Tools / Text editing / Options**
+
+**Key repeat interval**: default **60 ms**, adjustable from 30–200 ms. It sets the pause between repeats while you hold an arrow key or Backspace in the panel. Lower is faster. The initial 400 ms delay before repeating starts isn't adjustable.
+
+### Numpad layout
+
+**Tools / Numpad / Options**
+
+**Calculator-style layout**: off by default. It puts 7 8 9 on the top row like a desk keypad instead of 1 2 3 like a dialer.
+
+### Undo/redo shortcut
+
+**Tools / Undo / Options**
+
+**Redo sends Ctrl+Y**: off by default, so Redo sends Ctrl+Shift+Z. The same toggle appears on both the Undo and Redo tool's own settings screen. Both are standard redo shortcuts, and which one an app responds to varies. If redo does nothing, flip this.
+
+### Press and hold shortcuts
+
+**Key press / Press and hold shortcuts**
+
+Six shortcuts, each off by default, each replacing that letter key's accent popup while it's on:
+
+- **Press and hold A to select all**
+- **Press and hold C to copy**: copies the current selection. If nothing is selected, it selects everything first.
+- **Press and hold X to cut**: the same rule as copy, but it cuts.
+- **Press and hold V to paste**: pastes the clipboard at the cursor, replacing any selection.
+- **Press and hold Z to undo**: the same shortcut as the toolbar's Undo tool.
+- **Press and hold Y to redo**: the same shortcut as the toolbar's Redo tool.
+
+Turn any of the six on and a **Shortcut keys** row appears under them. A, C, V, X, Z and Y are the QWERTY answer, so on a layout with no Latin letters that row is where you move the six onto keys you actually have.
+
+This is the only place cut lives: there's no Cut button in the text-editing panel itself, and no Cut toolbar tool.
+
+## Details & edge cases
+
+- **Two Typing-screen toggles change what Select mode does elsewhere on the keyboard**, even though neither is on this page's own settings screens. Typing a bracket or quote with text selected wraps the selection in the pair instead of replacing it (on by default). Tapping Shift with text selected cycles its case instead of arming Shift for the next letter (also on by default, and a no-op in caseless scripts like Bengali). Both live under **Typing / Automatic corrections**.
+- **Every tool on this page works before you've unlocked your device for the first time after a restart** (direct boot). The panel, the cursor tools, undo/redo and the numpad only touch the input connection, never stored data, so none of them wait on your device being unlocked. Compare [Media controls](/tools/media/), which can't.
+- **Nothing here is edition-gated.** The panel, every cursor tool, undo/redo, and the numpad all work identically on the full and lite builds.
+- The hardware [leader key](/reference/shortcuts/) reaches Text editing (<KeyCap>X</KeyCap>) and Numpad (<KeyCap>N</KeyCap>) as panels, and fires Undo (<KeyCap>Z</KeyCap>) directly. There's no leader-key letter for Redo or for any individual cursor tool.
+- All copy and paste actions here go through the target app's own text-selection handling, not a WM-Keyboard-side clipboard bypass (see [Clipboard manager](/tools/clipboard/) for the separate clipboard history panel these actions feed into).

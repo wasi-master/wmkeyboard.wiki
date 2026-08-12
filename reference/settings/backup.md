@@ -1,0 +1,135 @@
+The Backup & restore screen is where you write your keyboard to a file and read one back in. This page is the field reference for every switch, button, and message on it. For the reasoning behind the merge-vs-replace split and a walkthrough of moving to a new phone, see [Backup & restore](/privacy/backup/) instead.
+
+  ![The Backup & restore screen: what to include, plus the export and import buttons.](@assets/screens/reference/settings/backup-screen.webp)
+
+## Options
+
+**Data / Backup & restore**
+
+Reach it from the **Data** group on the settings home screen, or by searching "Backup & restore" in settings search. The screen opens on a paragraph explaining what a backup file is, then runs **Automatic backup**, **Include in export**, the export button, and **Import**, in that order.
+
+### Automatic backup
+
+**Data / Backup & restore / Automatic backup**
+
+This group writes the same bundle as the export button below, on a timer, to somewhere you choose. It stays inert until the destination you picked has everything it needs, so several rows here only appear once it does.
+
+| Setting | Type | Default | Shown when |
+| --- | --- | --- | --- |
+| Where to put backups | Choice: Folder / WebDAV / S3 / FTP / Google Drive / Dropbox / OneDrive | Folder | always |
+| Back up automatically | Toggle | Off | always (forced off until the destination is usable) |
+| How often | Slider over 1, 2, 3, 4, 6, 8, 12, 18, 24, 36, 48, 72, 96, 120 and 168 hours | 24 hours (1 day) | Back up automatically on and destination usable |
+| Backups to keep | Slider, 1–30 | 5 | Back up automatically on and destination usable |
+| Only while charging | Toggle | On | Back up automatically on and destination usable |
+| Only on Wi-Fi | Toggle | On | Same, and only for a destination that needs a connection (everything except Folder) |
+| Protect with a passphrase | Toggle | Off | always |
+| Passphrase | Password field | empty | Protect with a passphrase on |
+
+Three of the seven only appear when the build can actually reach them, and all three conditions are decided when the APK is built rather than on your phone. Google Drive needs the Google Play services library compiled in, which the F-Droid build leaves out. Dropbox and OneDrive each need a client id compiled in. A choice with nothing behind it is left off the list rather than shown and then refused, so a build without those pieces shows a shorter list.
+
+Under the destination picker sits whatever that destination needs. Each set of fields saves as you type:
+
+| Destination | Fields | Notes |
+| --- | --- | --- |
+| Folder | **Folder** (a folder picker; reads "Not set" until you choose one) | Anywhere a files app can reach: the device, an SD card, or a cloud app's synced folder |
+| WebDAV | **Server address**, **User name**, **Password** | A plain `http` address gets a warning under the fields and is refused at upload time, because the credentials ride along on every request |
+| S3 | **Endpoint**, **Bucket**, **Region** (default `us-east-1`), **Folder in the bucket**, **Access key ID**, **Secret access key**, **Put the bucket in the path** (toggle, default off) | Leave the endpoint empty for Amazon. Path style is for MinIO and for any endpoint that's a bare IP; a plain `http` endpoint gets the same warning |
+| FTP | **Server**, **Port** (default 21), **User name**, **Password**, **Directory**, **Use TLS** (toggle, default **on**) | Turning TLS off is allowed, for old NAS boxes that offer nothing else, and puts a warning under the toggle |
+| Google Drive | An **Allow access to Drive** button, plus a line saying whether it's authorised | The app gets a hidden folder of its own and can't see anything else in your Drive |
+| Dropbox | A **Sign in** / **Sign out** button, plus "Signed in." or "Not signed in yet." | You get a folder of your own under Apps |
+| OneDrive | Same sign-in row as Dropbox | Same folder-under-Apps arrangement |
+
+Below the group, three things appear conditionally:
+
+| Element | Shown when |
+| --- | --- |
+| A warning that the backup carries typed words or copied text with no passphrase on it | Dictionary or Clipboard is included below **and** the passphrase is off or empty |
+| **Back up now** (reads "Backing up…" while it runs) | always, but only tappable once the destination is usable |
+| The status line under the button | always |
+
+That status line says one of four things: the last error if there was one ("The app can no longer write to your backup folder", "The app cannot find your backup folder", "There is not enough space for a backup", or a generic "The last backup did not finish. The app tries again later."), otherwise "Last backup: `<relative time>`", otherwise "The app has not made an automatic backup yet."
+
+### Export
+
+The **Include in export** group is twelve toggles, top to bottom. Eleven are independent; the twelfth, **Include API keys**, only exists while **Settings** is on:
+
+| Setting | Subtitle | Default |
+|---|---|---|
+| Settings | Every keyboard setting | On |
+| Include API keys *(shown only while Settings is on)* | The keys for translate, GIF, search and AI | Off |
+| Themes | Your custom themes | On |
+| Dictionary | The words the keyboard learned from you | Off |
+| Clipboard | The saved clipboard history | Off |
+| Snippets | Your saved text snippets | On |
+| Sticker packs | Your own sticker packs, with the images | Off |
+| Icon packs | Your own icon packs, with the images | Off |
+| Custom word lists | The word lists you imported for any language | On |
+| Add-on repositories | The add-on sources you added, so you can install from them again | On |
+| Emoji history | Your recent emoji, your favourites and the skin tone of each one | On |
+| Typing statistics | Your daily typing counts and your all-time speed | On |
+
+:::note[These switches are saved]
+They used to be local to the screen, and they're stored settings now, because the automatic backup has to know what to put in a file when you aren't there to tell it. One list drives both: what you tick here is what a hand-made export contains and what an automatic backup contains.
+:::
+
+Sticker packs and icon packs default off because their images make the file larger, not out of any privacy concern. Dictionary and Clipboard default off because they're your personal typing history rather than configuration. Emoji history is personal too, but it defaults on: it's a few hundred bytes, and unlike a word list or a model there's nowhere to download it back from. Add-on repositories carries only the repository addresses you've added, not the addons installed from them. An installed theme already travels inside Themes, and an installed icon pack inside Icon packs.
+
+**Export backup** stays disabled until at least one toggle above is on. Tap it to open Android's save dialog. The name takes the form `wmkeyboard-backup-<date>-<time>.wmconfig.json`, timestamped down to the second so repeated exports don't overwrite each other. The file goes wherever you choose, and nothing is uploaded anywhere. Afterward you see one of:
+
+| Result | Message |
+|---|---|
+| Wrote successfully, Settings on with Include API keys on | "The app exported the backup with your API keys in it. Keep that file as safe as a password." |
+| Wrote successfully, otherwise | "The app exported the backup." |
+| Couldn't write the file | "The app could not write that file." |
+
+### Import
+
+**Import backup** opens a document picker for any file type. It reads the file and tries to decode it before changing anything. Nothing is written until you confirm a dialog.
+
+| Outcome | What happens |
+|---|---|
+| File is a current `.wmconfig.json` bundle | An "Import backup?" dialog lists each section found (for example "Themes: 3 custom themes"), states that settings merge while dictionary, clipboard, and snippets replace, and adds a warning if the file contains API keys |
+| File is a legacy `.wmsettings.json` file | An "Import settings?" dialog states how many settings will be overwritten, warns about included API keys, and notes any entries that couldn't be read and will be skipped |
+| File can't be read from disk | "The app could not read that file." |
+| File doesn't decode as either format | "That file is not a WM Keyboard backup." |
+
+  {/* shot: reference/settings/backup-import-confirm */}
+
+Confirming a current-format import applies each section independently and merges or replaces depending on which one it is:
+
+| Section | On import |
+|---|---|
+| Settings | **Merges**. Only the preferences present in the file are overwritten, and everything else on the device is left as-is |
+| Themes | **Replaces**. The entire custom-theme list is swapped for what's in the file |
+| Dictionary | **Replaces** |
+| Clipboard | **Replaces** |
+| Snippets | **Replaces** |
+| Sticker packs | **Replaces**. The local collection is cleared and rebuilt from the file |
+| Icon packs | **Replaces**, with the same clear-and-rebuild |
+| Custom word lists | **Replaces**, with the same clear-and-rebuild |
+| Add-on repositories | **Merges**. Incoming repository addresses join your existing list, and a duplicate address is skipped rather than overwritten |
+| Emoji history | **Replaces**. Recents, use counts, favourites and per-emoji skin tones all come from the file |
+| Typing statistics | **Replaces**. The day-by-day counts and the all-time totals both come from the file |
+
+Settings import is rollback-safe. After writing, the keyboard re-reads its own settings to confirm they still parse, and it undoes the write if they don't. The other sections in the same file still apply even when settings roll back. After a confirmed import you see either "The app restored `<sections>`.", a lowercase comma-separated list of what changed, or "The file has nothing to restore." A rolled-back settings portion appends "The app could not apply the settings. Your settings did not change." A confirmed legacy import instead reports how many settings it restored, or says "The app could not apply that backup. Your settings did not change."
+
+Opening a `.wmconfig.json` or `.wmsettings.json` file from a file manager routes through this same read-then-confirm flow rather than importing silently.
+
+## Details & edge cases
+
+- **An emoji-history import lands live.** The keyboard holds its emoji history in memory while it runs and writes it out when a field closes, so a restore could have been overwritten seconds later. Importing bumps a counter the running keyboard watches, which makes it drop its copy and re-read the file. The panel's Recent and Favourites tabs refresh on the spot, with nothing to restart.
+- **Two file formats, one import path.** `.wmconfig.json` is the current, full-bundle format that **Export backup** writes today. `.wmsettings.json` is an older, settings-only format the app still accepts on import, for files made by earlier versions. Nothing in the current app writes one anymore.
+- **The Themes toggle's own in-app description undersells it.** Its info text says a theme's background image doesn't travel to another phone, and that only the theme itself does. In the current app the image does travel. It's embedded in the export and written back to local storage on import, so a restored theme keeps its picture. See [Backup & restore](/privacy/backup/#exporting-a-config-file) for the accurate version.
+- **The API-keys warning applies to a manual export only.** It has no effect on Android's own backup system, which is a separate opt-in covered on the [Privacy](/reference/settings/privacy/) screen and copies saved API keys regardless of anything on this page.
+- **Add-on repositories is a bookmark list, not the addons themselves.** What an installed addon leaves behind on this screen is in whichever section matches its type: a theme, icon pack, or sticker pack you installed from a repository is already covered by that section.
+- **The automatic backup asks the system for two things, both yours to turn off.** A charger, from **Only while charging**, and an unmetered connection, from **Only on Wi-Fi**. It never asks for an idle device, because the work is a few seconds of copying rather than the kind of job that wants the phone asleep. The Wi-Fi requirement is dropped for a **Folder** destination, which needs no connection at all, and the toggle is hidden there for the same reason. An interval is a period, not an alarm clock, so a run lands somewhere inside the window rather than on the hour. **Back up now** ignores all of it and runs immediately.
+- **Changing either condition reschedules the job on the spot.** Both toggles are part of what the app compares against the job already queued, so flipping one takes effect without waiting for the current period to end. That matters, because the interval restarts when the job is replaced. Keep changing the conditions and you keep pushing the next run back.
+- **Turning the automatic switch on with no usable destination does nothing.** The row reads "Choose a folder first." and stays off. The interval and keep-count rows below it stay hidden until both the switch and the destination are sorted. "Usable" is a cheap check, not proof the upload will work: a folder grant exists, a WebDAV address and user are filled in, an S3 bucket and key pair are present, an FTP server and user name are filled in, or a Dropbox or OneDrive token was stored. Google Drive is the odd one out. It counts as usable the moment you pick it, before you have authorised anything, because the authorisation lives with your Google account rather than in a field on this screen.
+- **The stored credentials are filed as secrets, alongside your API keys.** The WebDAV and FTP passwords, the S3 secret, the Dropbox and OneDrive tokens and the backup passphrase are all stripped from an export unless **Include API keys** is on. They're kept out of pre-unlock storage either way. Four things never travel at all, on or off: the folder grant (a `content://` URI means nothing on another phone), the **Back up automatically** switch itself, the per-install salt, and the last-run time and error. That's deliberate. Restore a bundle on a new phone and you don't want its automatic backup coming back armed, pointing at a folder that isn't there.
+- **Every toggle and slider on this screen carries the usual restore button** once you move it off its default, in Automatic backup and in Include in export alike. See [Putting one setting back](/reference/settings/#putting-one-setting-back). The text fields are the exception, because an address or a password has no shipped value to go back to.
+
+## Related pages
+
+- [Backup & restore](/privacy/backup/): the guide. Why each default is what it is, Android's own backup system, and a step-by-step for moving to a new phone.
+- [Privacy](/reference/settings/privacy/): the **Back up with Android** toggle that folds the keyboard into Android's own backup, separate from the export on this page.
+- [What are addons?](/addons/overview/): how installed addons relate to the repositories this screen's Add-on repositories toggle backs up.

@@ -1,0 +1,161 @@
+**Effective 10 August 2026.** This policy covers the WM Keyboard Android app
+(`com.wasimaster.wmkeyboard`) and this documentation site. WM Keyboard is
+written and published by Wasi Master, an individual developer.
+
+:::note[This page covers the full edition]
+There are two builds of WM Keyboard and they are not the same app underneath,
+so they get one policy each rather than one policy with a page of footnotes.
+
+**This page is the full edition.** That is the build on Google Play, and the `full`
+APK on the GitHub releases page. It includes handwriting, OCR, QR and document
+scanning, sticker background removal, grammar checking, offline Whisper
+dictation and on-device AI. The handwriting, scanning and background-removal
+features run on Google's ML Kit, which reports its own diagnostics to Google.
+
+If you installed from **F-Droid**, you have the lite edition, which ships none
+of those, and no ML Kit, Play library or Google sign-in code at all. Read
+[Privacy policy (F-Droid edition)](/privacy/policy-fdroid/) instead. The app
+tells you which one you have under About: the version line names the edition.
+:::
+
+The rest of this section explains the same subject in more depth and with
+screenshots. This page is the short, formal version, the one the Play listing
+links to.
+
+## The summary
+
+WM Keyboard collects nothing. There is no account, no advertising, no
+tracking, no analytics or crash reporting that this project receives, and no
+server belonging to this project that the app sends anything to. What you
+type is processed on your device and stays there.
+
+One caveat, stated up front rather than buried: some features are built on
+Google's ML Kit and on Google Play services, and those libraries send their
+own diagnostics to Google when you use the features they power. That is
+Google's collection, not this project's, and it is spelled out in full under
+[Google components inside the app](#google-components-inside-the-app).
+
+The app does not sell, rent or share personal information, because it does not
+receive any in the first place.
+
+## What stays on your device
+
+The keyboard writes several things to its own private app storage. None of it
+is transmitted anywhere by the app.
+
+- **Learned words and word pairs.** Words you use that were not already in a
+  dictionary, plus the bigrams and trigrams used to predict the next word.
+- **Clipboard history**, if you have the clipboard tool enabled, along with
+  anything you pinned.
+- **Typing statistics**, such as counts of keystrokes and words, if you have
+  statistics enabled.
+- **Your settings**, themes, layouts, snippets and personal dictionary
+  entries.
+- **Downloaded data**, such as dictionaries, emoji keyword packs and voice
+  models.
+
+You can delete all of it. Learned data is one confirmed tap on the app's
+Privacy screen, and clipboard history and typing statistics each have a clear
+action of their own on the storage screen under About. Uninstalling removes
+everything the app ever wrote.
+
+Password fields, and any field an app marks as sensitive, are excluded from
+learning, suggestions and clipboard capture automatically. Incognito mode
+pauses learning and clipboard history everywhere for as long as it is on.
+Suggestions keep working, because they are read out of data that is already
+there rather than written to it.
+
+## What leaves your device, and only when you ask
+
+Typing itself never uses the network. A set of optional tools do, each one
+only while you are actively using it:
+
+| Tool | What it sends | To |
+|---|---|---|
+| Translate | the text in the panel | Google Cloud Translation |
+| Web and image search | your query | Brave Search |
+| GIF and sticker search | your query | KLIPY, GIPHY |
+| Dictionary | one word | `api.dictionaryapi.dev` |
+| Encyclopedia | your query | Wikipedia |
+| Weather | a location you entered | Open-Meteo |
+| Currency and crypto rates | nothing identifying | `open.er-api.com`, `api.coinbase.com` and their fallbacks |
+| Photo backgrounds | your search terms | Unsplash, Pexels |
+| AI writing tools | the text you ran an action on | the provider you chose, using your own API key |
+| Voice typing | your speech audio | Android's own speech service, unless you use the offline Whisper option |
+| Language and model downloads | nothing about you | GitHub, Hugging Face |
+
+Three of these can fire without you opening a tool under default settings: the
+currency smart chip, automatic language data downloads, and the dictionary
+tool's look-up-at-cursor. Each has its own switch. [Network policy](/privacy/network/)
+documents every one of these in full, including what is cached and for how
+long, and [Permissions](/privacy/permissions/) covers what each Android
+permission is for.
+
+When you use one of these tools, your data is handled by that service under
+its own privacy policy, not this one. The app ships no key for the AI
+providers: those only work if you supply your own.
+
+## Backups
+
+Backups are optional and written to the destination you choose, which may be
+local storage, a cloud drive you connect, or a WebDAV server you run. By
+default the file is plain JSON. Turn on a backup passphrase and it is
+encrypted with AES-GCM under a PBKDF2-derived key. Nothing is uploaded
+anywhere by default and no copy is sent to the developer. See
+[Backup and restore](/privacy/backup/).
+
+## Children
+
+WM Keyboard is not directed at children and collects no data from anyone,
+including children. There is nothing to delete on request because nothing is
+ever received.
+
+## Google components inside the app
+
+Three Google components the app leans on report to Google on their own,
+without going through any code here. They cannot see what you type, and this
+project receives nothing from them. None of them can be switched off from
+inside the app either, so your only choice is whether to use the feature.
+
+- **ML Kit** powers handwriting input, OCR, QR and barcode scanning, the
+  document scanner and sticker background removal, in the full edition only.
+  Google
+  [states](https://developers.google.com/ml-kit/android-data-disclosure) that
+  its SDK sends device information (make, model, OS build, available ML
+  accelerators), this app's package name and version, a per-installation
+  identifier, timing and error information, and the size and settings of what
+  was processed. That happens whenever you use one of those features. Google
+  describes it as diagnostics and usage analytics, encrypted in transit and
+  not passed to third parties. The content of the image, ink or document is
+  not part of it.
+- **Downloadable fonts.** Some scripts' default keyboard font, and every
+  Google font in the theme editor, are fetched by Google Play services' font
+  provider. It receives the font name and this app's package name.
+- **Google Play libraries** in the Play Store build check for app updates and
+  fetch the on-device AI runtime when you first use it.
+
+Connecting Google Drive as a backup destination adds a Google sign-in and
+ordinary Drive API calls, and only if you connect it.
+
+The first and the third are specific to this edition: the F-Droid build has no
+ML Kit, no Play libraries and no Google sign-in compiled into it at all.
+Downloadable fonts are the exception, since that request goes to a system
+provider rather than to code the app bundles, so the lite build makes it too.
+See [Privacy policy (F-Droid edition)](/privacy/policy-fdroid/).
+
+## Other third-party components
+
+The app bundles open-source libraries and data (dictionaries, emoji
+annotations, fonts). None of them phone home. The full list, with licences,
+is in the app under About, Licences and attributions.
+
+## Changes
+
+If this policy changes, the effective date at the top changes with it, and the
+history of every edit is public in the
+[repository](https://github.com/wasi-master/wmkeyboard/commits/main/docs/src/content/docs/privacy/policy.mdx).
+
+## Contact
+
+Questions about this policy: `arianmollik323@gmail.com`, or open an issue at
+[github.com/wasi-master/wmkeyboard/issues](https://github.com/wasi-master/wmkeyboard/issues).

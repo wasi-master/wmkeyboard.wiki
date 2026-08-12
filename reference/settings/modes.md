@@ -1,0 +1,155 @@
+**Keyboard modes** is a single screen with two levels: a list of modes, and a per-mode editor that decides what a mode changes and when it turns on. This page walks the settings screen itself. For the concepts behind modes, including how activation is resolved and how the on-keyboard Modes tool overrides the pick by hand, see [Modes & the symbol row](/typing/modes/).
+
+  {/* shot: reference/settings/modes-list */}
+
+You reach this screen three ways: Home → **Keyboard modes**, the settings search index, or the on-keyboard **Modes** tool's own settings entry (**Edit the keyboard modes**, which shows the live mode count as its value). All three land on the same list.
+
+## The modes list
+
+**Keyboard modes**
+
+The first control on this screen is **A mode you pick by hand**, a choice of how long a manual pick from the Modes tool lasts: **Until you change app** (the default) or **Until you change it**. It sits above the list because it governs every mode. See [Rearranging tools](#rearranging-tools) below for the other list-level control.
+
+Under it, each mode's row shows its icon, its name, and a one-line summary of what triggers it. A mode with no apps and no field types bound reads **"Manual only, from the Modes tool"**. Everything else reads **"Automatic:"** followed by the app count and/or the field types it's bound to, joined with a `+` because both have to match. The shipped Chat mode reads **"Automatic: 15 apps + text, notification replies fields"**. Tap a row to open that mode's editor. Tap the trailing bin icon and a **"Delete *name*?"** dialog asks first.
+
+**New mode** adds a row and opens a fresh editor. The mode isn't written to disk until you make your first edit inside it; backing out of an untouched new-mode editor leaves nothing behind.
+
+## Editing a mode
+
+Tapping a mode opens **Edit mode**, starting with its **Name** (shown in the Modes tool) and **Icon**: a picker of 36 bare-icon chips (tune, chat, forum, write, note, article, book, mail, lock, shield, key, web, search, code, terminal, work, school, science, home, person, group, call, shopping, money, calendar, game, music, video, camera, palette, travel, fitness, cloud, bolt, star, favorite) in a scrolling grid, no text labels or clear option.
+
+  {/* shot: reference/settings/mode-editor-top */}
+
+### What this mode changes
+
+Every override here defaults to **Inherit** (unset, so the mode falls through to whatever the global setting says), except on the six built-in modes, which ship with specific values (see the table below).
+
+| Override | Options |
+| --- | --- |
+| Emoji row | Inherit / Off / Button / Row |
+| Symbol row | Inherit / On / Off |
+| Autocorrect | Inherit / On / Off |
+| Automatic capitals | Inherit / On / Off |
+| Suggestions | Inherit / On / Off |
+| Layout | Inherit, or any layout you currently have switched on |
+| Theme | Inherit, or any built-in or custom theme |
+| Custom pinned tools | Off, or a toolbar tool list of its own |
+| Custom toolbox order | Off, or a toolbox order of its own |
+| Custom symbol sets | Off, or a symbol-set list of its own |
+
+**Autocorrect**, **Automatic capitals** and **Suggestions** are the three typing overrides, and they're why a Coding mode is worth having: a mode that only redressed the keyboard would still correct your identifiers into English words.
+
+**Layout** pins the mode to one layout while it's on, whichever layout you were typing on before. Only layouts you've switched on are offered, and the spacebar swipe order is left alone. Switch that layout off later and the mode falls back to Inherit, since the keyboard won't pin itself to something it can't draw.
+
+**Theme** opens a picker: Inherit, Default (system), the built-in themes (a theme with variants gets a heading and its variants under it), then your own custom themes alphabetically. A **Clear** button appears once a theme is set. Picking one adds a note about what that means. While the mode is active the keyboard wears that theme whatever is set elsewhere, and an auto light/dark pair stands down for the mode's lifetime. Your own choice comes back unchanged the moment the mode ends.
+
+**Custom pinned tools**, once turned on, reveals a **Pinned tools behaviour** choice: **Add to mine** appends to your global pins, **Replace mine** pins only these tools. It also adds a chip picker over your currently enabled, build-supported tools, and a **Change the pinned tool order** drag-to-reorder dialog. Switch to "Add to mine" and any tool that's already one of your global pins drops out, so it doesn't appear twice.
+
+**Custom toolbox order** works the same way minus the append/replace choice. Turning it on seeds an empty list, a chip picker adds tools, and **Change the toolbox order** reorders them. The picked tools lead the toolbox panel, and everything else keeps its usual place behind them.
+
+**Custom symbol sets** seeds from your current symbol-row sets (or the built-in defaults if none are enabled), offers every set (built-in and custom) as toggle chips, guards against emptying the list to zero, and reorders with **Change the symbol set order**. The first set in that order is what the symbol row opens on while the mode is active.
+
+  {/* shot: reference/settings/mode-editor-custom-tools */}
+
+### Activate automatically for
+
+  {/* shot: reference/settings/mode-editor-activation */}
+
+**Field types** is a row of chips for the seven kinds a mode can match: Password, Email, URL, Number, Phone, Text, Notification replies.
+
+**Text** means plain free-text only. A password field is excluded from it even though it also reports as text-capable, so a mode bound to Text can never take over a login form.
+
+**Notification replies** is the inline reply box in the notification shade, and it's the one chip that ignores the app list. The system UI draws that box, so the package the keyboard sees there belongs to the shell, never to the app whose notification you're answering. A mode with this chip ticked matches the box whatever its bound apps say. That's how the shipped Chat mode still gets chat treatment in a reply you fire off without opening the app.
+
+Below that is the app list. One row per bound app, resolved to its display name and falling back to the raw package name, each removable. An **Add app** row at the end opens a searchable picker of every launcher app on the device.
+
+Set apps and field types together and both have to match, so a mode bound to your chat apps and the Text field type stays off their search boxes. Set only one and it matches on that alone. Set neither and the mode is manual-only, reachable from the Modes tool. Notification replies is the single exception to the AND, as above. When several modes match at once, one that names a field type beats one that only names apps. A mode picked by hand from the Modes tool beats both, for as long as **A mode you pick by hand** says. See [How a mode gets picked](/typing/modes/#how-a-mode-gets-picked) for the full resolution order.
+
+### Reset and delete
+
+At the bottom of the editor, **Delete mode** opens the same **"Delete *name*?"** dialog the list row's bin icon does. Both paths ask first, and the dialog says the mode and everything set up inside it goes, apps and pinned tools and overrides included. **Reset to default** appears only on the six built-in modes, matched by ID, so an edited built-in still offers it. A mode you created has nothing to reset to. Reset asks to confirm as well: it discards your edits and puts the mode's pinned tools, toolbox order, symbol row, apps and field types back to what it ships with.
+
+## The six default modes
+
+Six modes are seeded on first run. You can edit or delete any of them freely.
+
+| Mode | Emoji row | Symbol row | Toolbar | Toolbox leads with | Apps | Field types |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Passwords** | Off | Off | Replaced: password generator, clipboard, settings | Password generator, clipboard, snippets, numpad, symbols, settings | None | Password |
+| **Email** | Inherit | On (Email, Punctuation) | Inherit | Clipboard, snippets, text edit, voice, symbols | None | Email |
+| **Browser** | Inherit | On (Web) | Inherit | Clipboard, web search, snippets, QR scan, voice, incognito | None | URL |
+| **Chat** | Always on | Inherit | Added: emoji, GIF, sticker, voice | Grammar, translate, camera, image search, clipboard, snippets, then the pinned four | 15: Messenger, Instagram, Telegram, WhatsApp, Signal, Discord, Facebook, Facebook Lite, TikTok, Snapchat, Viber, LINE, KakaoTalk, WeChat, Beeper | Text, Notification replies |
+| **Writing** | Inherit | On (Punctuation) | Replaced: AI, text edit, voice, clipboard, emoji | Grammar, dictionary, OCR, doc scan, calendar, clipboard, snippets, translate, undo, redo, then AI, text edit, voice and emoji (clipboard is already in the list) | Keep, Google Docs, Samsung Notes, Word, OneNote, Obsidian, Notion, Evernote, Joplin, Gmail, Outlook, Yahoo Mail, ProtonMail, K-9 Mail | Text |
+| **Coding** | Inherit | On (Coding, Math) | Inherit | Snippets, clipboard, text edit, symbols, calculator, numpad, undo, redo, cursor keys | Termux, Acode, RK Editor, Spck | None |
+
+Passwords and Writing replace the toolbar outright rather than adding to it. Chat appends its four tools to whatever you already have pinned.
+
+An install that already had a saved mode list before these modes grew gets topped up on upgrade, in two rounds so far:
+
+- **Chat and Writing were added as whole modes** the first time, since a stored list frozen before they existed would never have picked them up.
+- **Chat's own bindings were topped up** in the round after that: the nine apps it was missing (Facebook, Facebook Lite, TikTok, Snapchat, Viber, LINE, KakaoTalk, WeChat, Beeper) and the Notification replies field type were appended to the stored mode.
+
+Both rounds run once and leave your edits alone. A mode you've deleted isn't re-added, an app you'd already bound to some other mode is skipped rather than routed twice, and a field type the mode already has isn't duplicated.
+
+## How long a hand-picked mode lasts
+
+**Keyboard modes / A mode you pick by hand**
+
+This choice sits at the top of the modes list screen and covers every mode at once. It only applies to a mode you pick yourself from the Modes tool, never to one that switches on for an app on its own.
+
+**Until you change app** is the default and the keyboard's older behaviour. It suits a mode you reach for once, then leave. **Until you change it** keeps the mode on until you pick another one or turn it off, which suits a mode you meant to stay in.
+
+## Rearranging tools
+
+**Keyboard modes / Rearrange tools / Drags edit the active mode**
+
+This toggle sits in the **Rearrange tools** group at the foot of the modes list screen rather than inside an editor. It governs what happens when you drag a tool on the keyboard itself while a mode with its own pinned tools or toolbox order is active.
+
+**Drags edit the active mode** is on by default. It sends that drag into the currently active mode, so the rearrangement sticks for apps that resolve to that mode, and every other app keeps its own arrangement. Turn it off and drags edit the global tool order instead. If the active mode still prescribes its own list, that list keeps winning on screen, since a mode's fixed list applies on every redraw. A mode with no pinned tools or toolbox order of its own is unaffected either way, because there's nothing for it to own.
+
+Tool order can differ per app: whichever mode an app resolves to decides the arrangement you see there.
+
+## Options
+
+**Keyboard modes**
+
+| Setting | Default |
+| --- | --- |
+| A mode you pick by hand (Until you change app / Until you change it) | Until you change app |
+| Keyboard modes list | 6 seeded modes (table above) |
+| Drags edit the active mode | On |
+
+**Keyboard modes / Edit mode**
+
+| Setting | Default |
+| --- | --- |
+| Name | Mode-specific (see table above) |
+| Icon | Mode-specific |
+| Emoji row | Inherit, except Passwords (Off) and Chat (Row) |
+| Symbol row | Inherit, except Passwords (Off) and Email/Browser/Writing/Coding (On) |
+| Autocorrect | Inherit, on every built-in too |
+| Automatic capitals | Inherit, on every built-in too |
+| Suggestions | Inherit, on every built-in too |
+| Layout | Inherit, on every built-in too |
+| Theme | Inherit, on every built-in too |
+| Custom pinned tools | Off, except Passwords/Chat/Writing |
+| Custom toolbox order | Off; all six built-ins define their own toolbox order |
+| Custom symbol sets | Off, except Email/Browser/Writing/Coding |
+| Field types | Mode-specific |
+| Apps | Mode-specific |
+
+## Details & edge cases
+
+- **A brand-new mode isn't saved until its first edit.** Navigating into a freshly created mode's editor and backing out without changing anything leaves the modes list exactly as it was.
+- **Only the six shipped modes offer Reset to default**, matched by ID. Rename a built-in mode and it keeps its reset option. A mode you created from scratch never gets one.
+- **Both delete paths ask first.** The bin icon on a list row and **Delete mode** at the bottom of the editor open the same "Delete *name*?" dialog. Resetting a built-in mode confirms too.
+- **Field types beat apps when modes collide.** If two modes could both apply, the one that names a field type is preferred over one that only names apps: a password field inside a coding app still gets the Passwords mode.
+- **The tool and symbol-set pickers only offer what's currently available.** A tool disabled globally, or unsupported in your build, is missing from a mode's own pinned-tools and toolbox-order chip lists too. A lite build, for instance, has no tools that need ML Kit or the grammar engine.
+- **Legacy installs migrate quietly.** Older Browser and Email modes that still carried hard-coded app lists from before they became field-only are migrated to app-less bindings automatically when their settings are next read.
+
+## Related pages
+
+- [Modes & the symbol row](/typing/modes/): the concepts. How activation is resolved, the on-keyboard Modes tool for manual overrides, and the symbol row these modes can also control.
+- [Rows & bars](/reference/settings/rows/): the global symbol row, row order and symbol-set editor that a mode's overrides sit on top of.
+- [Themes](/reference/settings/themes/): the theme picker a mode's Theme override opens.
+- [Tools](/reference/settings/tools/): the toolbar tools and toolbox a mode's pinned-tools and toolbox-order overrides rearrange.

@@ -1,0 +1,228 @@
+WM Keyboard opens straight to a specific screen from three different starting
+points: a long-press on the app icon, a `wmkeyboard://` link, or a file you
+tap in a file manager. This page lists every form each one takes.
+
+## Jumping in from the home screen
+
+Long-press the app icon to get four shortcuts straight into the app, without
+passing through the home page first: **Tools**, **Languages**, **AI chat**,
+and **Themes**. They're drawn bottom-up, so on most launchers **Themes**
+lands closest to the icon and **Tools** furthest away, even though this list
+states them in the order they're declared.
+
+Each shortcut is a static entry. The platform publishes them at install
+time, and no runtime code is involved. They only exist on Android 7.1
+(API 25) and above. WM Keyboard's minimum supported version is Android 7.0
+(API 24), where the platform ignores the shortcuts file entirely and
+long-pressing the icon does nothing extra.
+
+  ![A settings screen reached from a launcher shortcut. This one opened straight to Themes.](@assets/screens/reference/settings-deep-link-destination.webp)
+
+## Opening a settings screen with a link
+
+Every launcher shortcut, under the hood, carries a `wmkeyboard://settings/<route>`
+link as the data on an explicit intent naming `MainActivity` directly. You
+can send the same intent yourself, for example from `adb`:
+
+```sh
+adb shell am start -n com.wasimaster.wmkeyboard/.app.MainActivity \
+  -a android.intent.action.VIEW -d "wmkeyboard://settings/themes"
+```
+
+Only seven routes are recognized:
+
+| Route | Opens |
+|---|---|
+| `typing` | Typing settings |
+| `appearance` | Appearance settings |
+| `themes` | Themes |
+| `languages` | Languages & layouts |
+| `tools` | Tools |
+| `search` | In-app settings search |
+| `ai_chat` | The AI chat screen |
+
+A route outside this list, or a link with a different host entirely, goes
+nowhere. Nothing crashes. The app just doesn't navigate. Matching is
+case-insensitive, ignores anything after a `?`, and accepts either the
+regular form (`wmkeyboard://settings/themes`) or the opaque form
+(`wmkeyboard:settings/themes`, no slashes after the colon).
+
+Only four of these seven routes have a home-screen shortcut. **Typing**,
+**appearance** and **search** are recognized by the parser but nothing in the
+app links to them today: reaching them means constructing the explicit intent
+yourself, as above.
+
+:::note[Not reachable from the web]
+Settings links only work as the explicit intent inside a launcher shortcut:
+the manifest declares no browsable filter for `wmkeyboard://settings/*`, so a
+link on a website or in a chat app can't open a settings screen this way.
+:::
+
+## Opening addon links
+
+A repository's README, a forum post, or a message can link straight into the
+[addon store](/addons/overview/) with three link forms:
+
+| Link | Opens |
+|---|---|
+| `wmkeyboard://addons` | The Addons screen |
+| `wmkeyboard://repo?url=<address>` | Addons, with the add-repository dialog pre-filled |
+| `wmkeyboard://addon?repo=<address>&id=<addonId>` | That addon's detail page |
+
+The `url` and `repo` values go through the same address resolution as pasting
+one by hand: a bare `github.com/user/repo` becomes a raw-content URL, a
+plain address gets `wmkeyboard-repo.json` appended, and so on. See
+[Installing addons](/addons/installing/#adding-a-repository) for the full
+resolution table rather than duplicating it here. If the address doesn't
+resolve, or an `addon` link is missing its `repo` or `id` parameter, the link
+goes nowhere rather than opening a broken screen.
+
+  {/* shot: reference/addon-link-prefilled-repo */}
+
+Unlike settings links, these **are** reachable from the web: the manifest
+declares a browsable `VIEW` filter for the `addons`, `repo`, and `addon`
+hosts, so tapping one of these links anywhere on the device opens WM
+Keyboard. If the app is already open, a second link is delivered to the
+running instance instead of stacking a second copy. Following the same link
+twice, or the same link the app already handled, is harmless.
+
+:::note[Links open, they don't install]
+A link only ever navigates. It never adds a repository and never installs an
+addon by itself: you still tap **Add**, and then **Install**, on the screen
+it lands you on. See [Installing addons](/addons/installing/) for what
+happens after that.
+:::
+
+## Opening files WM Keyboard made
+
+WM Keyboard registers a file association for ten extensions. Most are things
+it exports itself, plus three it only ever reads: a plugin file is built by
+its author rather than the app, the settings-only backup has no export button
+left, and a `.flex` belongs to FlorisBoard. Tapping any of these in a file
+manager offers to import the file instead of opening it as plain text.
+
+| Extension | What it holds |
+|---|---|
+| `.wmtheme.json` | A theme |
+| `.wmlayout.json` | A keyboard layout |
+| `.wmsnippets.json` | A snippet pack |
+| `.wmstickers` | A sticker pack (ZIP) |
+| `.wmicons` | An icon pack (ZIP) |
+| `.wmplugin` | A Lua plugin package (ZIP) |
+| `.wmconfig.json` | A full backup: any combination of settings, themes, dictionary, clipboard, snippets, stickers, icons, custom word lists, and addon repositories, whichever you chose to include when it was exported |
+| `.wmconfig.enc` | The same backup, passphrase-encrypted |
+| `.wmsettings.json` | An older, settings-only backup format |
+| `.flex` | A FlorisBoard theme extension, converted rather than installed. Not WM Keyboard's own format at all, and claiming it is the point: someone moving over opens the file they already have |
+
+This opens a separate, minimal activity, not the settings app itself, since
+tapping a theme in a file manager shouldn't drop you into full settings. It
+always shows exactly one confirmation dialog before doing anything, and the
+dialog tells you what happens next:
+
+- **Theme.** Added to your themes and applied immediately as the active
+  keyboard theme.
+- **Layout.** Added to your layouts but not switched on. Turn it on under
+  Languages when you're ready.
+- **Snippets.** Added alongside what you already have, with fresh IDs, so
+  importing the same pack twice creates two independent copies rather than
+  overwriting.
+- **Stickers.** Added to your own sticker packs, images copied onto the
+  device. Capped at 50 packs. Past that, the dialog tells you to delete one
+  first.
+- **Icons.** Installed and switched on immediately, replacing the built-in
+  icon set (any icons you've set individually are kept).
+- **Config backup** (`.wmconfig.json`). Settings merge into your current
+  ones. Dictionary, clipboard, and snippets replace what's already on the
+  device. If the file contains API keys, the dialog warns that they'll
+  overwrite the ones you have set.
+- **Encrypted config backup** (`.wmconfig.enc`). The dialog draws a passphrase
+  field instead of the usual "this file contains…" summary, because nothing
+  inside can be read until it opens. Type the passphrase and confirm, and it
+  imports exactly as the plain `.wmconfig.json` above does. A wrong passphrase
+  and a damaged file are indistinguishable, so the failure message names both.
+- **Settings backup** (`.wmsettings.json`). Merges into your current
+  settings the same way a config backup's settings do: entries named in the
+  file overwrite the matching ones on the device, and anything the file
+  doesn't mention (including a setting added in a version newer than the
+  backup) is left untouched. Same warning for API keys.
+- **FlorisBoard theme** (`.flex`). Converted, never installed as one of ours.
+  The dialog leads with how many of the file's style rules found a home,
+  credits the author and licence, and lists what got dropped. The converted
+  themes are saved but not switched to, which is the opposite of a native
+  theme import. A FlorisBoard extension that is a language pack rather than a
+  theme, or that uses the older Snygg v1 syntax, is refused with a reason.
+- **Plugin** (`.wmplugin`). This one has an extra gate. See below.
+
+  {/* shot: reference/file-import-dialog */}
+
+A `.wmtheme.json` file has no internal tag: any JSON object decodes
+successfully to an all-defaults theme, so the file's name is the only signal
+that it was meant to be a theme. Renaming a `.wmtheme.json` file, or pointing
+one at unrelated JSON, will "succeed" as an all-defaults theme rather than
+failing.
+
+### Plugins get an extra gate
+
+Opening a `.wmplugin` file doesn't install it the way the other formats do;
+it's gated twice:
+
+  {/* shot: reference/plugin-import-gate */}
+
+1. If the Plugins subsystem is off, the dialog just says plugins are turned
+   off and how to enable them. It doesn't show the plugin's name or
+   anything else about it, and nothing installs.
+2. If it's on, the dialog reads the plugin's manifest. It shows the name,
+   description, version, author, and the specific capabilities the plugin
+   declares, or a line saying it asks for nothing beyond its own panel. One
+   more line always follows: plugins run in a sandbox and can't see what you
+   type, read your clipboard, or use the internet. Only after that do you get
+   an **Import** button, the same confirm button every other file type on
+   this page uses. Installs are capped at 50 plugins.
+
+## Options
+
+**Tools / Plugins**
+
+The Plugins subsystem is off by default. This is the only setting that
+changes how a deep link or file import behaves: every other link and
+shortcut on this page works unconditionally. See [Plugins overview](/plugins/overview/)
+for what the sandbox allows once it's on. Opening a `.wmplugin` file goes
+through the exact same sandbox and the same toggle as installing one from an
+addon repository.
+
+## Details & edge cases
+
+- **Custom scheme, not App Links.** All of these use `wmkeyboard://` rather
+  than `https://` App Links, so there's no domain to verify and no
+  `assetlinks.json` to host: nothing about a link needs a real web page to
+  exist on the other end.
+- **Settings shortcuts vs. addon links have different reach.** Settings links
+  work only as the explicit intent baked into a launcher shortcut; addon
+  links are declared browsable and work from anywhere a link can be tapped,
+  including outside the app entirely.
+- **File imports never touch `MainActivity`.** They land in their own
+  activity, excluded from the recents list, so a stray import screen doesn't
+  linger in your app switcher.
+- **Content URIs only.** File-association matching is by content URI and file
+  name, not MIME type. Every JSON format uses a compound extension like
+  `.wmtheme.json` specifically so it doesn't claim every plain `.json` file
+  on the device. The ZIP formats (`.wmstickers`, `.wmicons`, `.wmplugin`) need
+  no such trick, since the extension is already ours alone. Bare `file://`
+  links aren't matched.
+- **A repeated link is harmless.** Because the app launches in single-top
+  mode, tapping the same addon link twice, or tapping one while the app is
+  already open, delivers it to the running instance rather than opening a
+  second copy. Pasting a repository you've already added just reopens it.
+- **A backup that isn't one fails safely.** If a `.wmconfig.json` or
+  `.wmsettings.json` file's content doesn't actually decode as a backup, or a
+  settings backup can't be applied, the dialog says so and nothing changes on
+  the device.
+
+## Related pages
+
+- [Installing addons](/addons/installing/): what happens after an addon
+  link lands you on a screen.
+- [Addons overview](/addons/overview/): the broader safety model behind
+  everything an addon can and can't do.
+- [File formats](/reference/file-formats/): the structure of each exported
+  file.
