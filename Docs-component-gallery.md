@@ -6,9 +6,9 @@ homepage furniture, not building blocks for a page.) The conventions live in
 
 ## Inline
 
-Keys: press <KeyCap>Shift</KeyCap> then <KeyCap>?123</KeyCap>, or hold
-<KeyCap>Space</KeyCap>. Editions: <Flavor edition="full" />
-<Flavor edition="lite" /> <Flavor edition="both" />. Versions: <Since v="1.4" />.
+Keys: press Shift then ?123, or hold
+Space. Editions: 
+ . Versions: .
 
 Settings location chip:
 
@@ -28,9 +28,9 @@ Import the file, then pass it in. Keys with alternates show the first one as a
 corner hint; hover or tap that key for the full long-press set. A layout whose
 keys carry shift labels gets a ⇧ toggle:
 
-<LayoutExplorer layout={qwertyAfar} />
 
-<LayoutExplorer layout={bengali} title="Bishnupriya Manipuri (shift layer demo)" />
+
+
 
 ## ThemePreview
 
@@ -39,14 +39,11 @@ on a mock keyboard. The showcase set exercises gradients (linear, radial,
 sweep), translucent keys, pill/cut key shapes, borders, key sheens and the
 HUE_CYCLE animation:
 
-<ThemePreview caption="ThemeSpec-shaped approximations of several built-in themes." />
+
 
 Pass `specs` to render an actual export file:
 
-<ThemePreview
-	specs={[midnight]}
-	caption="The Midnight theme from the addon repository, rendered from its real .wmtheme.json."
-/>
+
 
 ## FilterTable
 
@@ -55,9 +52,7 @@ Client-filterable, sortable table for big datasets. It's live on the
 [dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries) (333 rows) pages. The data is
 generated from the app's registries by `docs/scripts/extract_data.py`:
 
-<FilterTable
-	columns={[{ label: 'Id' }, { label: 'Name' }, { label: 'Script' }]}
-	rows={languages.slice(0, 40).map((l) => [l.id, l.name, l.script])}
+ [l.id, l.name, l.script])}
 	placeholder="Filter (first 40 languages shown here)…"
 />
 
@@ -66,12 +61,12 @@ generated from the app's registries by `docs/scripts/extract_data.py`:
 Stylised, looping gesture explainers. They illustrate concepts, so use a screen
 recording when you need the *real* behaviour. Four types:
 
-<GestureDemo type="space-swipe" caption="space-swipe: a short spacebar swipe switches language" />
 
-<GestureDemo type="space-hold" caption="space-hold: hold, then drag through the language picker" />
 
-<GestureDemo type="long-press" caption="long-press: an accent popup on a held key" />
 
-<GestureDemo type="glide" caption="glide: trace a word without lifting" />
+
+
+
+
 
 All four freeze to a static end-state under `prefers-reduced-motion`.

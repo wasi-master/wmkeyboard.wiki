@@ -2,8 +2,6 @@
 Chinese and Japanese aren't typed directly: you type a *reading* (pinyin, bopomofo, a radical code, romaji) and pick the character it means from a candidate bar. Korean is different: Hangul jamo assemble into syllable blocks on their own, so it types and suggests like any other language. This page covers both.
 
 
-  
-
 
 ## Two different input flows
 
@@ -20,7 +18,7 @@ Chinese carries six layouts. Adding it from the language catalogue turns on Piny
 | Pinyin | Romanized syllables (`ni`, `hao`) | Prefix: a multi-syllable buffer offers the whole phrase plus its leading syllables |
 | T9 Pinyin | Same syllables on a 9-key/T9 grid (`ABC`/`DEF`/`GHI`…) | Prefix |
 | Zhuyin (Bopomofo) | ㄅㄆㄇㄈ… symbols, with four dedicated tone-mark keys (ˇˋˊ˙) | Prefix |
-| Cangjie (倉頡) | Up to five radical keys, <KeyCap>a</KeyCap>–<KeyCap>y</KeyCap>, each printed as its radical glyph | Whole buffer: one code run is one character |
+| Cangjie (倉頡) | Up to five radical keys, a–y, each printed as its radical glyph | Whole buffer: one code run is one character |
 | Cangjie Quick (速成) | Just the first and last radical of a character | Whole buffer |
 | Stroke (笔画) | Five stroke-class keys (一丨丿丶乙) plus a `＊` wildcard for an uncertain stroke | Whole buffer |
 
@@ -28,8 +26,6 @@ Pinyin, T9 Pinyin, and Zhuyin are all **prefix-commit**: type `nihao` and the st
 
 Zhuyin and T9 Pinyin don't need their own dictionary. They reuse the Pinyin pack and translate each segmented syllable to its pinyin spelling. Cangjie and Cangjie Quick share one radical-code table. Stroke and Jyutping (below) each have their own pack.
 
-
-  
 
 
 ### Cantonese: Jyutping
@@ -66,8 +62,6 @@ Japanese ships three layouts, all feeding the same composer:
 - **Kana JIS**: each key emits a kana glyph directly, matching the physical JIS Japanese keyboard layout.
 
 
-  
-
 
 All three read the same kana or romaji into `JapaneseComposer`, which converts kana readings to kanji/word candidates using a Mozc-derived dictionary. If nothing in the dictionary matches (or before you've downloaded the pack at all), the reading still commits as plain hiragana, katakana, or half-width katakana, so every Japanese layout works as a bare kana keyboard with zero setup.
 
@@ -79,8 +73,6 @@ Tapping a candidate (in the strip or the grid) resolves by its position in the r
 
 If a reading has no dictionary match at all, it always falls back to committing what you typed as-is (raw pinyin letters, kana, or a stroke code) rather than trapping you in an empty buffer.
 
-
-  
 
 
 ## Learning from your picks

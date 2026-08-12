@@ -5,8 +5,6 @@ Grab a signed APK from the releases page and install it like any other app. Buil
 
 Every release ships eight APKs on the [GitHub releases page](https://github.com/wasi-master/wmkeyboard/releases): Full and Lite, each in four builds. Pick by CPU architecture.
 
-<Steps>
-
 1. Open the latest release on GitHub.
 
 2. Pick your edition. Full carries every feature. Lite is much smaller. See [Choosing an edition](#choosing-an-edition) below.
@@ -19,11 +17,9 @@ Every release ships eight APKs on the [GitHub releases page](https://github.com/
 
 6. Open the APK to install it.
 
-</Steps>
-
 Download sizes for the 0.3.0 release:
 
-| | <Flavor edition="full" /> | <Flavor edition="lite" /> |
+| |  |  |
 |---|---|---|
 | `arm64-v8a` | 63.2 MB | 8.25 MB |
 | `armeabi-v7a` | 33.0 MB | 8.25 MB |
@@ -34,36 +30,30 @@ These are the sizes GitHub shows on the release page, so they match what you see
 
 ## Building the APK yourself
 
-<Steps>
-
 1. Install a JDK 17 or newer, and the Android SDK. The dictionary-compiler build tool pins its own JDK 17 toolchain. Foojay provisions that toolchain for you if you do not already have one.
 
 2. Clone the repository. From the repository root, run one of these commands:
 
-   ```sh
-   ./gradlew assembleFullDebug   # every feature
-   ./gradlew assembleLiteDebug   # smaller download, fewer tools
-   ```
+```sh
+./gradlew assembleFullDebug   # every feature
+./gradlew assembleLiteDebug   # smaller download, fewer tools
+```
 
-   For a release build, replace `Debug` with `Release`. A release build needs your own signing keystore. Without one the APK comes out unsigned, and Android refuses to install it. The debug builds above are signed with the local debug key and install fine on your own device.
+For a release build, replace `Debug` with `Release`. A release build needs your own signing keystore. Without one the APK comes out unsigned, and Android refuses to install it. The debug builds above are signed with the local debug key and install fine on your own device.
 
 3. Find the APK under `app/build/outputs/apk/full/debug/` (or `lite/debug/`).
 
 4. Copy the APK to your device and install it.
 
-</Steps>
-
 The build produces one APK per CPU architecture only when `wmkb.splitApks` is on, which is how the release APKs above are made. With the flag off, a release build packs all three architectures into one APK, and a debug build carries `arm64-v8a` alone. See [Building from source](/wasi-master/wmkeyboard/wiki/Building-from-source) for the full set of build flags.
 
-
-  
 
 
 ## Choosing an edition
 
 Both editions are the same keyboard. Same layouts, same prediction, same themes, same tools. What differs is which on-device intelligence ships in the box:
 
-| | <Flavor edition="full" /> | <Flavor edition="lite" /> |
+| |  |  |
 |---|---|---|
 | Handwriting, OCR text scan, QR/barcode scanner, document scanner | Included | Not included |
 | Grammar check (Harper) | Included | Not included |

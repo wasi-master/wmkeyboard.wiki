@@ -2,8 +2,6 @@
 **Resize** is the tool for the moment you think "this keyboard is a bit too short," without wanting to go digging through Settings for a slider. Tap it and the keyboard dims, an outline appears around it with a handle top and bottom, and you drag until it looks right. Nothing is saved until you press **Done**.
 
 
-  
-
 
 ## Turning it on
 

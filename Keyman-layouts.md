@@ -3,7 +3,7 @@
 
 They behave like any other layout once enabled. They appear under their language in **Settings > Languages**, they're editable in the layout editor, and you can export one as a file like any other.
 
-<LayoutExplorer layout={khmer} />
+
 
 That's Khmer Angkor, rendered from the same layout data the app ships.
 

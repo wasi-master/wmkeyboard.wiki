@@ -2,8 +2,6 @@
 The Layout & size screen collects every physical dimension WM Keyboard's keys can take: a digit row, key and row heights, per-screen-shape overrides, and one-handed, split and floating modes. The groups below appear in the same order they do on screen. This page is the field reference. The linked guides carry the reasoning and walk through each group in more depth.
 
 
-  
-
 
 You can reach this screen from the home screen's **Layout & size** tile, from Accessibility → Touch → **Key size & spacing**, or from the **Split**, **Floating**, and **One-handed** toolbar tools' own Options panels, each of which has an **All layout & size settings** row.
 
@@ -22,7 +20,7 @@ You can reach this screen from the home screen's **Layout & size** tile, from Ac
 | Symbols on shift | Toggle | On / Off | Off |
 | Number row in symbols | Toggle | On / Off | On |
 
-**Number row** adds a dedicated 1–0 row above the letters, so digits don't need a long-press. It's on out of the box on every device, phones included. Turning it on drops the top row's digit long-press alternate, which is redundant once the row exists. The three sub-settings only appear once Number row is on. **Number row height** sizes the digit row independently of the letter keys. **Symbols on shift** swaps the row to `= \ < > [ ] { } | ~` while <KeyCap>Shift</KeyCap> is held, instead of showing digits. **Number row in symbols** keeps the digit row on the ?123 layer too, and turning it off shrinks the keyboard by a row there.
+**Number row** adds a dedicated 1–0 row above the letters, so digits don't need a long-press. It's on out of the box on every device, phones included. Turning it on drops the top row's digit long-press alternate, which is redundant once the row exists. The three sub-settings only appear once Number row is on. **Number row height** sizes the digit row independently of the letter keys. **Symbols on shift** swaps the row to `= \ < > [ ] { } | ~` while Shift is held, instead of showing digits. **Number row in symbols** keeps the digit row on the ?123 layer too, and turning it off shrinks the keyboard by a row there.
 
 The tablet heights in the table are what you get until you touch the slider. Set it yourself and your value applies on every device. See [On a tablet](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use). If you want the digit row on some screen shapes but not others (landscape is the usual one), Per-screen sizing below has its own **Number row** toggle per shape.
 
@@ -94,8 +92,6 @@ The Size & position values above are your portrait sizes, and the in-app caption
 A **Follow portrait again** row appears at the bottom of the editor once any field is set, clearing the whole override back to "Follows portrait" in one tap.
 
 
-  
-
 
 **Keyboard scale** has no portrait equivalent. It's a whole-keyboard multiplier that only exists on these three override shapes. It earns its keep on a foldable, whose roomy inner display often wants a smaller keyboard than the cover screen. **Font size** here is the same field as **Key label font size** under [Appearance settings](/wasi-master/wmkeyboard/wiki/Appearance). This screen doesn't own it, but you can still give it a different value per screen shape from here. **Number row** is the one override that isn't a number, and landscape is what it's for: least room for a sixth row, most need for the keys under it.
 
@@ -122,8 +118,6 @@ A **Follow portrait again** row appears at the bottom of the editor once any fie
 One-handed mode tunes separately per orientation. The rail's arrow inside the keyboard flips the side, and it remembers the answer here for whichever orientation you're in. Split divides every row into left and right halves with a gap between them, and **Split only on wide screens** holds that back until you're in landscape or on an unfolded screen, so rotating out of landscape doesn't leave a portrait phone split in two. Floating detaches the keyboard into a movable, resizable panel. While it's active it replaces the width, position and bottom-padding logic above, though split still works alongside it.
 
 
-  
-
 
 Full detail on all three (plus the floating panel's drag pill and resize grip) is on [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use).
 
@@ -137,12 +131,10 @@ Full detail on all three (plus the floating panel's drag pill and resize grip) i
 | Emoji key instead of 🌐 | Toggle | On |
 | Swap the comma and 🌐 keys | Toggle | On |
 
-**Emoji key instead of 🌐** is on by default. The bottom-row <KeyCap>🌐</KeyCap> key opens the emoji panel instead of switching language, and language switching moves to a spacebar swipe (Language, by default). **Comma key opens emoji** takes over the comma key the same way, with comma demoted to a long-press alternate. Turning it on also removes the emoji tool from the toolbar, since the key is meant to replace it.
+**Emoji key instead of 🌐** is on by default. The bottom-row 🌐 key opens the emoji panel instead of switching language, and language switching moves to a spacebar swipe (Language, by default). **Comma key opens emoji** takes over the comma key the same way, with comma demoted to a long-press alternate. Turning it on also removes the emoji tool from the toolbar, since the key is meant to replace it.
 
 **Swap the comma and 🌐 keys** is on by default. Without it the bottom row reads `?123` · `,` · 🌐 · space · `.` · ⏎; with it the two keys either side of the spacebar trade places, so it reads `?123` · 🌐 · `,` · space · `.` · ⏎. It's a straight positional swap and it runs after the emoji rewrites, so whichever of the two you turned into an emoji key travels with its slot. On the default settings that puts the emoji key in the outer position and the comma next to the spacebar. It applies to every layout, imported and custom ones included, and to the symbol layers too, so the row doesn't reshuffle on the way into `?123`.
 
-
-  
 
 
 See [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) and [Opening the emoji panel](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search) for what each toggle changes in daily use.

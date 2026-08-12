@@ -2,8 +2,6 @@
 The Key press screen collects everything about the physical act of pressing a key: vibration, sound, the preview bubble, timing, and press-and-hold shortcuts. This page lists them in the order they appear on screen. It's the field reference. For the reasoning behind each option, read [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration) and [Typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics) instead.
 
 
-  
-
 
 ## Options
 
@@ -34,10 +32,8 @@ The screen has five groups, top to bottom: Haptic feedback, Key press sound, Key
 
 **Haptic style** picks how the buzz is produced. Tap and Key hand it to the platform's own haptic call, which is what stock keyboards use, so it follows the vendor's tuning and the system haptic-intensity setting. Tap asks for the keyboard-specific waveform most vendors tune, and it's the default. Key asks for the general button press. Click and Heavy use a hardware-tuned effect (Android 10+). Sharp plays a hardware click primitive whose strength follows the intensity slider (Android 11+). Custom drives the vibration motor straight from the strength and intensity sliders. A style a device can't produce falls back to a hardware Click, then to Custom.
 
-Two of the per-event rows are odd ones out. **Click on key repeat** has nothing to do with vibration at all: it's the sound half of "Vibrate on key repeat", playing the key sound on every auto-repeat while <KeyCap>⌫</KeyCap> or <KeyCap>Space</KeyCap> is held, and it does nothing unless Key sound is on. **Follow the system touch feedback setting** isn't a per-event gate either. It hands the master switch over to Android's own touch-vibration toggle. It ships off, so turning off touch feedback in Android's sound settings leaves the keyboard buzzing. Turn this on if you expect the system switch to cover the keyboard too.
+Two of the per-event rows are odd ones out. **Click on key repeat** has nothing to do with vibration at all: it's the sound half of "Vibrate on key repeat", playing the key sound on every auto-repeat while ⌫ or Space is held, and it does nothing unless Key sound is on. **Follow the system touch feedback setting** isn't a per-event gate either. It hands the master switch over to Android's own touch-vibration toggle. It ships off, so turning off touch feedback in Android's sound settings leaves the keyboard buzzing. Turn this on if you expect the system switch to cover the keyboard too.
 
-
-  
 
 
 ### Key press sound
@@ -84,8 +80,6 @@ Installing a [Sound addon](/wasi-master/wmkeyboard/wiki/What-are-addons) highlig
 **Popup shape** and **Popup corner radius** reach past the preview bubble. They set the outline of every popup surface the keyboard draws, press-and-hold alternates, the language picker and the panel menus included. The radius applies only to the rounded and cut shapes. The rest size their corners off the popup itself. A theme can override either one.
 
 
-  
-
 
 ### Timing
 
@@ -99,11 +93,11 @@ Installing a [Sound addon](/wasi-master/wmkeyboard/wiki/What-are-addons) highlig
 | Space repeat interval | Slider | 20–200 ms | 100 ms |
 | Caps lock double press | Slider | 150–600 ms | 350 ms |
 
-**Press and hold delay** is how long you hold a key before its alternates popup (accents, digits, symbols) appears. **Time before a key repeats** is the separate wait before a held <KeyCap>⌫</KeyCap> or <KeyCap>Space</KeyCap> starts repeating. The two used to share one number, so slowing down accent popups for a tremor slowed down backspace with it.
+**Press and hold delay** is how long you hold a key before its alternates popup (accents, digits, symbols) appears. **Time before a key repeats** is the separate wait before a held ⌫ or Space starts repeating. The two used to share one number, so slowing down accent popups for a tremor slowed down backspace with it.
 
-The repeat interval is two sliders, because delete and space are held for opposite reasons. **Delete repeat interval** sets how fast a held <KeyCap>⌫</KeyCap> clears text, and faster is usually better. **Space repeat interval** does the same for a held <KeyCap>Space</KeyCap>. A runaway row of spaces has to be undone afterwards, so that one is worth setting slower, and it ships slower: delete at 50 ms, space at 100 ms.
+The repeat interval is two sliders, because delete and space are held for opposite reasons. **Delete repeat interval** sets how fast a held ⌫ clears text, and faster is usually better. **Space repeat interval** does the same for a held Space. A runaway row of spaces has to be undone afterwards, so that one is worth setting slower, and it ships slower: delete at 50 ms, space at 100 ms.
 
-**Caps lock double press** is the window for two <KeyCap>Shift</KeyCap> taps to lock caps. It only matters on the way into caps lock. A single tap while Shift or Caps Lock is already on always turns it off, whatever the timing.
+**Caps lock double press** is the window for two Shift taps to lock caps. It only matters on the way into caps lock. A single tap while Shift or Caps Lock is already on always turns it off, whatever the timing.
 
 ### Press and hold shortcuts
 
@@ -138,8 +132,6 @@ The six **Press and hold [letter] to…** toggles are all off by default, and ea
 
 **Shortcut keys** is one row for all six bindings rather than six rows, and it only appears once you've switched at least one of them on. The shipped `a c v x z y` is a QWERTY answer, so a layout without those letters (Bangla, Russian) needs the whole set moved onto keys it actually draws. The row's subtitle lists the keys currently bound. Tap it to open a dialog with one field per switched-on action, saved in one go.
 
-
-  
 
 
 ## Details & edge cases

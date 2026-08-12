@@ -2,16 +2,14 @@
 This is the flattened, all-in-one-table version of what a physical keyboard can do in WM Keyboard: the leader key that opens tools, every default letter binding, and the keys that drive an open panel. For the walkthrough with explanations of each setting, see [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards).
 
 
-  
-
 
 ## Opening the tool picker
 
-Double-tap <KeyCap>Ctrl</KeyCap> (the default shortcut key). Every button on the keyboard then shows a badge with the key that operates it. Press a letter to open that tool, <KeyCap>T</KeyCap> for the full toolbox, or <KeyCap>?</KeyCap> for the complete legend shown above. The legend is where to look for tools that aren't on screen to wear a badge. Badges spell their modifier out (`Ctrl+2`, `Shift+Q`) unless you turn **Write the modifier names** off. They stay up for eight seconds by default, and **Time to press a key** takes that anywhere from one to thirty. The legend has its own close button, so it is never a dead end without a keyboard.
+Double-tap Ctrl (the default shortcut key). Every button on the keyboard then shows a badge with the key that operates it. Press a letter to open that tool, T for the full toolbox, or ? for the complete legend shown above. The legend is where to look for tools that aren't on screen to wear a badge. Badges spell their modifier out (`Ctrl+2`, `Shift+Q`) unless you turn **Write the modifier names** off. They stay up for eight seconds by default, and **Time to press a key** takes that anywhere from one to thirty. The legend has its own close button, so it is never a dead end without a keyboard.
 
-You can pick a different double-tapped modifier (<KeyCap>Ctrl</KeyCap>, <KeyCap>Alt</KeyCap> or <KeyCap>Shift</KeyCap>) or capture an arbitrary chord instead, from **Typing / Physical keyboard / Tool shortcuts list**. A captured chord that the focused app is likely to want still works, but the capture dialog warns that it's "usually the app's own shortcut". That's a nudge rather than a block, and it covers these eleven:
+You can pick a different double-tapped modifier (Ctrl, Alt or Shift) or capture an arbitrary chord instead, from **Typing / Physical keyboard / Tool shortcuts list**. A captured chord that the focused app is likely to want still works, but the capture dialog warns that it's "usually the app's own shortcut". That's a nudge rather than a block, and it covers these eleven:
 
-<KeyCap>Ctrl</KeyCap>+<KeyCap>A</KeyCap>, <KeyCap>Ctrl</KeyCap>+<KeyCap>C</KeyCap>, <KeyCap>Ctrl</KeyCap>+<KeyCap>V</KeyCap>, <KeyCap>Ctrl</KeyCap>+<KeyCap>X</KeyCap>, <KeyCap>Ctrl</KeyCap>+<KeyCap>Z</KeyCap>, <KeyCap>Ctrl</KeyCap>+<KeyCap>Y</KeyCap>, <KeyCap>Ctrl</KeyCap>+<KeyCap>S</KeyCap>, <KeyCap>Ctrl</KeyCap>+<KeyCap>F</KeyCap>, <KeyCap>Ctrl</KeyCap>+<KeyCap>Space</KeyCap>, <KeyCap>Ctrl</KeyCap>+<KeyCap>Tab</KeyCap>, and <KeyCap>Alt</KeyCap>+<KeyCap>Tab</KeyCap>.
+Ctrl+A, Ctrl+C, Ctrl+V, Ctrl+X, Ctrl+Z, Ctrl+Y, Ctrl+S, Ctrl+F, Ctrl+Space, Ctrl+Tab, and Alt+Tab.
 
 A chord with no modifier at all is flagged the same way, since it would swallow ordinary typing instead of arming the picker.
 
@@ -21,24 +19,24 @@ The default letter is the tool's own initial, wherever that letter was still fre
 
 | Key | Tool | Key | Tool |
 | --- | --- | --- | --- |
-| <KeyCap>A</KeyCap> | AI writing tools | <KeyCap>O</KeyCap> | Settings shortcut |
-| <KeyCap>B</KeyCap> | Power saving | <KeyCap>P</KeyCap> | Password generator |
-| <KeyCap>C</KeyCap> | Clipboard | <KeyCap>Q</KeyCap> | QR code generator |
-| <KeyCap>D</KeyCap> | Dictionary | <KeyCap>R</KeyCap> | Translate |
-| <KeyCap>E</KeyCap> | Emoji | <KeyCap>S</KeyCap> | Snippets |
-| <KeyCap>F</KeyCap> | Fancy text | <KeyCap>U</KeyCap> | Unit converter |
-| <KeyCap>G</KeyCap> | GIFs | <KeyCap>V</KeyCap> | Voice typing |
-| <KeyCap>H</KeyCap> | Hide keyboard | <KeyCap>W</KeyCap> | Web search |
-| <KeyCap>I</KeyCap> | Image search | <KeyCap>X</KeyCap> | Text editing |
-| <KeyCap>J</KeyCap> | App launcher | <KeyCap>Y</KeyCap> | Special symbols |
-| <KeyCap>K</KeyCap> | Stickers | <KeyCap>Z</KeyCap> | Undo |
-| <KeyCap>L</KeyCap> | Calculator | | |
-| <KeyCap>M</KeyCap> | Media controls | | |
-| <KeyCap>N</KeyCap> | Numpad | | |
+| A | AI writing tools | O | Settings shortcut |
+| B | Power saving | P | Password generator |
+| C | Clipboard | Q | QR code generator |
+| D | Dictionary | R | Translate |
+| E | Emoji | S | Snippets |
+| F | Fancy text | U | Unit converter |
+| G | GIFs | V | Voice typing |
+| H | Hide keyboard | W | Web search |
+| I | Image search | X | Text editing |
+| J | App launcher | Y | Special symbols |
+| K | Stickers | Z | Undo |
+| L | Calculator | | |
+| M | Media controls | | |
+| N | Numpad | | |
 
-<KeyCap>T</KeyCap> and <KeyCap>?</KeyCap> are reserved and can never be bound to a tool.
+T and ? are reserved and can never be bound to a tool.
 
-The remaining 38 tools ship with no default letter at all: flashlight, compass, bubble level, redo, moon phase, weather, calendar, incognito, themes, autocorrect, sound & haptics, handwriting, camera, text scan (OCR), QR & barcode scanner, document scanner, grammar check, Wikipedia, currency converter, keyboard modes, typing speed test, plugins, one-handed mode, split and floating keyboard, resize, every cursor-move tool, and select word/line. There aren't 38 letters left to give them, so they get a <KeyCap>Shift</KeyCap>+key instead, assigned automatically in toolbox order and shown as a badge under each one while the toolbox is open. Handwriting, the three scanners and grammar checking only appear in the list at all <Flavor edition="full" />.
+The remaining 38 tools ship with no default letter at all: flashlight, compass, bubble level, redo, moon phase, weather, calendar, incognito, themes, autocorrect, sound & haptics, handwriting, camera, text scan (OCR), QR & barcode scanner, document scanner, grammar check, Wikipedia, currency converter, keyboard modes, typing speed test, plugins, one-handed mode, split and floating keyboard, resize, every cursor-move tool, and select word/line. There aren't 38 letters left to give them, so they get a Shift+key instead, assigned automatically in toolbox order and shown as a badge under each one while the toolbox is open. Handwriting, the three scanners and grammar checking only appear in the list at all .
 
 ## Toolbar buttons
 
@@ -46,22 +44,22 @@ Each button on the toolbar answers to a number, counting from the toolbox button
 
 | Keys | Opens |
 | --- | --- |
-| <KeyCap>Ctrl</KeyCap>+<KeyCap>1</KeyCap> | The toolbox |
-| <KeyCap>Ctrl</KeyCap>+<KeyCap>2</KeyCap> … <KeyCap>Ctrl</KeyCap>+<KeyCap>0</KeyCap> | The first to the ninth pinned tool |
-| Double-tap the shortcut key, then <KeyCap>1</KeyCap>–<KeyCap>0</KeyCap> | The same buttons, unless the numbers are set to pick suggestions |
+| Ctrl+1 | The toolbox |
+| Ctrl+2 … Ctrl+0 | The first to the ninth pinned tool |
+| Double-tap the shortcut key, then 1–0 | The same buttons, unless the numbers are set to pick suggestions |
 
-The chord is on by default, and **Typing / Physical keyboard / Ctrl + number opens a toolbar tool** turns it off. You may want that, because browsers and editors use <KeyCap>Ctrl</KeyCap>+number to change tab, and the keyboard takes the key first while a text field has focus. A toolbar longer than ten buttons leaves the rest without a number. Those stay reachable through the toolbox.
+The chord is on by default, and **Typing / Physical keyboard / Ctrl + number opens a toolbar tool** turns it off. You may want that, because browsers and editors use Ctrl+number to change tab, and the keyboard takes the key first while a text field has focus. A toolbar longer than ten buttons leaves the rest without a number. Those stay reachable through the toolbox.
 
 ## Symbol and emoji rows
 
-Double-tap the shortcut key and each cell in the symbol row and the emoji row shows a <KeyCap>Shift</KeyCap>+key badge that inserts it.
+Double-tap the shortcut key and each cell in the symbol row and the emoji row shows a Shift+key badge that inserts it.
 
 | Row | Keys |
 | --- | --- |
-| Symbol row | <KeyCap>Shift</KeyCap>+a letter, in keyboard order (<KeyCap>Q</KeyCap>, <KeyCap>W</KeyCap>, <KeyCap>E</KeyCap>, …) |
-| Emoji row | <KeyCap>Shift</KeyCap>+<KeyCap>1</KeyCap> onward, counting from the left |
+| Symbol row | Shift+a letter, in keyboard order (Q, W, E, …) |
+| Emoji row | Shift+1 onward, counting from the left |
 
-Letters against digits, so the two pools cannot collide and editing one row never renumbers the other. An open toolbox claims the whole <KeyCap>Shift</KeyCap> tier for its own tools. The rows drop their badges until it closes.
+Letters against digits, so the two pools cannot collide and editing one row never renumbers the other. An open toolbox claims the whole Shift tier for its own tools. The rows drop their badges until it closes.
 
 ## Switching language
 
@@ -69,11 +67,11 @@ Letters against digits, so the two pools cannot collide and editing one row neve
 
 | Chord | Does |
 | --- | --- |
-| <KeyCap>Ctrl</KeyCap>+<KeyCap>Space</KeyCap> | Step forward through your enabled layouts |
-| <KeyCap>Ctrl</KeyCap>+<KeyCap>Shift</KeyCap>+<KeyCap>Space</KeyCap> | Step back |
+| Ctrl+Space | Step forward through your enabled layouts |
+| Ctrl+Shift+Space | Step back |
 | The dedicated 🌐 / language key, if your keyboard has one | Switch to the next layout |
 
-Keep <KeyCap>Ctrl</KeyCap> held and each press of <KeyCap>Space</KeyCap> walks a list on screen. Release <KeyCap>Ctrl</KeyCap> to commit whatever is highlighted, or press <KeyCap>Esc</KeyCap> to cancel. A quick tap and release is just a one-step switch. With only one layout enabled the chord falls through to the app untouched, so nothing is stolen for a switch that has nowhere to go. <KeyCap>Meta</KeyCap>+<KeyCap>Space</KeyCap> is left alone on purpose: that one belongs to Android's own keyboard rotation. The dedicated language key is claimed whatever this setting says, since no app wants it. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for the walkthrough.
+Keep Ctrl held and each press of Space walks a list on screen. Release Ctrl to commit whatever is highlighted, or press Esc to cancel. A quick tap and release is just a one-step switch. With only one layout enabled the chord falls through to the app untouched, so nothing is stolen for a switch that has nowhere to go. Meta+Space is left alone on purpose: that one belongs to Android's own keyboard rotation. The dedicated language key is claimed whatever this setting says, since no app wants it. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for the walkthrough.
 
 ## macOS shortcuts
 
@@ -81,15 +79,15 @@ Keep <KeyCap>Ctrl</KeyCap> held and each press of <KeyCap>Space</KeyCap> walks a
 
 | Chord | Does |
 | --- | --- |
-| <KeyCap>⌘</KeyCap>+<KeyCap>C</KeyCap> / <KeyCap>V</KeyCap> / <KeyCap>X</KeyCap> / <KeyCap>A</KeyCap> | Copy, paste, cut, select all |
-| <KeyCap>⌘</KeyCap>+<KeyCap>Z</KeyCap> / <KeyCap>⌘</KeyCap>+<KeyCap>Shift</KeyCap>+<KeyCap>Z</KeyCap> | Undo, redo |
-| <KeyCap>⌘</KeyCap>+<KeyCap>←</KeyCap> / <KeyCap>→</KeyCap> | Start, end of the line |
-| <KeyCap>⌘</KeyCap>+<KeyCap>↑</KeyCap> / <KeyCap>↓</KeyCap> | Start, end of the text |
-| <KeyCap>⌥</KeyCap>+<KeyCap>←</KeyCap> / <KeyCap>→</KeyCap> | One word left, right |
-| <KeyCap>⌥</KeyCap>+<KeyCap>⌫</KeyCap> | Delete the word before the cursor |
-| <KeyCap>⌘</KeyCap>+<KeyCap>⌫</KeyCap> | Delete to the start of the line |
+| ⌘+C / V / X / A | Copy, paste, cut, select all |
+| ⌘+Z / ⌘+Shift+Z | Undo, redo |
+| ⌘+← / → | Start, end of the line |
+| ⌘+↑ / ↓ | Start, end of the text |
+| ⌥+← / → | One word left, right |
+| ⌥+⌫ | Delete the word before the cursor |
+| ⌘+⌫ | Delete to the start of the line |
 
-Hold <KeyCap>Shift</KeyCap> with a move to select. <KeyCap>Ctrl</KeyCap> is untouched, and every Command chord not in this table goes straight to the app.
+Hold Shift with a move to select. Ctrl is untouched, and every Command chord not in this table goes straight to the app.
 
 ## Picking a suggestion from the keyboard
 
@@ -98,18 +96,18 @@ Hold <KeyCap>Shift</KeyCap> with a move to select. <KeyCap>Ctrl</KeyCap> is unto
 | Mode | Keys | Default |
 | --- | --- | --- |
 | Off | No keys | |
-| Alt + number | <KeyCap>Alt</KeyCap>+<KeyCap>1</KeyCap>–<KeyCap>Alt</KeyCap>+<KeyCap>9</KeyCap> | Yes |
-| After the shortcut key | Double-tap the shortcut key, then <KeyCap>1</KeyCap>–<KeyCap>0</KeyCap> | |
+| Alt + number | Alt+1–Alt+9 | Yes |
+| After the shortcut key | Double-tap the shortcut key, then 1–0 | |
 
-The two modes reach different depths. **Alt + number** stops at nine, so a tenth entry has no key. **After the shortcut key** counts the same way the toolbar does, <KeyCap>1</KeyCap> to <KeyCap>9</KeyCap> and then <KeyCap>0</KeyCap> for the tenth, which matters on a CJK candidate strip far more than on the word strip (that one holds at most six). In **Alt + number** mode the strip shows its keys under the words whenever a physical keyboard is attached, which **Typing / Physical keyboard / Show the suggestion numbers** turns off. **After the shortcut key** takes the bare numbers for itself, so the toolbar's tools then rely on the <KeyCap>Ctrl</KeyCap>+number chord.
+The two modes reach different depths. **Alt + number** stops at nine, so a tenth entry has no key. **After the shortcut key** counts the same way the toolbar does, 1 to 9 and then 0 for the tenth, which matters on a CJK candidate strip far more than on the word strip (that one holds at most six). In **Alt + number** mode the strip shows its keys under the words whenever a physical keyboard is attached, which **Typing / Physical keyboard / Show the suggestion numbers** turns off. **After the shortcut key** takes the bare numbers for itself, so the toolbar's tools then rely on the Ctrl+number chord.
 
-The numbers count slots from the left, not the engine's ranking, so with **Typing / Best suggestion in the middle** on the strip still reads 1 2 3 across and <KeyCap>1</KeyCap> commits the leftmost word.
+The numbers count slots from the left, not the engine's ranking, so with **Typing / Best suggestion in the middle** on the strip still reads 1 2 3 across and 1 commits the leftmost word.
 
 ## Driving an open panel
 
 **Typing / Physical keyboard / Arrow keys move a highlight**
 
-Once a tool is open, the arrow keys move a highlighted ring over its search box, category chips or results. Press <KeyCap>Enter</KeyCap> to activate whatever the ring is on. Press <KeyCap>Tab</KeyCap> to cycle between the panel's sections once the ring exists, or <KeyCap>Shift</KeyCap>+<KeyCap>Tab</KeyCap> to go backward. Press <KeyCap>Esc</KeyCap> to close the panel. See [Options](#options) below.
+Once a tool is open, the arrow keys move a highlighted ring over its search box, category chips or results. Press Enter to activate whatever the ring is on. Press Tab to cycle between the panel's sections once the ring exists, or Shift+Tab to go backward. Press Esc to close the panel. See [Options](#options) below.
 
 Not every panel offers the same sections, and a few offer none at all. "Actions" means a panel's command buttons (Replace, Insert, Retry, Send, the mic, the shutter, Restart), which is often the only thing a panel needs a ring for:
 
@@ -136,15 +134,15 @@ A plugin panel is navigable too. Its buttons, toggles, and input boxes are enume
 
 Grammar check is the one panel where an arrow press won't summon the ring. It sits alongside live editing in the field, so the arrows keep moving the caret. Open it with its tool shortcut and the ring is already there.
 
-<KeyCap>Tab</KeyCap> only belongs to the keyboard once the ring is already up: before that, it's still normal field navigation (or terminal completion), so an armed picker never steals it. The same goes for <KeyCap>Enter</KeyCap>: with no ring on screen it keeps its ordinary meaning, running the panel's search or the field's own editor action, instead of being swallowed.
+Tab only belongs to the keyboard once the ring is already up: before that, it's still normal field navigation (or terminal completion), so an armed picker never steals it. The same goes for Enter: with no ring on screen it keeps its ordinary meaning, running the panel's search or the field's own editor action, instead of being swallowed.
 
 ## What always reaches the app
 
-WM Keyboard doesn't reimplement the app's editing shortcuts. Any <KeyCap>Ctrl</KeyCap> or <KeyCap>Meta</KeyCap> combination (copy, paste, undo, save, whatever the app binds it to) is passed straight through, whether or not **Process the physical keys** is on. <KeyCap>AltGr</KeyCap> is the one combination that looks like a shortcut but isn't: it arrives as Ctrl+Alt held together, so it falls through to the normal character path instead (a German keyboard's AltGr+Q still types "@").
+WM Keyboard doesn't reimplement the app's editing shortcuts. Any Ctrl or Meta combination (copy, paste, undo, save, whatever the app binds it to) is passed straight through, whether or not **Process the physical keys** is on. AltGr is the one combination that looks like a shortcut but isn't: it arrives as Ctrl+Alt held together, so it falls through to the normal character path instead (a German keyboard's AltGr+Q still types "@").
 
-Three settings are the exceptions, and each says so on its own row. **Ctrl + number opens a toolbar tool** claims <KeyCap>Ctrl</KeyCap>+<KeyCap>1</KeyCap> through <KeyCap>Ctrl</KeyCap>+<KeyCap>0</KeyCap>, on by default. **Ctrl+Space changes the language** claims <KeyCap>Ctrl</KeyCap>+<KeyCap>Space</KeyCap> and <KeyCap>Ctrl</KeyCap>+<KeyCap>Shift</KeyCap>+<KeyCap>Space</KeyCap>, on by default, and only while you have two or more layouts enabled. **macOS shortcuts** claims the Command and Option chords in the table above, off by default. Nothing else is intercepted.
+Three settings are the exceptions, and each says so on its own row. **Ctrl + number opens a toolbar tool** claims Ctrl+1 through Ctrl+0, on by default. **Ctrl+Space changes the language** claims Ctrl+Space and Ctrl+Shift+Space, on by default, and only while you have two or more layouts enabled. **macOS shortcuts** claims the Command and Option chords in the table above, off by default. Nothing else is intercepted.
 
-The physical-key behavior WM Keyboard adds on top is all on this page: the leader and its picker, <KeyCap>Esc</KeyCap> closing an open panel, the focus ring, and the suggestion hotkeys. They work regardless of the **Process the physical keys** toggle, since none of them touch typed text. That toggle only governs typing itself. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for what typing on a physical keyboard does and doesn't intercept.
+The physical-key behavior WM Keyboard adds on top is all on this page: the leader and its picker, Esc closing an open panel, the focus ring, and the suggestion hotkeys. They work regardless of the **Process the physical keys** toggle, since none of them touch typed text. That toggle only governs typing itself. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for what typing on a physical keyboard does and doesn't intercept.
 
 ## Options
 
@@ -182,7 +180,7 @@ With **Volume keys move the cursor** on, volume down and up move the text cursor
 - **Process the physical keys only governs typed characters.** Turning it off stops physical keys from running through autocorrect and suggestions, but the leader, tool shortcuts, panel navigation and Esc keep working regardless.
 - **A letter can only ever open one tool.** Capturing a letter that's already bound offers to reassign it: the other tool loses that letter the moment you confirm, so two tools can never share one. A capture takes a digit too, not only a letter, and an X on the row unbinds a tool without opening the dialog.
 - **A tool you've turned off in Tools keeps its letter, but the letter does nothing.** The row in the shortcuts list still shows the binding, labeled "This tool is off in Tools," and pressing it from the picker just vibrates instead of opening anything. The letter also drops off the cheat sheet while the tool stays disabled. A tool whose API key is missing counts as off the same way.
-- **No edition split for the mechanism itself.** The leader, the default 25-letter table and panel navigation work identically on full and lite builds. Only the five tools gated to <Flavor edition="full" /> (handwriting, the three scanners, and grammar checking) are absent from the picker on lite, the same as everywhere else in the app.
+- **No edition split for the mechanism itself.** The leader, the default 25-letter table and panel navigation work identically on full and lite builds. Only the five tools gated to  (handwriting, the three scanners, and grammar checking) are absent from the picker on lite, the same as everywhere else in the app.
 - **Presence detection is automatic.** WM Keyboard notices a physical keyboard attaching and detaching through the system's own configuration; nothing here needs to be told which mode it's in.
 
 For the full explanation of every setting on this page, plus what typing itself does and doesn't do on a physical keyboard, see [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards). For the toolbar setting that hides the key grid whenever a keyboard is attached, see [Appearance settings](/wasi-master/wmkeyboard/wiki/Appearance).

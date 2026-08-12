@@ -1,9 +1,7 @@
 
 The theme editor is where a single custom theme gets built: every color, the key shape, optional gradients, corner-radius overrides, and a live-animated background if you want one. Every field here applies and saves the instant you touch it. There's no separate save step.
 
-
-  ![The theme editor, with the live preview pinned above the color and shape controls.](assets/screens/themes/editor-live-preview.webp)
-
+![The theme editor, with the live preview pinned above the color and shape controls.](assets/screens/themes/editor-live-preview.webp)
 
 ## Creating a theme
 
@@ -27,9 +25,7 @@ A theme starts as one look, and the row is just the one chip until you press Add
 
 At the top of the editor, a **Dark theme** switch and a row of swatches let you regenerate every color at once from a single seed:
 
-
-  ![Start from a color: the Dark theme switch and seed swatch row.](assets/screens/themes/editor-seed-swatches.webp)
-
+![Start from a color: the Dark theme switch and seed swatch row.](assets/screens/themes/editor-seed-swatches.webp)
 
 Tapping a swatch, or flipping Dark theme, recomputes the board, key, accent, and popup colors from that seed and shade. It preserves everything that isn't seed-derived, so a reseed doesn't erase work you've done elsewhere in the editor. Your background image and its opacity/blur, both gradients, the key shape, the key border color and width, the gesture-trail color, all three corner-radius overrides, and the animation type and speed all carry over untouched. Anything you hand-picked that *is* seed-derived (a manually recolored key-text or popup color, say) gets overwritten, since there's no way to tell "kept the default" apart from "picked to match."
 
@@ -158,9 +154,7 @@ Any row left on Auto shows an "Automatic" label under its name instead of a fixe
 
 Both **Board** and **Keys** can carry an optional gradient, painted over their solid color and toggled on with a switch next to each. Turning one on seeds it with a sensible default that you can then reshape. The board gradient starts as a 135° linear blend from Background to Accent, and the key gradient as a subtle 90° white sheen.
 
-
-  ![A board gradient turned on: type, angle, and color-stop controls.](assets/screens/themes/editor-gradient.webp)
-
+![A board gradient turned on: type, angle, and color-stop controls.](assets/screens/themes/editor-gradient.webp)
 
 - **Type**: Linear, Radial, or Sweep.
 - **Angle**: 0–360°, shown for Linear and Sweep only (Radial ignores it).
@@ -170,9 +164,7 @@ Both **Board** and **Keys** can carry an optional gradient, painted over their s
 
 Off by default, so keys everywhere follow the global sliders (two under Appearance, one under Key press). Turning on **Corner radii for this theme** seeds three independent sliders for this theme alone, each starting at whatever its global counterpart is set to:
 
-
-  ![Corner radii for this theme, with the Key, Popup, and Tool circle sliders.](assets/screens/themes/editor-corners-animation.webp)
-
+![Corner radii for this theme, with the Key, Popup, and Tool circle sliders.](assets/screens/themes/editor-corners-animation.webp)
 
 - **Key corner radius**: 0–28dp, seeded from the global Key corner radius slider (default 8dp) when you turn the switch on.
 - **Popup corner radius**: 0–40dp, seeded from the global **Popup corner radius** slider under **Key press** (default 12dp).
@@ -213,9 +205,7 @@ There's no Save or Apply button anywhere in this screen: every field write goes 
 
 **Deleting** a custom theme is a gallery action too: tap the trash icon on its card. A confirmation dialog asks "Delete this theme?" with a note that it will be removed permanently. The theme's image files (background, textures, stickers, particles) are not deleted with it. A housekeeping pass clears them once nothing in any theme still points at them, and only after they have been unreferenced for a day, because looks in the same family share their files:
 
-
-  ![Deleting a custom theme asks for confirmation before removing it.](assets/screens/themes/editor-delete-confirm.webp)
-
+![Deleting a custom theme asks for confirmation before removing it.](assets/screens/themes/editor-delete-confirm.webp)
 
 Delete isn't offered for built-in themes or for the Default theme, only for themes in Your themes. Export is offered on built-in cards as well, so you can hand someone a copy of one as a file; only the Default card has no export button, since it's generated live rather than stored.
 

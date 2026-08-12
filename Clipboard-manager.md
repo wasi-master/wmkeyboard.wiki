@@ -2,12 +2,10 @@
 The clipboard tool keeps a running history of what you copy: text, images, files and more. A paste from ten minutes ago is still one tap away instead of gone the moment you copy something new. On a phone it's one of only three tools pinned to the toolbar out of the box, alongside Emoji and Settings. A tablet starts wider, because three icons across a twelve-inch bar is mostly empty space. A small tablet pins five (Emoji, GIF, Clipboard, Voice, Settings) and a large one pins seven, those five plus Translate and Text edit. Clipboard is in all three sets.
 
 
-  
-
 
 ## Opening the panel
 
-Tap **Clipboard** on the toolbar. If you unpinned it, open the toolbox and tap it there. See [the toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for how pinning works. On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>C</KeyCap>.
+Tap **Clipboard** on the toolbar. If you unpinned it, open the toolbox and tap it there. See [the toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for how pinning works. On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap Ctrl, then press C.
 
 Cards lay out in a staggered two-column grid rather than a fixed one, so a short text clip doesn't get stretched to match a tall image beside it. Pinned clips sort first by default ([flip that](#options) to put them last instead). Tap any card to insert it. Copying the same content again moves the existing card back to the top rather than adding a duplicate.
 
@@ -15,8 +13,6 @@ Every card carries two small circles along its bottom edge: a pin and a delete. 
 
 To see a clip's info popup instead, press and hold its card. The popup gives the time it was copied, its type and size, and (if [source tracking](#options) is on) the app it came from. An image clip gets one extra line there: **Send as sticker**, which runs the picture through the sticker processor before it goes.
 
-
-  
 
 
 ## What gets captured
@@ -31,8 +27,6 @@ Clips are stored under seven kinds. The panel groups them like this:
 - **Files and videos**: not copied. Only the file's URI, name, MIME type and size are kept, so copying a multi-gigabyte video costs nothing. A video card even shows a frame grabbed from the very start of the clip instead of a blank icon. Copying several files or a whole folder at once keeps up to 20 items from that one copy.
 - **Folders**: a reference, same as files. A folder can't be attached to anything, so tapping its card types the folder's name into the field and hands the folder's URI back to the system clipboard for a file manager to use.
 
-
-  
 
 
 ### Pasting rich media
@@ -54,8 +48,6 @@ Matching is a case-insensitive substring search, and it reaches past a clip's ow
 Turn on entity detection and the panel scans your recent clips for one-time codes, phone numbers and links. Each one becomes a dashed-outline chip above the history grid, so the six digits inside a verification text are one tap away rather than a copy-select-paste. Tapping a chip pastes just that fragment and leaves the full clip in place. Press and hold a chip to see it highlighted inside the message it came from.
 
 
-  
-
 
 Detection is conservative on purpose. A 4-digit year is never mistaken for a code, and a run of digits after a currency symbol or a `#` is never mistaken for a phone number. Google's `G-123456` verification prefix is stripped, so only the code itself pastes. Pulling a fragment out of a longer message is the panel's job alone. The suggestion strip only ever offers a copied code when the clip *is* the bare code and the field you are in asks for digits, which is the **Suggest copied codes in code boxes** rule under [Options](#options).
 
@@ -73,7 +65,7 @@ The clipboard tool treats a copied password or code as sensitive in two independ
 
 A hidden clip shows as a row of dots and a character count in the panel, and it's never revealable there. It's also left out of the strip's paste chip, the entity strip and the settings backup. It expires on its own timer, independent of the ordinary history expiry above and not capped by it. Pinning a sensitive clip overrides all of that, the same as pinning anything else.
 
-**At paste time**, turn on forgetting after a password paste. The clip is then deleted from history the moment you paste into a password field, and from the system clipboard too if that still holds exactly what you pasted. Every paste route fires it: a tap on a card, the strip's paste chip, a pasted entity chip, a long-pressed <KeyCap>V</KeyCap>, the text-editing panel's Paste, and a hardware <KeyCap>Ctrl</KeyCap>+<KeyCap>V</KeyCap>. So the rest of an SMS can't sit on the clipboard after you've pasted only its code.
+**At paste time**, turn on forgetting after a password paste. The clip is then deleted from history the moment you paste into a password field, and from the system clipboard too if that still holds exactly what you pasted. Every paste route fires it: a tap on a card, the strip's paste chip, a pasted entity chip, a long-pressed V, the text-editing panel's Paste, and a hardware Ctrl+V. So the rest of an SMS can't sit on the clipboard after you've pasted only its code.
 
 <details>
 <summary><b>Note</b></summary>
@@ -86,9 +78,7 @@ The clipboard is already out of reach while the lock screen is showing, and no s
 
 **Tools / Clipboard**
 
-
-  ![Clipboard settings: the History group and, below it, Passwords and codes.](assets/screens/tools/clipboard-settings.webp)
-
+![Clipboard settings: the History group and, below it, Passwords and codes.](assets/screens/tools/clipboard-settings.webp)
 
 **History**, in the order the rows appear:
 
@@ -127,5 +117,5 @@ The whole-app [config backup](/wasi-master/wmkeyboard/wiki/Privacy-&-security-â€
 - Ships the same way in the full and lite editions. Nothing about this tool is edition-gated.
 - Link previews make a direct, unauthenticated request to whichever site you copied a link from, not through any of the app's own network services. Turn that setting on and the site sees a request from your device the moment you open the panel with a fresh link in history.
 - A file or folder clip is only as good as the URI permission grant behind it. If that's lapsed by the time you tap it (the source app cleared its cache, for instance), pasting puts the URI back on the system clipboard with an explanatory toast rather than failing silently.
-- "Pop-up when you copy" appears in this same screen's History group but is actually a [feedback](/wasi-master/wmkeyboard/wiki/Sound-&-vibration) setting. It's about the keyboard's own copy shortcuts (<KeyCap>A</KeyCap>/<KeyCap>C</KeyCap>/<KeyCap>V</KeyCap>/<KeyCap>X</KeyCap> and the text-editing panel's copy button), not clipboard history. It only fires in fields that give no copy feedback of their own, and it's off by default.
+- "Pop-up when you copy" appears in this same screen's History group but is actually a [feedback](/wasi-master/wmkeyboard/wiki/Sound-&-vibration) setting. It's about the keyboard's own copy shortcuts (A/C/V/X and the text-editing panel's copy button), not clipboard history. It only fires in fields that give no copy feedback of their own, and it's off by default.
 - Pausing capture while [incognito](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields) is on is a separate Incognito setting, not part of this screen.

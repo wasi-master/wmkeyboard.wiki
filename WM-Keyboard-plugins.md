@@ -20,16 +20,14 @@ That is a complete plugin, minus its `plugin.json`.
 
 ## Start here
 
-
-	- [**Getting started**](/wasi-master/wmkeyboard/wiki/Writing-your-first-plugin)
+- [**Getting started**](/wasi-master/wmkeyboard/wiki/Writing-your-first-plugin)
   Build a working cipher tool from an empty folder. Assumes you have never written Lua.
-	- [**API reference**](/wasi-master/wmkeyboard/wiki/Plugin-API-reference)
+- [**API reference**](/wasi-master/wmkeyboard/wiki/Plugin-API-reference)
   The manifest, every widget, every event, every wm.* function, and every limit.
-	- [**Permissions**](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions)
+- [**Permissions**](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions)
   The one thing a plugin can ask for, and the many it cannot.
-	- [**Security**](/wasi-master/wmkeyboard/wiki/The-plugin-sandbox)
+- [**Security**](/wasi-master/wmkeyboard/wiki/The-plugin-sandbox)
   What the sandbox does, what it leaves out on purpose, and where the limits really are.
-
 
 ## What a plugin can do
 

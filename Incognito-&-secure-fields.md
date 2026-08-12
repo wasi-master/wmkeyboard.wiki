@@ -5,8 +5,6 @@ declared outright by the app you're typing into. They pause different things,
 so it's worth keeping them apart.
 
 
-  
-
 
 ## Turning incognito on
 
@@ -100,9 +98,7 @@ password boxes, visible-password fields and PIN-style number fields alike.
 Detection needs no permission and no guessing, because it reads straight off
 the field's declared input type.
 
-
-  ![A password field: no suggestion strip, no smart chips.](assets/screens/privacy/secure-field-no-suggestions.webp)
-
+![A password field: no suggestion strip, no smart chips.](assets/screens/privacy/secure-field-no-suggestions.webp)
 
 A secure field switches off, for as long as it has focus:
 
@@ -149,13 +145,11 @@ reveal-in-place. Pinning one overrides all of that, because pinning is an
 explicit "keep this."
 
 
-  
-
 
 **Pasting** is the other half, and it ignores the sensitivity detection
 above entirely. Paste anything into a password field (from the clipboard
-panel, the paste chip, hold-<KeyCap>V</KeyCap>, or
-<KeyCap>Ctrl</KeyCap>+<KeyCap>V</KeyCap>)
+panel, the paste chip, hold-V, or
+Ctrl+V)
 and the keyboard deletes that entry from history *and* clears the system
 clipboard behind it. Nothing is left sitting there for every other app on
 the device to read. This only fires for pastes the keyboard itself makes, so
@@ -165,9 +159,7 @@ controlled by **Forget after you paste a password**, on by default, under
 the rest of clipboard history rather than beside the sensitive-clip options
 below.
 
-
-  ![Passwords & codes: sensitive-clip handling and the paste-time purge, both on by default.](assets/screens/privacy/clipboard-settings-passwords.webp)
-
+![Passwords & codes: sensitive-clip handling and the paste-time purge, both on by default.](assets/screens/privacy/clipboard-settings-passwords.webp)
 
 Neither of these depends on incognito being on. They run any time the
 clipboard tool is enabled. And regardless of all of the above, nothing is

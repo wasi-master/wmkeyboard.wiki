@@ -1,9 +1,7 @@
 
 "Instruments" is this site's name for five small utility tools that Settings groups together as "Utilities," alongside [Calendar](/wasi-master/wmkeyboard/wiki/Calendar): **Flashlight**, **Compass**, **Bubble level**, **Moon phase** and **Weather**. None of them makes you leave the keyboard to check something. Four open as a panel that replaces the key rows. Flashlight is the odd one out, a single tap with no panel at all.
 
-
-  ![The Utilities group under Settings → Tools: Flashlight, Compass, Bubble level, Calendar, Weather and Moon phase.](assets/screens/tools/instruments-settings-utilities-group.webp)
-
+![The Utilities group under Settings → Tools: Flashlight, Compass, Bubble level, Calendar, Weather and Moon phase.](assets/screens/tools/instruments-settings-utilities-group.webp)
 
 Open any of the five from the toolbar if you've pinned it, or from the toolbox. None ships pinned by default, and none is in the onboarding wizard's Recommended set, so the first time you want one you'll probably find it in the toolbox. Weather is the one the "show me everything" answer does turn on, next to Calendar. The toolbox doesn't label a "Utilities" section the way Settings does, and it doesn't keep the five together either. Flashlight, Compass, Bubble level and Moon phase sit as a block near the end of the default ranking, after the scanners and the camera and just before the one-tap cursor moves. Weather is much earlier, right after Calendar in the everyday run.
 
@@ -15,8 +13,6 @@ Tapping **Flashlight** turns the device's torch on or off immediately. There's n
 
 The toolbox tile mirrors the torch's real state. Flip the torch on from the system quick-settings tile instead of the keyboard and the Flashlight tile lights up to match. Turning it off from either place turns it off in both.
 
-
-  
 
 
 ### Options
@@ -32,8 +28,6 @@ The toolbox tile mirrors the torch's real state. Flip the torch on from the syst
 Turn on **Show the qibla** and a 🕋 marker rides the rose, pointing toward the Kaaba. The compass has no location field of its own. It reuses whatever location you've already saved in the [Weather](#weather) tool's settings, and without one saved the panel prints "Qibla needs a saved location. Save one in the settings of the weather tool." instead of a bearing. Everything is calculated on-device from that saved latitude and longitude. The compass itself never touches the network.
 
 
-  
-
 
 ### Options
 
@@ -46,8 +40,6 @@ Turn on **Show the qibla** and a 🕋 marker rides the rose, pointing toward the
 
 **Bubble level** turns the accelerometer, or the gravity sensor on a device that has one, into three gauges at once. A circular bullseye bubble combines pitch and roll, and a vertical and a horizontal tube vial each track one axis alone. The bullseye turns accent-colored once both pitch and roll are within about a degree of flat. Each tube vial turns accent-colored independently on its own single-axis threshold, so a vial can read level a moment before or after the bullseye agrees.
 
-
-  
 
 
 ### Options
@@ -63,8 +55,6 @@ Turn on **Show the qibla** and a 🕋 marker rides the rose, pointing toward the
 The panel shows a painted lit/dark disc, one of eight phase names (New moon, Waxing crescent, First quarter, Waxing gibbous, Full moon, Waning gibbous, Last quarter, Waning crescent), the percentage illuminated, how many days into the roughly 30-day cycle you are, and the dates of the next full and new moon.
 
 
-  
-
 
 ### Options
 
@@ -79,8 +69,6 @@ The panel shows a painted lit/dark disc, one of eight phase names (New moon, Wax
 A fetched result is reused for as long as **How often to check** says, 15 minutes out of the box, so reopening the panel is usually instant. A refresh button in the panel forces a new request. Until you save a location the panel shows a prompt with an **Open settings** shortcut instead of any weather data. If a fetch fails it shows a retry button rather than stale numbers.
 
 
-  
-
 
 Once a location is set, the panel shows an emoji and short description for the current conditions, the place name with today's high and low, and a wrapping grid of stats. Feels-like temperature, humidity, and wind speed with an 8-point cardinal direction always appear. Rain chance, cloud cover, pressure, UV index, sunrise and sunset each appear only when Open-Meteo's response actually includes them.
 
@@ -88,9 +76,7 @@ Once a location is set, the panel shows an emoji and short description for the c
 
 **Tools / Weather**
 
-
-  ![Weather's settings: a location search or coordinate entry, and the Fahrenheit toggle.](assets/screens/tools/weather-options-location.webp)
-
+![Weather's settings: a location search or coordinate entry, and the Fahrenheit toggle.](assets/screens/tools/weather-options-location.webp)
 
 - **Location**: unset by default. It opens a dialog with a search field, backed by Open-Meteo's geocoding API, plus manual latitude and longitude fields if you'd rather skip the search.
 - **Fahrenheit**: off by default, so temperatures show in Celsius until you turn this on. It moves the current, feels-like, and day's high and low temperatures. **Wind speed follows this switch too**: km/h with Celsius, mph with Fahrenheit. Pressure stays in hPa, which has no second unit here.
@@ -100,7 +86,7 @@ Those three rows are the whole screen. The settings screen carries its own priva
 
 ## Details & edge cases
 
-- **None have a default hardware-keyboard letter.** Tools such as web search (<KeyCap>W</KeyCap>) and dictionary (<KeyCap>D</KeyCap>) ship with a leader-key letter, and none of these five do. Reach them through the toolbox shortcut (double-tap <KeyCap>Ctrl</KeyCap>, then <KeyCap>T</KeyCap>) or [rebind a letter to one yourself](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).
+- **None have a default hardware-keyboard letter.** Tools such as web search (W) and dictionary (D) ship with a leader-key letter, and none of these five do. Reach them through the toolbox shortcut (double-tap Ctrl, then T) or [rebind a letter to one yourself](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).
 - **Four keep working before your first unlock. Weather doesn't.** Flashlight, Compass, Bubble level and Moon phase are all direct-boot safe. They're pure sensor readings or arithmetic, so they work right after a restart, before you've entered your PIN or pattern for the first time. Weather is the exception: it needs network access and reads a location saved in credential-encrypted storage, and neither is available until you unlock.
 - **Every tool here has more than a bare switch.** Each of the five gets a "Tune" icon in **Tools**, meaning it has real options beyond the shared Enabled toggle. None of them is one of the toggle-only tools on that screen.
 - **Colored tool icons** under **Tools** is on out of the box, so each of these five already wears its own accent color in the toolbox and in the Tools list itself. The pinned toolbar row keeps the theme's plain icon color regardless, same as every other tool.

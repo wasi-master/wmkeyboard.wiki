@@ -3,27 +3,23 @@ WM Keyboard is an ordinary Gradle/AGP Android project. There's no bootstrap scri
 
 ## Setting up your toolchain
 
-<Steps>
-
 1. **Install a JDK.** JDK 17 or newer is enough to launch the `gradlew` script. Gradle then runs on a JDK 21 toolchain, which it downloads from [Foojay](https://foojay.io/) on your first build, per `gradle/gradle-daemon-jvm.properties`. You do not have to install JDK 21 yourself.
 
 2. **Install the Android SDK** with `compileSdk` **36.1** available. AGP asks for it as `release(36) { minorApiLevel = 1 }`, so platform 36 on its own is not enough. Android Studio's SDK Manager handles this, or use `sdkmanager` on the command line. `minSdk` is 24 (Android 7.0). `targetSdk` is 36.
 
 3. **Clone the repo and build.**
 
-   ```sh
-   git clone <repo-url>
-   cd WMKeyboard
-   ./gradlew assembleFullDebug
-   ```
+```sh
+git clone <repo-url>
+cd WMKeyboard
+./gradlew assembleFullDebug
+```
 
-   The first run downloads the Gradle 9.5 distribution, the JDK 21 toolchain and every Maven dependency. Budget a few minutes and a good connection. Later builds are incremental.
+The first run downloads the Gradle 9.5 distribution, the JDK 21 toolchain and every Maven dependency. Budget a few minutes and a good connection. Later builds are incremental.
 
 4. **Install the APK.** Run `adb install app/build/outputs/apk/full/debug/app-full-debug.apk`. A default debug build is a single APK restricted to `arm64-v8a` by `ndk.abiFilters`. ABI-suffixed filenames like `app-full-arm64-v8a-release.apk` only appear when `-Pwmkb.splitApks=true` turns on `splits.abi`, which is what the release workflow does.
 
 5. **Turn the keyboard on.** Open the app. Follow the setup card to enable WM Keyboard as a system input method. See [installation](/wasi-master/wmkeyboard/wiki/Installation) and [initial setup](/wasi-master/wmkeyboard/wiki/Enable-the-keyboard) for the in-app side of this.
-
-</Steps>
 
 <details>
 <summary><b>JDK 21 runs Gradle, not your code</b></summary>
@@ -45,7 +41,7 @@ See [full vs. lite](/wasi-master/wmkeyboard/wiki/Full-vs-Lite) for what this mea
 
 ## Rebuilding the native grammar engine
 
-<Flavor edition="full" />: the grammar checker's native library only ships in full builds.
+: the grammar checker's native library only ships in full builds.
 
 The grammar tool's linter is a Rust `cdylib` (`native/harper-jni/`) that wraps [Harper](https://github.com/automattic/harper)'s `harper-core` behind a small JNI surface. `core/intelligence/src/main/java/com/wasimaster/wmkeyboard/core/grammar/HarperNative.kt` is the Kotlin entry point. The prebuilt `.so` files are committed under `core/intelligence/src/full/jniLibs/<abi>/`, so **a normal `assembleFullDebug` never touches Rust or the NDK.** Rebuild the library only if you edit `native/harper-jni/src/lib.rs` or bump the `harper-core` version:
 
@@ -73,7 +69,7 @@ The same command is in `native/harper-jni/README.md`, along with the JNI contrac
 
 That one task chains every analyzer the project uses: Android Lint (`lintFullDebug`), plus type-resolved detekt for `:app` (both flavors and its unit tests) and for eighteen library modules across `core/*` and `feature/*`. `core/config` is skipped because it has no Kotlin sources. `tools:dictc` is skipped because its build adds `:core:prediction`'s source directory as an extra Kotlin source directory, so analyzing it would report those same files a second time. Detekt also runs a separate `lite` pass for `core/voice`, `core/intelligence` and `feature/ime`, since a bug in a lite-only stub is invisible to the full-flavor run. `core/content` has a lite stub too and no lite pass, so add one there if that file grows.
 
-detekt 1.23's Android integration doesn't register `detekt<Variant>` tasks under AGP 9. A convention plugin (`wmkeyboard.detekt`) hand-registers them instead. Each module gets its own `detektFullDebug`/`detektLiteDebug` task that analyzes only its own sources against its own compile classpath, which avoids the false positives you get from analyzing one module's code against another's classpath.
+detekt 1.23's Android integration doesn't register `detekt` tasks under AGP 9. A convention plugin (`wmkeyboard.detekt`) hand-registers them instead. Each module gets its own `detektFullDebug`/`detektLiteDebug` task that analyzes only its own sources against its own compile classpath, which avoids the false positives you get from analyzing one module's code against another's classpath.
 
 Both analyzers read curated configs rather than defaults. `config/detekt/detekt.yml` builds on detekt's default ruleset, not the more opinionated `allRules`. `config/lint/lint.xml` starts from every Lint check enabled, including the roughly 200 that are off by default, then silences the ones that don't apply to an IME, each with a written reason, and escalates crash-class issues to build-breaking errors. There's no baseline file anywhere in the repo, so `staticAnalysis` is expected to run clean. Treat a new finding as a real regression.
 

@@ -4,7 +4,7 @@ A **sound pack** is a key-press sound with more than one recording in it.
 A plain key sound addon (`type: "sound"`) is one audio file, and for a
 synthesized blip that's exactly right. It can't express what a recording of a
 real keyboard sounds like, though. A real board never makes the same noise
-twice, a <KeyCap>Space</KeyCap> bar with stabilizers under it doesn't sound like
+twice, a Space bar with stabilizers under it doesn't sound like
 a letter key, and a mechanical switch makes a second, quieter noise when your
 finger comes off it. A pack carries all three.
 
@@ -126,10 +126,10 @@ A role is *which kind of key was pressed*. There are five:
 | Role | Which keys |
 | --- | --- |
 | `default` | Everything not listed below: letters, digits, punctuation, emoji. Not written under `roles`; it's the top-level `press` and `release`. |
-| `space` | The <KeyCap>Space</KeyCap> bar. |
-| `enter` | <KeyCap>Enter</KeyCap> and the action key. |
-| `delete` | <KeyCap>⌫</KeyCap>, including its held repeat and the delete-swipe, plus forward delete. |
-| `modifier` | <KeyCap>Shift</KeyCap>, <KeyCap>?123</KeyCap>, <KeyCap>ABC</KeyCap>, the globe, emoji and the rest of the non-typing furniture. |
+| `space` | The Space bar. |
+| `enter` | Enter and the action key. |
+| `delete` | ⌫, including its held repeat and the delete-swipe, plus forward delete. |
+| `modifier` | Shift, ?123, ABC, the globe, emoji and the rest of the non-typing furniture. |
 
 **A role that's absent falls back to the default, per field.** A pack that
 defines only `roles.space.press` still plays its top-level `press` everywhere

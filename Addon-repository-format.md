@@ -16,31 +16,27 @@ starting point.
 
 ## 1. Repository layout
 
-<FileTree>
-
 - wmkeyboard-repo.json required, the manifest at the repo root
 - icon.png optional repo icon
 - README.md optional but recommended
 - themes/
-  - midnight.wmtheme.json
+- midnight.wmtheme.json
 - layouts/
-  - workman-bn.wmlayout.json
+- workman-bn.wmlayout.json
 - dictionaries/
-  - fr.txt
+- fr.txt
 - snippets/
-  - email.wmsnippets.json
+- email.wmsnippets.json
 - stickers/
-  - moments.wmstickers
+- moments.wmstickers
 - icons/
-  - rounded.wmicons
+- rounded.wmicons
 - fonts/
-  - inter.ttf text faces and emoji faces alike
+- inter.ttf text faces and emoji faces alike
 - sounds/
-  - thock.mp3
+- thock.mp3
 - previews/
-  - midnight.png optional screenshots
-
-</FileTree>
+- midnight.png optional screenshots
 
 Folder names are a convention, not a rule. The manifest's `path` fields are what actually locate files.
 
@@ -215,7 +211,7 @@ into your repo.
 | `theme` | `*.wmtheme.json` | One `ThemeSpec` object (the app's theme export). **The only JSON payload with no `format`/`version` envelope**: it is the bare object, so a theme file is identified by its extension rather than a magic tag. Background images travel base64-embedded inside the JSON, so the file is self-contained. Colors are decimal ARGB longs (`0xAARRGGBB`). |
 | `layout` | `*.wmlayout.json` | Envelope `{ "format":"wmkeyboard-layout", "version":1, "layout": { …LayoutSpec… } }`, which is the app's layout export. |
 | `dictionary` | `<langId>.txt` | Plain UTF-8, one entry per line: `word<space>frequency` (frequency optional, default 1). `#` starts a comment. May be gzipped (`.txt.gz`) for transport. |
-| `emoji_keywords` | `<langId>.tsv` | Plain UTF-8, tab-separated, one row per emoji: `emoji<TAB>keyword,keyword,…<TAB>name`. The name column is optional and becomes the emoji's long-press description. `# ` (hash **and space**) starts a comment. A bare `#` does not, because `#️⃣` is an emoji. May be gzipped (`.tsv.gz`) for transport. Packs stack on the bundled English and Bangla keywords rather than replacing them, so search finds an emoji under every language installed for it. `tools/emoji/export_keyword_pack.py` converts CLDR annotations into this format. |
+| `emoji_keywords` | `<langId>.tsv` | Plain UTF-8, tab-separated, one row per emoji: `emojikeyword,keyword,…name`. The name column is optional and becomes the emoji's long-press description. `# ` (hash **and space**) starts a comment. A bare `#` does not, because `#️⃣` is an emoji. May be gzipped (`.tsv.gz`) for transport. Packs stack on the bundled English and Bangla keywords rather than replacing them, so search finds an emoji under every language installed for it. `tools/emoji/export_keyword_pack.py` converts CLDR annotations into this format. |
 | `snippets` | `*.wmsnippets.json` | `{ "format":"wmkeyboard-snippets", "version":1, "snippets":[ { "id":1, "label":"…", "text":"…", "trigger":"…"?, "triggerPattern":"…"?, "triggerWords":3?, "confirm":true? }, … ] }`. Ids are reassigned on import. `trigger` is one exact word. `triggerPattern` is an anchored regular expression over the last `triggerWords` words before the cursor (default 3, max 8), whose captures reach `text` as `$1`…`$9`. See [Snippets](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion). A snippet carrying both keeps the word. `confirm` makes the trigger offer itself as a suggestion-bar chip instead of rewriting what the user typed, which is what a pack of canned replies should do. See [Ask before it expands](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion). `triggerPattern`, `triggerWords` and `confirm` are written only when set, so a pack of plain snippets looks exactly as it always did. |
 | `stickers` | `*.wmstickers` | ZIP archive containing a `pack.json` envelope (`"format":"wmkeyboard-stickers"`, `"version":1`, `pack` metadata with its `stickers[]`) and the image files under `stickers/`. See [Sticker packs](#sticker-packs). |
 | `icon_pack` | `*.wmicons` | ZIP archive containing a `pack.json` envelope (`"format":"wmkeyboard-icons"`, `"version":1`, `pack` metadata) and one SVG per replaced icon under `icons/`, named for its slot. See [Icon packs](#icon-packs). |
@@ -227,13 +223,9 @@ into your repo.
 
 ### Plugins
 
-<FileTree>
-
 - cipher.wmplugin a ZIP, renamed
-  - plugin.json
-  - main.lua
-
-</FileTree>
+- plugin.json
+- main.lua
 
 ```json title="plugin.json"
 {
@@ -273,14 +265,10 @@ rebuilds do not churn the index.
 
 ### Sticker packs
 
-<FileTree>
-
 - mypack.wmstickers a ZIP, renamed
-  - pack.json
-  - stickers/
-    - airplane.png one file per sticker
-
-</FileTree>
+- pack.json
+- stickers/
+- airplane.png one file per sticker
 
 ```json title="pack.json"
 {
@@ -323,14 +311,10 @@ informational and import ignores them. Both are optional in a hand-built pack.
 
 ### Icon packs
 
-<FileTree>
-
 - mypack.wmicons a ZIP, renamed
-  - pack.json
-  - icons/
-    - tool.clipboard.svg one file per replaced slot
-
-</FileTree>
+- pack.json
+- icons/
+- tool.clipboard.svg one file per replaced slot
 
 ```json title="pack.json"
 {
@@ -430,27 +414,23 @@ taps Install. That tap is also what adds the repository to their list.
 
 ## 8. Publishing checklist
 
-<Steps>
-
 1. Put `wmkeyboard-repo.json` at the repo root. List every addon in it.
 
 2. Add the payload files. Set each `path`.
 
 3. Optionally fill `sha256` and `sizeBytes`. **Neither is required, except that
-   a `plugin` entry must carry a `sha256`.** A manifest without them is
-   otherwise valid, and its addons install normally, marked unverified. Do
-   not compute them by hand. Run `python3 tools/build_index.py` (in the
-   [sample repo](https://github.com/wasi-master/wmkeyboard-addon-repository/blob/main/tools/build_index.py))
-   after every payload change, and it keeps them current.
+a `plugin` entry must carry a `sha256`.** A manifest without them is
+otherwise valid, and its addons install normally, marked unverified. Do
+not compute them by hand. Run `python3 tools/build_index.py` (in the
+[sample repo](https://github.com/wasi-master/wmkeyboard-addon-repository/blob/main/tools/build_index.py))
+after every payload change, and it keeps them current.
 
 4. State a licence on every addon. Set `license`, and `licenseFile` when you
-   have the text.
+have the text.
 
 5. Validate the repository with `python3 tools/validate.py`. It runs the JSON
-   Schema, plus the file-existence and checksum checks a schema can't express.
+Schema, plus the file-existence and checksum checks a schema can't express.
 
 6. Push to a public `https` host. Share the repo URL.
-
-</Steps>
 
 See also: [Client design](/wasi-master/wmkeyboard/wiki/Addon-repositories-client-handling-design) for how the app fetches, resolves and installs these.

@@ -2,8 +2,6 @@
 The GIF tool searches Klipy and GIPHY from a panel inside the keyboard, then sends the result straight into the field you're typing in. No switching apps, no copy-paste. It needs a free API key from at least one provider before it can search anything.
 
 
-  
-
 
 ## Searching for a GIF
 
@@ -26,8 +24,6 @@ Tap a result and it downloads and lands in the field in one step. There's no sep
 Animated GIFs can never actually become stickers. Android has no animated-WebP encoder, so a GIF-format result keeps sending as a plain image no matter what `Send GIFs as` is set to. Only sources that already provide WebP can take the Sticker path.
 
 
-  
-
 
 ## Long-pressing a result
 
@@ -40,8 +36,6 @@ Back (or tapping outside the menu) closes it without doing anything.
 
 Saving to a pack is sticker-only, since a GIF can't become one. That row shows on the [sticker panel's](/wasi-master/wmkeyboard/wiki/Stickers) version of this menu, not here.
 
-
-  
 
 
 ## Options

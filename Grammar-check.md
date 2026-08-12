@@ -1,8 +1,6 @@
 
-Grammar check runs your writing past Harper, the same open-source engine behind `harper-ls`, and surfaces fixable issues right above the keys as you type. <Flavor edition="full" /> Everything happens on-device. Nothing you type leaves the phone to get checked.
+Grammar check runs your writing past Harper, the same open-source engine behind `harper-ls`, and surfaces fixable issues right above the keys as you type.  Everything happens on-device. Nothing you type leaves the phone to get checked.
 
-
-  
 
 
 ## What it catches
@@ -21,8 +19,6 @@ Each issue also lints against a specific English dialect: **American** (the defa
 Open **Grammar check** from the toolbox to check whatever's in the field you're writing in. It isn't pinned to the toolbar by default, but two built-in [keyboard modes](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) (**Chat** and **Writing**) promote it to the front of the toolbox, since it's one of the first things worth reaching for in either.
 
 
-  
-
 
 The panel sits in a fixed strip above the key rows rather than covering them, so you can fix an issue by editing the text directly just as easily as by tapping a fix chip. Open the panel and it checks the field's current text immediately, with no wait. After that, edits re-check after a short pause (see [Fully offline](#fully-offline-in-process) below).
 
@@ -34,8 +30,6 @@ Each issue is a card: a colored dot and category label, the flagged text struck 
 - **Tap "Fix all"**, shown whenever at least one issue has a suggestion, to apply every issue's top fix in one go. Fixes go in back to front, so earlier issues don't shift the ones after them. An issue whose span overlaps one already fixed is skipped rather than risk mangling the text.
 - **Tap the dialect chip** in the header to switch American/British/Canadian/Australian on the fly. The same text re-checks immediately under the new dialect.
 
-
-  
 
 
 If nothing's flagged, the panel says so. If the field is empty, it invites you to type or to open a field with text in it.
@@ -57,9 +51,7 @@ The very first check after opening the panel can take a beat longer, since build
 
 **Tools / Grammar check**
 
-
-  ![The Grammar check settings screen: dialect, re-check delay, and the system-wide group.](assets/screens/smart/grammar-settings.webp)
-
+![The Grammar check settings screen: dialect, re-check delay, and the system-wide group.](assets/screens/smart/grammar-settings.webp)
 
 | Setting | Default | Range/options |
 | --- | --- | --- |

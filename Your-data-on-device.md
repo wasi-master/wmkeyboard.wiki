@@ -1,9 +1,7 @@
 
 Everything WM Keyboard remembers about you goes into the app's own private storage on this phone. That means words you've typed, things you've copied, and dictionaries you chose to download. None of it syncs anywhere unless you turn on a backup yourself, which has a page of its own: see [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore).
 
-
-  ![The Privacy screen: on-device learning toggles above, the Clear learned words button below.](assets/screens/privacy/on-device-learning-toggles.webp)
-
+![The Privacy screen: on-device learning toggles above, the Clear learned words button below.](assets/screens/privacy/on-device-learning-toggles.webp)
 
 ## What's stored, and where
 
@@ -21,7 +19,7 @@ Everything below lives under the app's private storage. No other app can read th
 | What you sent the AI tool and what it answered | `ai/history.json` | Only if you turn [AI history](/wasi-master/wmkeyboard/wiki/AI-tools) on; it's off by default |
 | Every keyboard setting | A DataStore file, `keyboard_settings.preferences_pb` | You choose these yourself |
 | Downloaded wordlists, CJK dictionaries and emoji-keyword packs | `dict/`, `cjk_dicts/`, `emoji_dict/` | You download these yourself, per language |
-| Downloaded offline AI and speech models <Flavor edition="full" /> | `models/`, `whisper/` | You download these yourself |
+| Downloaded offline AI and speech models  | `models/`, `whisper/` | You download these yourself |
 | The addon repositories you added, and a record of what you installed from them | `addons/` | You add these yourself |
 | Installed addons themselves | wherever that kind of thing normally lives: `fonts/`, `keysounds/`, `iconpacks/`, `plugins/`, `stickers/`, and the settings file for themes and layouts | You install these yourself |
 | Your sticker packs, plus the photos you cut them out of and how you edited each one | `stickers/<pack>/` and `stickers/.originals/` | You add these yourself, from your gallery or from search results |
@@ -52,9 +50,7 @@ Open **Privacy**. Tap **Delete the learned words**. A dialog lists what goes and
 
 Confirming deletes five files: your word and word-pair history, your emoji-usage history, your autocorrect revert memory, your Chinese/Japanese/Cantonese pick history, and the language-mix tracker. Your personal dictionary goes with the first of those, because words you add by hand live in the same file, and the dialog says so. Your snippets and your imported word lists stay.
 
-
-  ![The Learned words row, under Privacy → Your data.](assets/screens/privacy/clear-learned-words-button.webp)
-
+![The Learned words row, under Privacy → Your data.](assets/screens/privacy/clear-learned-words-button.webp)
 
 Beyond that one bulk action, clearing works two ways: per-item where the data lives, and per-category on the storage screen.
 

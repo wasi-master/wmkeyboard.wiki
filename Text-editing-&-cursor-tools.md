@@ -2,22 +2,20 @@
 Fixing a typo three lines up, selecting a whole paragraph, or nudging the cursor one character at a time is fiddly on a touchscreen with no physical arrow keys. WM Keyboard adds a dedicated text-editing panel, a set of one-tap cursor tools for the toolbar, and one-tap undo/redo. Together they stand in for the arrow keys and Ctrl-shortcuts a hardware keyboard would give you.
 
 
-  
-
 
 ## Moving and selecting text
 
-Open **Text editing** from the toolbar, or from the toolbox if you haven't pinned it there (see [the toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for pinning and the toolbox in general). On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>X</KeyCap>.
+Open **Text editing** from the toolbar, or from the toolbox if you haven't pinned it there (see [the toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for pinning and the toolbox in general). On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap Ctrl, then press X.
 
-The panel is a d-pad cluster: <KeyCap>◀</KeyCap> and <KeyCap>▶</KeyCap> span the full height on either side, with <KeyCap>▲</KeyCap>, a <KeyCap>Select</KeyCap> toggle, and <KeyCap>▼</KeyCap> stacked in the middle. A bottom row adds <KeyCap>Home</KeyCap>, <KeyCap>End</KeyCap>, and <KeyCap>Backspace</KeyCap>. Each of those keys sends the field a real key event, the same one a hardware arrow key would send, rather than a movement the keyboard computed itself. So the cursor behaves exactly as it would with a physical keyboard plugged in.
+The panel is a d-pad cluster: ◀ and ▶ span the full height on either side, with ▲, a Select toggle, and ▼ stacked in the middle. A bottom row adds Home, End, and Backspace. Each of those keys sends the field a real key event, the same one a hardware arrow key would send, rather than a movement the keyboard computed itself. So the cursor behaves exactly as it would with a physical keyboard plugged in.
 
-Tap <KeyCap>Select</KeyCap> to turn selection mode on. The key lights up while it's active. With Select on, every arrow, Home, or End move extends the selection instead of just moving the caret. The panel wraps each move in a real Shift press rather than a background modifier flag, since some editors only pick up Shift state from the key events themselves. Tap <KeyCap>Select</KeyCap> again to turn it off, or see below for the two actions that flip it automatically.
+Tap Select to turn selection mode on. The key lights up while it's active. With Select on, every arrow, Home, or End move extends the selection instead of just moving the caret. The panel wraps each move in a real Shift press rather than a background modifier flag, since some editors only pick up Shift state from the key events themselves. Tap Select again to turn it off, or see below for the two actions that flip it automatically.
 
-Holding <KeyCap>◀</KeyCap>, <KeyCap>▶</KeyCap>, <KeyCap>▲</KeyCap>, <KeyCap>▼</KeyCap>, or <KeyCap>Backspace</KeyCap> auto-repeats after a fixed 400 ms delay, then keeps repeating at an interval you can tune (see [Options](#options) below).
+Holding ◀, ▶, ▲, ▼, or Backspace auto-repeats after a fixed 400 ms delay, then keeps repeating at an interval you can tune (see [Options](#options) below).
 
 ## Copying, pasting, and cutting
 
-The panel's second column holds <KeyCap>Select all</KeyCap>, <KeyCap>Copy</KeyCap>, and <KeyCap>Paste</KeyCap>. There's no Cut button in the panel: cutting lives elsewhere, as a press-and-hold letter shortcut (see [below](#press-and-hold-shortcuts)).
+The panel's second column holds Select all, Copy, and Paste. There's no Cut button in the panel: cutting lives elsewhere, as a press-and-hold letter shortcut (see [below](#press-and-hold-shortcuts)).
 
 - **Select all** selects the whole field and turns selection mode on, so a follow-up arrow key shrinks the selection from whichever end you move.
 - **Copy** copies the current selection and turns selection mode back off.
@@ -57,8 +55,6 @@ This isn't a typing history WM Keyboard keeps of its own. It has no way to reach
 
 **Numpad** opens a dedicated 4×4 number pad over whatever field you're in. Don't confuse it with the keyboard switching to a numeric layout on its own, which happens in a field already typed as a phone or number field. Numpad is a panel you open by hand, and it works over any field, numeric or not.
 
-
-  
 
 
 It comes in two layouts, switched under [Options](#options):
@@ -114,5 +110,5 @@ This is the only place cut lives: there's no Cut button in the text-editing pane
 - **Two Typing-screen toggles change what Select mode does elsewhere on the keyboard**, even though neither is on this page's own settings screens. Typing a bracket or quote with text selected wraps the selection in the pair instead of replacing it (on by default). Tapping Shift with text selected cycles its case instead of arming Shift for the next letter (also on by default, and a no-op in caseless scripts like Bengali). Both live under **Typing / Automatic corrections**.
 - **Every tool on this page works before you've unlocked your device for the first time after a restart** (direct boot). The panel, the cursor tools, undo/redo and the numpad only touch the input connection, never stored data, so none of them wait on your device being unlocked. Compare [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls), which can't.
 - **Nothing here is edition-gated.** The panel, every cursor tool, undo/redo, and the numpad all work identically on the full and lite builds.
-- The hardware [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts) reaches Text editing (<KeyCap>X</KeyCap>) and Numpad (<KeyCap>N</KeyCap>) as panels, and fires Undo (<KeyCap>Z</KeyCap>) directly. There's no leader-key letter for Redo or for any individual cursor tool.
+- The hardware [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts) reaches Text editing (X) and Numpad (N) as panels, and fires Undo (Z) directly. There's no leader-key letter for Redo or for any individual cursor tool.
 - All copy and paste actions here go through the target app's own text-selection handling, not a WM-Keyboard-side clipboard bypass (see [Clipboard manager](/wasi-master/wmkeyboard/wiki/Clipboard-manager) for the separate clipboard history panel these actions feed into).

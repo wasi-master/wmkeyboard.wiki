@@ -4,8 +4,6 @@ Plenty of people type two languages into the same box, on the same keyboard, in 
 **Detect the language you type** fixes that by reading the words already in the field. Type "ami tomake" on the English keyboard and it starts behaving like the Banglish one. Type "how are you" and it swings straight back, usually within two or three words.
 
 
-  
-
 
 ## What it needs to work at all
 

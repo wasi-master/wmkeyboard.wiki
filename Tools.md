@@ -1,9 +1,7 @@
 
 The Tools screen is the enable switch and the settings entry point for all 63 of WM Keyboard's tools. Turn a tool on or off, tint its icon, or tap through to its own options. This page is the field reference for that one screen. For how the toolbar and toolbox actually work, including pinning, dragging, groups and direct boot, see [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) instead.
 
-
-  ![The Tools screen: Colorful tool icons, then every tool grouped by what it does.](assets/screens/reference/settings/tools-list.webp)
-
+![The Tools screen: Colorful tool icons, then every tool grouped by what it does.](assets/screens/reference/settings/tools-list.webp)
 
 ## The tool list
 
@@ -46,7 +44,7 @@ A tool that a future group forgets to claim still shows. It falls into the trail
 
 A tune icon marks the tools with settings beyond the switch. Six are toggle-only here, because their real options live somewhere else: **Settings** (shortcut), **Themes**, **Sound & haptics**, **One-handed mode**, **Media controls**, and **[Resize](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)**, whose values are all sliders under **Layout & size** anyway.
 
-<Flavor edition="lite" /> hides the **Scanners** group entirely. Text scan, QR scan, and Document scanner are all unavailable, so the group has nothing left to show and doesn't render. **Panels** shrinks by two rows when Handwriting and Grammar check drop out, but it keeps its name and the rest of its tools. See [Lite edition](#lite-edition) below for the complete gating rule.
+ hides the **Scanners** group entirely. Text scan, QR scan, and Document scanner are all unavailable, so the group has nothing left to show and doesn't render. **Panels** shrinks by two rows when Handwriting and Grammar check drop out, but it keeps its name and the rest of its tools. See [Lite edition](#lite-edition) below for the complete gating rule.
 
 ## Opening a tool's own screen
 
@@ -56,9 +54,7 @@ Every tool's detail screen, reached by tapping its row above, starts with the sa
 2. **Icon colour**: only shown while **Colorful tool icons** is on. Tap it to open a colour picker for just this tool's icon. The swatch reads "Default" until you customise it, then "Custom." With **Gradient tool colors** on as well, this one row becomes two: **Icon colour, top left** and **Icon colour, bottom right**, one per end of the gradient. Leave the bottom-right one alone and it keeps tracking whatever you pick for the top left.
 3. **Keyword shortcut**: a group, shown only for the tools that ship a built-in keyword. It holds a "Trigger words" field and a **Match capitals** switch, plus a "Reset to defaults" row once you've edited the words. Type one of a tool's words on its own (`wiki`, `calc`, `qr`, and so on) and a chip appears that opens the tool. [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips) documents the feature in full. This screen only lets you edit or clear the words for one tool at a time.
 
-
-  ![A tool's own detail screen: Turn on, Icon colour, and its keyword shortcut field above the tool's own settings.](assets/screens/reference/settings/tool-detail-top.webp)
-
+![A tool's own detail screen: Turn on, Icon colour, and its keyword shortcut field above the tool's own settings.](assets/screens/reference/settings/tool-detail-top.webp)
 
 Everything past that is specific to the tool, and most of it is already covered on that tool's own guide page, linked from the table below rather than repeated here.
 
@@ -68,8 +64,8 @@ A handful of tools carry something bigger than a row of toggles: a model downloa
 
 | Tool | What's there | Notes |
 |---|---|---|
-| Voice typing | Recognition engine choice, plus the Whisper model manager | Only appears <Flavor edition="full" />. Default engine is **System recognizer**; switching to **Offline Whisper** reveals a **Translate to English** toggle (off by default) and the model list. Full details: [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing), [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)). |
-| AI writing tools | Provider chips (Claude, OpenAI, Gemini, Grok, DeepSeek, Ollama, LM Studio, Other service, On your device) with per-provider API key or server fields, a local-model manager when On your device is selected, plus the action list, the changes view and the history | On your device is the only provider hidden on <Flavor edition="lite" />. See [AI tools](/wasi-master/wmkeyboard/wiki/AI-tools). |
+| Voice typing | Recognition engine choice, plus the Whisper model manager | Only appears . Default engine is **System recognizer**; switching to **Offline Whisper** reveals a **Translate to English** toggle (off by default) and the model list. Full details: [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing), [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)). |
+| AI writing tools | Provider chips (Claude, OpenAI, Gemini, Grok, DeepSeek, Ollama, LM Studio, Other service, On your device) with per-provider API key or server fields, a local-model manager when On your device is selected, plus the action list, the changes view and the history | On your device is the only provider hidden on . See [AI tools](/wasi-master/wmkeyboard/wiki/AI-tools). |
 | Handwriting | A recognition-model manager, one entry per typed language | Each model is an on-demand ML Kit download of about 20&nbsp;MB. See [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting). |
 | Snippets | Full add/edit/delete list, plus import and export | Stored as a JSON file the tool manages itself. See [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion). |
 | Weather | A location picker, plus a Fahrenheit toggle (off by default) | See [Instruments](/wasi-master/wmkeyboard/wiki/Instruments). |
@@ -79,7 +75,7 @@ A handful of tools carry something bigger than a row of toggles: a model downloa
 
 ## Lite edition
 
-<Flavor edition="lite" /> hides five tools completely. There's no settings row anywhere, not even a switch you can't turn on.
+ hides five tools completely. There's no settings row anywhere, not even a switch you can't turn on.
 
 - Handwriting
 - Text scan (OCR)
@@ -89,7 +85,7 @@ A handful of tools carry something bigger than a row of toggles: a model downloa
 
 Two more flags narrow what's *inside* a tool without removing the tool itself. The **On your device** AI provider chip and the whole **Offline Whisper** engine option are both full-only. AI writing tools and Voice typing still exist on lite, and still have a settings row, just with fewer choices on it. Lite ships 58 of the 63 tools.
 
-One tool is gated by the device rather than the build. **Document scanner** is a Google Play services activity, so it's hidden on any phone without Play services, even on <Flavor edition="full" />. Text scan and QR scan stay, since their models are in the APK.
+One tool is gated by the device rather than the build. **Document scanner** is a Google Play services activity, so it's hidden on any phone without Play services, even on . Text scan and QR scan stay, since their models are in the APK.
 
 ## Every tool's guide page
 

@@ -2,8 +2,6 @@
 Kaomoji are Japanese-style faces built from CJK and box-drawing characters, like `(╯°□°）╯︵ ┻━┻`. Western ASCII emoticons like `:-D` and `<3` are the simpler cousin. Both live behind two optional tabs at the end of the emoji panel, off by default until you turn them on.
 
 
-  
-
 
 ## Turning the tabs on
 
@@ -19,8 +17,6 @@ Open the Kaomoji tab and you get a single scrolling grid split into labelled moo
 
 Kaomoji get no favouriting, no recents, and no frequency tracking. Tapping one is a fire-and-forget insert. It doesn't reach your emoji history either: a kaomoji tap deliberately skips both the emoji-history and the next-word-prediction updates a real emoji tap makes. A face can run well past a dozen characters, and the recents grid and emoji row are built to size a cell for a single glyph. The only way to find a specific kaomoji again is to open the tab and scroll to its mood group. There's no search across kaomoji.
 
-
-  
 
 
 ## Browsing emoticons

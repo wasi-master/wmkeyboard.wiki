@@ -2,8 +2,6 @@
 Adding a language can pull files down. Most of them are tiny and one of them is 42&nbsp;MB. This page lists exactly what gets fetched, when, and what it costs, so nothing on your bill is a surprise.
 
 
-  
-
 
 ## What arrives on its own
 
@@ -61,8 +59,8 @@ Three downloads outside the language screens treat a metered connection differen
 
 | Download | When it asks | What you get |
 |---|---|---|
-| Whisper voice models <Flavor edition="full" /> | Metered connection **and** the model is 150 MB or larger | A "Use mobile data?" dialog naming the model and its size, with **Download anyway** and **Wait for Wi-Fi** |
-| On-device AI models <Flavor edition="full" /> | Metered connection **and** the model is 500 MB or larger | The same dialog |
+| Whisper voice models  | Metered connection **and** the model is 150 MB or larger | A "Use mobile data?" dialog naming the model and its size, with **Download anyway** and **Wait for Wi-Fi** |
+| On-device AI models  | Metered connection **and** the model is 500 MB or larger | The same dialog |
 | Rotating photo backgrounds | Never asks. It's a setting instead: **Use mobile data**, off by default, in a theme's Online photos group | A rotation waits for Wi-Fi rather than prompting |
 
 Models under those thresholds go through without a word, as long as Data saver is set to allow downloads. The smallest Whisper model is about 42&nbsp;MB and the smallest on-device AI model about 143&nbsp;MB. One setting overrides the size line for both: the **Downloads** row in [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Data-saver), which is **Ask each time** by default, so on a metered connection every model raises the same dialog whatever its size. Set it to **Turn off** and no model downloads on mobile data at all. Full detail on those two is on [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)) and [AI writing tools](/wasi-master/wmkeyboard/wiki/AI-tools).

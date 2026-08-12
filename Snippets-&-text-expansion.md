@@ -2,12 +2,10 @@
 Snippets are reusable pieces of text (a mailing address, a canned reply, a sign-off) that you save once and reuse everywhere you type. Insert one with a tap from the panel, or type its trigger word and let it expand on its own as you finish typing.
 
 
-  
-
 
 ## Opening the panel
 
-Open **Snippets** from the toolbar if you've pinned it there, or from the toolbox. Snippets isn't pinned by default on any device. A phone starts with Emoji, Clipboard and Settings, and a tablet starts with five or seven pins, none of them Snippets. So the first few times you'll likely reach it through the toolbox, or by typing its [keyword](#options). On a hardware keyboard, double-tap <KeyCap>Ctrl</KeyCap> to arm the leader key, then press <KeyCap>S</KeyCap> (see [hardware shortcuts](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts) for the full letter-to-tool map).
+Open **Snippets** from the toolbar if you've pinned it there, or from the toolbox. Snippets isn't pinned by default on any device. A phone starts with Emoji, Clipboard and Settings, and a tablet starts with five or seven pins, none of them Snippets. So the first few times you'll likely reach it through the toolbox, or by typing its [keyword](#options). On a hardware keyboard, double-tap Ctrl to arm the leader key, then press S (see [hardware shortcuts](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts) for the full letter-to-tool map).
 
 Each snippet shows as a card in a two-column grid: its label in bold on top, the snippet text underneath. That text is the raw template rather than an expanded preview, so a card containing `{date}` shows the literal token instead of today's date. Tap a card to insert it. Anything you were mid-typing gets committed first, so a half-finished word can't get swallowed into the snippet. With nothing saved yet, the panel shows the same variable hint plus a shortcut straight to Snippets settings.
 
@@ -98,9 +96,7 @@ A snippet's text can include any of these tokens. They're substituted the moment
 
 Find the list under Settings → Tools → Snippets (see [Options](#options) below for the exact path).
 
-
-  ![Snippets settings: the variable reference card, saved snippets with live insert previews, and Add / Import / Export.](assets/screens/tools/snippets-settings.webp)
-
+![Snippets settings: the variable reference card, saved snippets with live insert previews, and Add / Import / Export.](assets/screens/tools/snippets-settings.webp)
 
 The settings screen opens with a reference card listing all 18 variables plus `{date:pattern}`, each with a live example. Below it:
 
@@ -111,9 +107,7 @@ The settings screen opens with a reference card listing all 18 variables plus `{
 - The trash icon **deletes** it immediately: no confirmation prompt, no undo. It sits right next to the pencil at the end of every row, a thumb's width away, which is where nearly every accidental deletion comes from. Aim before you tap, and keep an [export](#import-and-export) around if a snippet took you a while to write.
 - Every row also shows a live "Inserts as: …" preview whenever the expanded text would differ from what you typed, and "Expands by itself from: …" if you've set a trigger (or the pattern itself, if you set one of those). A snippet set to ask first says "Offers itself after: …" instead.
 
-
-  ![Adding a snippet: label, text with variables, and an optional trigger word.](assets/screens/tools/snippets-add-dialog.webp)
-
+![Adding a snippet: label, text with variables, and an optional trigger word.](assets/screens/tools/snippets-add-dialog.webp)
 
 Snippets have a stored order. New ones append to the end, and the **Snippet order** row that sits above the saved list lifts the ones you use daily back to the top. That matters because the snippets panel draws in the same order and has no search of its own.
 

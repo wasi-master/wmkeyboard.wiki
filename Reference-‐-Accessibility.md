@@ -1,9 +1,7 @@
 
 The Accessibility screen collects every vision, motion, screen-reader, and touch accommodation WM Keyboard offers in one place, grouped exactly as they appear on screen. This page is the field reference. For the reasoning behind each option, read [Accessibility overview](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility) instead.
 
-
-  ![The Vision group at the top of the Accessibility screen.](assets/screens/reference/settings/accessibility-vision-group.webp)
-
+![The Vision group at the top of the Accessibility screen.](assets/screens/reference/settings/accessibility-vision-group.webp)
 
 ## Options
 
@@ -25,14 +23,12 @@ The Accessibility screen collects every vision, motion, screen-reader, and touch
 
 **Colour vision** applies a real-time correction for red-green (Deutan, Protan) and blue-yellow (Tritan) colour blindness, or strips colour entirely (Grey). It corrects the keyboard's own palette rather than simulating what a colour-blind person sees.
 
-**High contrast keys** flattens the active theme to a plain black-or-white board with maximum-contrast labels, but keeps the theme's accent colour, so <KeyCap>Shift</KeyCap> and an active toolbar tool still stand out.
+**High contrast keys** flattens the active theme to a plain black-or-white board with maximum-contrast labels, but keeps the theme's accent colour, so Shift and an active toolbar tool still stand out.
 
 **Readable font** is a derived toggle rather than its own stored setting. It reads as on only when the keyboard's font is already Atkinson Hyperlegible. Switching it writes straight to the same font setting **Keyboard font** below uses, and that [Fonts](/wasi-master/wmkeyboard/wiki/Keyboard-fonts) under Appearance uses. There's no separate default to track. It starts off because the keyboard's font starts at its system default.
 
 **Text size** scales only the labels drawn on the keys, from 70% up to 200% of normal. To change the size of the keys themselves, use [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use). The two are easy to confuse, and they live on different screens.
 
-
-  
 
 
 ### Motion
@@ -73,8 +69,6 @@ Setting TalkBack support to **Gestures** reveals the **Keyboard gestures service
 Tap the row and a disclosure appears first, explaining what the service reads (nothing) and what it does. Continue from there and the app opens Android's Accessibility settings. Without the service granted, Gestures mode falls back to behaving like Explore.
 
 
-  
-
 
 ### Touch
 
@@ -91,8 +85,6 @@ Tap the row and a disclosure appears first, explaining what the service reads (n
 
 **Key size & spacing** and **Haptics & sound** are plain navigation rows, not settings stored on this screen. They open [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-size) and [Key press](/wasi-master/wmkeyboard/wiki/Key-press) respectively.
 
-
-  
 
 
 ## Details & edge cases

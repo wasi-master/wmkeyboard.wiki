@@ -2,8 +2,6 @@
 Installing WM Keyboard doesn't make it your keyboard. Android keeps every installed input method switched off until you enable it and then pick it as the active one. The app's Home screen has a card that walks you through both steps, and it disappears the moment you're done.
 
 
-  
-
 
 ## Using the setup card
 
@@ -31,8 +29,6 @@ The first time you open the app, it drops you into a short setup wizard instead 
 
 The wizard tailors itself to a short quiz on its second page, so not everyone sees every step. The full list:
 
-<Steps>
-
 1. **Welcome.** The setup card from above, embedded in the wizard's first page. Enable and select WM Keyboard here and the wizard advances on its own. You do not have to tap Next after you come back from system settings.
 
 2. **Make it yours.** Three quick questions, all optional. How many languages you type in, whether you want a simple or a fully loaded keyboard, and how private it should be. Each answer's subtitle spells out what picking it changes. Answers apply their defaults on the spot, and the rest of the wizard trims itself to match. Leave all three alone and you get the short version. [What the quiz changes](#what-the-quiz-changes) below lists every setting each answer writes.
@@ -45,7 +41,7 @@ The wizard tailors itself to a short quiz on its second page, so not everyone se
 
 6. **Typing feedback** *(skipped for "keep it simple" answers)*. Haptics, key sounds, and the key popup bubble.
 
-7. **Spacebar & keys** *(skipped for "keep it simple" answers)*. One choice sets both spacebar-swipe directions, short and long, and a "Recommended" badge follows your quiz answer. There's also a toggle to replace the <KeyCap>🌐</KeyCap> key with an emoji key, and a number row toggle.
+7. **Spacebar & keys** *(skipped for "keep it simple" answers)*. One choice sets both spacebar-swipe directions, short and long, and a "Recommended" badge follows your quiz answer. There's also a toggle to replace the 🌐 key with an emoji key, and a number row toggle.
 
 8. **Worth knowing about.** A short tour of the features most keyboards don't have: smart chips, tool hotwords, the toolbox, photo backgrounds, clipboard history and more. Most cards carry a switch right on them. The rest say where the feature lives.
 
@@ -55,10 +51,6 @@ The wizard tailors itself to a short quiz on its second page, so not everyone se
 
 11. **Try your keyboard.** A live text field, so the keyboard appears in the theme you just picked. Up to three "try this" prompts come with it, drawn from what you enabled. Type `12*8=` for a smart chip, type `translate` for its hotword chip, or open the toolbox.
 
-</Steps>
-
-
-  
 
 
 ## What the quiz changes
@@ -69,8 +61,8 @@ Each answer does two things: it writes a few settings there and then, and it dec
 
 | Answer | What it writes | What it does to the wizard |
 |---|---|---|
-| Just one | Both spacebar swipes (short and long) move the cursor, and the <KeyCap>🌐</KeyCap> key stays an emoji key, which is what a fresh install ships | Your languages is skipped, unless you already have two or more enabled |
-| Two or more | Both spacebar swipes change the language, and the emoji key next to the spacebar turns back into the <KeyCap>🌐</KeyCap> language key | Your languages appears |
+| Just one | Both spacebar swipes (short and long) move the cursor, and the 🌐 key stays an emoji key, which is what a fresh install ships | Your languages is skipped, unless you already have two or more enabled |
+| Two or more | Both spacebar swipes change the language, and the emoji key next to the spacebar turns back into the 🌐 language key | Your languages appears |
 
 Neither is a one-way door: the Spacebar & keys page later offers the same choice again, with a **Recommended** badge on whichever one matches your answer.
 
@@ -98,7 +90,7 @@ Leave the quiz alone entirely and you get the short page list, the same one "kee
 Once WM Keyboard is set up, there are a few ways to change which keyboard is active, or which of WM Keyboard's own languages is:
 
 - **The Home screen's Switch keyboard button** comes back whenever WM Keyboard stops being the active keyboard, because the whole setup card returns with it. While WM Keyboard *is* active the card is gone, and the Home screen says "Your active keyboard" instead. Reach the picker from Android's own settings in that case.
-- **The <KeyCap>🌐</KeyCap> key and spacebar swipes** cycle between WM Keyboard's *own* enabled languages. They don't open the system keyboard picker, so they can't switch you to a different keyboard app. A fresh install draws the emoji key in the <KeyCap>🌐</KeyCap> key's slot, so spacebar swipes are the language switch until you put the globe back.
+- **The 🌐 key and spacebar swipes** cycle between WM Keyboard's *own* enabled languages. They don't open the system keyboard picker, so they can't switch you to a different keyboard app. A fresh install draws the emoji key in the 🌐 key's slot, so spacebar swipes are the language switch until you put the globe back.
 
 The option below lists WM Keyboard's languages individually in Android's own switcher sheet, rather than as one generic "WM Keyboard" entry. It's off by default. Turn it on if you want to jump straight to one language from the system sheet.
 

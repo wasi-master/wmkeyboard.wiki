@@ -4,8 +4,6 @@ The Permissions screen is an inventory, not a setup wizard. Every feature that n
 This page is the field reference. For what each permission is actually used for, and what refusing costs you, see [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Permissions).
 
 
-  
-
 
 ## Options
 
@@ -74,7 +72,7 @@ The screen closes on a caption saying as much. Android gives that last group out
 - **Contacts is one permission behind two features.** Contact-name suggestions and contact-email suggestions both read the same grant. This screen asks for it once, with the name-suggestions wording. The two settings on the [Typing](/wasi-master/wmkeyboard/wiki/Typing) screen each have their own.
 - **The notification row's explanation covers both of its features.** It says the listener reads nothing at all for media controls. The optional one-time-code chip is the only thing that ever reads notification text, on the device, looking for a code. Turning that chip on is a separate decision on the Typing screen. See [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes).
 - **A permission Android has stopped prompting for still works from here.** Refuse the same one twice and Android quietly stops showing the dialog. The disclosure notices, and turns the button into **Open settings** rather than firing a request that would do nothing visible. See [If Android stops asking](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Permissions).
-- **No edition differences.** The same rows appear on both the full and lite builds, even though a few of the features behind them are <Flavor edition="full" /> only.
+- **No edition differences.** The same rows appear on both the full and lite builds, even though a few of the features behind them are  only.
 
 ## Related pages
 

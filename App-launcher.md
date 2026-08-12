@@ -4,12 +4,10 @@ The app launcher puts your app drawer inside the keyboard: a searchable grid of 
 It's handy mid-conversation: someone asks for a booking reference, you hop to the airline app, copy it, and the keyboard is still where you left it when you come back.
 
 
-  
-
 
 ## Opening the panel
 
-Open **Apps** from the [toolbar, or the toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar) if you haven't pinned it. Typing `apps` or `launch` offers the tool on the suggestion strip too. On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>J</KeyCap>.
+Open **Apps** from the [toolbar, or the toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar) if you haven't pinned it. Typing `apps` or `launch` offers the tool on the suggestion strip too. On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap Ctrl, then press J.
 
 ## The grid
 

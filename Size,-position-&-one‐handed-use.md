@@ -1,9 +1,7 @@
 
 Every height, width and gap on WM Keyboard is a slider rather than a fixed number. Shrink the keyboard toward one thumb, split it down the middle for a wide screen, or detach it into a floating panel. Sizing you set for portrait carries everywhere by default, and landscape and unfolded screens can each override it, right down to scaling the whole keyboard at once.
 
-
-  ![The Size & position group: key height, key spacing, width and position sliders.](assets/screens/typing/size-position-settings-overview.webp)
-
+![The Size & position group: key height, key spacing, width and position sliders.](assets/screens/typing/size-position-settings-overview.webp)
 
 ## Sizing the keys
 
@@ -11,7 +9,7 @@ Every height, width and gap on WM Keyboard is a slider rather than a fixed numbe
 
 **Key height** sets the height of every key row and, with it, the overall input height. It's a slider from 32dp to 100dp, default **48dp**. The emoji, clipboard and snippet panels scale with this value too, so a taller keyboard means taller panels.
 
-**Bottom row height** gives the spacebar and <KeyCap>Enter</KeyCap> row its own height, independent of the letter rows: a slider from 0dp to 96dp. At 0, the default, it shows "Follow keys" and matches the letter rows. Raise it for an easier-to-hit spacebar without growing the whole keyboard. A custom layout that sets its own row heights ignores this slider.
+**Bottom row height** gives the spacebar and Enter row its own height, independent of the letter rows: a slider from 0dp to 96dp. At 0, the default, it shows "Follow keys" and matches the letter rows. Raise it for an easier-to-hit spacebar without growing the whole keyboard. A custom layout that sets its own row heights ignores this slider.
 
 **Key spacing** adjusts the gap around every key, from 0% to 200%, default **100%**. Higher spreads the keys apart, and makes the keyboard a little taller, since the gap is part of each row. Lower packs them tighter.
 
@@ -47,8 +45,6 @@ Tap a shape's row to expand its editor:
 - **Follow portrait again**, which appears only once a shape has at least one override set. It clears every override for that shape in one tap.
 
 
-  
-
 
 Everything in [one-handed, split and floating](#one-handed-mode) below is global instead. It applies the same whichever screen shape you're on.
 
@@ -62,12 +58,12 @@ A tablet gets a wider keyboard automatically, with nothing to set up. The screen
 
 On either tablet size the letter rows gain a column on each side. That fills the width with keys instead of stretching the letters across it, and leaves the alphabet sitting in the middle where two hands reach it:
 
-- <KeyCap>Tab</KeyCap> and <KeyCap>\\</KeyCap> flank the top letter row;
-- <KeyCap>Caps</KeyCap> and <KeyCap>Enter</KeyCap> flank the home row, so Enter is under your right little finger rather than at the bottom corner;
-- the number row gains a <KeyCap>`</KeyCap> and takes over <KeyCap>Backspace</KeyCap>, which frees the shift row's right end for a second <KeyCap>Shift</KeyCap>;
-- the comma moves up beside the letters, and a real emoji key appears next to <KeyCap>?123</KeyCap>.
+- Tab and \\ flank the top letter row;
+- Caps and Enter flank the home row, so Enter is under your right little finger rather than at the bottom corner;
+- the number row gains a ` and takes over Backspace, which frees the shift row's right end for a second Shift;
+- the comma moves up beside the letters, and a real emoji key appears next to ?123.
 
-A large tablet gets three more. <KeyCap>←</KeyCap> and <KeyCap>→</KeyCap> sit next to the spacebar, a second <KeyCap>?123</KeyCap> lands at the right end so you don't have to reach back across ten inches for it, and the period joins the comma up on the letter rows. A small tablet keeps the period on the bottom row, because a 7-inch tablet is still held and still thumb-typed.
+A large tablet gets three more. ← and → sit next to the spacebar, a second ?123 lands at the right end so you don't have to reach back across ten inches for it, and the period joins the comma up on the letter rows. A small tablet keeps the period on the bottom row, because a 7-inch tablet is still held and still thumb-typed.
 
 Two settings also start from different defaults on a tablet, and only until you touch them:
 
@@ -92,13 +88,11 @@ Each orientation gets its own three controls:
 - **Height** scales the key height down for reach, 60% to 100%, default **100%** in both orientations.
 - **Side** is which edge it docks to, Left or Right, default **Right** in both orientations.
 
-
-  ![One-handed mode docked to the right edge, with the flip and exit rail.](assets/screens/typing/size-position-one-handed.webp)
-
+![One-handed mode docked to the right edge, with the flip and exit rail.](assets/screens/typing/size-position-one-handed.webp)
 
 On the keyboard itself, a narrow rail fills the space one-handed mode leaves behind. It carries two buttons: an arrow that flips the keyboard to the other edge (live, and remembered as that orientation's new default side) and a fullscreen icon that exits one-handed mode entirely.
 
-Pin the **One-handed** tool to your toolbar and tapping it toggles one-handed on using that orientation's preferred side, or off if it's already on. It has no default letter binding on a physical keyboard, but the leader key still reaches it. Bind it a letter in **Tool shortcuts list**, or press <KeyCap>T</KeyCap> for the toolbox if you've pinned it there. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards).
+Pin the **One-handed** tool to your toolbar and tapping it toggles one-handed on using that orientation's preferred side, or off if it's already on. It has no default letter binding on a physical keyboard, but the leader key still reaches it. Bind it a letter in **Tool shortcuts list**, or press T for the toolbox if you've pinned it there. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards).
 
 ## Splitting the keyboard in half
 
@@ -108,9 +102,7 @@ Pin the **One-handed** tool to your toolbar and tapping it toggles one-handed on
 
 **Split only on wide screens** is the second one, off by default. Split is a single global switch, so turning it on in landscape leaves the keyboard split after you rotate back, where half a phone-width keyboard is close to unusable. Turn this on and the split only happens in landscape or on an unfolded screen. Portrait on an ordinary phone stays whole.
 
-
-  ![Split keyboard: each row divided into left and right halves with a center gap.](assets/screens/typing/size-position-split.webp)
-
+![Split keyboard: each row divided into left and right halves with a center gap.](assets/screens/typing/size-position-split.webp)
 
 ## Floating the keyboard
 
@@ -124,9 +116,7 @@ The panel's handle bar carries three controls, left to right:
 - **Drag pill**. Dragging anywhere across the middle of the handle bar moves the panel, not just the small pill drawn there. Its position is saved as a fraction of the free space around it rather than as a pixel coordinate, so it survives rotation. By default that's centered horizontally and pinned to the bottom of the available space.
 - **Resize grip**, drawn as two short diagonal lines rather than a diagonal-arrows icon, deliberately, so it doesn't read as another fullscreen button. Dragging it resizes width and height together: width tracks your finger directly, height tracks it inverted, because the grip sits on the panel's *top* bar. Drag up to grow the panel and down to shrink it.
 
-
-  ![The floating panel's handle bar: dock button, drag pill, and resize grip.](assets/screens/typing/size-position-floating.webp)
-
+![The floating panel's handle bar: dock button, drag pill, and resize grip.](assets/screens/typing/size-position-floating.webp)
 
 Floating mode replaces the normal layout logic rather than combining with it. While it's on:
 

@@ -2,8 +2,6 @@
 WM Keyboard ships 63 tools (panels, sensors, generators, and one-tap actions), but only a handful sit on the toolbar at once. The rest wait one tap away in the toolbox, and you decide which is which by dragging tools between the two.
 
 
-  
-
 
 ## Pinning and reordering
 
@@ -68,7 +66,7 @@ To back out of any open panel:
 
 - Tap the back arrow that replaces the toolbox button while a panel is open.
 - Press the system **Back** button or gesture, which closes the panel instead of dismissing the keyboard.
-- On a hardware keyboard, press <KeyCap>Esc</KeyCap>, if [Esc closes the tool](#hardware-shortcuts-and-the-leader-key) is on (it is by default).
+- On a hardware keyboard, press Esc, if [Esc closes the tool](#hardware-shortcuts-and-the-leader-key) is on (it is by default).
 
 ## Which tools work before you unlock your phone
 
@@ -84,9 +82,9 @@ The other 25 sit it out until you unlock. That covers anything backed by a file 
 
 **Typing / Physical keyboard**
 
-With a physical keyboard attached, double-tap <KeyCap>Ctrl</KeyCap>, the default leader. Then press a letter to jump straight to a tool without touching the screen. About two dozen tools have a default letter: Emoji is <KeyCap>E</KeyCap>, Clipboard is <KeyCap>C</KeyCap>, Voice is <KeyCap>V</KeyCap>. Press <KeyCap>T</KeyCap> after the leader to open the full toolbox instead, or <KeyCap>?</KeyCap> to expand the on-screen hint into a two-column legend of every binding. [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) has the full mechanics, plus how to rebind the leader and every letter.
+With a physical keyboard attached, double-tap Ctrl, the default leader. Then press a letter to jump straight to a tool without touching the screen. About two dozen tools have a default letter: Emoji is E, Clipboard is C, Voice is V. Press T after the leader to open the full toolbox instead, or ? to expand the on-screen hint into a two-column legend of every binding. [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) has the full mechanics, plus how to rebind the leader and every letter.
 
-The leader is one switch in a broader hardware-keyboard group. Arrow-key navigation inside an open panel and whether <KeyCap>Esc</KeyCap> closes a panel are separate switches in the same place, each on by default.
+The leader is one switch in a broader hardware-keyboard group. Arrow-key navigation inside an open panel and whether Esc closes a panel are separate switches in the same place, each on by default.
 
 ## Options
 
@@ -116,8 +114,8 @@ The leader is one switch in a broader hardware-keyboard group. Arrow-key navigat
 ## Details & edge cases
 
 - A tool that's disabled under **Tools** disappears from the toolbar, the toolbox, *and* its hardware leader-key letter all at once, since there's a single switch, not three.
-- Five tools ship native libraries the Lite build leaves out, so they are <Flavor edition="full" />: Handwriting, OCR, QR scan, and Document scanner need ML Kit, and Grammar needs Harper's. Lite ships 58 tools instead of 63. A build-gated tool gets no settings row at all, so you never meet a switch that won't turn on.
-- **Document scanner** has a second gate on top of that one: it's an activity inside Google Play services, not this app's own code, so it's hidden on any device without Play services even on <Flavor edition="full" />. OCR and QR scan stay put there, since their models ship in the APK and run with no Play services at all.
+- Five tools ship native libraries the Lite build leaves out, so they are : Handwriting, OCR, QR scan, and Document scanner need ML Kit, and Grammar needs Harper's. Lite ships 58 tools instead of 63. A build-gated tool gets no settings row at all, so you never meet a switch that won't turn on.
+- **Document scanner** has a second gate on top of that one: it's an activity inside Google Play services, not this app's own code, so it's hidden on any device without Play services even on . OCR and QR scan stay put there, since their models ship in the APK and run with no Play services at all.
 - **Reset toolbox order** puts the grid back in the order it shipped in, after a confirmation. It sits under **Appearance / Toolbar** right below Reset pinned tools, and only appears once you have actually dragged something. It leaves the pinned row and which tools are enabled alone. **Reset pinned tools** is the mirror of it.
 - Toolbar reordering is per-installation, not per-language. Pinning a tool applies everywhere, not only while a particular language is active. A keyboard mode's own toolbar override is the one exception. See [above](#pinning-and-reordering).
 - The toolbox shows only tools that are both enabled *and* not already pinned, so enabling a tool that's already pinned won't create a second entry in the toolbox.

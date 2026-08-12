@@ -5,9 +5,7 @@ off. A set of optional tools do reach the internet, each one only while
 you're actively using it. Automatic backup runs on a timer too, if you set
 one up. This page is the complete list of what goes where.
 
-
-  ![The Tools screen: every tool has its own Enabled switch, on by default.](assets/screens/privacy/tools-enabled-switches.webp)
-
+![The Tools screen: every tool has its own Enabled switch, on by default.](assets/screens/privacy/tools-enabled-switches.webp)
 
 ## What each tool sends, and when
 
@@ -31,12 +29,12 @@ it.
 | AI (cloud provider) | the provider you picked, on its own API: Anthropic, OpenAI, Gemini, Grok (xAI) or DeepSeek | the text you ran the action on, plus a system prompt | only when you tap an action, never in the background |
 | AI (any other OpenAI-compatible service) | whatever address you type in, for instance OpenRouter, Groq, Together or Mistral | same | same |
 | AI (self-hosted Ollama or LM Studio) | a server address you enter on your own network | same | same, over plain HTTP |
-| AI (on-device) <Flavor edition="full" /> | none | nothing leaves the phone | never: this provider has no network path at all |
+| AI (on-device)  | none | nothing leaves the phone | never: this provider has no network path at all |
 | Reporting an AI result | none of the app's own | nothing: it builds a mail draft and hands it to your mail app | only when you tap Report, and only your mail app sends it |
 | Clipboard link previews | whatever URL you copied | a GET request to that page | off by default; when on, right after you copy a new link |
-| QR scan link previews <Flavor edition="full" /> | whatever URL a scanned code contains | a GET request to that page | off by default; when on, right after a QR code decodes to a URL |
+| QR scan link previews  | whatever URL a scanned code contains | a GET request to that page | off by default; when on, right after a QR code decodes to a URL |
 | Voice typing (system recognizer) | Android's platform speech service (not WM Keyboard's own code) | your speech audio | whenever the on-device model for that language isn't installed: always, below Android 12 |
-| Voice typing (Whisper) <Flavor edition="full" /> | none | nothing leaves the phone during dictation | never: fully offline once the model is downloaded |
+| Voice typing (Whisper)  | none | nothing leaves the phone during dictation | never: fully offline once the model is downloaded |
 
 The AI panel's **Report** button is the one row that quotes your own text
 without any network of its own. It opens a draft in your mail app holding
@@ -79,9 +77,7 @@ confirmations of that.
 
 ## The services behind them
 
-
-  ![AI tool settings: a self-hosted Ollama or LM Studio server address, with the plain-HTTP disclosure below it.](assets/screens/privacy/ai-ollama-plain-http.webp)
-
+![AI tool settings: a self-hosted Ollama or LM Studio server address, with the plain-HTTP disclosure below it.](assets/screens/privacy/ai-ollama-plain-http.webp)
 
 "Google Translate" is really two different endpoints, and it's worth being
 precise about which one you're using. With no key, WM Keyboard calls

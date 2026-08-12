@@ -2,8 +2,6 @@
 Most languages ship with no word list at all: suggestions come only from what you type. A downloadable dictionary adds instant completions in your chosen size, and protects its own words from autocorrect, entirely offline once it's on the device.
 
 
-  
-
 
 ## What a dictionary changes
 
@@ -56,8 +54,6 @@ Tap **Download** on a wordlist row to start it. Progress shows as an indetermina
 Once a dictionary is downloaded, the row's only action is delete. Deleting removes the file for that language. English and Bangla fall back to their built-in list, and every other language falls back to learned words plus any imported custom list.
 
 
-  
-
 
 You don't need to restart the keyboard for a download to take effect. It goes live the next time you focus a text field after the download finishes.
 
@@ -96,14 +92,7 @@ All 333 downloadable wordlists. Word counts are the full list;
 the Small/Medium/Large tiers keep the most frequent 50k/150k/300k words, and
 Everything keeps them all.
 
-<FilterTable
-	columns={[
-		{ label: 'Id' },
-		{ label: 'Language' },
-		{ label: 'Words', numeric: true },
-		{ label: 'Download', numeric: true },
-	]}
-	rows={wordlists.map((w) => [
+ [
 		w.id,
 		w.name,
 		w.words.toLocaleString('en-US'),

@@ -2,8 +2,6 @@
 Switching keyboards is mostly muscle memory, and WM Keyboard was built with that in mind. Dozens of its behaviors deliberately follow Gboard and SwiftKey conventions, right down to code comments that say so. This page maps the features you already rely on to their WM Keyboard equivalent, and calls out the handful of places where migration isn't a straight swap.
 
 
-  
-
 
 ## Finding the feature you know
 
@@ -22,7 +20,7 @@ If a term below doesn't match what your old keyboard called it, this is where to
 
 Voice typing, glide typing, and several tools are covered in their own pages: [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing), [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing), [Clipboard](/wasi-master/wmkeyboard/wiki/Clipboard-manager), and [Themes](/wasi-master/wmkeyboard/wiki/Theming-overview). Autocorrect and gesture settings live under [Typing settings](/wasi-master/wmkeyboard/wiki/Typing). Tune the confidence multiplier there if the default feels too eager or too quiet.
 
-Did your old keyboard cover handwriting, OCR text scanning, QR scanning, document scanning, offline dictation, or an on-device AI model? Check that you're running the <Flavor edition="full" /> build. <Flavor edition="lite" /> leaves those out to save space. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/Full-vs-Lite) for the complete comparison.
+Did your old keyboard cover handwriting, OCR text scanning, QR scanning, document scanning, offline dictation, or an on-device AI model? Check that you're running the  build.  leaves those out to save space. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/Full-vs-Lite) for the complete comparison.
 
 <details>
 <summary><b>Coming from FUTO Keyboard or something similar?</b></summary>
@@ -37,8 +35,6 @@ There's no one-click "import my personal dictionary" button. No keyboard exposes
 
 Words you've typed build up in an on-device dictionary automatically, the same way any predictive keyboard learns your vocabulary. There's nothing to migrate beyond typing normally with [Learn from typing](#options) switched on. You can also add words one at a time from the personal dictionary screen. Anything added that way reads "You added this word." Words the keyboard picked up from typing read "Seen 4 times" instead.
 
-
-  
 
 
 For seeding a large vocabulary at once (brand names, jargon, a whole word list you already have), use **Custom dictionaries** instead. It's a different feature (word lists layered per language, mainly meant for languages with no bundled dictionary), but it's the closest thing to a bulk import:
@@ -62,13 +58,11 @@ Android's own system dictionary (the one some keyboards share words through) isn
 The first-run wizard covers most of this already (see [Enable the keyboard](/wasi-master/wmkeyboard/wiki/Enable-the-keyboard) for the full walkthrough). If you skipped or rushed past its pages, these four are worth doing by hand:
 
 - **Add every language you actually type in.** A fresh install enables only what your phone's own language list told it to, plus English. Add the rest from Settings → Languages, where a **Suggested for you** group offers the likely ones first.
-- **Trim the toolbox.** Every tool ships switched on by default, 63 of them on a <Flavor edition="full" /> build. Setup narrows that for you, and the persona quiz's "how much do you want" answer is what picks the size: "Keep it simple" lands 8 tools, "A good middle" 21, "Show me everything" 35. Answering applies the set on the spot, before the Tools page shows up, and that page's **Recommended** button puts the same set back if you've been toggling. On the Settings → Tools screen there's no bulk switch at all, so flip off the ones you don't want one at a time. To get the buttons back, replay the wizard from **About / Run setup again**.
+- **Trim the toolbox.** Every tool ships switched on by default, 63 of them on a  build. Setup narrows that for you, and the persona quiz's "how much do you want" answer is what picks the size: "Keep it simple" lands 8 tools, "A good middle" 21, "Show me everything" 35. Answering applies the set on the spot, before the Tools page shows up, and that page's **Recommended** button puts the same set back if you've been toggling. On the Settings → Tools screen there's no bulk switch at all, so flip off the ones you don't want one at a time. To get the buttons back, replay the wizard from **About / Run setup again**.
 - **Check your spacebar swipe directions**, if cursor-on-a-quick-swipe is what you're used to. Untouched, a quick swipe switches language and a hold-and-swipe moves the cursor. The wizard's gesture page offers four pairings and puts a "Recommended" badge on whichever one matches your persona answer: say you type several languages and it marks Language on both slots, say you type one and it marks Cursor on both. That answer has already written the pairing by the time you reach the page, so the badge is a description rather than an offer. Set it to what your thumbs expect. See [Gestures](/wasi-master/wmkeyboard/wiki/Gestures).
 - **Revisit autocorrect strength** if your old keyboard's felt looser or tighter. WM Keyboard's confidence multiplier defaults to ×4 out of a ×1.5–×10 range. That sits nearer the eager end than the conservative one, but well short of the most aggressive setting.
 
-
-  ![Settings → Tools: one switch per tool, grouped, with no bulk shortcut.](assets/screens/start/migrating-tools-recommended.webp)
-
+![Settings → Tools: one switch per tool, grouped, with no bulk shortcut.](assets/screens/start/migrating-tools-recommended.webp)
 
 ## What WM Keyboard does differently
 
@@ -107,4 +101,4 @@ See the [Privacy settings reference](/wasi-master/wmkeyboard/wiki/Privacy) for t
 - The setup wizard can be replayed any time from **About / Run setup again**, and a replay never rewrites settings on its own. Reopening the app otherwise just goes to the Home screen. Reinstalling over an existing install (same signing key) keeps the `onboardingDone` flag, so only a clean reinstall, or a fresh phone with no settings backup, shows the wizard unasked.
 - **Backup & restore** can move your learned-word dictionary between two phones that both already run WM Keyboard. It's a WM-Keyboard-to-WM-Keyboard path only, never an import from another app, and an export leaves the dictionary section out unless you turn it on yourself.
 - Custom dictionaries and the personal dictionary are two separate features that both feed suggestions. The personal dictionary holds words you've typed or added one at a time. Custom dictionaries hold bulk lists, layered on top of a language's bundled dictionary or standing in for it.
-- On a <Flavor edition="lite" /> build, tools that need on-device ML never appear as options: handwriting, OCR, QR/barcode and document scanning, grammar checking, offline Whisper dictation, and the on-device AI model. There's nothing to disable, because that edition doesn't contain them.
+- On a  build, tools that need on-device ML never appear as options: handwriting, OCR, QR/barcode and document scanning, grammar checking, offline Whisper dictation, and the on-device AI model. There's nothing to disable, because that edition doesn't contain them.

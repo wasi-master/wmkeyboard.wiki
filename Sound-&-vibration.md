@@ -1,15 +1,13 @@
 
 Every key press can confirm itself two ways: a short vibration and a click sound. Both are tunable on their own, down to which events buzz and which don't. Haptics are on by default. The sound is off.
 
-
-  ![The Key press screen: haptic style chips above the key press sound group.](assets/screens/typing/keypress-settings-overview.webp)
-
+![The Key press screen: haptic style chips above the key press sound group.](assets/screens/typing/keypress-settings-overview.webp)
 
 ## Haptic feedback
 
 **Key press / Haptic feedback**
 
-**Key press haptics** vibrates on every key press, including the small steps as you swipe-drag a cursor across the <KeyCap>Space</KeyCap> bar. It's on by default. Turn it off and the keyboard goes quiet for touch, though the sound still plays if you've turned that on.
+**Key press haptics** vibrates on every key press, including the small steps as you swipe-drag a cursor across the Space bar. It's on by default. Turn it off and the keyboard goes quiet for touch, though the sound still plays if you've turned that on.
 
 With haptics on, **Haptic style** picks how the buzz is produced:
 
@@ -30,9 +28,7 @@ Click, Heavy, Sharp and Custom bypass the platform call and drive the motor more
 
 Custom exposes two sliders: **Haptic strength** (5–60&nbsp;ms, vibration length) and **Haptic intensity** (1–255, how hard the motor is driven). Sharp exposes intensity too, to control the punch of its click primitive, but not strength, since the hardware fixes the primitive's length. The system-wide touch-feedback vibration setting still scales the final strength on top of whatever you set here.
 
-
-  ![Haptic style chips, with the strength and intensity sliders shown for Custom.](assets/screens/typing/haptic-style-custom-sliders.webp)
-
+![Haptic style chips, with the strength and intensity sliders shown for Custom.](assets/screens/typing/haptic-style-custom-sliders.webp)
 
 Two more toggles cover the edges of a long press. **Long-press haptics** (on by default) buzzes the moment a long press registers, whether that's the alternate-character popup opening or a long-press action firing, so your finger knows it can let go. **Long-press release haptics** (off by default) adds a second buzz when you lift your finger afterward. It's off because a third vibration in one gesture reads as excessive to a lot of people.
 
@@ -44,9 +40,9 @@ Tap is the app's own default, but it may well not be the style you find selected
 
 Six more toggles, visible only while Key press haptics is on, let you keep the buzz everywhere except one event, rather than trading it all for silence:
 
-- **Vibrate on space** (on) is the <KeyCap>Space</KeyCap> bar's own press buzz. Turning it off doesn't silence the space key outright, since the key press sound still plays if it's on.
-- **Vibrate on delete swipe** (on) buzzes on each word a <KeyCap>⌫</KeyCap> swipe removes. Off turns clearing a sentence into one smooth pull instead of a buzz-saw. A plain backspace tap is unaffected either way.
-- **Vibrate on key repeat** (on) buzzes on every auto-repeat while <KeyCap>⌫</KeyCap> or <KeyCap>Space</KeyCap> is held. Off keeps only the first press buzzing.
+- **Vibrate on space** (on) is the Space bar's own press buzz. Turning it off doesn't silence the space key outright, since the key press sound still plays if it's on.
+- **Vibrate on delete swipe** (on) buzzes on each word a ⌫ swipe removes. Off turns clearing a sentence into one smooth pull instead of a buzz-saw. A plain backspace tap is unaffected either way.
+- **Vibrate on key repeat** (on) buzzes on every auto-repeat while ⌫ or Space is held. Off keeps only the first press buzzing.
 - **Click on key repeat** (on) is the sound half of the same thing: every auto-repeat plays the key sound too. Off leaves only the first press audible, which is worth having if you hold backspace with the sound on. It does nothing unless the key sound is on.
 - **Follow the system touch feedback setting** (off) is the odd one out, since it isn't per event. By default the keyboard keeps buzzing even when Android's own touch-feedback switch is off, because the keyboard has its own switch for that. Turn this on and the system switch silences the keyboard too.
 - **Mute haptics in Do Not Disturb** (off) is covered in [Silent and Do Not Disturb](#silent-and-do-not-disturb) below.
@@ -73,9 +69,7 @@ Click and Standard come from the device's own system sound pack, so they vary ph
 
 All seven chips are on the settings screen. On the keyboard's own Sound & haptics panel, Custom and Sound pack appear only once one of them is already selected, since neither names a fixed waveform and there's no file picker on the keyboard. Pick them from the settings screen the first time.
 
-
-  ![Sound style chips with the volume slider below.](assets/screens/typing/keysound-style-chips.webp)
-
+![Sound style chips with the volume slider below.](assets/screens/typing/keysound-style-chips.webp)
 
 **Sound volume** (5%–100%) is relative to the system media volume rather than an absolute level.
 
@@ -105,7 +99,7 @@ Tap a pack in the list and it plays a whole keystroke (press, a short hold, rele
 
 ### Separate sounds per key
 
-A pack can also carry different recordings for different kinds of key: the <KeyCap>Space</KeyCap> bar, <KeyCap>Enter</KeyCap>, <KeyCap>⌫</KeyCap>, and the modifier row (<KeyCap>Shift</KeyCap>, <KeyCap>?123</KeyCap>, the globe and so on). On a real board those genuinely do sound different, mostly because of the stabilizers under the longer keys.
+A pack can also carry different recordings for different kinds of key: the Space bar, Enter, ⌫, and the modifier row (Shift, ?123, the globe and so on). On a real board those genuinely do sound different, mostly because of the stabilizers under the longer keys.
 
 Most packs don't fill those slots and don't need to. When a pack does, its row says so: "10 recordings • separate sounds for space, enter". A slot a pack leaves empty falls back to the pack's main recordings, so nothing ever goes silent. This is independent of the key-up recordings above. A spacebar recorded on its own still uses the pack's ordinary key-up sound unless it brought one.
 
@@ -130,9 +124,7 @@ Ringer mode and DND are independent Android states. Sound only checks the ringer
 
 Sound and haptics settings are reachable straight from the keyboard, without opening the Settings app. Add the **Sound & haptics** tool to your toolbar and its panel gives you the master toggles in a compact view: haptic style with its intensity and strength sliders, sound style and volume. The per-event toggles and long-press options stay on the full settings screen. Every change here writes to the same settings either way.
 
-
-  ![The Sound & haptics toolbar panel, with the ringer warning banner shown.](assets/screens/typing/sound-haptics-toolbar-panel.webp)
-
+![The Sound & haptics toolbar panel, with the ringer warning banner shown.](assets/screens/typing/sound-haptics-toolbar-panel.webp)
 
 No onboarding answer switches it on, not even "Show me everything", so if you finished the setup wizard you'll need to enable it from **Tools** first. Either way, drag it from the toolbox up onto the toolbar to pin it. See [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for how pinning works.
 

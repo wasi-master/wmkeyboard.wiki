@@ -3,11 +3,9 @@ This page covers four separate tools, each with its own panel and its own settin
 
 
 
-
-
 ## Web and image search
 
-Open **Web search** or **Image search** from the toolbar, or from the toolbox if you haven't pinned them. Neither is pinned by default. On a hardware keyboard, double-tap <KeyCap>Ctrl</KeyCap> for the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts), then press <KeyCap>W</KeyCap> for web search or <KeyCap>I</KeyCap> for image search.
+Open **Web search** or **Image search** from the toolbar, or from the toolbox if you haven't pinned them. Neither is pinned by default. On a hardware keyboard, double-tap Ctrl for the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts), then press W for web search or I for image search.
 
 Both tools run on the Brave Search API. Typing routes into the panel's own header search bar rather than your field, the same key-rerouting trick the GIF, sticker, and Wikipedia panels use. Unlike GIFs and stickers, neither search runs live as you type. Both wait for you to press the search action before firing a request.
 
@@ -16,11 +14,7 @@ Both tools run on the Brave Search API. Typing routes into the panel's own heade
 
 
 
-
-
 Without a usable key, neither tool appears on the keyboard at all. There's no button that opens a panel with nothing behind it. With no key the two tools are off the toolbar, out of the toolbox, and out of the smart chips, and a hardware shortcut bound to either one does nothing. On the **Tools** screen they're still listed, with their switch greyed out and "Needs an API key. Press this row to add one." in place of the usual description. Paste a key on that screen and both come straight back.
-
-
 
 
 
@@ -41,9 +35,7 @@ The settings page's own caption: "Web and image search share everything here. Th
 
 ## Reading Wikipedia
 
-Open **Wikipedia** from the toolbar, or the toolbox if you haven't pinned it. It isn't pinned by default either. Unlike the other three tools on this page, Wikipedia has no [leader-key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts) letter of its own out of the box. From a hardware keyboard the toolbox shortcut is the way in: double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>T</KeyCap>. You can also rebind a letter to it yourself. Search in the panel's header bar. Results list article titles with short descriptions, and tapping one opens the article.
-
-
+Open **Wikipedia** from the toolbar, or the toolbox if you haven't pinned it. It isn't pinned by default either. Unlike the other three tools on this page, Wikipedia has no [leader-key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts) letter of its own out of the box. From a hardware keyboard the toolbox shortcut is the way in: double-tap Ctrl, then press T. You can also rebind a letter to it yourself. Search in the panel's header bar. Results list article titles with short descriptions, and tapping one opens the article.
 
 
 
@@ -73,8 +65,6 @@ The dictionary looks up English words with the Free Dictionary API (dictionaryap
 
 
 
-
-
 - Auto-lookup only picks up **Latin-script words**. A word holding any character outside that range, Bengali script for instance, is skipped quietly rather than looked up and shown "not found." The word also has to be 40 characters or fewer and hold at least one letter. Surrounding quotes and hyphens are trimmed off first.
 - If there's nothing to look up and no earlier result is still on screen, the tool drops straight into its own search field instead.
 - Headwords render in a **serif display font (Lora)**, deliberately distinct from the rest of the keyboard's typography, falling back to the system serif if the font hasn't downloaded yet.
@@ -94,7 +84,7 @@ The settings page's caption: "Definitions come from the Free Dictionary API (dic
 ## Details & edge cases
 
 - **Only two of the four need a key.** Web search and image search need a Brave key (yours, or the one baked into this build) before they show up anywhere. Wikipedia and Dictionary work out of the box against free, keyless public APIs.
-- **Default hardware letters:** <KeyCap>W</KeyCap> for web search, <KeyCap>I</KeyCap> for image search, <KeyCap>D</KeyCap> for dictionary. Wikipedia has no letter of its own out of the box, so reach it through the toolbox (<KeyCap>T</KeyCap>), or [rebind a letter to it yourself](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).
+- **Default hardware letters:** W for web search, I for image search, D for dictionary. Wikipedia has no letter of its own out of the box, so reach it through the toolbox (T), or [rebind a letter to it yourself](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).
 - **Discoverable by typing.** Typing "search", "images", "wiki"/"wikipedia", or "define"/"dict" as the last word before your cursor offers a [smart chip](/wasi-master/wmkeyboard/wiki/Smart-chips) that opens the matching tool. The keyword list is editable per tool, and only shows while that tool is enabled.
 - **None of these four are edition-gated.** Full and lite behave identically across all four tools here.
 - **Attribution.** Brave Search results, Wikipedia's article text, and the Free Dictionary API's definitions are all credited under "Online services" on the app's About → Open-source licences screen, alongside the terms each service is used under. Wikipedia's text is CC BY-SA, which keeps its own license independent of the app's.

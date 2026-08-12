@@ -19,7 +19,7 @@ Roughly one generation in five hundred, the [password generator](/wasi-master/wm
 
 ## Scan the inevitable QR code
 
-Sooner or later every QR scanner meets *that* link. The [QR & barcode scanner](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)) <Flavor edition="full" /> knows Rick Astley's "Never Gonna Give You Up" in any of YouTube's usual link shapes. Decode one and the result card adds a line above the payload: **🎵 Rickroll detected. Never gonna scan you up.** The code still scans, copies, and opens like any other. You just walk in warned.
+Sooner or later every QR scanner meets *that* link. The [QR & barcode scanner](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents))  knows Rick Astley's "Never Gonna Give You Up" in any of YouTube's usual link shapes. Decode one and the result card adds a line above the payload: **🎵 Rickroll detected. Never gonna scan you up.** The code still scans, copies, and opens like any other. You just walk in warned.
 
 ## Earn typing test achievements
 

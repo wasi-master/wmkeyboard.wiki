@@ -7,13 +7,11 @@ Every key does more than the letter printed on it. A tap commits that letter. A 
 
 While you hold a key, its character floats in a bubble above your finger. That bubble is the **key popup**, and it lets you confirm what you hit before you let go. It's on by default, and by default it grows upward out of the pressed key instead of hovering above it with a gap (the **Popup on key** toggle). Even a fast tap leaves it up for at least 140&nbsp;ms after you release, so a quick press still flashes something readable. On number, phone and date/time keypads it stays hidden by default, a numeric PIN field included. Echoing each digit large enough to read over your shoulder is not much of a favor. The **Popup on number pads** toggle brings it back on those keypads if you want it there.
 
-<GestureDemo type="long-press" caption="Hold a key past the long-press delay to open its alternates." />
+
 
 Hold past the **long-press delay** (300&nbsp;ms by default) and the key's alternates pop up, if it has any. `Q`–`P` lead with the digits 1–0. `A`–`L` and `Z`–`M` lead with a symbol (`@`, `#`, `$`, `&`…). Some letters carry accented forms after that first alternate: `e`, `u`, `i`, `o` after their digit (`e` → è é ê ë, `u` → ù ú û ü, and so on), and `a`, `s`, `z`, `c`, `n` after their symbol. The first alternate also prints as a small corner hint on the key itself, so you can see what a hold will lead with before you commit to it. That's the **Press and hold hints** toggle, on by default.
 
-
-  ![Holding a letter opens its accent and symbol alternates.](assets/screens/typing/long-press-popup.webp)
-
+![Holding a letter opens its accent and symbol alternates.](assets/screens/typing/long-press-popup.webp)
 
 A few more long-press behaviors live under the same **Press and hold shortcuts** settings group:
 
@@ -21,17 +19,15 @@ A few more long-press behaviors live under the same **Press and hold shortcuts**
 
 - **All accents on press and hold** (off by default) adds each Latin letter's complete accent set to its long-press popup. Nothing is taken away to make room: the digit or symbol stays, with every accent beside it.
 - **Press and hold ?123 for the number pad** (on by default) makes a long press on the symbols key open a full numeric keypad panel over the current field. A quick tap still switches to the symbols layer as usual.
-- **Currency keys** lets you reorder or replace the glyphs the <KeyCap>$</KeyCap> key's popup offers (৳ € £ ¥ ₹ ₿ by default). Type them space-separated, with the one you use most first.
+- **Currency keys** lets you reorder or replace the glyphs the $ key's popup offers (৳ € £ ¥ ₹ ₿ by default). Type them space-separated, with the one you use most first.
 
 ## Shift, caps lock, and auto-capitalization
 
 **Key press / Timing**
 
-<KeyCap>Shift</KeyCap> cycles through three states. From off, one tap arms a one-shot **Shift** that capitalizes only the next letter and then reverts on its own. A second tap inside the **caps-lock double-tap** window (350&nbsp;ms by default, adjustable 150–600&nbsp;ms) locks **Caps Lock** instead. From either state, a single tap that *isn't* a fast double-tap turns it back off. Getting out of caps lock takes one plain tap, not another double-tap.
+Shift cycles through three states. From off, one tap arms a one-shot **Shift** that capitalizes only the next letter and then reverts on its own. A second tap inside the **caps-lock double-tap** window (350&nbsp;ms by default, adjustable 150–600&nbsp;ms) locks **Caps Lock** instead. From either state, a single tap that *isn't* a fast double-tap turns it back off. Getting out of caps lock takes one plain tap, not another double-tap.
 
-
-  ![Shift off, one-shot Shift, and Caps Lock: the three states the key cycles through.](assets/screens/typing/shift-states.webp)
-
+![Shift off, one-shot Shift, and Caps Lock: the three states the key cycles through.](assets/screens/typing/shift-states.webp)
 
 Auto-capitalization arms Shift for you at the start of a sentence, but only when three things line up: **Automatic capital letters** is on (the default), the field is a plain text field rather than a structured keypad, and the active language's script has letter case at all. Bangla, for instance, doesn't, so auto-capitalize never fires while you type it. It re-checks after every sentence-ending mark (`.`, `!`, `?`, `।`) and whenever you move the cursor or switch fields. Caps Lock is off limits to it, so an all-caps line you locked in stays locked in.
 
@@ -43,18 +39,16 @@ That toggle lives on the Typing screen rather than here. See [Autocorrect](/wasi
 
 **Key press / Press and hold shortcuts**
 
-Six letters can each be armed to run an editing command on long-press instead of opening their accent popup: <KeyCap>A</KeyCap> selects all, <KeyCap>C</KeyCap> copies, <KeyCap>X</KeyCap> cuts, <KeyCap>V</KeyCap> pastes, <KeyCap>Z</KeyCap> undoes, <KeyCap>Y</KeyCap> redoes. All six are **off by default**, and you turn on the ones you want one at a time. Once a letter's shortcut is on, it **replaces** that letter's accent popup on long-press. The two never combine, so a hold on `C` either shows `'çć` or copies, never both. Copy and cut select everything first if nothing is already selected, so a bare hold on `C` in an untouched field copies the whole field.
+Six letters can each be armed to run an editing command on long-press instead of opening their accent popup: A selects all, C copies, X cuts, V pastes, Z undoes, Y redoes. All six are **off by default**, and you turn on the ones you want one at a time. Once a letter's shortcut is on, it **replaces** that letter's accent popup on long-press. The two never combine, so a hold on `C` either shows `'çć` or copies, never both. Copy and cut select everything first if nothing is already selected, so a bare hold on `C` in an untouched field copies the whole field.
 
 Those six keys are `a c v x z y` only because that is the QWERTY answer. Switch any of the shortcuts on and a **Shortcut keys** row joins the group, where you move all six onto keys your own layout actually draws. A Bengali or Russian grid has no `a` to hold, so without that row the switches would do nothing at all.
 
-
-  ![With Press and hold C to copy turned on, holding C copies the selection instead of opening its accent popup.](assets/screens/typing/hold-letter-clipboard.webp)
-
+![With Press and hold C to copy turned on, holding C copies the selection instead of opening its accent popup.](assets/screens/typing/hold-letter-clipboard.webp)
 
 <details>
 <summary><b>Note</b></summary>
 
-This is a different mechanism from <KeyCap>Ctrl</KeyCap>+letter on a physical keyboard, which has its own toggle for whether it sends the same clipboard action or a raw key event (some apps, like terminals, need the raw event). See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards).
+This is a different mechanism from Ctrl+letter on a physical keyboard, which has its own toggle for whether it sends the same clipboard action or a raw key event (some apps, like terminals, need the raw event). See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards).
 
 </details>
 
@@ -64,11 +58,9 @@ This is a different mechanism from <KeyCap>Ctrl</KeyCap>+letter on a physical ke
 
 The key's icon and behavior follow whatever the focused field asks for: Search, Send, Go, Next, Previous or Done, each with its own icon, or a plain newline when the field doesn't specify. When an app supplies its own label instead of a standard action ("Reply", "Post"), the key draws that text directly rather than an icon.
 
+![Enter drawing a field's own action icon.](assets/screens/typing/enter-action-icons.webp)
 
-  ![Enter drawing a field's own action icon.](assets/screens/typing/enter-action-icons.webp)
-
-
-**Shift and Enter type a new line** (off by default) lets you press <KeyCap>Shift</KeyCap> then <KeyCap>Enter</KeyCap>, or hold Shift on a physical keyboard, to force a line break in a field that would otherwise send or search. The key itself changes to the newline symbol while Shift is armed, so it never promises a Send it isn't about to do. Only a Shift you pressed yourself counts. The one-shot Shift that auto-capitalize arms at the start of a message is ignored, so the first line of a chat still sends normally, and Caps Lock is ignored too.
+**Shift and Enter type a new line** (off by default) lets you press Shift then Enter, or hold Shift on a physical keyboard, to force a line break in a field that would otherwise send or search. The key itself changes to the newline symbol while Shift is armed, so it never promises a Send it isn't about to do. Only a Shift you pressed yourself counts. The one-shot Shift that auto-capitalize arms at the start of a message is ignored, so the first line of a chat still sends normally, and Caps Lock is ignored too.
 
 ## Number row and numerals
 
@@ -76,9 +68,7 @@ The key's icon and behavior follow whatever the focused field asks for: Search, 
 
 **Number row** (on by default) gives the digits 1–0 a dedicated row above the letters, so they don't need a long-press. While it's there, the digit that would otherwise be the top row's first long-press alternate is dropped, since the row makes it redundant. A few sub-settings sit under it. **Number row height** runs 32–100&nbsp;dp. **Symbols on shift** (off by default) swaps the row to `= \ < > [ ] { } | ~` while Shift is held, instead of digits. **Number row in symbols** (on by default) keeps the digit row up on the ?123 layer too. The symbols layer's own second page carries its arrow and comparison symbols either way.
 
-
-  ![The number row above the letters.](assets/screens/typing/number-row.webp)
-
+![The number row above the letters.](assets/screens/typing/number-row.webp)
 
 **Layout & size / Numerals**
 
@@ -96,7 +86,7 @@ This screen's **Type native digits in** setting answers a different question: wh
 
 Every finger on the keyboard is tracked on its own, so pressing a second key before you release the first works correctly. Both register, whether that's rollover typing across the letters or two fast taps on the very same key.
 
-On the default layout, <KeyCap>⌫</KeyCap> and <KeyCap>Space</KeyCap> are the two keys that auto-repeat on a hold. Repeating has its own wait, **Time before a key repeats** (300&nbsp;ms by default, adjustable 150–800&nbsp;ms), separate from the long-press delay above. The two used to be one number, which meant lengthening the wait before accent popups also slowed backspace down. Past that wait each key fires again on its own cadence, **Delete repeat interval** and **Space repeat interval** (50&nbsp;ms and 100&nbsp;ms by default, both adjustable 20–200&nbsp;ms), because a runaway row of spaces costs more to undo than a fast delete does. A held backspace stops on its own once there's nothing left to delete. A forward-delete key (<KeyCap>⌦</KeyCap>) repeats the same way if you add one to a [custom layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor). No built-in layout places one, and a physical keyboard's Delete-forward key goes straight to the system rather than through this engine. Every other key long-presses into its popup or shortcut instead of repeating.
+On the default layout, ⌫ and Space are the two keys that auto-repeat on a hold. Repeating has its own wait, **Time before a key repeats** (300&nbsp;ms by default, adjustable 150–800&nbsp;ms), separate from the long-press delay above. The two used to be one number, which meant lengthening the wait before accent popups also slowed backspace down. Past that wait each key fires again on its own cadence, **Delete repeat interval** and **Space repeat interval** (50&nbsp;ms and 100&nbsp;ms by default, both adjustable 20–200&nbsp;ms), because a runaway row of spaces costs more to undo than a fast delete does. A held backspace stops on its own once there's nothing left to delete. A forward-delete key (⌦) repeats the same way if you add one to a [custom layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor). No built-in layout places one, and a physical keyboard's Delete-forward key goes straight to the system rather than through this engine. Every other key long-presses into its popup or shortcut instead of repeating.
 
 **Accessibility / Touch**
 

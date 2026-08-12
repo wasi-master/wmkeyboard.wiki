@@ -2,8 +2,6 @@
 The Emoji screen collects every setting behind emoji access, suggestions, the panel, and emoji fonts in one place, grouped exactly as they appear on screen. This page is the field reference. For the emoji panel itself, with search, skin tones and favourites, see [Emoji picker & search](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search). For the reasoning behind fonts, keyword packs, suggestions, and the emoji row, see [Emoji customization](/wasi-master/wmkeyboard/wiki/Emoji-customization).
 
 
-  
-
 
 ## Options
 
@@ -99,8 +97,6 @@ Typing `:cat:` to search or auto-commit an emoji from the suggestion strip is a 
 **Emoji keywords** is a navigation row, not a setting stored here: it opens the sub-screen documented below.
 
 
-  
-
 
 ### Emoji row
 
@@ -123,8 +119,6 @@ Until you've used enough emoji to fill the row from your own history, it falls b
 
 When Emoji row is set to **Own row**, a caption on this screen points to **Rows & bars** for where the row sits relative to the toolbar and symbol row; by default it's first, above both.
 
-
-  
 
 
 ### Emoji style
@@ -155,8 +149,6 @@ While the download runs the button becomes a progress bar, and a failure leaves 
 **Hide emoji that your device cannot show** is off by default. It hides an emoji from the panel, search, and suggestions only when *neither* the chosen font *nor* the phone's own system font can draw it. An emoji missing from just the chosen font is drawn quietly in the system font instead, in a different style.
 
 
-  
-
 
 Long-pressing any emoji in the panel opens its favourite and skin-tone controls: two-person emoji like 🤝 let you set each person's tone independently.
 
@@ -184,8 +176,6 @@ Below that, one group appears per language you've enabled (plus any language tha
 Packs stack on top of the bundled English and Bangla keywords rather than replacing them, and a language can have several at once. The import format is a tab-separated file: one emoji per line, then its comma-separated keywords, and optionally a display name. Lines starting `# ` are ignored. The JSON emoji dictionaries from the [wmkeyboard-data](https://github.com/wasi-master/wmkeyboard-data) repository import as they are, with no conversion needed.
 
 
-  
-
 
 The data repository currently covers 125 downloadable language packs: fewer than its raw language count because a handful of codes get remapped or merged with duplicates, and a few packs the source data leaves nearly empty are left out.
 
@@ -193,7 +183,7 @@ Each enabled language's own settings screen also carries a matching **Emoji** gr
 
 ## Details & edge cases
 
-- **Two more emoji-access shortcuts live on a different screen.** **Emoji key instead of 🌐** (on by default) turns the <KeyCap>🌐</KeyCap> key into an emoji-panel launcher. **Comma key opens emoji** (off by default) does the same to the comma key. Both are under **Layout & size / Bottom row keys**, not here. Turning on the comma-key version also removes the emoji tool from the toolbar, per its own info text.
+- **Two more emoji-access shortcuts live on a different screen.** **Emoji key instead of 🌐** (on by default) turns the 🌐 key into an emoji-panel launcher. **Comma key opens emoji** (off by default) does the same to the comma key. Both are under **Layout & size / Bottom row keys**, not here. Turning on the comma-key version also removes the emoji tool from the toolbar, per its own info text.
 - **Inline `:word:` emoji search is a Typing setting, not an Emoji one.** **Typing / Suggestions / Inline emoji search** (on by default) turns a colon at a word boundary into a live emoji search in the suggestion strip, and auto-commits exact shortcode matches like `:tada:`. It's unrelated to the **Emoji suggestions** toggle above.
 - **Press an emoji suggestion only appears while Emoji suggestions is on.** Turning suggestions off hides the choice entirely rather than disabling it.
 - **Emoji row content, count, and scrolling only appear while Emoji row is not Off.**

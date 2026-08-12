@@ -2,8 +2,6 @@
 Autocorrect fixes typos as you finish typing a word, but only when one candidate is clearly the right fix. A fat-fingered slip that's obviously "world" gets corrected. A word that sits genuinely between two real words is left alone for the suggestion strip to offer instead. This page is about that confidence gate, and about everything built around it: reverting a correction, the words autocorrect never touches, and the auto-space rules that ride along with it.
 
 
-  
-
 
 ## How a correction is chosen
 
@@ -29,8 +27,6 @@ A word is never a correction target, whatever the confidence factor is set to, i
 - **The field is a password field, or any structured field**: email, web address, number pad, phone pad. Autocorrect, like the rest of typing intelligence, is off in all of them.
 
 
-  
-
 
 <details>
 <summary><b>Note</b></summary>
@@ -41,15 +37,13 @@ Missing apostrophes ("dont" &rarr; "don't") are fixed by a separate, fixed looku
 
 ## Undoing a correction
 
-<KeyCap>⌫</KeyCap> right after an autocorrected word undoes it, as long as nothing else has touched the text since. The cursor has to be sitting exactly where the correction left it, and the text right before it has to still read as the corrected word plus a space. Backspace then deletes both and retypes what you originally typed instead. Move the cursor, tap elsewhere, or keep typing first and the undo is gone. Only the immediate next backspace can trigger it.
+⌫ right after an autocorrected word undoes it, as long as nothing else has touched the text since. The cursor has to be sitting exactly where the correction left it, and the text right before it has to still read as the corrected word plus a space. Backspace then deletes both and retypes what you originally typed instead. Move the cursor, tap elsewhere, or keep typing first and the undo is gone. Only the immediate next backspace can trigger it.
 
-
-  
 
 
 Reverting a correction also teaches the original word to your personal dictionary with a strong boost. Deleting a fix is the clearest possible signal that you meant what you typed, so the same word won't be "corrected" again next time. This follow-on teaching only happens if [learning from typing](/wasi-master/wmkeyboard/wiki/Personal-dictionary) is on, which it is by default. It's skipped in [incognito mode](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields) (when incognito is set to pause learning) and in a secure field.
 
-One related behavior is easy to mistake for this toggle. Arming <KeyCap>Shift</KeyCap> live re-cases every chip in the suggestion strip, not only an autocorrect candidate, to match what would actually be committed if you tapped it. Shift is a latch rather than a hold here, so the chips stay re-cased until the shift state clears. That's a strip-wide display rule rather than a way to reject a correction. See [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction) for how it works.
+One related behavior is easy to mistake for this toggle. Arming Shift live re-cases every chip in the suggestion strip, not only an autocorrect candidate, to match what would actually be committed if you tapped it. Shift is a latch rather than a hold here, so the chips stay re-cased until the shift state clears. That's a strip-wide display rule rather than a way to reject a correction. See [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction) for how it works.
 
 ## Auto-space and punctuation
 
@@ -60,7 +54,7 @@ Two related rules ride along with autocorrect and share its "sentence in progres
 
 ### Shift cancels a pending auto-space
 
-Right after either rule above inserts a space, the very next <KeyCap>Shift</KeyCap> press does something different from arming Shift or Caps Lock. It deletes that trailing space, as long as nothing has changed the text since, and cancels the auto-capitalization the period would otherwise have armed for the next sentence. It's a one-shot. Press any other key first and the pending state clears, after which a plain space press just confirms the space already there rather than adding a second one.
+Right after either rule above inserts a space, the very next Shift press does something different from arming Shift or Caps Lock. It deletes that trailing space, as long as nothing has changed the text since, and cancels the auto-capitalization the period would otherwise have armed for the next sentence. It's a one-shot. Press any other key first and the pending state clears, after which a plain space press just confirms the space already there rather than adding a second one.
 
 ## Reducing typos before they happen
 
@@ -70,9 +64,7 @@ Smart key-hit detection nudges which key a *borderline* tap resolves to, biasing
 
 **Typing / Automatic corrections**
 
-
-  ![The Automatic corrections group in Typing settings, including the confidence slider.](assets/screens/smart/autocorrect-options.webp)
-
+![The Automatic corrections group in Typing settings, including the confidence slider.](assets/screens/smart/autocorrect-options.webp)
 
 | Setting | Default | Shown when |
 | --- | --- | --- |

@@ -3,13 +3,11 @@ Voice typing turns speech into text using your device's own speech recognizer: n
 
 
 
-
-
 ## Starting dictation
 
 Open **Voice typing** from the toolbar (or the toolbox if you haven't pinned it). What opens depends on **Voice typing view**, covered below. There are three of them:
 
-- **Full panel** (the default) replaces the whole keyboard with a large mic button and a level-driven pulse ring. A four-key action rail runs down the right side: <KeyCap>Delete</KeyCap>, <KeyCap>Space</KeyCap>, a context-aware <KeyCap>Enter</KeyCap>, and a key that closes the panel and returns you to normal typing. In a search box that Enter key shows a search icon, rather than promising a newline it won't insert.
+- **Full panel** (the default) replaces the whole keyboard with a large mic button and a level-driven pulse ring. A four-key action rail runs down the right side: Delete, Space, a context-aware Enter, and a key that closes the panel and returns you to normal typing. In a search box that Enter key shows a search icon, rather than promising a newline it won't insert.
 - **Compact bar over the keys** replaces the suggestion strip with a small mic and status text, and the keys stay visible underneath. Dictate a sentence, then tap a letter key to fix a misheard word without leaving the view.
 - **Collapsed bar, keyboard hidden** hands the keyboard's whole window back to the app you're typing in and leaves a small draggable pill of dictation controls floating over it. See [The collapsed bar](#the-collapsed-bar).
 
@@ -17,7 +15,7 @@ You aren't locked into the one you picked. The panel and the compact bar each ca
 
 Tap the mic to start listening. Tap it again to finish. The full panel adds **walkie-talkie dictation** on a long press: holding the mic past the **Hold to talk** threshold (200 to 1500&nbsp;ms, default 600) starts listening only while your finger stays down, and releasing stops it immediately. A quick tap-and-release still toggles listening on, same as before. Neither bar has the gesture. Both bar mics are plain tap-to-toggle buttons.
 
-<GestureDemo type="long-press" caption="Hold the mic in the full panel to dictate walkie-talkie style." />
+
 
 Recognized words stream into the text field live as you talk. That's the system recognizer only. [Offline voice](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)) covers how Whisper's panel differs. WM Keyboard works out the spacing around what you dictate from the characters already next to the cursor, so starting mid-sentence or dictating over a selection doesn't leave a double space or a missing one.
 
@@ -32,8 +30,6 @@ Every word you dictate is learned the same way a typed word is, so frequent dict
 ## The collapsed bar
 
 The third surface isn't a keyboard at all. Pick **Collapsed bar, keyboard hidden**, or tap the collapse button in the panel or the compact bar, and the keyboard gives its whole window back to the app you're typing in. What's left is a small pill of dictation controls floating on top. Only the pill itself is touchable: taps anywhere around it go through to the app underneath, so you can scroll the thing you're dictating into while you talk.
-
-
 
 
 
@@ -52,8 +48,6 @@ That exit button is two different buttons depending on how you got here, which i
 The bar isn't just for one field. It stands in for the keyboard on every new field until you bring the keyboard back, and it survives the keyboard's process being killed in between. Two things put the keys back on their own without disarming it: a password field, which never gets the bar, and a panel opened over the top (a hardware shortcut can do that). Both end the current dictation session, and closing the panel brings the bar back.
 
 ## Undoing a dictated phrase
-
-
 
 
 
@@ -95,8 +89,6 @@ Voice typing doesn't have its own language picker: it dictates in whatever langu
 On Android 12 and up the system recognizer prefers to run fully on-device, once your phone has that language's model installed. It's faster, needs no network, and skips the little beep before it starts listening. If a language's on-device model can't handle recognition, WM Keyboard falls back to the network recognizer transparently.
 
 On Android 13 and up, a chip offers to download a model that's available for your language but not installed yet. It's named for the language you're actually dictating in: "Get Spanish for offline voice typing", "Get Bangla for offline voice typing", and so on. A dictation language the catalogue doesn't recognise reads "Get this language for offline voice typing" rather than guessing. Tap the chip to start the system's own download. Progress shows on the chip until the model is installed.
-
-
 
 
 

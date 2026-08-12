@@ -5,8 +5,6 @@ You add the repository once, browse what it offers in a searchable grid, and
 install one addon at a time.
 
 
-  
-
 
 ## Adding a repository
 
@@ -26,8 +24,6 @@ Plain `http://` is rejected rather than silently upgraded to https, and so is
 anything with a non-https scheme. The **Add** button stays disabled until the
 address resolves.
 
-
-  
 
 
 If the address doesn't resolve, or the resulting page can't be read as an
@@ -58,8 +54,6 @@ a line of `version · size · author`. Tap a card to open its detail page, where
 the fuller description and licence live.
 
 
-  
-
 
 If the manifest declares a licence, the detail page shows it as its own row:
 the identifier (`MIT`, `OFL-1.1`, and so on) inline where there is one, or
@@ -80,8 +74,6 @@ That split matters because a repository is meant to be safe to browse.
 Installing three themes while you're comparing them should not repaint your
 keyboard three times.
 
-
-  
 
 
 The question only appears the first time you install something with a slot to

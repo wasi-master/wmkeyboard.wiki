@@ -2,14 +2,12 @@
 This page covers seven tools that share a theme: arithmetic, conversion and generation. The toolbox draws every tool as one ranked grid with no sections, so the split shows up on the **Tools** screen instead. A scientific **Calculator**, a **Unit converter**, a **Special symbols** picker, a **QR code generator** and a **Password generator** sit under **Create and convert**, alongside **Typing speed test**, which measures rather than generates but lands in the same group. **Currency converter** is filed under **Online tools**, because it's the only one that has to touch the network for live exchange rates. The other six run their math or generation entirely on the device.
 
 
-  
-
 
 For Wikipedia, web/image search, and the AI writing tools (also reachable from the toolbox but documented on their own pages), see [Search, Wikipedia & dictionary](/wasi-master/wmkeyboard/wiki/Search,-Wikipedia-&-dictionary) and [AI tools](/wasi-master/wmkeyboard/wiki/AI-tools). For what the toolbar and toolbox are and how pinning works, see [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar).
 
 ## Doing the math
 
-Open **Calculator** from the toolbar or toolbox. It isn't pinned by default. On a hardware keyboard, double-tap <KeyCap>Ctrl</KeyCap> for the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts), then press <KeyCap>L</KeyCap>.
+Open **Calculator** from the toolbar or toolbox. It isn't pinned by default. On a hardware keyboard, double-tap Ctrl for the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts), then press L.
 
 The panel evaluates your expression live as you type. It takes `+ - × ÷ * / mod % ^ ( )`, implicit multiplication (`2π`, `3(4+1)`), and the constants `π`/`pi` and `e`. A scrolling function row offers `C`, `sin`, `cos`, `tan`, `π`, `e`, `^`, `√`, `ln`, `log` (base 10), `abs` and `mod` as one-tap chips. Typed out by name, `asin`/`acos`/`atan`/`sinh`/`cosh`/`tanh`/`sqrt`/`cbrt`/`exp`/`floor`/`ceil`/`round` all work too. A trailing `%` divides by 100, and a `%` followed by a number is modulo, same as `mod`. Permutations and combinations use the keypad shorthand, `5p3` and `4c2`.
 
@@ -33,15 +31,11 @@ The custom keypad (`7 8 9 ÷ ⌫`, `4 5 6 × (`, `1 2 3 − )`, `0 . % + =`) rep
 **Unit converter** and **Currency converter** share a layout: category or currency chips up top, a swap icon between the two sides, a live result, and the same digit keypad. Only one of them touches the network. That keypad is simpler than Calculator's, just digits, a decimal point and backspace, because neither converter evaluates an expression.
 
 
-  
-
 
 **Unit converter** covers 14 categories, all converted locally: length, mass, temperature, area, volume, speed, time, data, energy, power, pressure, angle, frequency, and fuel economy. Pick a category. Pick a From and a To unit. Type a value, then tap **Insert**. The panel remembers the unit pair you used last *per category*, so switching to Volume and back to Length restores each one's own last pair rather than sharing a single memory slot.
 
 **Currency converter** needs live exchange rates. It fetches from `open.er-api.com` (roughly 160 currencies, updated daily) and falls back to `frankfurter.app` (European Central Bank, roughly 30 currencies) if that fails. Both are free and need no key. Rates are quoted against USD and cross-converted locally, so one fetch covers every pair. A refresh icon on the panel forces a new fetch. Otherwise it only refetches once the cached rates are older than the refresh interval set below, and that cache doesn't survive the keyboard process restarting, so the first open after a while can show a brief "Downloading the exchange rates…" message.
 
-
-  
 
 
 The currency picker pins 15 common codes to the front of the list: USD, EUR, BDT, GBP, INR, JPY, CNY, AUD, CAD, SGD, AED, SAR, MYR, TRY, PKR. Everything else the current rate table has follows, sorted alphabetically.
@@ -79,8 +73,6 @@ Both converters are also reachable inline. Typing `1 ft` or `150 usd` on the str
 **Special symbols** is a tap-to-type picker for characters that are otherwise a hunt to find: fractions, real math operators, Greek letters, arrows, currency signs, super/subscripts, punctuation marks, shapes and stars, and a Misc catch-all, nine categories in all. Tap a category chip, then tap a symbol to type it exactly like a regular key.
 
 
-  
-
 
 Every symbol you tap is remembered under a **Recents** chip at the front of the category row, capped at 24 and most recent first. A repeat tap moves a symbol back to the front instead of duplicating it. A few characters render invisibly, so they get a text label instead of a blank cell: non-breaking space shows as "NBSP", zero-width space as "ZWSP", zero-width joiner as "ZWJ".
 
@@ -96,8 +88,6 @@ This tool is separate from the **symbol row** (off by default), a strip of one-t
 
 **QR code generator** turns whatever you type into a scannable code and sends it as an image. Like the typing test below, it keeps the letter rows on screen instead of replacing them, because you type into it. Opening it seeds its own editable buffer with the focused field's text as a starting point. From there it's independent: your keystrokes route into the QR content rather than the field, and the field itself is never touched until you send.
 
-
-  
 
 
 The preview updates as you type, up to **Longest text** characters (500 to 4,000, default 2,000). Past that it replaces the code with "The text is too long for one QR code," followed by your current character count. A longer payload encodes at a lower error correction level, which is why the two rows sit together in settings. **Send as image** commits the PNG through the same `commitContent` path the clipboard and sticker tools use. If the receiving field or app doesn't advertise support for it, the code falls back to the system clipboard instead, with a toast telling you to paste it in.
@@ -116,8 +106,6 @@ The preview updates as you type, up to **Longest text** characters (500 to 4,000
 
 **Password generator** makes passwords or passphrases with `SecureRandom` entirely on the device. Nothing generated here is ever stored or logged, and there's no history to clear because none is kept.
 
-
-  
 
 
 **Password mode** picks one character from every enabled class first, fills the rest at random, then shuffles the whole string so the guaranteed characters aren't front-loaded. **Passphrase mode** draws words from the keyboard's own bundled English dictionary, filtered down to short (4–8 letter), plain-lowercase, distinct words. That works regardless of which language you're actually typing in, with no separate wordlist to download. Both modes show a rough "≈N bits of entropy" estimate, and both have **Copy** and **Insert** chips plus a regenerate icon. Once in a long while the entropy line picks up a second caption. See [Easter eggs](/wasi-master/wmkeyboard/wiki/Easter-eggs).
@@ -145,13 +133,9 @@ The preview updates as you type, up to **Longest text** characters (500 to 4,000
 **Typing speed test** leaves the key rows alone while a run is going, the same way the QR generator does. You type the prompt on the real keys while the panel scores it from above. The results screen needs no keys, so the panel takes their height back for the scores. Shift is forced off the moment a run starts, so a field's auto-capitalization can't turn your first keystroke into a false miss. The clock doesn't start until you type your first character either, so time spent reading the prompt costs you nothing.
 
 
-  
-
 
 Three modes decide when a run ends: **Time** (the default, 30 seconds), **Word count** (default 25 words), and **Quote** (types out one of 14 short public-domain quotations, however long it runs). Time and Word-count prompts draw from the 200 most common English words, deliberately short and high-frequency so the test measures typing rather than vocabulary. Turning on **Punctuation** or **Numbers** sprinkles capitals, commas, periods and the occasional numeral into the prompt. Both are off by default, and both are hidden entirely in Quote mode.
 
-
-  
 
 
 Results show four numbers. Words per minute is correct characters ÷ 5 ÷ minutes, the usual "5 characters = 1 word" convention. Raw speed counts every character you typed whether or not it matched. Accuracy is keystroke-level, so it still counts a mistake after you correct it. Consistency scores how even your pace stayed through the run. **Insert score** types the result straight into your field as `"83 WPM · 96% accuracy (30s)"`, with your own numbers and config in place of that example. Personal bests are tracked per configuration, so a 15-second sprint and a 2-minute run don't share a record, alongside a rolling history of your last 24 runs and a running count of tests completed. There are also four achievement badges to chase, listed with their conditions on [Easter eggs](/wasi-master/wmkeyboard/wiki/Easter-eggs).
@@ -169,7 +153,7 @@ Results show four numbers. Words per minute is correct characters ÷ 5 ÷ minute
 ## Details & edge cases
 
 - **What's offline, and what's direct-boot safe.** All seven tools work with no network connection except Currency, which needs one to fetch rates. Separately, Symbols, Calculator, Unit converter, Password generator and QR generator all still work during **direct boot**, the window right after a restart before you've unlocked the device for the first time. Currency doesn't, having no network yet, and neither does Typing test, for reasons the app doesn't surface anywhere. See [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for the full direct-boot picture across every tool.
-- **Hardware shortcuts.** With a [physical keyboard](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) attached, double-tap <KeyCap>Ctrl</KeyCap> then a letter: <KeyCap>Y</KeyCap> for Symbols, <KeyCap>L</KeyCap> for Calculator, <KeyCap>U</KeyCap> for Unit converter, <KeyCap>Q</KeyCap> for QR generator, <KeyCap>P</KeyCap> for Password generator. Currency converter and Typing test have no default letter. Reach them through the toolbox (<KeyCap>T</KeyCap>) or [assign one yourself](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).
+- **Hardware shortcuts.** With a [physical keyboard](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) attached, double-tap Ctrl then a letter: Y for Symbols, L for Calculator, U for Unit converter, Q for QR generator, P for Password generator. Currency converter and Typing test have no default letter. Reach them through the toolbox (T) or [assign one yourself](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).
 - **Discoverable by typing.** Typing one of a tool's keywords as a standalone word offers a [smart chip](/wasi-master/wmkeyboard/wiki/Smart-chips) straight into it: `symbol`/`symbols`, `calc`/`calculator`, `convert`/`unit`, `currency`/`forex`, `qr`, `password`/`passgen`, `wpm`. Each list is editable per tool under that tool's own **Keyword shortcut** field.
 - **None of these seven are edition-gated.** Unlike the scanners and handwriting, which lean on ML Kit, Full and Lite ship all seven identically (see [Full vs Lite](/wasi-master/wmkeyboard/wiki/Full-vs-Lite) if you're comparing builds).
 - Every tool here has its own **Enabled** switch, and an **Icon colour** override if [colorful tool icons](/wasi-master/wmkeyboard/wiki/The-toolbar) are on globally. Both live at the top of that tool's own settings screen, above everything documented in this page's Options sections.

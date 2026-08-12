@@ -2,8 +2,6 @@
 A layout is the key grid itself: which key sits where, what it types, what its long-press alternates are. WM Keyboard ships 1,274 of them, and every one is editable: rearrange a few keys, add a Ctrl key for a terminal app, or build a language layout from scratch, then share the result as a file.
 
 
-  
-
 
 ## Editing a layout
 
@@ -11,8 +9,6 @@ Layouts of your own are always listed, on or off. Shipped ones appear once you'v
 
 **Start a new layout** is the first row under Your layouts, for a grid that isn't a rearranged anything. It builds an empty four-row skeleton and opens it. Only the plain character keys are cleared, so enter, shift, space and delete keep the grid usable while you fill it in.
 
-
-  
 
 
 A layout has up to nine layers (Letters, Symbols, Symbols 2, Number, Phone, Date, Time, Date & time, and Fn), switchable with tabs across the top. None of them has to be defined. Any layer you leave untouched falls back to the built-in grid for it, the shipped QWERTY's, so a layout that only rearranges letters still gets a working number pad and symbol page without you drawing three hundred keys yourself. Letters gets one extra guarantee the others don't, though. See [Details & edge cases](#details--edge-cases). A pencil icon on a tab marks a layer this layout has authored its own copy of. An unauthored tab shows the built-in grid live, with a note that editing it will fork a copy just for this layout.
@@ -26,13 +22,11 @@ Keys set to "switch layout" or "emoji panel" draw an icon in the grid rather tha
 Tap any key to open its edit sheet:
 
 
-  
-
 
 - **Label**: what's drawn on the key.
 - **Output**: what it actually types; leave it blank and it types the label.
-- **Shift label**: leave it blank and <KeyCap>Shift</KeyCap> just uppercases the label.
-- **Action**: opens a picker with 27 options across six groups: typing (types text, <KeyCap>Shift</KeyCap>, caps lock, <KeyCap>Delete</KeyCap>, forward delete, <KeyCap>Space</KeyCap>, <KeyCap>Enter</KeyCap>), layers (symbols page, letters page, emoji panel, switch layout, switch keyboard, Fn layer), modifiers (Ctrl, Alt, Meta; tap to arm, double-tap to lock), keys apps understand (<KeyCap>Tab</KeyCap>, <KeyCap>Esc</KeyCap>, arrow keys), chorded input (braille dot, morse dot, morse dash), and a catch-all group for a broadcast-intent key (fires an Android broadcast for automation apps like Tasker) and a "Nothing" key that deliberately swallows taps.
+- **Shift label**: leave it blank and Shift just uppercases the label.
+- **Action**: opens a picker with 27 options across six groups: typing (types text, Shift, caps lock, Delete, forward delete, Space, Enter), layers (symbols page, letters page, emoji panel, switch layout, switch keyboard, Fn layer), modifiers (Ctrl, Alt, Meta; tap to arm, double-tap to lock), keys apps understand (Tab, Esc, arrow keys), chorded input (braille dot, morse dot, morse dash), and a catch-all group for a broadcast-intent key (fires an Android broadcast for automation apps like Tasker) and a "Nothing" key that deliberately swallows taps.
 - **Width**: a slider in quarter-step increments, plus preset chips for 1 / 1.25 / 1.5 / 2 / 4, and a "Fill the row" button.
 - On text keys only: **Icon** and **Icon hint** (a name from a 46-icon catalog: arrows, editing, keyboard chrome, and so on, plus 24 shorthand aliases like `delete` for `backspace` or `globe` for `language`, matched case-insensitively; an unrecognized name just falls back to drawing the label), **Long-press alternates** (space-separated, so an alternate can't itself contain a space; multi-character entries like `.com` work fine, and the first one doubles as the small corner hint), and **Field adaptation** (none, comma slot, or period slot). An email field replaces the comma slot with `@` and a web-address field replaces it with `/`, while the period slot keeps its character and gains domain endings like `.com` on its long-press.
 
@@ -62,8 +56,6 @@ Your phone grid is what the editor shows and what you're editing. The tablet key
 
 The layout's **name**, its **language** and its **typing method** used to live here too. All three are rows in the grid editor now, so a duplicate can be renamed and re-languaged without touching the JSON. The language picker is the same searchable registry dialog the foreign-layout import uses, and the language is what picks the dictionary, autocorrect, script rules, dictation and shift behaviour for the grid. Typing method defaults to *follow the language*, which is right for almost every layout. Override it only when one language has both a phonetic and a direct grid.
 
-
-  
 
 
 This screen works differently from the grid editor. It's a draft with an explicit **Apply** button rather than autosave, because half-typed JSON isn't a valid layout and there's nothing sensible to save as you type. The text starts as your layout, JSON-encoded. Applying it parses the text, and invalid JSON shows "That is not valid layout JSON." and stops there. A valid parse always keeps the id you were already editing, so pasting a different layout's id in is deliberately ignored and you can't overwrite a different layout by accident. It then runs the result through the same repair pass used on import (see below) and shows what got fixed. If nothing needed fixing, the screen closes for you. If something did, it stays open so you can see the changes before leaving.
@@ -105,7 +97,7 @@ There's no default value to quote for "which layouts exist": a fresh install sta
 
 **Duplicating never activates.** Copying any layout (shipped or your own) creates a new layout and opens it for editing, but never switches to it. A half-finished copy becoming the live keyboard mid-edit is exactly the situation where you'd be stuck unable to type well enough to undo it.
 
-**Two passes keep you from getting locked out. One only reports, the other rewrites.** While you're editing, a continuous check flags problems without touching your grid. Blocking findings are a Letters layer with no keys at all or with no <KeyCap>Delete</KeyCap>, <KeyCap>Space</KeyCap> or <KeyCap>Enter</KeyCap> key, a layer with more than 8 rows, a row over 24 keys, a key with zero or non-finite width, a Braille key naming a dot outside 1–6, a key whose action this build doesn't recognise, and a cycled layer (Symbols, Symbols 2, Fn) with no way back to Letters. Three findings are warnings that stop nothing: a missing <KeyCap>Shift</KeyCap> key, since a symbols-forward layout may not want one; an empty row; and a row whose keys add up wider than the layer's grid.
+**Two passes keep you from getting locked out. One only reports, the other rewrites.** While you're editing, a continuous check flags problems without touching your grid. Blocking findings are a Letters layer with no keys at all or with no Delete, Space or Enter key, a layer with more than 8 rows, a row over 24 keys, a key with zero or non-finite width, a Braille key naming a dot outside 1–6, a key whose action this build doesn't recognise, and a cycled layer (Symbols, Symbols 2, Fn) with no way back to Letters. Three findings are warnings that stop nothing: a missing Shift key, since a symbols-forward layout may not want one; an empty row; and a row whose keys add up wider than the layer's grid.
 
 That reporting pass is what the Languages toggle consults. Try to switch on a layout with a blocking finding and it refuses, with a dialog headed "Fix these problems in the layout editor first:" that names every reason. It's the same list the editor prints, so the two can't drift apart, and turning a layout off is never blocked.
 
@@ -115,4 +107,3 @@ The second pass rewrites. It drops unrecognised keys, caps an oversized key or r
 
 **Below is a real shipped layout** (the Afar QWERTY grid) rendered from its actual `.wmlayout.json` file, the same format export and import use:
 
-<LayoutExplorer layout={qwertyAfar} />

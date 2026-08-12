@@ -2,8 +2,6 @@
 The suggestion strip is the row of tappable words above the keys. It offers completions while you're mid-word, corrections when what you typed doesn't look like a real word, and next-word predictions once you've finished one. All three come out of the same on-device engine, which also learns your own vocabulary and phrasing the more you type.
 
 
-  
-
 
 This page covers the strip itself: its layout, the completion/correction/prediction engine, and how ranking adapts to you. A few things that also live in the strip have their own pages: [autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect)'s confidence math, the [personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary) screen, the [suggestion blacklist](/wasi-master/wmkeyboard/wiki/Suggestion-blacklist), [smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips) (calculator, currency, unit conversion), [password-manager chips and smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies), [contact and app-name suggestions](/wasi-master/wmkeyboard/wiki/Contact‐aware-typing), and [emoji suggestions](/wasi-master/wmkeyboard/wiki/Emoji-customization). Each is linked from the relevant section below rather than repeated here. Everything on this page is about the Latin/English-style strip. A conversion IME like pinyin or kana&rarr;kanji draws a different, scrolling candidate row that isn't covered here.
 
@@ -16,8 +14,6 @@ Slots are equal width, so a long word gets no more room than a short one. Rather
 Up to four predicted emoji can ride after the word chips (see [Emoji in the strip](#emoji-in-the-strip)), and a row of punctuation marks can ride after that (see [Punctuation chips](#punctuation-chips)), but never both at once. The emoji tail always wins the shared space. Punctuation only appears when no emoji prediction is offered.
 
 
-  
-
 
 The strip shares its row with the toolbar, and several other features can claim that row instead of word candidates. A [smart chip](/wasi-master/wmkeyboard/wiki/Smart-chips) (calculator, currency, unit conversion) takes the full row when it has an answer. [Autofill chips](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies) take it over completely on a login field. The system's [smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies) take the row when nothing is typed, then ride the tail once you start typing. A "paste your last copy" or one-time-code chip can appear from the [clipboard tool](/wasi-master/wmkeyboard/wiki/Clipboard-manager). Typing `:` turns the row into [inline emoji search](/wasi-master/wmkeyboard/wiki/Emoji-customization). Any of these counts as "the strip has something to show," so the row rests on suggestions rather than falling back to the toolbar. **Suggestion strip always visible** (see [Options](#options)) keeps the strip as the resting view even before any of them has anything to offer.
 
@@ -29,8 +25,6 @@ One engine produces everything in the word-candidate slots, drawing from several
 - **Corrections.** If what you've typed matches no known word anywhere, the engine walks the dictionaries for words a short edit away: a letter dropped, added, doubled, swapped with its neighbour, or substituted. A word of five letters or more may be reached in two such edits; anything shorter gets one, since a two-edit fix on a four-letter word explains almost anything. Each candidate is scored by how plausible that slip is on your active keyboard layout, and by where your finger actually landed. The best-scoring one appears as an ordinary tappable candidate, not only as a silent autocorrect target. So a genuinely ambiguous typo like "helo", evenly split between "hello" and "help", still gets you both real words to pick from, even when [autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) itself stays quiet because neither candidate clearly wins.
 - **Predictions.** With nothing composing, right after you finish a word, the strip predicts what comes next instead. Your own learned pairs come first, the three-word context ahead of the two-word one. Next comes the following part of a contact's name, if the previous word matched one. Then a downloaded n-gram pack for your language, if you have one installed. Last is a small bundled set of common English pairs, so a fresh install has something to offer before you've typed anything of your own. If nothing knows the word you just typed, a name or a typo, the strip falls back to what tends to follow the word before it rather than going quiet.
 
-
-  
 
 
 Candidates from every source merge into one ranked list, and the sources don't count equally. Each is weighted well above plain dictionary frequency, so a source that's more clearly *you* (or more clearly what you're reaching for) dominates once it has anything to offer:
@@ -49,20 +43,16 @@ Tap a candidate to insert it (see [Options](#options) for the space that follows
 
 ## Punctuation chips
 
-Turn on **Punctuation suggestions** (off by default) and a short row of marks (<KeyCap>.</KeyCap> <KeyCap>,</KeyCap> <KeyCap>?</KeyCap> <KeyCap>!</KeyCap> <KeyCap>'</KeyCap>) rides after the word candidates, set off by a thin divider. Tap one and it commits exactly as typing that key would, so a full stop or comma is one tap away without switching to the symbols layout. Those five marks are only the default. A **Punctuation marks** text field appears under the toggle and takes up to twelve characters, one chip per character, so a Bengali danda or the Spanish inverted marks can sit here instead. Clearing the field puts the five back.
+Turn on **Punctuation suggestions** (off by default) and a short row of marks (. , ? ! ') rides after the word candidates, set off by a thin divider. Tap one and it commits exactly as typing that key would, so a full stop or comma is one tap away without switching to the symbols layout. Those five marks are only the default. A **Punctuation marks** text field appears under the toggle and takes up to twelve characters, one chip per character, so a Bengali danda or the Spanish inverted marks can sit here instead. Clearing the field puts the five back.
 
-
-  
 
 
 The row only appears while word candidates are already showing, and only when no emoji prediction has claimed the tail instead.
 
 ## Shift re-cases the strip live
 
-Arm <KeyCap>Shift</KeyCap> and every chip in the strip re-cases in real time to match what would actually be typed if you tapped it right then. Shift is a latch rather than a hold, so one tap gives you Title Case, a double tap (caps lock) gives you UPPERCASE, and another tap goes back to lowercase. The chips follow the shift state, so they revert the moment it clears, which includes the letter or suggestion that spends it. The whole row follows, not only the top candidate. One thing is left alone: a contact-email suggestion, meaning anything containing `@`, since an address isn't meant to change case.
+Arm Shift and every chip in the strip re-cases in real time to match what would actually be typed if you tapped it right then. Shift is a latch rather than a hold, so one tap gives you Title Case, a double tap (caps lock) gives you UPPERCASE, and another tap goes back to lowercase. The chips follow the shift state, so they revert the moment it clears, which includes the letter or suggestion that spends it. The whole row follows, not only the top candidate. One thing is left alone: a contact-email suggestion, meaning anything containing `@`, since an address isn't meant to change case.
 
-
-  
 
 
 This is a display rule only. It doesn't reject or change which candidate is offered, and it's unrelated to [reverting an autocorrected word](/wasi-master/wmkeyboard/wiki/Autocorrect) with backspace.
@@ -118,9 +108,7 @@ Four of the rows above aren't in the Suggestions group at all. They live under *
 
 A physical keyboard can also pick a strip candidate by number without touching the screen (see [Hardware keyboard](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for how that's bound).
 
-
-  ![The Suggestions group on the Typing settings screen.](assets/screens/smart/suggestions-settings-group.webp)
-
+![The Suggestions group on the Typing settings screen.](assets/screens/smart/suggestions-settings-group.webp)
 
 ## Details & edge cases
 

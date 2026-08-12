@@ -10,8 +10,6 @@ The keyboard itself never chats. It has no room for a transcript and no reason t
 It sits in a group headed **Chat** on the AI tool's settings screen, under the reasoning and panel options. There's a faster way in too: long-press the app icon on your launcher and pick **AI chat**, which lands you on the conversation list without going through Home.
 
 
-  
-
 
 The list is your saved conversations, most recently updated first. Each row is the chat's title and how long ago you touched it, with a delete button on the right that asks first and names the chat it's about to remove. **New chat** is both a button at the top of the list and a plus in the top bar.
 
@@ -23,8 +21,6 @@ Titles aren't something you type. The first line of your first message becomes t
 
 A scrolling row of chips above the transcript lists everything you can talk to right now: models you've downloaded on-device first, then every provider you've configured. "Configured" means the thing it needs is filled in. That's an API key for the cloud services, an address for Ollama or LM Studio, and both an address and a model name for **Other service**. With fewer than two to choose from, the row doesn't appear at all.
 
-
-  
 
 
 Two things worth knowing about that row:
@@ -52,7 +48,7 @@ An on-device model gets a live session per conversation, seeded with the saved t
 
 With no downloaded model and no configured provider, the chat screen says **Nothing to chat with yet** and offers one button back to the AI tool settings. That's the same setup you'd do for the keyboard panel: see [Choosing where it runs](/wasi-master/wmkeyboard/wiki/AI-tools).
 
-On-device models are <Flavor edition="full" />, so on a Lite build chat only works once you've configured a cloud or self-hosted provider. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/Full-vs-Lite) if you're not sure which one you have.
+On-device models are , so on a Lite build chat only works once you've configured a cloud or self-hosted provider. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/Full-vs-Lite) if you're not sure which one you have.
 
 ## What's kept, and where
 

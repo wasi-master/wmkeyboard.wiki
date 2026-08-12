@@ -2,8 +2,6 @@
 The keyboard font screen picks the typeface for key labels, the suggestion strip, and the keyboard's own panels. You pick one per script: English, Bengali, and every other script your enabled languages write in.
 
 
-  
-
 
 ## Options
 

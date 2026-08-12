@@ -8,8 +8,6 @@ No, not by default, and not for typing itself. WM Keyboard's prediction, autocor
 What does need the internet is a handful of optional toolbar tools that are online services by nature: weather (Open‑Meteo), the dictionary look‑up, translate, currency conversion, Wikipedia, GIF/sticker search (KLIPY, GIPHY), and web/image search (Brave, Google), plus any AI tool you set up with your own API key. Almost all of them make a request only when you open and use the tool. Link previews are the one opt‑in exception. Turn that on and copying a URL anywhere on the device, or scanning a QR code, fetches the page title in the background without any WM Keyboard tool being open. It's off by default, and Power saving can drop it along with the other background network fetches. See [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy) for the full tool‑by‑tool breakdown of what gets sent where.
 
 
-  
-
 
 **Privacy**
 
@@ -42,9 +40,7 @@ In a plain JSON file in the app's private storage, and nowhere else. It's `user_
 
 Two different screens manage it, depending on whether you want to edit individual words or wipe everything:
 
-
-  ![Personal dictionary: every learned word, with per-word delete and an Add word button.](assets/screens/start/faq-personal-dictionary.webp)
-
+![Personal dictionary: every learned word, with per-word delete and an Add word button.](assets/screens/start/faq-personal-dictionary.webp)
 
 **Typing / Personal dictionary**
 

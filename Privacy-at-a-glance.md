@@ -1,9 +1,7 @@
 
 Typing never touches the network on this keyboard, in any language and on any layout. That covers composing, prediction, autocorrect, gesture typing, spell check and learning. A short list of optional tools does reach the network. This page names every one of them, what sets it off, and how to switch it off.
 
-
-  ![The Privacy screen: On-device learning, Android backup, and Your data groups.](assets/screens/privacy/privacy-screen-groups.webp)
-
+![The Privacy screen: On-device learning, Android backup, and Your data groups.](assets/screens/privacy/privacy-screen-groups.webp)
 
 ## The short version
 
@@ -59,9 +57,7 @@ Two more fetch automatically but are **off by default**, so they don't belong on
 
 [Power saving mode](/wasi-master/wmkeyboard/wiki/Power-saving) is the one-tap way to shut off the background half of that list. While it's active, clipboard link previews, QR-scan link previews and dictionary auto-lookup all drop back to off, and a separate switch in the same group drops the smart chips, so the currency and weather fetches stop with them. See that page for the rest of what it changes.
 
-
-  ![Convert currencies, on by default under Smart chips: the smart chip that fetches exchange rates on its own.](assets/screens/privacy/smart-chips-currency-toggle.webp)
-
+![Convert currencies, on by default under Smart chips: the smart chip that fetches exchange rates on its own.](assets/screens/privacy/smart-chips-currency-toggle.webp)
 
 See [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy) for the complete tool-by-tool breakdown: exact endpoints, what payload each one sends, and how downloads (wordlists, CJK dictionaries, speech and AI models, addons) are fetched and verified.
 
@@ -95,9 +91,9 @@ Every per-tool network toggle mentioned above lives on that tool's own settings 
 
 ## Details & edge cases
 
-- **Voice dictation can leave the device without appearing on the table above.** The default voice engine is Android's own `SpeechRecognizer`. It prefers on-device recognition, but for a language it can't handle locally it falls back to a network recognizer without saying so. That's Android mediating the request rather than a call this app makes, and nothing about it is saved by WM Keyboard. Downloading an offline Whisper model <Flavor edition="full" /> replaces the fallback with fully local recognition.
+- **Voice dictation can leave the device without appearing on the table above.** The default voice engine is Android's own `SpeechRecognizer`. It prefers on-device recognition, but for a language it can't handle locally it falls back to a network recognizer without saying so. That's Android mediating the request rather than a call this app makes, and nothing about it is saved by WM Keyboard. Downloading an offline Whisper model  replaces the fallback with fully local recognition.
 - **Not every network request in the app goes through the same client.** First-party API calls (everything in the table above) go through one shared HTTP client. Remote thumbnails and preview images, like GIF and sticker results or addon repository preview art, load through a separate image-loading library. Automatic backup uploads use a third, an ordinary HTTP library. The same rule applies to the first two: they load only inside the panel you're already using, gated the same way.
-- **ML Kit's on-device models** <Flavor edition="full" /> (OCR, barcode/QR scanning, handwriting recognition, document scanning) run recognition locally once their model is present. Handwriting models are an explicit download you trigger yourself. The OCR, barcode and document-scanner models can be fetched by Google Play services infrastructure the first time you use that feature, which is Google's own delivery path rather than a request this app makes.
+- **ML Kit's on-device models**  (OCR, barcode/QR scanning, handwriting recognition, document scanning) run recognition locally once their model is present. Handwriting models are an explicit download you trigger yourself. The OCR, barcode and document-scanner models can be fetched by Google Play services infrastructure the first time you use that feature, which is Google's own delivery path rather than a request this app makes.
 - **Opening Settings → Addons re-checks every repository you've added**, once per visit. The very first time you open that screen it also silently adds two sample addon repositories, so the screen isn't empty, and the same visit's refresh is what fetches their catalogues. Removing a starter repository is permanent, and a later visit won't add it back.
 - **Downloads confirm before using mobile data, and a few smaller fetches don't.** The **Downloads** row in [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Data-saver) starts at **Ask each time**, so a language's whole data set (word list, emoji keywords and word-pair pack), an offline Whisper model and an on-device AI model each stop and name their size on a metered connection. Whisper and AI models also have their own size thresholds, around 150 MB and 500 MB, which still prompt even when the row is set to allow. Downloading one word list, one CJK dictionary or one addon from its own row doesn't ask. See [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy) for the full download-by-download table, including which of these get a checksum verified.
 

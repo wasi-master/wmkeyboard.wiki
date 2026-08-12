@@ -17,9 +17,7 @@ time, and no runtime code is involved. They only exist on Android 7.1
 (API 24), where the platform ignores the shortcuts file entirely and
 long-pressing the icon does nothing extra.
 
-
-  ![A settings screen reached from a launcher shortcut. This one opened straight to Themes.](assets/screens/reference/settings-deep-link-destination.webp)
-
+![A settings screen reached from a launcher shortcut. This one opened straight to Themes.](assets/screens/reference/settings-deep-link-destination.webp)
 
 ## Opening a settings screen with a link
 
@@ -83,8 +81,6 @@ resolution table rather than duplicating it here. If the address doesn't
 resolve, or an `addon` link is missing its `repo` or `id` parameter, the link
 goes nowhere rather than opening a broken screen.
 
-
-  
 
 
 Unlike settings links, these **are** reachable from the web: the manifest
@@ -165,8 +161,6 @@ dialog tells you what happens next:
 - **Plugin** (`.wmplugin`). This one has an extra gate. See below.
 
 
-  
-
 
 A `.wmtheme.json` file has no internal tag: any JSON object decodes
 successfully to an all-defaults theme, so the file's name is the only signal
@@ -179,8 +173,6 @@ failing.
 Opening a `.wmplugin` file doesn't install it the way the other formats do;
 it's gated twice:
 
-
-  
 
 
 1. If the Plugins subsystem is off, the dialog just says plugins are turned

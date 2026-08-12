@@ -4,8 +4,6 @@ Typing a verification code normally means pulling down the shade, reading six di
 This is **off by default** and it needs notification access, which is a broad grant. The rest of this page is what the keyboard does with it, and what it deliberately doesn't.
 
 
-  
-
 
 ## Turning it on
 

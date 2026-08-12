@@ -2,12 +2,10 @@
 The AI tool runs a fixed set of one-tap writing actions against whatever text is in the field you're typing in: rewrite, summarize, translate, and more. Where they run is up to you. Pick a cloud provider with your own API key, a self-hosted Ollama or LM Studio server on your network, or a model that downloads once and answers entirely on the device.
 
 
-  
-
 
 ## Using it
 
-Open **AI** from the [toolbar or the toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar). It isn't pinned by default, so the first time you'll probably reach it through the toolbox. Typing its `ai` keyword on the suggestion strip works too. On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>A</KeyCap>.
+Open **AI** from the [toolbar or the toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar). It isn't pinned by default, so the first time you'll probably reach it through the toolbox. Typing its `ai` keyword on the suggestion strip works too. On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap Ctrl, then press A.
 
 The panel opens on a row of action chips. Eight ship with the keyboard, and the list is yours to change: rename them, rewrite their prompts, turn off the ones you never use, reorder them, or add your own. See [Your own actions](#your-own-actions) below.
 
@@ -16,9 +14,7 @@ The panel opens on a row of action chips. Eight ship with the keyboard, and the 
 
 If nothing is configured yet, the panel shows a short explanation in place of the chip row. You get an **Open settings** shortcut when no provider is set up, which is where a fresh install starts, or a **Download a model** shortcut when On-device is selected and nothing has come down yet. A model that's downloading right now takes over that empty state with its progress. Once you're past the empty state, a one-line progress strip sits above the chips, so a download you started in Settings stays visible while you carry on typing.
 
-
-  ![The AI panel's empty state, before any provider or local model is set up.](assets/screens/tools/ai-need-setup.webp)
-
+![The AI panel's empty state, before any provider or local model is set up.](assets/screens/tools/ai-need-setup.webp)
 
 **What gets sent:** selected text wins if you've selected any, and otherwise the whole field goes. **Continue** is the exception. It always reads back from the cursor, since continuing needs to know what came before rather than what comes after, and **How much the AI reads back** sets how far: 500 to 32,000 characters, default 4,000. That limit only applies with nothing selected. A selection is always sent as it is. Tap a chip on a truly empty field with no selection and you get "There is nothing to work on. Type some text first." instead of a request.
 
@@ -31,8 +27,6 @@ If a model stops mid-answer because it hit the length ceiling, the panel says so
 ### Seeing what changed
 
 
-  
-
 
 A finished result gets a **Result** / **Changes** pair of chips. Changes compares the answer against the text the action ran on and marks what the model added and what it took out, the way `git diff` does. It's the one thing the plain result can't show you: after a Fix grammar run, the spelling it corrected is simply gone from the screen.
 
@@ -42,8 +36,6 @@ Two cases can't be compared, so they don't offer the chips: **Continue**, which 
 
 The chips are on by default. **Open a result on the changes** (off by default) makes the panel start there instead.
 
-
-  
 
 
 ### Reporting a result
@@ -65,9 +57,7 @@ For bugs in the keyboard itself rather than something a model wrote, use the **F
 
 A row of provider chips sits at the top of the tool's settings: **Claude**, **OpenAI**, **Gemini**, **Grok**, **DeepSeek**, **Ollama**, **LM Studio**, **Other service**, and **On-device**. The pick isn't for life. Switching providers is another tap.
 
-
-  ![The AI settings screen's provider list.](assets/screens/tools/ai-settings-providers.webp)
-
+![The AI settings screen's provider list.](assets/screens/tools/ai-settings-providers.webp)
 
 ### Cloud providers
 
@@ -111,13 +101,11 @@ Traffic to a self-hosted server is plain HTTP, and the app allows cleartext traf
 
 ### Local models
 
-<Flavor edition="full" />
+
 
 The **On-device** provider runs a model entirely on the phone, no network involved. It's the only provider option that needs a download first, and it's the one provider chip that doesn't appear at all in a Lite build.
 
-
-  ![The on-device model catalog, with tier badges and a size/RAM subtitle per model.](assets/screens/tools/ai-settings-local-catalog.webp)
-
+![The on-device model catalog, with tier badges and a size/RAM subtitle per model.](assets/screens/tools/ai-settings-local-catalog.webp)
 
 The catalog is eight models, ordered best-first rather than smallest-first:
 
@@ -230,7 +218,7 @@ One more row lives on the History screen, under a **Downloading models** heading
 
 ### What the On-device provider adds
 
-<Flavor edition="full" />
+
 
 Picking **On-device** draws the whole model manager onto the same screen, under the provider row. [Local models](#local-models) covers the catalog, **Compute** and **Context size**. Three more things sit on that screen and nowhere else:
 

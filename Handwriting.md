@@ -1,13 +1,11 @@
 
-Handwriting turns a full-width canvas into a keyboard. Write a letter or a word with a finger or a stylus, and the keyboard recognizes it on-device and drops it into your text. <Flavor edition="full" />: it runs on Google ML Kit's digital ink models, which only ship in the full build.
+Handwriting turns a full-width canvas into a keyboard. Write a letter or a word with a finger or a stylus, and the keyboard recognizes it on-device and drops it into your text. : it runs on Google ML Kit's digital ink models, which only ship in the full build.
 
-
-  
 
 
 ## Opening the panel
 
-Open **Handwriting** from the toolbar (or the toolbox if you haven't pinned it) to swap the keyboard for a full-width writing canvas. A fixed action rail sits on the right with four keys: <KeyCap>Delete</KeyCap>, <KeyCap>Space</KeyCap>, <KeyCap>Enter</KeyCap>, and a keyboard icon that closes the panel and returns you to normal typing.
+Open **Handwriting** from the toolbar (or the toolbox if you haven't pinned it) to swap the keyboard for a full-width writing canvas. A fixed action rail sits on the right with four keys: Delete, Space, Enter, and a keyboard icon that closes the panel and returns you to normal typing.
 
 Write anywhere on the canvas. Strokes render live as you draw, and dim to partial opacity while recognition is running. A single tap still counts as a stroke (enough to register a period or the dot on an "i"), so short marks aren't lost.
 
@@ -18,7 +16,7 @@ If two or more of your enabled languages have a handwriting model, a small chip 
 Two different controls undo ink, and they don't do the same thing:
 
 - **Undo last stroke**, an icon that appears in the bottom-left corner once you've drawn something, removes only the most recent stroke and re-runs recognition on whatever ink remains.
-- The rail's <KeyCap>Delete</KeyCap> key is different: while ink is still waiting to be recognized, pressing it throws away **all** pending strokes at once rather than deleting already-committed text. It's the natural "no, not that" reaction mid-word. Once the strokes have already turned into text, <KeyCap>Delete</KeyCap> goes back to deleting committed characters normally, and it auto-repeats on a hold like it does on the main keyboard.
+- The rail's Delete key is different: while ink is still waiting to be recognized, pressing it throws away **all** pending strokes at once rather than deleting already-committed text. It's the natural "no, not that" reaction mid-word. Once the strokes have already turned into text, Delete goes back to deleting committed characters normally, and it auto-repeats on a hold like it does on the main keyboard.
 
 ## Handwriting without opening the panel
 
@@ -43,9 +41,7 @@ The list of available models isn't hardcoded in WM Keyboard. It's read straight 
 
 If an enabled language has no ink model, it's called out separately underneath the list: writing in that language falls back to the nearest language that does have one, rather than failing outright. And if none of your enabled languages has a model, the list itself is replaced by a note asking you to add a language on the Languages screen first. A **Languages and layouts** row at the bottom of the section takes you straight there either way.
 
-
-  ![Recognition models: one row per enabled language, each with its own download status.](assets/screens/tools/handwriting-model-manager.webp)
-
+![Recognition models: one row per enabled language, each with its own download status.](assets/screens/tools/handwriting-model-manager.webp)
 
 ## Options
 

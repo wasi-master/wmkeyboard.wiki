@@ -4,8 +4,6 @@ WM Keyboard looks like a normal keyboard until you need more. Then a toolbar, a 
 ## The anatomy
 
 
-  
-
 
 The keyboard is built from a small set of stacked bars, plus the key area itself:
 
@@ -19,8 +17,6 @@ Don't confuse this opt-in symbol *row* with the `?123` key, which cycles the who
 ## Using the toolbar
 
 
-  
-
 
 Reading left to right, the toolbar has:
 
@@ -33,8 +29,6 @@ Out of the box a phone pins three tools: **Emoji**, **Clipboard**, and **Setting
 Everything else (GIFs, translation, the calculator, sensors, scanners, and dozens more) lives one tap away in the Toolbox grid, four columns wide and ordered roughly by how often people reach for each tool. The Toolbox's first-run hint explains the gesture. Hold a tool in the grid and drag it onto the toolbar to pin it. Drag a tool inside the grid to reorder it. Drag a pinned tool back down into the grid to unpin it.
 
 
-  
-
 
 During onboarding you can widen this from a "Recommended" starter set to everything. That only changes which tools are *available* in the Toolbox. It adds nothing to the pinned bar. To keep more tools within one tap, drag them up yourself. See [Tools overview](/wasi-master/wmkeyboard/wiki/The-toolbar) for what each one does, and **Tools** to manage the enabled set later.
 
@@ -45,8 +39,6 @@ Tap a tool and the key area almost always becomes that tool's panel. The keyboar
 ## Long-press for more
 
 
-  
-
 
 Long-press is the keyboard's "there's more here" gesture in a few different places:
 
@@ -55,13 +47,11 @@ Long-press is the keyboard's "there's more here" gesture in a few different plac
 - **Toolbar tools** respond to three gestures. A tap runs the tool. A hold that doesn't move opens that tool's own settings page. A hold that then drags picks the tool up to reorder, pin, or unpin it.
 - **Emoji** open a popup of skin-tone and gender variants on long-press, along with the emoji's name and a favorite toggle.
 
-Two more long-press behaviors have switches of their own, both under **Key press / Press and hold shortcuts**. Holding <KeyCap>?123</KeyCap> opens the number pad over any field instead of behaving like a tap, and that one ships on. Letter keys can also carry shortcuts for select-all, copy, paste, cut, undo and redo, one switch each, and all six ship off. They sit on A, C, V, X, Z and Y, and a row below them moves them onto keys your own layout actually draws.
+Two more long-press behaviors have switches of their own, both under **Key press / Press and hold shortcuts**. Holding ?123 opens the number pad over any field instead of behaving like a tap, and that one ships on. Letter keys can also carry shortcuts for select-all, copy, paste, cut, undo and redo, one switch each, and all six ship off. They sit on A, C, V, X, Z and Y, and a row below them moves them onto keys your own layout actually draws.
 
 ## Getting to settings
 
-
-  ![The Settings tool opens the full settings app to its home screen.](assets/screens/start/settings-entry.webp)
-
+![The Settings tool opens the full settings app to its home screen.](assets/screens/start/settings-entry.webp)
 
 There are three ways to reach the settings app from the keyboard itself:
 
@@ -89,4 +79,4 @@ Long-press the WM Keyboard launcher icon on your home screen for shortcuts strai
 
 </details>
 
-Handwriting, OCR, QR/document scanning, and grammar checking need native recognition libraries that only the full build links <Flavor edition="full" />. Everything else on this tour is available in both editions <Flavor edition="both" />, including all three default pinned tools, the toolbox, and every settings section. See [Editions](/wasi-master/wmkeyboard/wiki/Full-vs-Lite) for the full comparison.
+Handwriting, OCR, QR/document scanning, and grammar checking need native recognition libraries that only the full build links . Everything else on this tour is available in both editions , including all three default pinned tools, the toolbox, and every settings section. See [Editions](/wasi-master/wmkeyboard/wiki/Full-vs-Lite) for the full comparison.

@@ -15,7 +15,7 @@ codec settings the rest of the app uses (`Json { ignoreUnknownKeys = true; coerc
     val format: String,           // must equal "wmkeyboard-repo"
     val version: Int = 1,
     val repo: AddonRepoInfo,
-    val addons: List<AddonEntry> = emptyList(),
+    val addons: List = emptyList(),
 )
 @Serializable data class AddonRepoInfo(
     val id: String, val name: String,
@@ -30,14 +30,14 @@ codec settings the rest of the app uses (`Json { ignoreUnknownKeys = true; coerc
     val version: String,          // semver
     val author: String = "",
     val description: String = "",
-    val tags: List<String> = emptyList(),
+    val tags: List = emptyList(),
     val path: String,
     val sha256: String? = null,
     val sizeBytes: Long? = null,
-    val previews: List<String> = emptyList(),
+    val previews: List = emptyList(),
     val minAppVersion: Int? = null,
     val langId: String? = null,
-    val langIds: List<String> = emptyList(),   // script coverage, mostly for fonts
+    val langIds: List = emptyList(),   // script coverage, mostly for fonts
     val license: String? = null,               // SPDX id or short name
     val licenseText: String? = null,           // inline
     val licenseFile: String? = null,           // relative or absolute; fetched on demand

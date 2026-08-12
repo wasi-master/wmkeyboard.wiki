@@ -9,8 +9,6 @@ Don't confuse this with [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-si
 </details>
 
 
-  
-
 
 ## Managing your layouts
 
@@ -45,8 +43,6 @@ Tapping the row itself (not a button) opens the visual editor.
 - On a **Built in** row, editing a shipped layout doesn't fork a new one, since your changes are stored as an override under that same built-in id. So the button only appears once there's an override to drop, and it reads Reset instead of Delete: `Reset <name>?`, which reads "The app discards your changes to this built-in layout. The original grid comes back. Nothing else changes." An untouched built-in row has no button here at all.
 
 
-  
-
 
 WM Keyboard ships **412 layouts** in total: 18 compiled built-ins and 394 JSON asset layouts covering the long tail of languages and scripts. The built-ins are QWERTY plus its English alternates like Dvorak and Colemak, Avro/Probhat/Jatiya for Bangla, and one-off grids for languages like French, Korean, Russian, Arabic, Greek, Hebrew and Hindi. Only a handful show up here at once, so see [Options](#options) for which ones a fresh install enables.
 
@@ -54,8 +50,6 @@ WM Keyboard ships **412 layouts** in total: 18 compiled built-ins and 394 JSON a
 
 Tap any enabled layout's row to open **Edit layout**. The grid is rendered with your actual theme, key shape and font, so what you edit is what you'll type on. It's always drawn left-to-right whatever your locale, since a key's serialized row order has to match "move right" and "move left" consistently. Keys whose action is "switch layout" or "emoji panel" draw the same monochrome icon the keyboard draws rather than the emoji stored as their label, in the grid and in the reorder dialog alike.
 
-
-  
 
 
 ### The layout's identity
@@ -68,7 +62,7 @@ Three rows sit above the layer chips, and between them they cover everything abo
 
 ### Layers
 
-A layout has up to **nine layers**, switchable with a row of chips across the top: Letters, Symbols, Symbols 2, Number, Phone, Date, Time, Date & time, and Fn. The editor opens on Letters. None of the nine has to be defined. Any layer you leave untouched falls back to the built-in grid for that layer, so a layout that only rearranges letters still gets a working number pad without you drawing three hundred keys yourself. A pencil icon on a chip marks a layer this layout has authored its own copy of. Tap an unauthored chip and a caption explains that changing anything there forks a copy just for this layout. Fn is the one exception. Nothing ships an Fn layer, so there's no built-in to show, and the screen offers an **Add an Fn layer** row instead, which seeds a starting grid (<KeyCap>Esc</KeyCap>, F1–F12, <KeyCap>Tab</KeyCap>, the arrows, Home/End).
+A layout has up to **nine layers**, switchable with a row of chips across the top: Letters, Symbols, Symbols 2, Number, Phone, Date, Time, Date & time, and Fn. The editor opens on Letters. None of the nine has to be defined. Any layer you leave untouched falls back to the built-in grid for that layer, so a layout that only rearranges letters still gets a working number pad without you drawing three hundred keys yourself. A pencil icon on a chip marks a layer this layout has authored its own copy of. Tap an unauthored chip and a caption explains that changing anything there forks a copy just for this layout. Fn is the one exception. Nothing ships an Fn layer, so there's no built-in to show, and the screen offers an **Add an Fn layer** row instead, which seeds a starting grid (Esc, F1–F12, Tab, the arrows, Home/End).
 
 Undo and redo icon buttons sit above the grid, next to a "The app saves every change" label, because every edit writes immediately. Undo holds up to **30** whole-layout snapshots, for the current session only. They aren't persisted and they aren't diffs: restoring a full snapshot per step is simpler than giving every edit an inverse. Editing inside one key's bottom sheet coalesces into a single undo step for that sheet rather than one step per keystroke.
 
@@ -92,8 +86,6 @@ A closing caption sits under the whole screen, and which one you get depends on 
 ### The key edit sheet
 
 
-  
-
 
 Tapping a key opens a bottom sheet headed "Row *N*, key *M*", with, in order:
 
@@ -114,10 +106,10 @@ While you edit, the screen continuously lists anything wrong with the current la
 | Finding | Severity |
 |---|---|
 | Letters layer has no keys | Blocking |
-| No <KeyCap>Delete</KeyCap> key in Letters | Blocking |
-| No <KeyCap>Enter</KeyCap> key in Letters | Blocking |
-| No <KeyCap>Space</KeyCap> key in Letters | Blocking |
-| No <KeyCap>Shift</KeyCap> key in Letters | Warning |
+| No Delete key in Letters | Blocking |
+| No Enter key in Letters | Blocking |
+| No Space key in Letters | Blocking |
+| No Shift key in Letters | Warning |
 | A layer with more than 8 rows | Blocking |
 | A row with more than 24 keys | Blocking |
 | A key with zero or non-finite width | Blocking |
@@ -135,8 +127,6 @@ Behind that sits a second, separate pass that repairs rather than reports. It fo
 
 ## The raw JSON editor
 
-
-  
 
 
 **Layout JSON** opens from the editor's "Edit as JSON" row, and it covers anything the grid editor has no control for. It's a single text field, syntax-highlighted, between 240dp and 420dp tall and scrolling inside itself, pre-filled with the layout exactly as it's stored.

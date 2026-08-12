@@ -3,11 +3,9 @@ Translate opens a small typing window right above the keys. Type a sentence, wat
 
 
 
-
-
 ## Using it
 
-Open **Translate** from the toolbar, or from the toolbox if you haven't pinned it (it isn't pinned by default). On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>R</KeyCap>.
+Open **Translate** from the toolbar, or from the toolbox if you haven't pinned it (it isn't pinned by default). On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap Ctrl, then press R.
 
 The panel has its own search bar at the top. What you type there is what gets translated, not the text already in your field. It's the same key-rerouting trick the GIF, sticker, and Wikipedia panels use: while the panel is focused, your keystrokes go to its search bar instead of the app behind the keyboard. Opening Translate over a chat you're mid-way through never touches what you already wrote. The panel always starts empty and pre-fills from nothing.
 
@@ -23,7 +21,7 @@ Long input is capped: anything past 2,500 characters is silently cut off before 
 <details>
 <summary><b>Note</b></summary>
 
-Hardware-keyboard focus-ring navigation reaches the whole panel: <KeyCap>Tab</KeyCap> and arrow-key cycling take in the target-language chip, the picker's rows while it's open, and both action buttons, the same way they do in the GIF or search panels. One rough edge is left. <KeyCap>Esc</KeyCap> while the language picker is open closes the whole panel rather than just the picker, so press <KeyCap>Enter</KeyCap> on the chip to bring the list back.
+Hardware-keyboard focus-ring navigation reaches the whole panel: Tab and arrow-key cycling take in the target-language chip, the picker's rows while it's open, and both action buttons, the same way they do in the GIF or search panels. One rough edge is left. Esc while the language picker is open closes the whole panel rather than just the picker, so press Enter on the chip to bring the list back.
 
 </details>
 

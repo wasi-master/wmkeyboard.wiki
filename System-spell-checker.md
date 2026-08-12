@@ -1,15 +1,11 @@
 
-WM Keyboard can also stand in as Android's own spell-check service, the one that draws the red underline in any app's text field, no matter which on-screen keyboard is active at the time. <Flavor edition="full" /> It's built on Harper, the same offline grammar engine behind the in-keyboard [Grammar check](/wasi-master/wmkeyboard/wiki/Grammar-check) tool. Turn it on and the same fixes reach every app, not only WM Keyboard's own suggestion strip.
+WM Keyboard can also stand in as Android's own spell-check service, the one that draws the red underline in any app's text field, no matter which on-screen keyboard is active at the time.  It's built on Harper, the same offline grammar engine behind the in-keyboard [Grammar check](/wasi-master/wmkeyboard/wiki/Grammar-check) tool. Turn it on and the same fixes reach every app, not only WM Keyboard's own suggestion strip.
 
-
-  
 
 
 ## Turning it on
 
 Installing WM Keyboard doesn't make it your spell checker. That's a separate, OS-level choice, the same way you'd pick a default browser. The quickest route starts inside the app:
-
-<Steps>
 
 1. Open the Grammar check tool's settings.
 
@@ -17,10 +13,6 @@ Installing WM Keyboard doesn't make it your spell checker. That's a separate, OS
 
 3. Select **WM Keyboard (Harper)**.
 
-</Steps>
-
-
-  
 
 
 WM Keyboard offers one subtype here, **English**, whatever other languages you type in day to day. Harper itself only checks English. Dialect (American, British, Canadian, Australian) isn't a separate subtype on that screen. It follows the same **English dialect** setting the in-keyboard Grammar tool uses, so the underlines you see in other apps match what the panel would have flagged.
@@ -50,9 +42,7 @@ One toggle covers both: **Suggest contact names** loads names and email addresse
 
 **Tools / Grammar check**
 
-
-  ![The System-wide group on the Grammar check screen: Use Harper everywhere, and Underline only for Android 12 and up.](assets/screens/smart/spell-checker-options.webp)
-
+![The System-wide group on the Grammar check screen: Use Harper everywhere, and Underline only for Android 12 and up.](assets/screens/smart/spell-checker-options.webp)
 
 | Setting | Default | Notes |
 | --- | --- | --- |

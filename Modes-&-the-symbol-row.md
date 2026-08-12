@@ -1,30 +1,28 @@
 
 "Mode" means two different things on this page: the letters/symbols layer under your thumb, and the keyboard-wide profile (theme, tools, symbol row) that switches itself on for a given app or field. Both are covered here, along with the symbol row that sits between them.
 
-
-  ![The symbol page open over a message field, with the second symbol page one tap away.](assets/screens/typing/symbols-page-open.webp)
-
+![The symbol page open over a message field, with the second symbol page one tap away.](assets/screens/typing/symbols-page-open.webp)
 
 ## Switching between letters and symbols
 
-Tapping <KeyCap>?123</KeyCap> steps through the symbol pages. <KeyCap>ABC</KeyCap> always jumps straight back to letters, from any page. The cycle is short and doesn't grow a third stop:
+Tapping ?123 steps through the symbol pages. ABC always jumps straight back to letters, from any page. The cycle is short and doesn't grow a third stop:
 
-- **Letters → Symbols.** <KeyCap>?123</KeyCap> on the letters layout opens the first symbol page (digits, `@`, `#`, currency, brackets, punctuation).
-- **Symbols → Symbols 2.** The key relabels to <KeyCap>{'=\\<'}</KeyCap> at 1.5&times; width. Tapping it opens the second page (math and typographic symbols, a dead-key accent key, more punctuation).
-- **Symbols 2 → Symbols.** The same corner now reads <KeyCap>?123</KeyCap> again and goes back one page. There's no page 3, so it just bounces between the two.
-- **Letters key wins from anywhere**, including from the Fn layer. Pressing <KeyCap>ABC</KeyCap> while Fn is active leaves Fn entirely and drops any Fn lock, rather than returning to whatever Fn was layered over.
+- **Letters → Symbols.** ?123 on the letters layout opens the first symbol page (digits, `@`, `#`, currency, brackets, punctuation).
+- **Symbols → Symbols 2.** The key relabels to {'=\\<'} at 1.5&times; width. Tapping it opens the second page (math and typographic symbols, a dead-key accent key, more punctuation).
+- **Symbols 2 → Symbols.** The same corner now reads ?123 again and goes back one page. There's no page 3, so it just bounces between the two.
+- **Letters key wins from anywhere**, including from the Fn layer. Pressing ABC while Fn is active leaves Fn entirely and drops any Fn lock, rather than returning to whatever Fn was layered over.
 
-Pressing <KeyCap>?123</KeyCap> to leave letters also drops any in-progress handwriting ink on the writing surface, since letters is the only layer that hosts it. The keyboard's height doesn't jump when you cycle: its row count is fixed to the tallest reachable grid (letters, symbols, symbols-2, Fn and the field's own keypad), so shorter pages pad rather than resize.
+Pressing ?123 to leave letters also drops any in-progress handwriting ink on the writing surface, since letters is the only layer that hosts it. The keyboard's height doesn't jump when you cycle: its row count is fixed to the tallest reachable grid (letters, symbols, symbols-2, Fn and the field's own keypad), so shorter pages pad rather than resize.
 
 **Key press / Press and hold ?123 for the number pad**
 
-**Press and hold ?123 for the number pad** turns a long press on <KeyCap>?123</KeyCap> into a shortcut straight to the number pad panel, skipping the symbol pages. It's on by default. A quick tap always cycles the layers as described above, whatever this setting says; only the long press changes.
+**Press and hold ?123 for the number pad** turns a long press on ?123 into a shortcut straight to the number pad panel, skipping the symbol pages. It's on by default. A quick tap always cycles the layers as described above, whatever this setting says; only the long press changes.
 
 ### Coming back automatically
 
 **Layout & size / Symbols layer / Go back to the letters**
 
-Most trips to ?123 are one character long: a full stop, a question mark, a comma. **Go back to the letters** notices that and returns you to the letter keys as soon as you type one of them, so you don't press <KeyCap>ABC</KeyCap> yourself every time. It's off by default, and the characters that trigger it are yours to edit (they start as `!` `?` `.` `,` `;` `:`) in **Characters that go back** just below the toggle.
+Most trips to ?123 are one character long: a full stop, a question mark, a comma. **Go back to the letters** notices that and returns you to the letter keys as soon as you type one of them, so you don't press ABC yourself every time. It's off by default, and the characters that trigger it are yours to edit (they start as `!` `?` `.` `,` `;` `:`) in **Characters that go back** just below the toggle.
 
 Digits stay off the list on purpose, because typing "12" is exactly when you want the symbols to stay. Only single-character keys count either way, so a `.com` key won't send you back, and both symbol pages behave the same. Full detail is in the [Layout & size reference](/wasi-master/wmkeyboard/wiki/Layout-&-size).
 
@@ -36,8 +34,6 @@ The emoji panel has had the same setting for a while, under Emoji → Return to 
 
 The **symbol row** is a strip of one-tap characters and snippets that sits above the key grid, independent of the ?123 pages below it. It's for the character you reach for constantly without wanting to leave the letters layout. It's off by default.
 
-
-  
 
 
 Five built-in sets ship with it, and every one is enabled by default: **Email** (`@`, common domain endings), **Web** (`https://`, `www.`, path characters), **Coding** (brackets, operators, `->`, `=>`, a tab key), **Math** (±, ×, ÷, fractions, Greek letters) and **Punctuation** (the set the row opens on by default). A chip at the row's left edge opens a dropdown of whichever sets you've enabled, but only when more than one is enabled. With just one, there's nothing to switch between.
@@ -60,8 +56,6 @@ This is a global setting. A keyboard mode (below) can turn the symbol row on or 
 
 Beyond the global settings above, WM Keyboard can carry a different profile into different apps and fields, with its own theme, its own pinned toolbar tools and its own symbol row setup, switching automatically as you move between them.
 
-
-  
 
 
 **Keyboard modes**
@@ -103,8 +97,6 @@ When more than one mode's bindings match, the one that names a field type wins o
 
 You can also override the automatic pick from the keyboard itself. Open the **Modes** tool, from the toolbar or the toolbox, for a list starting with **Automatic** and its "Follow the app and field bindings of each mode" subtitle, then one row per mode. Tapping a mode pins it by hand. How long that pin lasts is **A mode you pick by hand**, under Keyboard modes: **Until you change app**, the default, or **Until you change it**, which keeps the mode on until you pick another or turn it off.
 
-
-  
 
 
 ## Rearranging tools inside a mode
@@ -152,7 +144,7 @@ These settings live on four separate screens.
 
 ## Details and edge cases
 
-- **A custom or hand-edited layout can't get stuck on a symbol page.** If a symbols/symbols-2/Fn layer in a layout file has no key that leads back to letters or symbols, WM Keyboard silently appends an <KeyCap>ABC</KeyCap> key to it so the layer always has a way out.
+- **A custom or hand-edited layout can't get stuck on a symbol page.** If a symbols/symbols-2/Fn layer in a layout file has no key that leads back to letters or symbols, WM Keyboard silently appends an ABC key to it so the layer always has a way out.
 - **Picking a set from the row's chip usually becomes the new default.** It's written back to the same setting the row opens on next time, so there's no separate settings entry for it beyond the enabled-sets list. The one exception: if the active keyboard mode prescribes its own symbol sets, a pick from the chip is session-only. It never overwrites the mode's own list, and it lasts only until the next field, since focusing a field resets the session pick either way.
 - **A mode's symbol-row override only sets on/off and which sets.** It can't reorder the emoji/toolbar/symbol stack, which stays global no matter which mode is active.
 - **The manual mode pick is never written to disk.** It lives only in the running keyboard service. On the default **Until you change app** it also clears the instant the focused app's package changes, so closing and reopening the keyboard in the same app keeps it while switching apps doesn't. Set to **Until you change it**, the pick survives an app switch and waits for you to choose another mode.

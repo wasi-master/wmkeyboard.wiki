@@ -1,9 +1,7 @@
 
 The emoji panel itself (search, skin tones, favourites) is covered in [Emoji picker & search](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search). This page is about the settings that shape it: which font draws the emoji, which languages emoji search understands, when emoji get suggested while you type, and whether a dedicated row of them sits above the keys.
 
-
-  ![The Emoji settings screen, with the live font preview row.](assets/screens/emoji/settings-overview.webp)
-
+![The Emoji settings screen, with the live font preview row.](assets/screens/emoji/settings-overview.webp)
 
 ## Choosing an emoji font
 
@@ -49,9 +47,7 @@ This toggle (off by default) checks both your chosen font and the phone's own sy
 
 Emoji search ships with English and Bangla keywords built in, so it works out of the box in both languages. For anything else, download a keyword pack. WM Keyboard's data repository carries packs for 125 languages, each a small gzipped file of `{emoji, name, keywords, category}` entries sourced from Unicode CLDR.
 
-
-  ![The Emoji keywords screen, with per-language download and delete controls.](assets/screens/emoji/keyword-packs.webp)
-
+![The Emoji keywords screen, with per-language download and delete controls.](assets/screens/emoji/keyword-packs.webp)
 
 Packs stack on top of the bundled English and Bangla keywords rather than replacing them, so downloading, say, Spanish adds Spanish search terms without losing the two you already had.
 
@@ -79,8 +75,6 @@ The chip doesn't vanish at the space, which is exactly when you'd reach for it. 
 - exact keyword hits from the emoji catalog, in whatever languages you have keyword packs for.
 
 
-  
-
 
 **Press an emoji suggestion**, the row under the switch, decides what happens when you tap one:
 
@@ -100,8 +94,6 @@ Typing a `:` isn't part of the suggestions setting above. It has its own toggle,
 With this on (the default), typing a colon at a word boundary turns the whole suggestion strip into an emoji search: `:cat` offers 🐱 and friends, replacing ordinary word suggestions entirely while the search is active. Backspacing over the colon returns to normal suggestions.
 
 
-  
-
 
 The same toggle also covers exact shortcode names. If you type the *closing* colon and the text between the two colons is an exact match (`:tada:`, `:thumbsup:`), the whole thing is replaced with the emoji immediately, with no tap needed. A name that's only a partial or unknown match is left as ordinary typed text. An unrecognized shortcode is never quietly eaten.
 
@@ -115,8 +107,6 @@ A row of your own emoji, similar to Gboard's, that sits between the toolbar and 
 - **Button**: adds a toggle to the toolbar strip that swaps it for the emoji row on tap.
 - **Own row**: keeps the emoji row permanently visible above the keys.
 
-
-  
 
 
 Once the row is showing (anything other than Off), three more settings appear:

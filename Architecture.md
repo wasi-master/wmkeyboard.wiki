@@ -56,7 +56,7 @@ approach used by production Compose keyboards (e.g. FlorisBoard).
 
 ### Unidirectional data flow
 
-The service owns a single `MutableStateFlow<KeyboardUiState>`. The Compose tree
+The service owns a single `MutableStateFlow`. The Compose tree
 collects it and renders. Every interaction calls back into the service
 (`onKey`, `onSuggestion`, `onEmoji`, …), which mutates state through `copy()`,
 so anything the text field or the engines can see lives in that one object. The
@@ -116,7 +116,7 @@ feed the query instead of the app.
 ### Persistence
 
 - **Settings** use Preferences DataStore, exposed as a
-  `Flow<KeyboardSettings>` the service collects, so changes apply live without
+  `Flow` the service collects, so changes apply live without
   restarting the IME.
 - **Learning data, emoji usage and clipboard** are kotlinx-serialization JSON
   files under `filesDir`. Room was deliberately avoided for the MVP: the data

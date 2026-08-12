@@ -1,9 +1,7 @@
 
 Every drag, long-press, and hold on WM Keyboard, flattened onto one page: what it does, where it lives, and the setting that controls it. Each family gets its own short table here. For the reasoning and the numbers behind each one, follow the link into its full page.
 
-
-  ![The Gestures group on the Typing settings screen, home to most of the spacebar and backspace gestures below.](assets/screens/reference/gestures-typing-screen.webp)
-
+![The Gestures group on the Typing settings screen, home to most of the spacebar and backspace gestures below.](assets/screens/reference/gestures-typing-screen.webp)
 
 This page covers touch gestures only. For the physical-keyboard leader key, its letter bindings, and panel navigation, see [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts) instead.
 
@@ -30,7 +28,7 @@ Which action a spacebar swipe runs depends on *when* the drag starts relative to
 
 **Typing / Backspace**
 
-Tap, hold-to-repeat, and word-swipe are one state machine on <KeyCap>⌫</KeyCap>, so a drag can take over from the repeat loop mid-press. Each word costs less to delete than the last: 72&nbsp;dp for the first, 56&nbsp;dp for the second, then 6&nbsp;dp less per word down to a 28&nbsp;dp floor. Full breakdown, including the character-run and selection rules, on [Gestures](/wasi-master/wmkeyboard/wiki/Gestures).
+Tap, hold-to-repeat, and word-swipe are one state machine on ⌫, so a drag can take over from the repeat loop mid-press. Each word costs less to delete than the last: 72&nbsp;dp for the first, 56&nbsp;dp for the second, then 6&nbsp;dp less per word down to a 28&nbsp;dp floor. Full breakdown, including the character-run and selection rules, on [Gestures](/wasi-master/wmkeyboard/wiki/Gestures).
 
 | Gesture | Where | What it does | Setting |
 | --- | --- | --- | --- |
@@ -48,9 +46,9 @@ The full field-by-field list (haptics, sound, popup timing, and every long-press
 | Gesture | Where | What it does | Setting |
 | --- | --- | --- | --- |
 | Long-press a letter key | Letter keys | Opens its accent/alternate-character popup | Press and hold hints (On) · All accents on press and hold (Off) |
-| Long-press <KeyCap>?123</KeyCap> | <KeyCap>?123</KeyCap> | Opens the numeric keypad panel (a tap still switches symbol layers as usual) | Press and hold ?123 for the number pad (On) |
-| Long-press <KeyCap>A</KeyCap>/<KeyCap>C</KeyCap>/<KeyCap>X</KeyCap>/<KeyCap>V</KeyCap>/<KeyCap>Z</KeyCap>/<KeyCap>Y</KeyCap> | Those letter keys, or whichever six you rebind them to | Runs select-all / copy / cut / paste / undo / redo instead of that letter's accents | Press and hold A to select all, and its five siblings (all Off) |
-| Double-tap <KeyCap>Shift</KeyCap> within the window | Shift key | Turns on caps lock | Caps lock double press (350 ms) |
+| Long-press ?123 | ?123 | Opens the numeric keypad panel (a tap still switches symbol layers as usual) | Press and hold ?123 for the number pad (On) |
+| Long-press A/C/X/V/Z/Y | Those letter keys, or whichever six you rebind them to | Runs select-all / copy / cut / paste / undo / redo instead of that letter's accents | Press and hold A to select all, and its five siblings (all Off) |
+| Double-tap Shift within the window | Shift key | Turns on caps lock | Caps lock double press (350 ms) |
 | Hold any key still | Any key | Shows the key preview bubble | Key popup (On) |
 
 ## Using the volume keys as a cursor
@@ -81,7 +79,7 @@ A grab-bag of drags that live on their own feature pages, linked below each row.
 | Hold and drag a tool | [Toolbar / toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar) | Pins, unpins, or reorders it | None |
 | Swipe down on the toolbar strip | Toolbar | Dismisses the keyboard | Swipe down to hide, toolbar (Off) |
 | Drag the seek bar | [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls) | Scrubs playback to that point | None |
-| Swipe across the letters | Letter keys | Glides a word, or draws [handwriting](/wasi-master/wmkeyboard/wiki/Handwriting) instead if reassigned <Flavor edition="full" /> | Glide typing (On) |
+| Swipe across the letters | Letter keys | Glides a word, or draws [handwriting](/wasi-master/wmkeyboard/wiki/Handwriting) instead if reassigned  | Glide typing (On) |
 | Drag the floating panel's handle bar | [Floating keyboard](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use) | Moves the panel | Floating keyboard (Off) |
 | Drag the floating panel's resize grip | Floating keyboard | Resizes width and height together (height clamped 60%–160% of normal) | (same) |
 
@@ -123,7 +121,7 @@ Every default on this page, gathered in one place. "Where" is the settings scree
 - **Backspace's word-delete acceleration resets on a reversal, not on release.** Dragging right mid-swipe doesn't bring back a deleted word. It only means the next leftward word costs full travel (72&nbsp;dp) again instead of the shrunk amount.
 - **Volume-key cursor control re-checks "is audio playing" on every key press**, not once at the start, so Release the keys while audio plays hands control back and forth live as playback starts and stops mid-typing.
 - **Two press-and-hold delay sliders share one value.** The Key press → Timing slider ranges 150–700&nbsp;ms. The Accessibility → Touch slider for the same setting shows a wider 150–800&nbsp;ms range, but the stored value still clamps to 700&nbsp;ms, so dragging that slider to 800 silently snaps back once you let go.
-- **The backspace repeat has its own wait, not the press-and-hold delay.** Holding <KeyCap>⌫</KeyCap> starts repeating after Time before a key repeats (300&nbsp;ms), which is a separate slider. Lengthening the press-and-hold delay for accent popups no longer slows backspace down with it.
+- **The backspace repeat has its own wait, not the press-and-hold delay.** Holding ⌫ starts repeating after Time before a key repeats (300&nbsp;ms), which is a separate slider. Lengthening the press-and-hold delay for accent popups no longer slows backspace down with it.
 - **A very wide screen can let the floating panel's resize grip briefly exceed its 500&nbsp;dp maximum mid-drag.** It snaps back the moment you release.
 - **With TalkBack or another screen reader running, most drags above stop working unless you turn on gesture pass-through.** Set **TalkBack support** to **Gestures** under Accessibility → Screen reader. Then grant the "WM Keyboard gestures" accessibility service. Those two steps keep the spacebar cursor slide, the backspace word-swipe, glide typing, and handwriting alive underneath TalkBack's own touch exploration. Without that service granted, all four fall back to Explore-by-touch and don't respond to a drag. See [Accessibility overview](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility).
 

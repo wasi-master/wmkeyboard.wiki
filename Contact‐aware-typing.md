@@ -2,8 +2,6 @@
 WM Keyboard can complete names and email addresses straight out of your contacts, and app names straight out of your launcher, so `"was"` completes to Wasi and `"john"` completes to `john.doe@gmail.com`. All three sources are off by default, and everything they read stays in memory on the device. Nothing is written to disk and nothing is sent anywhere.
 
 
-  
-
 
 ## What gets suggested
 
@@ -52,7 +50,7 @@ Turning any of these three off clears its in-memory index immediately. There's n
 
 ## Contact names in the system spell checker
 
-<Flavor edition="full" />
+
 
 WM Keyboard can also act as Android's system-wide spell checker, the service other apps' text fields use for the red squiggly underline. It's a separate component that you select yourself, under Android's own **Settings → System → Languages & input → Spell checker**, where it's listed as "WM Keyboard (Harper)". Installing the app doesn't switch it on automatically, and it isn't available in the lite edition at all.
 

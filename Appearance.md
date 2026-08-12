@@ -3,8 +3,6 @@ The Appearance screen is where the keyboard's look comes together. It's the hub 
 
 
 
-
-
 ## Style
 
 **Appearance / Style**
@@ -34,8 +32,6 @@ Three sliders that apply to every key, whatever layout is active. All three are 
 **Key label font size** scales every printed letter on the keys themselves. It's separate from the popup bubble that appears on a key press, which has its own size under [Key press](/wasi-master/wmkeyboard/wiki/Key-press) → Key popup.
 
 **Key hint font size** scales the small corner hint on a key: the character or symbol a long-press on that key types. This slider only controls their size once they're showing. The "Press and hold hints" toggle that turns the hints on or off in the first place lives on the [Key press](/wasi-master/wmkeyboard/wiki/Key-press) screen, not here. See [Key basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics) for how long-press hints work.
-
-
 
 
 
@@ -71,8 +67,6 @@ The toolbar is the strip above the keys that carries word suggestions while you 
 | Tools per page | Slider, 4–40 | 12 per page | How many tools each page holds. Only shown once paging is on. |
 | Toolbox label size | Slider, 0–16 sp (0 = follow the toolbar labels) | Follow toolbar | Sizes the captions in the toolbox on their own. At 0 the readout reads "Follow toolbar" and the captions take the toolbar's label size instead. |
 | Reset appearance *(shown only once something on this screen has moved)* | Button (confirms first) | n/a | Puts every slider and switch on this screen back to its default. Theme, font and icons are left alone: they lead to their own screens. |
-
-
 
 
 

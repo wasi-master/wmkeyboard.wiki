@@ -2,18 +2,16 @@
 Four entries in the language catalogue are notation systems rather than spoken languages: musical notation, chorded braille, Morse code, and the International Phonetic Alphabet. Each behaves exactly like a language (its own layout, its own switch-ring slot, its own settings screen), but what you're typing is notation, not prose. [Fancy text](/wasi-master/wmkeyboard/wiki/Fancy-text) is the one other entry that isn't a language, and it gets its own page.
 
 
-  
-
 
 ## Musical notation
 
 Turn on **♪ · Music notation** and the keys commit symbols from Unicode's Musical Symbols block plus the everyday BMP note characters (♩♪♫♬): durations, rests, an augmentation dot, the three clefs, sharps, flats and naturals (single and double), a barline, and a fermata on the main layer:
 
-<LayoutExplorer layout={music} />
 
-A second layer, reached with the <KeyCap>Fn</KeyCap> key, holds the dynamics and hairpins (𝆏 through 𝆓), ornaments (grace notes, the trill, the turns), navigation marks (segno, coda, dal segno, da capo), breath and caesura, pedal marks, repeat signs, the double and final barlines, and the quarter-tone accidentals. A <KeyCap>♪</KeyCap> key on that layer returns you to the main letters layer:
 
-<LayoutExplorer layout={music} layer="fn" title="Music notation: the Fn layer (dynamics, ornaments, repeats)" />
+A second layer, reached with the Fn key, holds the dynamics and hairpins (𝆏 through 𝆓), ornaments (grace notes, the trill, the turns), navigation marks (segno, coda, dal segno, da capo), breath and caesura, pedal marks, repeat signs, the double and final barlines, and the quarter-tone accidentals. A ♪ key on that layer returns you to the main letters layer:
+
+
 
 Most of these glyphs sit in the Supplementary Multilingual Plane, which very few device fonts carry: that's the whole reason Music notation is its own script rather than riding an existing one. WM Keyboard pins it to Google's **Noto Music** face automatically, so the symbols render correctly even on a phone whose system font would otherwise show blank boxes. The choice is automatic and you can't pick another. Unlike a language that rides the Latin script, Music notation gets no font row under Accessibility fonts. A glyph the pinned font doesn't cover falls back to the system font on a per-character basis rather than going blank everywhere.
 
@@ -23,12 +21,10 @@ Music notation is uncased, so there's no shift key, and it doesn't compose. Ever
 
 **⠃⠗⠇ · Braille** works nothing like the other three: instead of one key per character, it's a six-key chord, the same layout a Perkins brailler uses. Two columns of three keys represent the six dots of a braille cell, and you press some combination of them together and lift together to spell one character:
 
-<LayoutExplorer layout={brailleChord} />
+
 
 Press a dot key and it fires immediately. Braille dots have no long-press timer, unlike every other key in the app: the press itself is gathered into the chord, with no wait to see whether it turns into a hold. As you hold more dots down, they accumulate into a pending cell. The cell commits the instant your last finger lifts, however many dots you pressed and in whatever order.
 
-
-  
 
 
 Decoding follows uncontracted Grade-1 English braille: the standard a–z cells, a punctuation set (comma, semicolon, colon, period, exclamation and question marks, apostrophe, hyphen), dot 6 alone as a capitalize-next-letter indicator, and dots 3-4-5-6 together as a number-mode indicator that turns the following cells into digits until a non-digit cell ends it. A cell that doesn't match any of those falls back to committing the raw Unicode braille pattern itself, so no chord you type is ever silently dropped. It's also a way to enter Braille Patterns block characters that Grade-1 doesn't otherwise cover.
@@ -41,12 +37,10 @@ If you switch fields, switch layouts, or open a panel mid-chord, the half-finish
 
 **· − · Morse code** reduces the keyboard to two enormous keys (dot and dash) plus the usual bottom row:
 
-<LayoutExplorer layout={morse} />
+
 
 Tap dots and dashes to build up a sequence. Stop for a moment and it decodes and commits on its own. Tables cover the letters, digits, and common punctuation from the ITU-R M.1677-1 international Morse standard.
 
-
-  
 
 
 While a sequence is pending, it takes over the suggestion strip: a centered readout of the sequence in ·/− glyphs, with the letter it currently decodes to spelled out alongside it whenever the sequence so far is itself a valid code (for example `··   i`, one dot short of `s`). It's the same idea as the accent hint that appears above a dead-key in progress on other layouts, just for Morse. Pressing any key other than dot, dash, backspace, or shift flushes whatever's pending first, so the timer never races your next keystroke.
@@ -73,18 +67,18 @@ Try keying S, O, S as three consecutive letters. The strip has an opinion about 
 
 **IPA · Phonetic** puts the International Phonetic Alphabet on a dedicated four-layer layout, noticeably more complete than a token "phonetic symbols" afterthought:
 
-<LayoutExplorer layout={ipa} />
 
-The main layer holds pulmonic consonants, several with long-press alternates for aspirated or released variants (for example <KeyCap>p</KeyCap> long-presses to pʰ, ⁱp, and p̚). From there, a dedicated key jumps to a vowel layer, which itself jumps to a second consonant layer covering clicks, implosives, and ejectives:
 
-<LayoutExplorer layout={ipa} layer="symbols" title="IPA: the vowel layer" />
-<LayoutExplorer layout={ipa} layer="symbols2" title="IPA: clicks, implosives, ejectives, and other consonants" />
+The main layer holds pulmonic consonants, several with long-press alternates for aspirated or released variants (for example p long-presses to pʰ, ⁱp, and p̚). From there, a dedicated key jumps to a vowel layer, which itself jumps to a second consonant layer covering clicks, implosives, and ejectives:
+
+
+
 
 A fourth layer, reached from the main consonant layer or the vowel layer (not from the second consonant layer), holds superscript and combining diacritics (aspiration, nasalization, voicing, dentalization, and more) plus suprasegmentals like primary and secondary stress and vowel length marks:
 
-<LayoutExplorer layout={ipa} layer="fn" title="IPA: diacritics and suprasegmentals" />
 
-An <KeyCap>IPA</KeyCap> key on every non-main layer returns you to the consonant layer. IPA is uncased and composes 1:1, including its combining diacritics: there's no dead-key step.
+
+An IPA key on every non-main layer returns you to the consonant layer. IPA is uncased and composes 1:1, including its combining diacritics: there's no dead-key step.
 
 Unlike Music notation and Braille, IPA doesn't get a pinned font: it rides the Latin script's font, because Latin faces already carry the IPA Extensions block along with the spacing and combining modifier letters IPA needs. That means IPA text renders in whatever key font you've picked under Accessibility fonts, same as any Latin-script language.
 
@@ -97,10 +91,8 @@ None of the four are enabled on a fresh install. What you start with is read off
 None of the four gets a **Numerals** group. That group only appears for a language whose own digits aren't `0-9`, and all four use plain Latin digits, so there is nothing to choose and the group isn't drawn.
 
 
-  
 
-
-Once enabled, a notation layout takes a slot in the normal switch ring exactly like any language: cycle to it with the <KeyCap>🌐</KeyCap> key or a spacebar swipe. See [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) for how the cycle itself works. Nothing about it changes for a notation layout. For the language catalogue in general (search, numerals, "also suggest from," and everything else every language screen shares), see [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview).
+Once enabled, a notation layout takes a slot in the normal switch ring exactly like any language: cycle to it with the 🌐 key or a spacebar swipe. See [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) for how the cycle itself works. Nothing about it changes for a notation layout. For the language catalogue in general (search, numerals, "also suggest from," and everything else every language screen shares), see [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview).
 
 There's no edition restriction on any of the four: all ship as ordinary bundled layout assets available in both Full and Lite.
 
@@ -112,6 +104,6 @@ There's no edition restriction on any of the four: all ship as ordinary bundled 
 
 **Font pinning is the real distinguishing feature of Music and Braille.** Both exist as their own script chiefly so the keyboard can force a specific Google font (Noto Music, Noto Sans Symbols 2) that reliably covers their Unicode blocks. Most device fonts don't. IPA and Morse need no such pin because they draw from ranges the Latin font faces already cover.
 
-**Braille's chord has no tap-vs-long-press ambiguity on its dot keys**: pressing fires the dot on the down-stroke, not after the usual long-press timer. Holding a dot key does nothing extra, so digits come from the dots-3-4-5-6 number indicator or from the <KeyCap>?123</KeyCap> layer. Every other key on the braille layout (the bottom row) behaves normally.
+**Braille's chord has no tap-vs-long-press ambiguity on its dot keys**: pressing fires the dot on the down-stroke, not after the usual long-press timer. Holding a dot key does nothing extra, so digits come from the dots-3-4-5-6 number indicator or from the ?123 layer. Every other key on the braille layout (the bottom row) behaves normally.
 
 **A half-typed braille chord or pending Morse sequence never survives a context change.** Switching fields, switching layouts, or opening any panel drops it, so you never come back to a stray dot or signal you don't remember starting.

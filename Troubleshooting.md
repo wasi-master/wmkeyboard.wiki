@@ -14,8 +14,6 @@ This is almost always dictionary state. A language hasn't gone missing, because 
 Only English and Bangla ship a built-in dictionary. Every other language starts with nothing but what you've typed yourself, until you download a wordlist or import your own. See [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries) for the four states a language's Dictionary section can be in, the three size tiers, and why a failed download shows **Retry** instead of leaving you guessing.
 
 
-  
-
 
 One setting can also hide suggestions everywhere at once, which is worth ruling out before you suspect a single language:
 
@@ -53,8 +51,6 @@ None of the Camera, Voice typing, Calendar, or Media controls grants above are k
 This one is by design. Most tools that need typed input (search boxes, the AI prompt, the typing-test scorer, a plugin's own field) open a panel that **captures the keyboard**: what you type goes into the panel's own box, not into the app behind it. Backspace works the same way, deliberately, so it can't word-delete text in the field behind a panel you can't currently see.
 
 
-  
-
 
 Sensor and generator tools don't capture keys at all: Compass, Level, Moon phase, Weather, Calendar, Password generator, Media controls, Camera and the scanners replace the key rows entirely, so there's no letter row to intercept in the first place.
 
@@ -64,7 +60,7 @@ Three ways back out of any open panel:
 
 - Tap the back arrow that replaces the toolbox button while a panel is open.
 - Press the system **Back** button or gesture. It closes the panel and leaves the keyboard up.
-- On a hardware keyboard, press <KeyCap>Esc</KeyCap>, if "Esc closes the tool" is on (it is by default).
+- On a hardware keyboard, press Esc, if "Esc closes the tool" is on (it is by default).
 
 See [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for the full explanation, including which tools are panels and which replace the key rows.
 
@@ -74,8 +70,6 @@ See [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for the full explana
 
 Diagnostics is what the keyboard has recorded about itself, kept specifically because a keyboard's failures are usually invisible: a crash swaps in a different IME with no on-screen error, a panel comes up empty, a model silently fails to load. Nothing you actually type is ever recorded here. Every entry is what happened, not what you wrote.
 
-
-  
 
 
 The screen has four parts:

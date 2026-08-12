@@ -7,7 +7,7 @@ Past tapping and long-pressing single keys, WM Keyboard has a few drag gestures 
 
 The spacebar has two independent swipe slots: **Quick swipe on the spacebar** (default **Language**) and **Press and hold, then swipe** (default **Cursor**). Which one a drag resolves to depends on *when* it starts relative to the long-press delay, not on how far it travels. The full timing engine, the language-switch behavior and the hold-drag picker list all live on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages). This page covers the other two things a slot can be set to: **Cursor** and **Numpad**.
 
-<GestureDemo type="space-swipe" caption="A spacebar swipe resolves to whichever action its slot is set to." />
+
 
 Each slot's options are **Nothing**, **Language**, **Cursor** or **Numpad**. A tap with no movement always types a space, whatever either slot is set to.
 
@@ -15,8 +15,6 @@ Each slot's options are **Nothing**, **Language**, **Cursor** or **Numpad**. A t
 
 Set a slot to **Cursor** and the drag moves the text cursor instead of typing. The caret steps one character for every 16&nbsp;dp of horizontal travel, in whichever direction you drag. That distance is a slider of its own, **Cursor speed**, which sits under the two swipe pickers and runs 8–32&nbsp;dp. Shorter moves the caret faster. Any composing text in progress (a word mid-transliteration, say) commits first, without autocorrect, so the cursor lands where you can see it rather than jumping past a word that was still being corrected.
 
-
-  
 
 
 **Typing / Gestures / 2-D cursor touchpad**
@@ -40,16 +38,14 @@ There's a second, separate **Swipe down to hide** toggle for the toolbar strip, 
 
 ## Opening the numpad with a swipe
 
-Set a slot to **Numpad** and the [numeric keypad panel](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) opens the moment your drag crosses the initial touch slop. There's no further distance to cover. The swipe triggers the panel and then goes inert until you release, and the release types nothing. It's the same panel that <KeyCap>?123</KeyCap>'s long-press and the toolbar's Numpad tool open. See [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) for what's on it.
+Set a slot to **Numpad** and the [numeric keypad panel](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) opens the moment your drag crosses the initial touch slop. There's no further distance to cover. The swipe triggers the panel and then goes inert until you release, and the release types nothing. It's the same panel that ?123's long-press and the toolbar's Numpad tool open. See [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) for what's on it.
 
 ## Deleting whole words with backspace
 
 **Typing / Backspace**
 
-**Swipe to delete words** (on by default) lets a leftward drag on <KeyCap>⌫</KeyCap> take out a word at a time instead of a character per press. Backspace treats tap, hold-to-repeat and this swipe as one gesture. A press that stays still starts the normal hold-to-repeat once **Time before a key repeats** has elapsed, exactly as described on [Keys & typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics). Moving left past a small slop cancels that repeat and switches to word deletion.
+**Swipe to delete words** (on by default) lets a leftward drag on ⌫ take out a word at a time instead of a character per press. Backspace treats tap, hold-to-repeat and this swipe as one gesture. A press that stays still starts the normal hold-to-repeat once **Time before a key repeats** has elapsed, exactly as described on [Keys & typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics). Moving left past a small slop cancels that repeat and switches to word deletion.
 
-
-  
 
 
 Each step costs a certain amount of leftward travel, and the cost shrinks as you go, so clearing a whole sentence is one long pull rather than a series of flicks. The first word costs the most: **Word delete distance**, 72&nbsp;dp by default and adjustable 32–120&nbsp;dp in the same Backspace group. Every word after it costs less, on a fixed curve derived from that one number, down to a floor past which extra words get no cheaper. Dragging back to the right doesn't undelete anything. It re-anchors the gesture, so the next word costs the full first-word distance again instead of picking up where the shrinking curve left off.
@@ -70,8 +66,6 @@ See [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration) for the 
 
 **Volume keys move the cursor** (off by default) repurposes the hardware volume rocker while the keyboard is on screen: volume down moves the cursor one character left, volume up moves it one character right. Holding a volume key repeats for free, riding Android's own hardware key-repeat rather than a separate timer. Both the press and the release are swallowed, so the app underneath never sees a stray volume keypress. It applies only while the keyboard is actually shown. Once it closes, the volume keys go back to controlling volume.
 
-
-  
 
 
 **Release the keys while audio plays** (on by default) hands the volume keys back to ordinary volume control the instant something is playing: music, a video, a podcast. Typing a reply never costs you the ability to turn the sound down. The keys return to the cursor the moment playback stops. This is re-checked on every key press rather than latched once, so starting or stopping playback mid-typing takes effect immediately. Turn it off if you'd rather the volume keys always moved the cursor while the keyboard is open, playback or not.

@@ -3,14 +3,12 @@ The format WM Keyboard uses to install themes, layouts, dictionaries, emoji keyw
 snippets, sticker packs, icon packs, fonts, emoji fonts, key sounds, sound packs and plugins
 from a URL the user pastes in.
 
-
-	- [**Repository format**](/wasi-master/wmkeyboard/wiki/Addon-repository-format)
+- [**Repository format**](/wasi-master/wmkeyboard/wiki/Addon-repository-format)
   The published spec: what a repository author writes.
-	- [**JSON Schema**](/wasi-master/wmkeyboard/wiki/schemas/wmkeyboard-repo.schema.json)
+- [**JSON Schema**](/wasi-master/wmkeyboard/wiki/schemas/wmkeyboard-repo.schema.json)
   Draft 2020-12 schema for wmkeyboard-repo.json. Point $schema at it for IDE validation.
-	- [**Client design**](/wasi-master/wmkeyboard/wiki/Addon-repositories-client-handling-design)
+- [**Client design**](/wasi-master/wmkeyboard/wiki/Addon-repositories-client-handling-design)
   How this app fetches, verifies and installs an addon, on the client side.
-
 
 For the user-facing view of the same system, see the
 [Addons section](/wasi-master/wmkeyboard/wiki/What-are-addons).

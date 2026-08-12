@@ -2,12 +2,10 @@
 Power saving drops the parts of WM Keyboard that cost the most battery: vibration, key sounds, animations, the glide trail, background network fetches. It goes on with one tap, or by itself once Android's own battery saver kicks in or your battery gets low. It's a view laid over your settings rather than a rewrite of them. Turn it off and everything comes back exactly as you had it, because nothing was ever changed.
 
 
-  
-
 
 ## Turning it on
 
-The quickest way is the **Power saving** toolbar tile. One tap flips it on or off, and a toast confirms which ("Power saving is on", "Power saving is off"). Nothing ever pins it to the toolbar for you, so drag it up from the toolbox yourself, or reach it from **Tools** in settings the way you'd reach any other tool. On a physical keyboard, double-tap <KeyCap>Ctrl</KeyCap> and press <KeyCap>B</KeyCap> to do the same without touching the screen. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for the rest of the leader-key shortcuts.
+The quickest way is the **Power saving** toolbar tile. One tap flips it on or off, and a toast confirms which ("Power saving is on", "Power saving is off"). Nothing ever pins it to the toolbar for you, so drag it up from the toolbox yourself, or reach it from **Tools** in settings the way you'd reach any other tool. On a physical keyboard, double-tap Ctrl and press B to do the same without touching the screen. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for the rest of the leader-key shortcuts.
 
 However you flip it, the manual switch is sticky. It survives the keyboard being torn down and rebuilt between fields, and neither a full battery nor the charger going in turns it back off. Once you've turned it on by hand, it stays on until you turn it off by hand.
 
@@ -24,9 +22,7 @@ Beyond the manual switch, **Turn on by itself** decides whether power saving als
 
 Two things temper the automatic triggers. **Off while charging** (on by default) suppresses them entirely while the charger is in, since there's nothing to save with power flowing in, and a phone sitting at 100% on the charger counts as charging too. An unread battery level, before the keyboard has taken a reading, is always treated as "not low", so it can never falsely trigger on startup. Neither of these touches the manual switch: turning it on by hand means it, charger or no charger.
 
-
-  ![The Power saving group: the switch, the automatic trigger picker, and the battery slider.](assets/screens/typing/power-saving-settings-triggers.webp)
-
+![The Power saving group: the switch, the automatic trigger picker, and the battery slider.](assets/screens/typing/power-saving-settings-triggers.webp)
 
 <details>
 <summary><b>Note</b></summary>
@@ -41,9 +37,7 @@ The keyboard watches a handful of coarse system broadcasts (battery low, battery
 
 Power saving is twelve independent switches rather than one bundle of "reduce everything". Each defaults to whatever gives up the least for the most battery back. Turn any of them back on individually if that trade-off doesn't suit you.
 
-
-  ![The What to drop group, twelve independent switches.](assets/screens/typing/power-saving-what-to-drop.webp)
-
+![The What to drop group, twelve independent switches.](assets/screens/typing/power-saving-what-to-drop.webp)
 
 | Switch | Default | What it drops |
 |---|---|---|

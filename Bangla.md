@@ -2,8 +2,6 @@
 Bangla is one of only two languages that ship a dictionary and emoji keywords inside the app itself. English is the other, and Bangla is the only one of the two with a purpose-built phonetic engine on top. It ships three layouts: Avro phonetic, Probhat, and Jatiya. Adding Bangla turns on Avro, and the other two are a tap away on its own screen. A phone whose Android language list already includes Bangla gets it enabled from the first run. Type romanized Bangla and the keyboard converts it to script as you go, or pick one of the two fixed keyboards if you'd rather type the script directly.
 
 
-  
-
 
 ## Typing phonetically with Avro
 
@@ -72,8 +70,6 @@ Bangla ships three layouts. A fresh install turns on one of them, Avro, and only
 - **জাতীয় (National / Jatiya)**: the Bangladesh national standard fixed layout, also following its desktop keymap.
 
 
-  
-
 
 On Probhat, shift mostly gives you the aspirated partner of a consonant (দ→ধ, ট→ঠ, গ→ঘ, ক→খ) but not uniformly. Some shift pairs are vowel-length pairs (ি→ই, ু→উ, ী→ঈ) and a few are unrelated letters that just share a key for space reasons (র→ড়, ন→ণ, স→ষ). The 10th key on the home row carries ে with ো on shift and ৈ/ৌ on long-press. A handful of less common marks (ৎ, ঞ, ঁ, ৃ, ৗ, ঽ) live as long-press alternates on a phonetically related key rather than getting a dedicated slot.
 
@@ -81,7 +77,7 @@ Jatiya's letter keys also match its desktop layout. Independent vowels that sit 
 
 All three layouts type দাঁড়ি (।) from the key next to the spacebar rather than a full stop, with the ASCII `.` moved to that key's long-press for numbers, file names and web addresses.
 
-Both fixed layouts share the same cluster-editing behavior as Avro (see [Editing conjuncts and clusters](#editing-conjuncts-and-clusters) below), and the same font choice applies across all three (see [Options](#options)). Switching between them works exactly like switching between any other enabled layouts: spacebar swipe, hold-drag picker, or the <KeyCap>🌐</KeyCap> key. See [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) for the full mechanics.
+Both fixed layouts share the same cluster-editing behavior as Avro (see [Editing conjuncts and clusters](#editing-conjuncts-and-clusters) below), and the same font choice applies across all three (see [Options](#options)). Switching between them works exactly like switching between any other enabled layouts: spacebar swipe, hold-drag picker, or the 🌐 key. See [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) for the full mechanics.
 
 ## Editing conjuncts and clusters
 
@@ -94,8 +90,6 @@ Turning on **Conjunct-aware backspace** changes this: a whole conjunct cluster i
 This toggle isn't unique to Bangla. Every language on a cluster-forming script gets its own copy of it, and Devanagari, Tamil, Khmer and others work the same way. It's set per language, so Bangla deleting whole conjuncts doesn't commit you to Hindi doing the same.
 
 
-  
-
 
 ## Emoji search in Bangla
 
@@ -107,8 +101,6 @@ Bangla is one of the two languages (with English) whose search keywords are bake
 
 Open Bangla's own screen from **Languages** in the app, or search for it from **Add language**:
 
-
-  
 
 
 - **Layouts**: toggle Avro, Probhat, and Jatiya independently. At least one layout has to stay enabled somewhere across your whole keyboard, so you can't switch off the last one from here.

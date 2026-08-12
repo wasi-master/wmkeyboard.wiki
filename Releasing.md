@@ -50,57 +50,49 @@ release.
 
 ### One-time setup
 
-<Steps>
-
 1. **Base64 your keystore** so it can live in a secret:
 
-   ```sh
-   base64 -i release.keystore | pbcopy
-   ```
+```sh
+base64 -i release.keystore | pbcopy
+```
 
 2. **Add the signing secrets** under Settings → Secrets and variables →
-   Actions → New repository secret:
+Actions → New repository secret:
 
-   | Secret | Value |
-   |---|---|
-   | `KEYSTORE_BASE64` | the base64 blob from step 1 |
-   | `RELEASE_STORE_PASSWORD` | keystore password |
-   | `RELEASE_KEY_ALIAS` | key alias |
-   | `RELEASE_KEY_PASSWORD` | key password |
+| Secret | Value |
+|---|---|
+| `KEYSTORE_BASE64` | the base64 blob from step 1 |
+| `RELEASE_STORE_PASSWORD` | keystore password |
+| `RELEASE_KEY_ALIAS` | key alias |
+| `RELEASE_KEY_PASSWORD` | key password |
 
 3. **Add the API-key secrets** you want baked into public builds:
-   `WMKB_KLIPY_API_KEY`, `WMKB_GIPHY_API_KEY`, `WMKB_BRAVE_API_KEY`,
-   `WMKB_TRANSLATE_API_KEY`, `WMKB_UNSPLASH_API_KEY`, `WMKB_PEXELS_API_KEY`,
-   `WMKB_DROPBOX_APP_KEY`. Any you leave out just make that tool show its
-   "needs an API key" state, so a release without them still builds and runs.
-
-</Steps>
+`WMKB_KLIPY_API_KEY`, `WMKB_GIPHY_API_KEY`, `WMKB_BRAVE_API_KEY`,
+`WMKB_TRANSLATE_API_KEY`, `WMKB_UNSPLASH_API_KEY`, `WMKB_PEXELS_API_KEY`,
+`WMKB_DROPBOX_APP_KEY`. Any you leave out just make that tool show its
+"needs an API key" state, so a release without them still builds and runs.
 
 ### Every release
 
-<Steps>
-
 1. **Bump the version.** `wmkb.versionCode` and `wmkb.versionName` in
-   `gradle.properties`. The code must increase; the name is what the tag has
-   to match.
+`gradle.properties`. The code must increase; the name is what the tag has
+to match.
 
 2. **Write the changelog.** `fastlane/metadata/android/en-US/changelogs/<versionCode>.txt`.
-   F-Droid and Play both read this file, so it is the only place you write it.
+F-Droid and Play both read this file, so it is the only place you write it.
 
 3. **Tag and push.**
 
-   ```sh
-   git tag v0.3.1 && git push origin v0.3.1
-   ```
+```sh
+git tag v0.3.1 && git push origin v0.3.1
+```
 
 4. **Watch the run.** It builds the APKs, builds the Play AAB as a separate
-   artifact, and publishes the release. The AAB is not attached to the public
-   release, because an AAB is not installable. The `play` job uploads it to
-   the Play *internal* track through fastlane instead, or skips itself with a
-   warning if the `PLAY_SERVICE_ACCOUNT_JSON` secret is not set. Promoting to
-   production stays a decision you make by hand.
-
-</Steps>
+artifact, and publishes the release. The AAB is not attached to the public
+release, because an AAB is not installable. The `play` job uploads it to
+the Play *internal* track through fastlane instead, or skips itself with a
+warning if the `PLAY_SERVICE_ACCOUNT_JSON` secret is not set. Promoting to
+production stays a decision you make by hand.
 
 <details>
 <summary><b>Rehearse without publishing</b></summary>
@@ -123,48 +115,44 @@ The build recipe is staged in the repo at `fdroid/com.wasimaster.wmkeyboard.yml`
 F-Droid never reads it from there; it is versioned next to the code so the
 recipe and the build stay in step.
 
-<Steps>
-
 1. **Check the app is buildable as-is.** Nothing generated may be missing from
-   source. The dictionaries are fine here: the two bundled `.wmdict` files are
-   compiled at build time by `:tools:dictc` from the plain-text lists in
-   `app/dictionaries-src/`, and `.wmng` n-gram packs are downloaded at runtime
-   rather than built at all. No binary dictionary is committed. Apart from
-   `gradle/wrapper/gradle-wrapper.jar`, which F-Droid checks against its own
-   known-good list, the only prebuilt binaries in the tree are the Harper
-   `.so` files under `core/intelligence/src/full/` and the LLM module's, both
-   of which belong to variants a `lite` build never assembles. The recipe
-   deletes them before building so the scanner has nothing to complain about.
+source. The dictionaries are fine here: the two bundled `.wmdict` files are
+compiled at build time by `:tools:dictc` from the plain-text lists in
+`app/dictionaries-src/`, and `.wmng` n-gram packs are downloaded at runtime
+rather than built at all. No binary dictionary is committed. Apart from
+`gradle/wrapper/gradle-wrapper.jar`, which F-Droid checks against its own
+known-good list, the only prebuilt binaries in the tree are the Harper
+`.so` files under `core/intelligence/src/full/` and the LLM module's, both
+of which belong to variants a `lite` build never assembles. The recipe
+deletes them before building so the scanner has nothing to complain about.
 
 2. **Test the exact build locally** before you submit, because a failed build
-   on their side means a round trip:
+on their side means a round trip:
 
-   ```sh
-   ./gradlew clean assembleLiteRelease -Pwmkb.enablePlayStore=false -Pwmkb.enableGms=false
-   ```
+```sh
+./gradlew clean assembleLiteRelease -Pwmkb.enablePlayStore=false -Pwmkb.enableGms=false
+```
 
 3. **Fork [fdroiddata](https://gitlab.com/fdroid/fdroiddata)** on GitLab and
-   copy the recipe to `metadata/com.wasimaster.wmkeyboard.yml`.
+copy the recipe to `metadata/com.wasimaster.wmkeyboard.yml`.
 
 4. **Lint it** with their tooling, which catches format problems before a
-   human sees them:
+human sees them:
 
-   ```sh
-   fdroid lint com.wasimaster.wmkeyboard
-   ```
+```sh
+fdroid lint com.wasimaster.wmkeyboard
+```
 
 5. **Open a merge request** titled `New app: WM Keyboard`. Expect review
-   comments and a wait measured in weeks rather than days. The two questions
-   that come up most are whether every network service is optional (it is, and
-   the `NonFreeNet` anti-feature in the recipe says so plainly) and whether
-   anything prebuilt ends up in the APK (nothing does).
+comments and a wait measured in weeks rather than days. The two questions
+that come up most are whether every network service is optional (it is, and
+the `NonFreeNet` anti-feature in the recipe says so plainly) and whether
+anything prebuilt ends up in the APK (nothing does).
 
 6. **After it is accepted**, every release is just a new `Builds:` entry with
-   the new `versionName`, `versionCode` and `commit`, plus a bumped
-   `CurrentVersion`. Switching `UpdateCheckMode` to `Tags` lets their bot do
-   that for you once the tag pattern has proven itself.
-
-</Steps>
+the new `versionName`, `versionCode` and `commit`, plus a bumped
+`CurrentVersion`. Switching `UpdateCheckMode` to `Tags` lets their bot do
+that for you once the tag pattern has proven itself.
 
 <details>
 <summary><b>Screenshots and description come from this repo</b></summary>
@@ -213,90 +201,86 @@ non-UTF-8 locale otherwise raises rather than counting.
 
 ## Publishing to Play
 
-<Steps>
-
 1. **Create the app** in the Play Console with package name
-   `com.wasimaster.wmkeyboard`.
+`com.wasimaster.wmkeyboard`.
 
 2. **Fill in App content before you upload anything**, since these answers
-   gate the release. A keyboard is a sensitive category and reviewers do read
-   them:
+gate the release. A keyboard is a sensitive category and reviewers do read
+them:
 
-   - **Privacy policy URL**: `https://wmkeyboard.pages.dev/privacy/policy/`,
-     the *Play* one. There are two, one per edition, because the two builds
-     are not the same app underneath: the full edition carries ML Kit and the
-     Play libraries and has to disclose what they report, and the lite edition
-     F-Droid builds carries neither. F-Droid's own policy is at
-     [`/privacy/policy-fdroid/`](/wasi-master/wmkeyboard/wiki/Privacy-policy-(F‐Droid-edition)). Never point the Play
-     listing at that one, because it would under-disclose. The About screen picks the
-     right page from `BuildConfig.FLAVOR`, so a user always reads the policy
-     for the APK they actually installed.
-   - **Data safety**: this project collects nothing and shares nothing. The
-     optional network tools send what you typed into that tool to the service
-     you chose, which belongs under that tool's own disclosure rather than as
-     app-wide collection. **But the form covers bundled SDKs as well as your
-     own code**, and the full edition bundles ML Kit. Google
-     [documents](https://developers.google.com/ml-kit/android-data-disclosure)
-     that its SDKs send device and app information, a per-installation
-     identifier, and performance and error data to Google for diagnostics and
-     usage analytics whenever an ML Kit feature runs. Declare that under *App
-     info and performance → Diagnostics* and *Device or other IDs*: collected,
-     not shared, encrypted in transit, and not deletable on request, since
-     Google offers no opt-out. Answering "no data collected" here is the
-     mismatch that gets a keyboard rejected, because the reviewer can see the
-     SDK in the bundle. Read [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy) while you fill
-     it in.
-   - **AI-generated content**: yes. The AI writing tools, the AI chat screen
-     and the on-device models all produce generated text, and the policy asks
-     for an in-app way to report a bad generation. Every surface that shows
-     generated text has one: the keyboard's AI panel, and the chat screen's
-     per-answer **Report**. So the declaration has something true to point at.
-   - **Target audience**: not children. A keyboard aimed at children pulls in
-     Families policy, which this app is not built for.
-   - **Ads**: none. **Financial features**: none. **News**: no.
+- **Privacy policy URL**: `https://wmkeyboard.pages.dev/privacy/policy/`,
+the *Play* one. There are two, one per edition, because the two builds
+are not the same app underneath: the full edition carries ML Kit and the
+Play libraries and has to disclose what they report, and the lite edition
+F-Droid builds carries neither. F-Droid's own policy is at
+[`/privacy/policy-fdroid/`](/wasi-master/wmkeyboard/wiki/Privacy-policy-(F‐Droid-edition)). Never point the Play
+listing at that one, because it would under-disclose. The About screen picks the
+right page from `BuildConfig.FLAVOR`, so a user always reads the policy
+for the APK they actually installed.
+- **Data safety**: this project collects nothing and shares nothing. The
+optional network tools send what you typed into that tool to the service
+you chose, which belongs under that tool's own disclosure rather than as
+app-wide collection. **But the form covers bundled SDKs as well as your
+own code**, and the full edition bundles ML Kit. Google
+[documents](https://developers.google.com/ml-kit/android-data-disclosure)
+that its SDKs send device and app information, a per-installation
+identifier, and performance and error data to Google for diagnostics and
+usage analytics whenever an ML Kit feature runs. Declare that under *App
+info and performance → Diagnostics* and *Device or other IDs*: collected,
+not shared, encrypted in transit, and not deletable on request, since
+Google offers no opt-out. Answering "no data collected" here is the
+mismatch that gets a keyboard rejected, because the reviewer can see the
+SDK in the bundle. Read [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy) while you fill
+it in.
+- **AI-generated content**: yes. The AI writing tools, the AI chat screen
+and the on-device models all produce generated text, and the policy asks
+for an in-app way to report a bad generation. Every surface that shows
+generated text has one: the keyboard's AI panel, and the chat screen's
+per-answer **Report**. So the declaration has something true to point at.
+- **Target audience**: not children. A keyboard aimed at children pulls in
+Families policy, which this app is not built for.
+- **Ads**: none. **Financial features**: none. **News**: no.
 
 3. **Fill the two declaration forms this manifest forces.** Only two of the
-   four sensitive surfaces have a form of their own; the other two are judged
-   on the in-app disclosure and the Data safety answers instead. Knowing which
-   is which saves hunting the Console for a page that does not exist.
+four sensitive surfaces have a form of their own; the other two are judged
+on the in-app disclosure and the Data safety answers instead. Knowing which
+is which saves hunting the Console for a page that does not exist.
 
-   | Surface | Console form? | What to say |
-   |---|---|---|
-   | Accessibility API, from `TouchPassthroughService` binding `BIND_ACCESSIBILITY_SERVICE` | **Yes**, and because `isAccessibilityTool="true"` it also wants a **video** of the feature and the disability audience | It carves the key grid out of TalkBack's touch exploration so screen-reader users can still use the keyboard's gestures. It subscribes to no accessibility events, cannot read window content, and is inert unless pass-through is switched on. |
-   | Photo and video permissions, from `READ_MEDIA_IMAGES` | **Yes** | It feeds the screenshot observer that offers a just-taken screenshot on the strip. The Photo Picker cannot replace it: a picker returns a file the user chose, and this needs to notice that a new one appeared. FUTO Keyboard ships the same permission for the same reason on Play, so this is a well-trodden justification rather than a novel one. |
-   | Notification access, from `MediaNotificationListener` | No form. Prominent disclosure plus Data safety is the whole requirement | Two jobs, both user-facing: the media-control tool needs the active media session, and one-time-code capture reads codes to offer them on the strip. Both are off until the user enables them, and `SpecialAccessActivity` shows the disclosure before the system screen opens. |
-   | `PACKAGE_USAGE_STATS`, for the clipboard's "Show source app" setting | No form. Same as above | On a copy it reads which app was in the foreground in the ten seconds before, so the clip can say where it came from. It reads no history and no time-in-app, keeps the answer with the clip on the device, and the setting is off until the user turns it on. |
+| Surface | Console form? | What to say |
+|---|---|---|
+| Accessibility API, from `TouchPassthroughService` binding `BIND_ACCESSIBILITY_SERVICE` | **Yes**, and because `isAccessibilityTool="true"` it also wants a **video** of the feature and the disability audience | It carves the key grid out of TalkBack's touch exploration so screen-reader users can still use the keyboard's gestures. It subscribes to no accessibility events, cannot read window content, and is inert unless pass-through is switched on. |
+| Photo and video permissions, from `READ_MEDIA_IMAGES` | **Yes** | It feeds the screenshot observer that offers a just-taken screenshot on the strip. The Photo Picker cannot replace it: a picker returns a file the user chose, and this needs to notice that a new one appeared. FUTO Keyboard ships the same permission for the same reason on Play, so this is a well-trodden justification rather than a novel one. |
+| Notification access, from `MediaNotificationListener` | No form. Prominent disclosure plus Data safety is the whole requirement | Two jobs, both user-facing: the media-control tool needs the active media session, and one-time-code capture reads codes to offer them on the strip. Both are off until the user enables them, and `SpecialAccessActivity` shows the disclosure before the system screen opens. |
+| `PACKAGE_USAGE_STATS`, for the clipboard's "Show source app" setting | No form. Same as above | On a copy it reads which app was in the foreground in the ten seconds before, so the clip can say where it came from. It reads no history and no time-in-app, keeps the answer with the clip on the device, and the setting is off until the user turns it on. |
 
 4. **Check the sensitive-permission story matches what the app says.** The
-   label on the notification listener is what a user reads in Settings before
-   granting it, and it has to name both jobs. The in-app prominent-disclosure
-   screens are what the policy asks for, and they exist for every runtime
-   permission already.
+label on the notification listener is what a user reads in Settings before
+granting it, and it has to name both jobs. The in-app prominent-disclosure
+screens are what the policy asks for, and they exist for every runtime
+permission already.
 
 5. **Build and upload to internal testing.** Tagging a release does this for
-   you (the `play` job in the workflow), or run it locally:
+you (the `play` job in the workflow), or run it locally:
 
-   ```sh
-   bundle exec fastlane android internal
-   ```
+```sh
+bundle exec fastlane android internal
+```
 
-   Go to internal first, always. Play's own device catalogue tells you within
-   minutes if the on-demand `:feature:llm` module or the unbundled ML Kit path
-   is misconfigured, and that is far cheaper to learn there than in
-   production.
+Go to internal first, always. Play's own device catalogue tells you within
+minutes if the on-demand `:feature:llm` module or the unbundled ML Kit path
+is misconfigured, and that is far cheaper to learn there than in
+production.
 
 6. **Promote when it looks right.**
 
-   ```sh
-   bundle exec fastlane android promote
-   ```
+```sh
+bundle exec fastlane android promote
+```
 
-   Add `rollout:0.2` for a staged rollout. Play signs with its own upload key
-   flow, so the APK a user installs is not byte-identical to anything you
-   built. That is expected, and it is why the GitHub release exists for
-   people who want to verify a checksum.
-
-</Steps>
+Add `rollout:0.2` for a staged rollout. Play signs with its own upload key
+flow, so the APK a user installs is not byte-identical to anything you
+built. That is expected, and it is why the GitHub release exists for
+people who want to verify a checksum.
 
 ### Fastlane
 
@@ -351,31 +335,27 @@ and already fine.
 
 ### One-time setup: the Play API key
 
-<Steps>
-
 1. **Link a Cloud project.** Play Console → Setup → API access, link (or
-   create) a Google Cloud project.
+create) a Google Cloud project.
 
 2. **Create a service account** in that Cloud project (IAM & Admin → Service
-   accounts). No project roles are needed. Create a JSON key for it and
-   download it.
+accounts). No project roles are needed. Create a JSON key for it and
+download it.
 
 3. **Invite the service account** in Play Console → Users and permissions,
-   using its `...@...iam.gserviceaccount.com` address. Grant it release
-   permission for this app (releases to testing tracks; add production if
-   `promote` should work from the CLI too).
+using its `...@...iam.gserviceaccount.com` address. Grant it release
+permission for this app (releases to testing tracks; add production if
+`promote` should work from the CLI too).
 
 4. **Put the key where fastlane looks.** Locally that is
-   `fastlane/play-service-account.json` (git-ignored). For CI, paste the whole
-   JSON as a repository secret named `PLAY_SERVICE_ACCOUNT_JSON`.
+`fastlane/play-service-account.json` (git-ignored). For CI, paste the whole
+JSON as a repository secret named `PLAY_SERVICE_ACCOUNT_JSON`.
 
 5. **Prove it works:**
 
-   ```sh
-   bundle exec fastlane android check_key
-   ```
-
-</Steps>
+```sh
+bundle exec fastlane android check_key
+```
 
 ## Deploying the docs
 

@@ -2,18 +2,16 @@
 Fancy Text isn't a language. It's 22 Unicode "font" styles on a single keyboard. Add it once, pick a style from the strip above the keys, and every letter key immediately shows the styled glyph. What you type is already 𝓯𝓪𝓷𝓬𝔂: there's no separate conversion step afterward.
 
 
-  
-
 
 ## Turning it on
 
 **Languages / Add language**
 
-Fancy Text lives in the same language catalogue as everything else, and [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview) covers how that catalogue works in general. Search for "fancy" (or scroll to "𝓕𝓪𝓷𝓬𝔂 · Fancy Text") and tap the row. That's the whole setup: one entry in your language list, one layout, one stop on the <KeyCap>🌐</KeyCap> cycle and the OS keyboard switcher.
+Fancy Text lives in the same language catalogue as everything else, and [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview) covers how that catalogue works in general. Search for "fancy" (or scroll to "𝓕𝓪𝓷𝓬𝔂 · Fancy Text") and tap the row. That's the whole setup: one entry in your language list, one layout, one stop on the 🌐 cycle and the OS keyboard switcher.
 
 ### The Fancy text tool
 
-If you only want fancy letters now and then, the **Fancy text** toolbar tool does the same thing in one press, from the keyboard, without a trip to Settings. Pin it from **Tools** (it's in the Quick actions group) or find it in the toolbox. Press it and the fancy keyboard appears, adding Fancy Text to your language list if it wasn't there already. Press it again and you're back on the layout you came from, with Fancy Text taken out of the <KeyCap>🌐</KeyCap> cycle again so it isn't in the way of the languages you actually read. The tool's icon stays lit for as long as the fancy keyboard is the one typing, however you got there.
+If you only want fancy letters now and then, the **Fancy text** toolbar tool does the same thing in one press, from the keyboard, without a trip to Settings. Pin it from **Tools** (it's in the Quick actions group) or find it in the toolbox. Press it and the fancy keyboard appears, adding Fancy Text to your language list if it wasn't there already. Press it again and you're back on the layout you came from, with Fancy Text taken out of the 🌐 cycle again so it isn't in the way of the languages you actually read. The tool's icon stays lit for as long as the fancy keyboard is the one typing, however you got there.
 
 Its own screen, at **Tools / Fancy text**, has three settings:
 
@@ -21,7 +19,7 @@ Its own screen, at **Tools / Fancy text**, has three settings:
 - **Keep the language after you turn it off.** On, Fancy Text stays in your language list once the tool has added it, so a spacebar swipe reaches it too. Off (the default) takes it back out again.
 - **Turn off when the keyboard closes.** On by default. For one nickname or one message: leave the field and the keyboard comes back typing plainly. It only undoes what the tool itself turned on, so a Fancy Text language you added in Settings stays put.
 
-On a hardware keyboard the tool answers to the leader key followed by <KeyCap>F</KeyCap>; see [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards).
+On a hardware keyboard the tool answers to the leader key followed by F; see [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards).
 
 ## Picking a style
 
@@ -43,9 +41,9 @@ The full set, with the name each one shows:
 
 ## The keyboard itself
 
-The fancy layout is a plain QWERTY grid: three letter rows plus a bottom row for <KeyCap>?123</KeyCap>, comma, <KeyCap>🌐</KeyCap>, space, period, and <KeyCap>Enter</KeyCap>. Comma, period, and space always commit as plain ASCII, because only the letters get the styled substitution. There are no long-press popups on the letter keys. Digits and symbols come from the shared <KeyCap>?123</KeyCap> panel, in plain ASCII.
+The fancy layout is a plain QWERTY grid: three letter rows plus a bottom row for ?123, comma, 🌐, space, period, and Enter. Comma, period, and space always commit as plain ASCII, because only the letters get the styled substitution. There are no long-press popups on the letter keys. Digits and symbols come from the shared ?123 panel, in plain ASCII.
 
-<LayoutExplorer layout={fancy} title="The base grid. The style strip restyles these labels live; the stored layout stays plain." />
+
 
 ## How it works
 

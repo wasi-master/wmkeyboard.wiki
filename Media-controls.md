@@ -2,12 +2,10 @@
 Media controls turns the keyboard into a transport for whatever is playing elsewhere on your phone: album art, track title, a seek bar, and play/pause/skip. It's the same session your lock screen and quick-settings tile already show, so it saves you from switching apps just to pause a song.
 
 
-  
-
 
 ## Opening the panel
 
-Open **Media controls** from the [toolbar, or the toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar) if you haven't pinned it. It isn't pinned out of the box, so the first time you'll likely reach it through the toolbox. On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>M</KeyCap>. Unlike many other tools it has no suggestion-strip keyword shortcut, so there's no word you can type to summon it.
+Open **Media controls** from the [toolbar, or the toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar) if you haven't pinned it. It isn't pinned out of the box, so the first time you'll likely reach it through the toolbox. On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap Ctrl, then press M. Unlike many other tools it has no suggestion-strip keyword shortcut, so there's no word you can type to summon it.
 
 The panel shows one of three things:
 
@@ -39,8 +37,6 @@ The Android API that hands over another app's media session is `MediaSessionMana
 > WM Keyboard needs notification access to show and control the media. This tool reads no notification content, only the media session. The same access powers the optional one-time code chip, which reads notification text only while you have that turned on.
 
 
-  
-
 
 Tap **Allow access**. A short explanation appears first, restating what the access is for. Tap **Open system settings** on it. Your device's Notification access screen then opens on WM Keyboard's row. On Android 10 and older it opens the full list instead, so find WM Keyboard yourself. Look for **"WM Keyboard media controls and one-time codes."** That's the label the system lists it under, and it names both features because both ride on the one grant.
 
@@ -50,6 +46,6 @@ An IME cannot show its own permission dialog, which is why this detour through s
 
 - **Works with anything that publishes an Android media session**: music players, YouTube, podcast apps and the like. That isn't every app that makes sound. An app has to implement the platform's Media Session API for its controls to show up here. One that plays audio without publishing a session won't appear.
 - The **listener service** that unlocks this (`MediaNotificationListener`) is one component worn by two features. For media controls it is an empty stub: the tool needs the grant, not the notifications, and nothing on that path reads a notification. The service's one working method belongs to the [one-time code chip](/wasi-master/wmkeyboard/wiki/One‐time-codes), and it returns immediately unless that chip is switched on. Never renamed, because Android stores the grant against the component name.
-- The **seek bar is touch-only**: it doesn't participate in hardware-keyboard focus-ring navigation, so <KeyCap>Tab</KeyCap>/arrow-key cycling skips over it. The three transport buttons do take the ring, and <KeyCap>Enter</KeyCap> on a dimmed Previous or Next does nothing, exactly like a tap.
+- The **seek bar is touch-only**: it doesn't participate in hardware-keyboard focus-ring navigation, so Tab/arrow-key cycling skips over it. The three transport buttons do take the ring, and Enter on a dimmed Previous or Next does nothing, exactly like a tap.
 - Media controls has **no direct-boot support**. It isn't available on the lock screen before you've unlocked your device once after a restart, since the notification-listener grant and session data aren't available that early.
 - This tool ships in both the full and lite editions. There's no edition gating to worry about here.

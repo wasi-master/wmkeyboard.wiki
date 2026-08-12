@@ -2,8 +2,6 @@
 WM Keyboard's language catalogue holds 843 entries. Alongside the languages you'd expect are InScript variants, minority Cyrillic alphabets, and a dozen constructed languages. Every one you enable becomes a full input mode with its own layout, dictionary, and settings, and you move between them without leaving the keyboard.
 
 
-  
-
 
 ## Suggested languages
 
@@ -33,8 +31,6 @@ Removing a language asks the mirror question when it has files on disk: delete i
 Language names in the list are shown as `endonym · English`, for example "বাংলা · Bangla" or "Русский · Russian". The native name comes first and the English name after it, so you can find a language whether or not you can already read its script. English itself is just "English", since repeating it would say nothing.
 
 
-  
-
 
 <details>
 <summary><b>Typing a language in Latin letters</b></summary>
@@ -56,14 +52,12 @@ Tap any enabled language to reach its screen. **Layouts**, **Dictionary** and **
 Three more groups turn up on the languages that have them: **Clusters** on a conjunct script (see the note below), **Spellings** on Bangla, whose "Use known spellings" switch turns "tmr" into তোমার and "table" into টেবিল, and **Style** on the Fancy Text entry, which is where its 22 styles are listed.
 
 
-  
-
 
 A **Remove** button sits at the bottom once you have more than one language enabled. Removing a language turns off every layout that belongs to it.
 
 ## Switching between enabled languages
 
-Once more than one layout is enabled, cycle between them with the <KeyCap>🌐</KeyCap> key, a spacebar swipe, or by holding the spacebar and dragging to the one you want. [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) has the full detail, including the hold-drag picker and how the cycle order is set. That order is its own setting, **Switch order** on the Languages screen, and it reorders every enabled *layout* rather than every language. AZERTY and QWERTY keep separate slots in the cycle even though they're both "English."
+Once more than one layout is enabled, cycle between them with the 🌐 key, a spacebar swipe, or by holding the spacebar and dragging to the one you want. [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) has the full detail, including the hold-drag picker and how the cycle order is set. That order is its own setting, **Switch order** on the Languages screen, and it reorders every enabled *layout* rather than every language. AZERTY and QWERTY keep separate slots in the cycle even though they're both "English."
 
 ## Where languages show up outside the keyboard
 
@@ -73,8 +67,6 @@ Two settings on the Languages screen connect your language choices to the rest o
 
 **List languages in the Android switcher**, under System language switcher, is off by default. Turn it on and every enabled layout is registered as an Android input-method subtype, so the system's "Choose input method" sheet lists each one and can switch directly to it. It starts off because that sheet draws a subtype's label in the same slot where it draws the name of a keyboard with no subtypes, so a single language name sitting there just reads as the keyboard's name. Left off, switching stays entirely inside the keyboard and Android sees no subtypes at all. Turn it on and a second toggle appears: **Show app name first**, off by default, which puts "WM Keyboard" ahead of the language in the switcher's label instead of after it.
 
-
-  
 
 
 <details>
@@ -109,8 +101,6 @@ Past the languages most keyboards cover, the catalogue reaches into territory mo
 - **Constructed languages** (twelve of them): the auxiliary-language family Esperanto, Interlingua, Ido, Interlingue, Novial, Lingua Franca Nova, Kotava, and Volapük, alongside Lojban, Klingon, Tolkien's Quenya, and Toki Pona.
 
 
-  <LayoutExplorer layout={cherokee} />
-
 
 The registry also carries a handful of entries that aren't spoken languages at all but behave like one in every setting on this page: IPA, musical notation, chorded Braille, and Morse code, plus a Unicode "fancy text" keyboard with 22 switchable styles. These get their own pages, [Music, braille & Morse](/wasi-master/wmkeyboard/wiki/Music,-braille-&-Morse) and [Fancy text](/wasi-master/wmkeyboard/wiki/Fancy-text), because typing on them works differently enough to need separate walkthroughs.
 
@@ -126,7 +116,7 @@ Everything on this page is reachable from the app's **Languages** screen, and th
 
 ## Details & edge cases
 
-- **A language you haven't added yet isn't silently active.** Only enabled layouts are ever offered on the <KeyCap>🌐</KeyCap> cycle or spacebar swipe. Everything else sits in the catalogue, unloaded, until you search for it and tap it.
+- **A language you haven't added yet isn't silently active.** Only enabled layouts are ever offered on the 🌐 cycle or spacebar swipe. Everything else sits in the catalogue, unloaded, until you search for it and tap it.
 - **Dictionaries aren't tied to whether a language is "complete."** Only English and Bangla bundle a built-in word list. Nearly every other language in the catalogue starts with zero suggestions beyond what you type, until you download or import one. See [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries) for exactly which languages have which.
 - **"Also suggest from" only adds words.** It never demotes the language you're actually typing. Suggestions from a secondary language are blended in rather than swapped to, and they're exempt from autocorrect, so a word you meant to borrow doesn't get "corrected" back.
 - **Numerals change the glyphs, not the script.** Switching Hindi from `०-९` to `0-9` leaves its dictionary, its layout, and the script its letters use alone. All it changes is which glyphs `0`-`9` show as and, depending on the field, which glyphs get committed.
@@ -139,9 +129,7 @@ Everything on this page is reachable from the app's **Languages** screen, and th
 All 352 registered languages. Filter by name, id or script;
 click a heading to sort.
 
-<FilterTable
-	columns={[{ label: 'Id' }, { label: 'Name' }, { label: 'English name' }, { label: 'Script' }]}
-	rows={languages.map((l) => [l.id, l.name, l.english, l.script])}
+ [l.id, l.name, l.english, l.script])}
 	placeholder="Filter 843 languages…"
 	caption="Generated from the app's language registry."
 />

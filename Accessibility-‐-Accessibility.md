@@ -1,9 +1,7 @@
 
 The Accessibility screen gathers the options into four groups: vision, motion, screen reader and touch. Turn on only what you need, whether that's a colour filter, a screen-reader mode or a slower press-and-hold delay. Two related settings live on their own screens, key size on **Layout & size** and feedback on **Key press**, and this screen has a link straight to each.
 
-
-  ![The Vision group at the top of the Accessibility screen.](assets/screens/accessibility/vision-group.webp)
-
+![The Vision group at the top of the Accessibility screen.](assets/screens/accessibility/vision-group.webp)
 
 ## Typing with a screen reader
 
@@ -14,11 +12,9 @@ The Accessibility screen gathers the options into four groups: vision, motion, s
 - **Off.** Keys carry no spoken label at all. As far as a screen reader is concerned, the keyboard is invisible.
 - **Labels.** Every key gets a spoken name, punctuation included (`.` reads as "period", `@` as "at sign", and so on through the symbol set). Typing still happens by direct touch. Use this mode if you turn a screen reader on only occasionally, or if you drive the keyboard with switch access instead of touch.
 - **Explore.** The standard screen-reader keyboard pattern. Slide your finger across the keys to hear each one, then double-tap to type it (or lift, depending on your screen reader). This changes behavior only while a screen reader is running touch exploration. With none running, the keyboard types normally either way.
-- **Gestures.** Keeps the keyboard's own touch handling active even while a screen reader runs, so the <KeyCap>Space</KeyCap> cursor slide, the <KeyCap>⌫</KeyCap> word-swipe, glide typing and handwriting all keep working. Each key still announces itself when you touch it, and types only when you lift your finger. This mode needs the pass-through service described below. Without that service it behaves exactly like Explore.
+- **Gestures.** Keeps the keyboard's own touch handling active even while a screen reader runs, so the Space cursor slide, the ⌫ word-swipe, glide typing and handwriting all keep working. Each key still announces itself when you touch it, and types only when you lift your finger. This mode needs the pass-through service described below. Without that service it behaves exactly like Explore.
 
-
-  ![TalkBack support set to Gestures, with the four modes shown in the picker.](assets/screens/accessibility/screen-reader-modes.webp)
-
+![TalkBack support set to Gestures, with the four modes shown in the picker.](assets/screens/accessibility/screen-reader-modes.webp)
 
 <details>
 <summary><b>Note</b></summary>
@@ -34,8 +30,6 @@ Setting TalkBack support to **Gestures** reveals an extra row asking you to turn
 This service is deliberately narrow. It requests no accessibility events and can't read anything on screen. Its only job is to tell Android to route touches on the key grid straight to the keyboard, instead of through the screen reader's touch exploration. The carve-out covers the key grid alone. The suggestion strip, the toolbar and every panel stay explorable by your screen reader as usual, as does the rest of the device. The service never turns touch exploration on by itself, and it takes effect only while a screen reader you already enabled is exploring by touch.
 
 
-  
-
 
 Tap that row. A disclosure sheet explains what the service does and what it can't do. Tap **Open system settings** on it to reach Android's own Accessibility screen, then turn the service on there like any other. Turning it back off is safe at any time, as is leaving it off. The keyboard falls back to Explore-by-touch for as long as TalkBack support is set to Gestures.
 
@@ -45,7 +39,7 @@ Tap that row. A disclosure sheet explains what the service does and what it can'
 
 **Colour vision** applies a real-time correction, not a simulation, for red-green and blue-yellow colour blindness. **Deutan** and **Protan** cover the two red-green types, and deuteranopia is by far the more common of them. **Tritan** covers the blue-yellow type. **Grey** removes colour from the keyboard entirely. The filter reshuffles the keyboard's palette so hues that would otherwise collapse into each other stay distinguishable. It runs after your theme resolves, so it works the same way over a built-in theme, a custom theme, or dynamic colour.
 
-**High contrast keys** replaces your theme's key and board colors with a flat black-or-white pair, and forces every label to the opposite extreme. Any gradient, background image or animation is dropped while it's active. Your theme's accent color is kept, so <KeyCap>Shift</KeyCap> and an active toolbar tool still stand out against the flat board.
+**High contrast keys** replaces your theme's key and board colors with a flat black-or-white pair, and forces every label to the opposite extreme. Any gradient, background image or animation is dropped while it's active. Your theme's accent color is kept, so Shift and an active toolbar tool still stand out against the flat board.
 
 **Key outlines** draws a border around every key, and around the background behind every toolbar tool. It helps when a key's fill and the board sit close in brightness, as on a translucent theme or one carrying a background image. A theme that already defines its own key border or tool outline keeps what it has. Tools are skipped when their background is switched off (tool circle radius at 0), because there's nothing there to outline.
 
@@ -55,13 +49,9 @@ Tap that row. A disclosure sheet explains what the service does and what it can'
 
 **Text size** scales the labels on the keys from 70% to 200% of normal, defaulting to 100%. It affects the glyphs only. To make the keys themselves bigger, use [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use) instead.
 
+![High contrast keys turned on: a flat board with maximum-contrast labels.](assets/screens/accessibility/high-contrast-live.webp)
 
-  ![High contrast keys turned on: a flat board with maximum-contrast labels.](assets/screens/accessibility/high-contrast-live.webp)
-
-
-
-  ![The Deutan colour vision filter applied to a keyboard theme.](assets/screens/accessibility/color-vision-live.webp)
-
+![The Deutan colour vision filter applied to a keyboard theme.](assets/screens/accessibility/color-vision-live.webp)
 
 <details>
 <summary><b>Note</b></summary>
@@ -92,9 +82,7 @@ The keyboard also follows the device's own **Remove animations** (Android's Acce
 
 Two links round out the group. **Key size and spacing** opens [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use) for taller keys and wider gaps. **Haptics and sound** opens the Key press screen, covered on [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration), for feedback on every press.
 
-
-  ![The Touch group: ignore repeated presses and press and hold delay.](assets/screens/accessibility/touch-group.webp)
-
+![The Touch group: ignore repeated presses and press and hold delay.](assets/screens/accessibility/touch-group.webp)
 
 ## One-handed and floating keyboards
 
