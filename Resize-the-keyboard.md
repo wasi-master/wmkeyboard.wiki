@@ -7,7 +7,7 @@
 
 **Tools / Resize**
 
-Resize is one of the 63 toolbar tools, filed under **Keyboard modes** on the Tools screen next to Modes, One-handed, Split and Floating. Its row is just a switch: everything it changes already has a slider on the **Layout & size** screen, and the tool is only the in-place way to drag them.
+Resize is one of the 64 toolbar tools, filed under **Keyboard modes** on the Tools screen next to Modes, One-handed, Split and Floating. Its row is just a switch: everything it changes already has a slider on the **Layout & size** screen, and the tool is only the in-place way to drag them.
 
 Once it's on, it waits in the toolbox like any other tool, and you can drag it up onto the toolbar if you resize often enough to want it one tap away. See [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for how pinning works.
 
@@ -50,4 +50,4 @@ Only the values you actually moved get written. Nudge the keyboard up without to
 
 - [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use): every sizing slider the tool drags, plus per-screen overrides, split and floating.
 - [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar): pinning, the toolbox, and direct boot.
-- [Tools](/wasi-master/wmkeyboard/wiki/Tools): the master list of all 63 tools and what each row on the Tools screen does.
+- [Tools](/wasi-master/wmkeyboard/wiki/Tools): the master list of all 64 tools and what each row on the Tools screen does.
