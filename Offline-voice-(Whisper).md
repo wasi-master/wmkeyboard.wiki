@@ -1,7 +1,7 @@
 
 Offline Whisper is a second dictation engine that runs entirely on your phone. Instead of streaming audio to a speech-recognition service, it records what you say and transcribes it locally with an OpenAI Whisper model, so nothing ever leaves the device.
 
-![Recognition engine choice on the Voice typing screen.](assets/screens/tools/whisper-engine-choice.webp)
+<img src="assets/screens/tools/whisper-engine-choice.webp" alt="Recognition engine choice on the Voice typing screen." width="350">
 
 ## Why offline dictation
 
@@ -22,7 +22,7 @@ Bigger models trade download size and speed for accuracy:
 
 The catalog has 29 downloadable models. Ten are multilingual graphs: seven auto-detect the spoken language, and three are grouped models you can pin to one language. The other 19 are single-language models covering 13 languages, several at more than one size: English, German, Spanish, French, Hindi, Italian, Japanese, Portuguese, Russian, Tamil, Telugu, Urdu, and Chinese. A single-language model only appears in the catalog once you've enabled that language on the Languages screen.
 
-![The model catalog, with a row of size filter chips over the list.](assets/screens/tools/whisper-catalog.webp)
+<img src="assets/screens/tools/whisper-catalog.webp" alt="The model catalog, with a row of size filter chips over the list." width="350">
 
 The screen is four sections in a row: the per-language routing list, then **Your voice models**, then a short **Suggested for your languages** shortlist, then a collapsed browse section holding everything else. Browse carries one filter, a chip per size, and it splits what's left into the models that take any language and the ones locked to a single one. Each row wears its size, how many languages it covers, and its download size as small chips. Small is the only model carrying a Recommended badge.
 
@@ -51,7 +51,7 @@ Rather than one global model for every language, WM Keyboard resolves a model pe
 
 That last step is deliberate: it produces wrong words rather than a dead microphone. When a language's assigned model can't cover it, the row is flagged in the error color with a note to download one that does.
 
-![Model-per-language routing list, with a coverage warning on one row.](assets/screens/tools/whisper-routing.webp)
+<img src="assets/screens/tools/whisper-routing.webp" alt="Model-per-language routing list, with a coverage warning on one row." width="350">
 
 ## Downloading and managing models
 
@@ -61,7 +61,7 @@ Each model downloads as two files (the `.tflite` graph and a companion vocabular
 
 Only one model downloads at a time. Before it starts, WM Keyboard checks that you have enough free space: the remaining bytes plus a safety margin. If you don't, the download stops with a message telling you roughly how much to free up. On a metered connection, any model at or above roughly 150 MB asks you to confirm before it uses mobile data.
 
-![A model mid-download, with progress and the storage summary below the list.](assets/screens/tools/whisper-download-progress.webp)
+<img src="assets/screens/tools/whisper-download-progress.webp" alt="A model mid-download, with progress and the storage summary below the list." width="350">
 
 Downloaded models live in the app's private storage, not shared storage: the screen shows total space used and lets you delete a model to reclaim it. Deleting a model also clears any per-language pin that pointed at it, and clears the app's own fallback if that was the deleted model. If an app update ever drops a model from the catalog, leftover files show up as reclaimable space with a one-tap "Free up" button.
 

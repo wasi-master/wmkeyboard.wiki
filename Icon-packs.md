@@ -1,7 +1,7 @@
 
 Every glyph the keyboard draws around your keys (toolbar tools, the Shift and Enter keys, the emoji tab strip) is a named icon slot you can replace. Change one icon at a time, or install a pack that redraws the whole set.
 
-![The Icons screen: the active pack, and every replaceable slot grouped by where it appears.](assets/screens/themes/icons-screen-overview.webp)
+<img src="assets/screens/themes/icons-screen-overview.webp" alt="The Icons screen: the active pack, and every replaceable slot grouped by where it appears." width="350">
 
 ## What you can replace
 
@@ -28,7 +28,7 @@ These are ordinary SVGs, read by a small built-in parser rather than a full SVG 
 
 Tap any slot in the list to open its picker. Choose an icon from the built-in Material Symbols set, or tap **Use my own SVG…** to import a file of your own (under 256 KB).
 
-![Picking a replacement for the Shift icon: built-in alternatives, or an SVG of your own.](assets/screens/themes/icons-slot-picker.webp)
+<img src="assets/screens/themes/icons-slot-picker.webp" alt="Picking a replacement for the Shift icon: built-in alternatives, or an SVG of your own." width="350">
 
 A single icon you import this way goes into a reserved pack called **My icons**, and that slot is pinned to pull from it. Pick custom SVGs for a few more slots and they land in the same pack, so "My icons" quietly becomes a real, exportable pack as you go. See [Making your own pack](#making-your-own-pack) below.
 

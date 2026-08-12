@@ -51,7 +51,7 @@ Two more long-press behaviors have switches of their own, both under **Key press
 
 ## Getting to settings
 
-![The Settings tool opens the full settings app to its home screen.](assets/screens/start/settings-entry.webp)
+<img src="assets/screens/start/settings-entry.webp" alt="The Settings tool opens the full settings app to its home screen." width="350">
 
 There are three ways to reach the settings app from the keyboard itself:
 

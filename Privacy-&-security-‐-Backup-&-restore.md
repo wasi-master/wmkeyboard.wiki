@@ -4,7 +4,7 @@ move yourself. The other is Android's own backup system, off until you turn
 it on. Both exist so a reinstall or a new phone doesn't mean retyping every
 setting and rebuilding every theme.
 
-![Backup & restore: pick what to include, then export or import a file.](assets/screens/privacy/backup-restore-screen.webp)
+<img src="assets/screens/privacy/backup-restore-screen.webp" alt="Backup & restore: pick what to include, then export or import a file." width="350">
 
 ## Exporting a config file
 
@@ -61,7 +61,7 @@ Keyboard backup, the app refuses it outright.
 Opening a `.wmconfig.json` file from a file manager works the same way. It
 launches the same confirmation dialog rather than importing silently.
 
-![The import confirmation, listing what a backup file contains before anything is applied.](assets/screens/privacy/backup-import-confirm.webp)
+<img src="assets/screens/privacy/backup-import-confirm.webp" alt="The import confirmation, listing what a backup file contains before anything is applied." width="350">
 
 Each section behaves differently once you confirm, and the difference matters
 more than the in-app dialog's one-line summary suggests:

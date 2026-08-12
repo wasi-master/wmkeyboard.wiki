@@ -42,7 +42,7 @@ One toggle covers both: **Suggest contact names** loads names and email addresse
 
 **Tools / Grammar check**
 
-![The System-wide group on the Grammar check screen: Use Harper everywhere, and Underline only for Android 12 and up.](assets/screens/smart/spell-checker-options.webp)
+<img src="assets/screens/smart/spell-checker-options.webp" alt="The System-wide group on the Grammar check screen: Use Harper everywhere, and Underline only for Android 12 and up." width="350">
 
 | Setting | Default | Notes |
 | --- | --- | --- |

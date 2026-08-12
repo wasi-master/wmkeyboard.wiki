@@ -1,7 +1,7 @@
 
 WM Keyboard quietly builds a private, on-device vocabulary out of what you actually type: names, slang, abbreviations, anything the bundled dictionary doesn't know. Every word in it becomes safe from autocorrect, out of the box from the very first time you type it. You can review that vocabulary, add to it or remove from it by hand, and wipe it entirely, all from Settings.
 
-![The Personal dictionary screen: learned and manually-added words, most-used first.](assets/screens/smart/personal-dictionary-list.webp)
+<img src="assets/screens/smart/personal-dictionary-list.webp" alt="The Personal dictionary screen: learned and manually-added words, most-used first." width="350">
 
 ## What gets learned, and how strongly
 
@@ -38,7 +38,7 @@ Every word you've typed or added sits in one list, sorted by how often it's been
 
 Words are capped at 32 characters, counted after the word is lowercased. Anything longer is dropped on the floor by both paths: typing it teaches nothing, and **Add word** closes the dialog as though it worked while the list stays exactly as it was. There's no error and no warning, so if a long entry never turns up in the list, count the characters.
 
-![Adding a word by hand from the Add word dialog.](assets/screens/smart/personal-dictionary-add.webp)
+<img src="assets/screens/smart/personal-dictionary-add.webp" alt="Adding a word by hand from the Add word dialog." width="350">
 
 Every add or remove here updates a version marker the running keyboard watches. If the keyboard is open in another app while you edit the list, it reloads your change instead of silently overwriting it the next time it saves. Before you've typed or added anything, the screen reads "Nothing here yet. Words appear as you type, if 'Learn from typing' is on in Privacy. You can also add a word above."
 

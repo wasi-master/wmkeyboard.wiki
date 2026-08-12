@@ -11,7 +11,7 @@ While you hold a key, its character floats in a bubble above your finger. That b
 
 Hold past the **long-press delay** (300&nbsp;ms by default) and the key's alternates pop up, if it has any. `Q`–`P` lead with the digits 1–0. `A`–`L` and `Z`–`M` lead with a symbol (`@`, `#`, `$`, `&`…). Some letters carry accented forms after that first alternate: `e`, `u`, `i`, `o` after their digit (`e` → è é ê ë, `u` → ù ú û ü, and so on), and `a`, `s`, `z`, `c`, `n` after their symbol. The first alternate also prints as a small corner hint on the key itself, so you can see what a hold will lead with before you commit to it. That's the **Press and hold hints** toggle, on by default.
 
-![Holding a letter opens its accent and symbol alternates.](assets/screens/typing/long-press-popup.webp)
+<img src="assets/screens/typing/long-press-popup.webp" alt="Holding a letter opens its accent and symbol alternates." width="350">
 
 A few more long-press behaviors live under the same **Press and hold shortcuts** settings group:
 
@@ -27,7 +27,7 @@ A few more long-press behaviors live under the same **Press and hold shortcuts**
 
 Shift cycles through three states. From off, one tap arms a one-shot **Shift** that capitalizes only the next letter and then reverts on its own. A second tap inside the **caps-lock double-tap** window (350&nbsp;ms by default, adjustable 150–600&nbsp;ms) locks **Caps Lock** instead. From either state, a single tap that *isn't* a fast double-tap turns it back off. Getting out of caps lock takes one plain tap, not another double-tap.
 
-![Shift off, one-shot Shift, and Caps Lock: the three states the key cycles through.](assets/screens/typing/shift-states.webp)
+<img src="assets/screens/typing/shift-states.webp" alt="Shift off, one-shot Shift, and Caps Lock: the three states the key cycles through." width="350">
 
 Auto-capitalization arms Shift for you at the start of a sentence, but only when three things line up: **Automatic capital letters** is on (the default), the field is a plain text field rather than a structured keypad, and the active language's script has letter case at all. Bangla, for instance, doesn't, so auto-capitalize never fires while you type it. It re-checks after every sentence-ending mark (`.`, `!`, `?`, `।`) and whenever you move the cursor or switch fields. Caps Lock is off limits to it, so an all-caps line you locked in stays locked in.
 
@@ -43,7 +43,7 @@ Six letters can each be armed to run an editing command on long-press instead of
 
 Those six keys are `a c v x z y` only because that is the QWERTY answer. Switch any of the shortcuts on and a **Shortcut keys** row joins the group, where you move all six onto keys your own layout actually draws. A Bengali or Russian grid has no `a` to hold, so without that row the switches would do nothing at all.
 
-![With Press and hold C to copy turned on, holding C copies the selection instead of opening its accent popup.](assets/screens/typing/hold-letter-clipboard.webp)
+<img src="assets/screens/typing/hold-letter-clipboard.webp" alt="With Press and hold C to copy turned on, holding C copies the selection instead of opening its accent popup." width="350">
 
 <details>
 <summary><b>Note</b></summary>
@@ -58,7 +58,7 @@ This is a different mechanism from Ctrl+letter on a physical keyboard, which has
 
 The key's icon and behavior follow whatever the focused field asks for: Search, Send, Go, Next, Previous or Done, each with its own icon, or a plain newline when the field doesn't specify. When an app supplies its own label instead of a standard action ("Reply", "Post"), the key draws that text directly rather than an icon.
 
-![Enter drawing a field's own action icon.](assets/screens/typing/enter-action-icons.webp)
+<img src="assets/screens/typing/enter-action-icons.webp" alt="Enter drawing a field's own action icon." width="350">
 
 **Shift and Enter type a new line** (off by default) lets you press Shift then Enter, or hold Shift on a physical keyboard, to force a line break in a field that would otherwise send or search. The key itself changes to the newline symbol while Shift is armed, so it never promises a Send it isn't about to do. Only a Shift you pressed yourself counts. The one-shot Shift that auto-capitalize arms at the start of a message is ignored, so the first line of a chat still sends normally, and Caps Lock is ignored too.
 
@@ -68,7 +68,7 @@ The key's icon and behavior follow whatever the focused field asks for: Search, 
 
 **Number row** (on by default) gives the digits 1–0 a dedicated row above the letters, so they don't need a long-press. While it's there, the digit that would otherwise be the top row's first long-press alternate is dropped, since the row makes it redundant. A few sub-settings sit under it. **Number row height** runs 32–100&nbsp;dp. **Symbols on shift** (off by default) swaps the row to `= \ < > [ ] { } | ~` while Shift is held, instead of digits. **Number row in symbols** (on by default) keeps the digit row up on the ?123 layer too. The symbols layer's own second page carries its arrow and comparison symbols either way.
 
-![The number row above the letters.](assets/screens/typing/number-row.webp)
+<img src="assets/screens/typing/number-row.webp" alt="The number row above the letters." width="350">
 
 **Layout & size / Numerals**
 

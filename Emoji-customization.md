@@ -1,7 +1,7 @@
 
 The emoji panel itself (search, skin tones, favourites) is covered in [Emoji picker & search](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search). This page is about the settings that shape it: which font draws the emoji, which languages emoji search understands, when emoji get suggested while you type, and whether a dedicated row of them sits above the keys.
 
-![The Emoji settings screen, with the live font preview row.](assets/screens/emoji/settings-overview.webp)
+<img src="assets/screens/emoji/settings-overview.webp" alt="The Emoji settings screen, with the live font preview row." width="350">
 
 ## Choosing an emoji font
 
@@ -47,7 +47,7 @@ This toggle (off by default) checks both your chosen font and the phone's own sy
 
 Emoji search ships with English and Bangla keywords built in, so it works out of the box in both languages. For anything else, download a keyword pack. WM Keyboard's data repository carries packs for 125 languages, each a small gzipped file of `{emoji, name, keywords, category}` entries sourced from Unicode CLDR.
 
-![The Emoji keywords screen, with per-language download and delete controls.](assets/screens/emoji/keyword-packs.webp)
+<img src="assets/screens/emoji/keyword-packs.webp" alt="The Emoji keywords screen, with per-language download and delete controls." width="350">
 
 Packs stack on top of the bundled English and Bangla keywords rather than replacing them, so downloading, say, Spanish adds Spanish search terms without losing the two you already had.
 

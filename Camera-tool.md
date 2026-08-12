@@ -70,7 +70,7 @@ On a device with no camera at all, the panel shows "Your device has no camera." 
 
 **Tools / Camera**
 
-![Camera's Options screen: selfie camera, mirroring, gallery saving, shutter sound and haptics.](assets/screens/tools/camera-options.webp)
+<img src="assets/screens/tools/camera-options.webp" alt="Camera's Options screen: selfie camera, mirroring, gallery saving, shutter sound and haptics." width="350">
 
 Like every tool on the [full tool list](/wasi-master/wmkeyboard/wiki/Tools), this screen opens with a **Turn on** switch. An **Icon colour** override follows it, but only while [colorful tool icons](/wasi-master/wmkeyboard/wiki/The-toolbar) are on globally. It's pink by default, and it becomes two rows instead of one if gradient tool colours are on as well.
 

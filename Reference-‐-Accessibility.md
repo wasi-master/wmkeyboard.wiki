@@ -1,7 +1,7 @@
 
 The Accessibility screen collects every vision, motion, screen-reader, and touch accommodation WM Keyboard offers in one place, grouped exactly as they appear on screen. This page is the field reference. For the reasoning behind each option, read [Accessibility overview](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility) instead.
 
-![The Vision group at the top of the Accessibility screen.](assets/screens/reference/settings/accessibility-vision-group.webp)
+<img src="assets/screens/reference/settings/accessibility-vision-group.webp" alt="The Vision group at the top of the Accessibility screen." width="350">
 
 ## Options
 

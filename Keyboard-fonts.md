@@ -1,7 +1,7 @@
 
 The keyboard doesn't have to draw its key labels in the system font. Pick from a curated set of Google Fonts (20 for Latin, a handful for each other script), import your own `.ttf`/`.otf` file, or install one from an addon repository, and do it separately for Latin keys, Bengali keys, and each other script your enabled languages use.
 
-![The Keyboard font screen: curated Google Fonts, each row previewed in its own face.](assets/screens/themes/font-picker-english.webp)
+<img src="assets/screens/themes/font-picker-english.webp" alt="The Keyboard font screen: curated Google Fonts, each row previewed in its own face." width="350">
 
 ## Choosing a Google Font
 
@@ -48,7 +48,7 @@ A font can declare which languages it covers. That claim is what keeps a Latin-o
 
 The filter only curates which fonts a picker *offers*. It isn't what keeps keys from going blank. Rendering falls back per glyph to the system font automatically, whatever a font claims, so an exotic display face never leaves a key empty.
 
-![A script-specific picker (Devanagari): the automatic Noto face, a short curated list, and any installed fonts that declare coverage for the script.](assets/screens/themes/font-picker-script.webp)
+<img src="assets/screens/themes/font-picker-script.webp" alt="A script-specific picker (Devanagari): the automatic Noto face, a short curated list, and any installed fonts that declare coverage for the script." width="350">
 
 ## Emoji fonts are separate
 

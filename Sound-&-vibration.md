@@ -1,7 +1,7 @@
 
 Every key press can confirm itself two ways: a short vibration and a click sound. Both are tunable on their own, down to which events buzz and which don't. Haptics are on by default. The sound is off.
 
-![The Key press screen: haptic style chips above the key press sound group.](assets/screens/typing/keypress-settings-overview.webp)
+<img src="assets/screens/typing/keypress-settings-overview.webp" alt="The Key press screen: haptic style chips above the key press sound group." width="350">
 
 ## Haptic feedback
 
@@ -28,7 +28,7 @@ Click, Heavy, Sharp and Custom bypass the platform call and drive the motor more
 
 Custom exposes two sliders: **Haptic strength** (5–60&nbsp;ms, vibration length) and **Haptic intensity** (1–255, how hard the motor is driven). Sharp exposes intensity too, to control the punch of its click primitive, but not strength, since the hardware fixes the primitive's length. The system-wide touch-feedback vibration setting still scales the final strength on top of whatever you set here.
 
-![Haptic style chips, with the strength and intensity sliders shown for Custom.](assets/screens/typing/haptic-style-custom-sliders.webp)
+<img src="assets/screens/typing/haptic-style-custom-sliders.webp" alt="Haptic style chips, with the strength and intensity sliders shown for Custom." width="350">
 
 Two more toggles cover the edges of a long press. **Long-press haptics** (on by default) buzzes the moment a long press registers, whether that's the alternate-character popup opening or a long-press action firing, so your finger knows it can let go. **Long-press release haptics** (off by default) adds a second buzz when you lift your finger afterward. It's off because a third vibration in one gesture reads as excessive to a lot of people.
 
@@ -69,7 +69,7 @@ Click and Standard come from the device's own system sound pack, so they vary ph
 
 All seven chips are on the settings screen. On the keyboard's own Sound & haptics panel, Custom and Sound pack appear only once one of them is already selected, since neither names a fixed waveform and there's no file picker on the keyboard. Pick them from the settings screen the first time.
 
-![Sound style chips with the volume slider below.](assets/screens/typing/keysound-style-chips.webp)
+<img src="assets/screens/typing/keysound-style-chips.webp" alt="Sound style chips with the volume slider below." width="350">
 
 **Sound volume** (5%–100%) is relative to the system media volume rather than an absolute level.
 
@@ -124,7 +124,7 @@ Ringer mode and DND are independent Android states. Sound only checks the ringer
 
 Sound and haptics settings are reachable straight from the keyboard, without opening the Settings app. Add the **Sound & haptics** tool to your toolbar and its panel gives you the master toggles in a compact view: haptic style with its intensity and strength sliders, sound style and volume. The per-event toggles and long-press options stay on the full settings screen. Every change here writes to the same settings either way.
 
-![The Sound & haptics toolbar panel, with the ringer warning banner shown.](assets/screens/typing/sound-haptics-toolbar-panel.webp)
+<img src="assets/screens/typing/sound-haptics-toolbar-panel.webp" alt="The Sound & haptics toolbar panel, with the ringer warning banner shown." width="350">
 
 No onboarding answer switches it on, not even "Show me everything", so if you finished the setup wizard you'll need to enable it from **Tools** first. Either way, drag it from the toolbox up onto the toolbar to pin it. See [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for how pinning works.
 
