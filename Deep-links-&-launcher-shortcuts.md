@@ -18,7 +18,7 @@ time, and no runtime code is involved. They only exist on Android 7.1
 long-pressing the icon does nothing extra.
 
 <PhoneFrame caption="A settings screen reached from a launcher shortcut. This one opened straight to Themes.">
-  ![A settings screen reached from a launcher shortcut. This one opened straight to Themes.](@assets/screens/reference/settings-deep-link-destination.webp)
+  ![A settings screen reached from a launcher shortcut. This one opened straight to Themes.](assets/screens/reference/settings-deep-link-destination.webp)
 </PhoneFrame>
 
 ## Opening a settings screen with a link

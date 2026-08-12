@@ -119,7 +119,7 @@ Four of the rows above aren't in the Suggestions group at all. They live under *
 A physical keyboard can also pick a strip candidate by number without touching the screen (see [Hardware keyboard](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for how that's bound).
 
 <PhoneFrame caption="The Suggestions group on the Typing settings screen.">
-  ![The Suggestions group on the Typing settings screen.](@assets/screens/smart/suggestions-settings-group.webp)
+  ![The Suggestions group on the Typing settings screen.](assets/screens/smart/suggestions-settings-group.webp)
 </PhoneFrame>
 
 ## Details & edge cases

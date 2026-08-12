@@ -17,7 +17,7 @@ The panel opens on a row of action chips. Eight ship with the keyboard, and the 
 If nothing is configured yet, the panel shows a short explanation in place of the chip row. You get an **Open settings** shortcut when no provider is set up, which is where a fresh install starts, or a **Download a model** shortcut when On-device is selected and nothing has come down yet. A model that's downloading right now takes over that empty state with its progress. Once you're past the empty state, a one-line progress strip sits above the chips, so a download you started in Settings stays visible while you carry on typing.
 
 <PhoneFrame caption="The empty state shown before any provider or local model is set up.">
-  ![The AI panel's empty state, before any provider or local model is set up.](@assets/screens/tools/ai-need-setup.webp)
+  ![The AI panel's empty state, before any provider or local model is set up.](assets/screens/tools/ai-need-setup.webp)
 </PhoneFrame>
 
 **What gets sent:** selected text wins if you've selected any, and otherwise the whole field goes. **Continue** is the exception. It always reads back from the cursor, since continuing needs to know what came before rather than what comes after, and **How much the AI reads back** sets how far: 500 to 32,000 characters, default 4,000. That limit only applies with nothing selected. A selection is always sent as it is. Tap a chip on a truly empty field with no selection and you get "There is nothing to work on. Type some text first." instead of a request.
@@ -66,7 +66,7 @@ For bugs in the keyboard itself rather than something a model wrote, use the **F
 A row of provider chips sits at the top of the tool's settings: **Claude**, **OpenAI**, **Gemini**, **Grok**, **DeepSeek**, **Ollama**, **LM Studio**, **Other service**, and **On-device**. The pick isn't for life. Switching providers is another tap.
 
 <PhoneFrame caption="The provider row and a cloud provider's API key and model fields.">
-  ![The AI settings screen's provider list.](@assets/screens/tools/ai-settings-providers.webp)
+  ![The AI settings screen's provider list.](assets/screens/tools/ai-settings-providers.webp)
 </PhoneFrame>
 
 ### Cloud providers
@@ -116,7 +116,7 @@ Traffic to a self-hosted server is plain HTTP, and the app allows cleartext traf
 The **On-device** provider runs a model entirely on the phone, no network involved. It's the only provider option that needs a download first, and it's the one provider chip that doesn't appear at all in a Lite build.
 
 <PhoneFrame caption="The on-device model catalog, with tier badges and a params/size subtitle per model.">
-  ![The on-device model catalog, with tier badges and a size/RAM subtitle per model.](@assets/screens/tools/ai-settings-local-catalog.webp)
+  ![The on-device model catalog, with tier badges and a size/RAM subtitle per model.](assets/screens/tools/ai-settings-local-catalog.webp)
 </PhoneFrame>
 
 The catalog is eight models, ordered best-first rather than smallest-first:

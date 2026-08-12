@@ -4,7 +4,7 @@ Any keyboard theme can carry a photo behind its keys instead of a flat color or 
 This page covers a picture from your own device. A photo from Unsplash or Pexels, the collection they go into, and the background that changes on a schedule are all in [Online photos and rotation](/wasi-master/wmkeyboard/wiki/Online-photos-and-rotation).
 
 <PhoneFrame caption="A theme with a background image showing through the keys.">
-  ![A theme with a background image showing through the keys.](@assets/screens/themes/background-image-live.webp)
+  ![A theme with a background image showing through the keys.](assets/screens/themes/background-image-live.webp)
 </PhoneFrame>
 
 ## Setting an image
@@ -34,7 +34,7 @@ Once an image is set, a **Crop image** row appears. In the crop dialog, pinch to
 Confirm the crop and the app saves a new file, then discards the original. Cropping is optional, and an uncropped image still renders correctly, scaled to cover the board. Crop when you want to control which part of the photo lines up with the keys.
 
 <PhoneFrame caption="Cropping a background image to the keyboard's 2.4:1 aspect ratio.">
-  ![Cropping a background image to the keyboard's 2.4:1 aspect ratio.](@assets/screens/themes/background-crop-dialog.webp)
+  ![Cropping a background image to the keyboard's 2.4:1 aspect ratio.](assets/screens/themes/background-crop-dialog.webp)
 </PhoneFrame>
 
 ## Keeping keys readable
@@ -61,7 +61,7 @@ Below the portrait image controls, **Landscape background image** lets you pick 
 Opacity and blur are shared between both images rather than set per orientation, so whichever photo is showing uses the same two slider values.
 
 <PhoneFrame caption="A theme with distinct portrait and landscape background images.">
-  ![A theme with distinct portrait and landscape background images.](@assets/screens/themes/background-landscape.webp)
+  ![A theme with distinct portrait and landscape background images.](assets/screens/themes/background-landscape.webp)
 </PhoneFrame>
 
 ## Details and edge cases

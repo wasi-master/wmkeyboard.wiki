@@ -117,7 +117,7 @@ One more shift-related detail: only the **first** word of a multi-word glide hon
 **Typing / Gestures**
 
 <PhoneFrame caption="The Gestures group on the Typing settings screen.">
-  ![The Gestures group on the Typing settings screen.](@assets/screens/typing/glide-settings-gestures.webp)
+  ![The Gestures group on the Typing settings screen.](assets/screens/typing/glide-settings-gestures.webp)
 </PhoneFrame>
 
 | Setting | Default | Notes |

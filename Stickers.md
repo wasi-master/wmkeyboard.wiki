@@ -47,7 +47,7 @@ Building and managing packs happens in the app, not the keyboard, under **Tools 
 - A pack tops out at 200 stickers. You can have up to 50 packs in total.
 
 <PhoneFrame caption="A sticker pack's management screen, with reorder and export controls.">
-  ![A sticker pack's management screen, with reorder and export controls.](@assets/screens/emoji/sticker-pack-manage.webp)
+  ![A sticker pack's management screen, with reorder and export controls.](assets/screens/emoji/sticker-pack-manage.webp)
 </PhoneFrame>
 
 ### The sticker editor

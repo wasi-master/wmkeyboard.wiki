@@ -117,7 +117,7 @@ A few related settings live under each tool instead:
 - **Detect codes, numbers and links** (default **on**), under **Tools / Clipboard**, governs the Clipboard panel's entity strip. The fresh-copy code chip is a separate pair of switches on that same screen: **Suggest the last copy** (default **on**), since the code chip is a variant of that chip, and **Suggest copied codes in code boxes** (also default **on**), which is what allows a copied code onto the strip at all.
 
 <PhoneFrame caption="Smart chips settings under Typing: master switch and the per-family toggles.">
-  ![Smart chips settings under Typing: master switch and the per-family toggles.](@assets/screens/smart/options.webp)
+  ![Smart chips settings under Typing: master switch and the per-family toggles.](assets/screens/smart/options.webp)
 </PhoneFrame>
 
 ## Details & edge cases

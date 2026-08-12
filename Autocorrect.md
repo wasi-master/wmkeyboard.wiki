@@ -71,7 +71,7 @@ Smart key-hit detection nudges which key a *borderline* tap resolves to, biasing
 **Typing / Automatic corrections**
 
 <PhoneFrame caption="The Automatic corrections group in Typing settings, including the confidence slider.">
-  ![The Automatic corrections group in Typing settings, including the confidence slider.](@assets/screens/smart/autocorrect-options.webp)
+  ![The Automatic corrections group in Typing settings, including the confidence slider.](assets/screens/smart/autocorrect-options.webp)
 </PhoneFrame>
 
 | Setting | Default | Shown when |

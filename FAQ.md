@@ -43,7 +43,7 @@ In a plain JSON file in the app's private storage, and nowhere else. It's `user_
 Two different screens manage it, depending on whether you want to edit individual words or wipe everything:
 
 <PhoneFrame caption="Personal dictionary: every learned word, with per-word delete and an Add word button.">
-  ![Personal dictionary: every learned word, with per-word delete and an Add word button.](@assets/screens/start/faq-personal-dictionary.webp)
+  ![Personal dictionary: every learned word, with per-word delete and an Add word button.](assets/screens/start/faq-personal-dictionary.webp)
 </PhoneFrame>
 
 **Typing / Personal dictionary**

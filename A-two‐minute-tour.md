@@ -60,7 +60,7 @@ Two more long-press behaviors have switches of their own, both under **Key press
 ## Getting to settings
 
 <PhoneFrame caption="The Settings tool opens the full settings app to its home screen.">
-  ![The Settings tool opens the full settings app to its home screen.](@assets/screens/start/settings-entry.webp)
+  ![The Settings tool opens the full settings app to its home screen.](assets/screens/start/settings-entry.webp)
 </PhoneFrame>
 
 There are three ways to reach the settings app from the keyboard itself:

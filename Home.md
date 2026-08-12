@@ -45,7 +45,7 @@
 <FeatureRow kicker="Voice typing" title="Speech that stays on the phone" href="/tools/whisper/" linkText="Set up Whisper" flip>
 	<Fragment slot="media">
 		<PhoneFrame caption="The Whisper model catalog">
-			![The Whisper model catalog inside WM Keyboard settings](../../assets/screens/tools/whisper-catalog.webp)
+			![The Whisper model catalog inside WM Keyboard settings](assets/screens/tools/whisper-catalog.webp)
 		</PhoneFrame>
 	</Fragment>
 	Dictate with Whisper running entirely on device. Pick from 29 models, tiny ones
@@ -64,7 +64,7 @@
 <FeatureRow kicker="Privacy" title="Private by construction" href="/privacy/overview/" linkText="Read the privacy tour" flip>
 	<Fragment slot="media">
 		<PhoneFrame caption="On-device learning, under your control">
-			![The on-device learning toggles in settings](../../assets/screens/privacy/on-device-learning-toggles.webp)
+			![The on-device learning toggles in settings](assets/screens/privacy/on-device-learning-toggles.webp)
 		</PhoneFrame>
 	</Fragment>
 	Prediction, autocorrect and learning all happen offline. Every tool that touches

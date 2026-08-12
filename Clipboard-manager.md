@@ -87,7 +87,7 @@ The clipboard is already out of reach while the lock screen is showing, and no s
 **Tools / Clipboard**
 
 <PhoneFrame caption="Clipboard settings: the History group and, below it, Passwords and codes.">
-  ![Clipboard settings: the History group and, below it, Passwords and codes.](@assets/screens/tools/clipboard-settings.webp)
+  ![Clipboard settings: the History group and, below it, Passwords and codes.](assets/screens/tools/clipboard-settings.webp)
 </PhoneFrame>
 
 **History**, in the order the rows appear:

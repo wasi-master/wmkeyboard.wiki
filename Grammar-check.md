@@ -58,7 +58,7 @@ The very first check after opening the panel can take a beat longer, since build
 **Tools / Grammar check**
 
 <PhoneFrame caption="The Grammar check settings screen: dialect, re-check delay, and the system-wide group.">
-  ![The Grammar check settings screen: dialect, re-check delay, and the system-wide group.](@assets/screens/smart/grammar-settings.webp)
+  ![The Grammar check settings screen: dialect, re-check delay, and the system-wide group.](assets/screens/smart/grammar-settings.webp)
 </PhoneFrame>
 
 | Setting | Default | Range/options |

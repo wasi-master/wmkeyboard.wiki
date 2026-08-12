@@ -2,7 +2,7 @@
 Typing never touches the network on this keyboard, in any language and on any layout. That covers composing, prediction, autocorrect, gesture typing, spell check and learning. A short list of optional tools does reach the network. This page names every one of them, what sets it off, and how to switch it off.
 
 <PhoneFrame caption="The Privacy screen: On-device learning, Android backup, and Your data groups.">
-  ![The Privacy screen: On-device learning, Android backup, and Your data groups.](@assets/screens/privacy/privacy-screen-groups.webp)
+  ![The Privacy screen: On-device learning, Android backup, and Your data groups.](assets/screens/privacy/privacy-screen-groups.webp)
 </PhoneFrame>
 
 ## The short version
@@ -60,7 +60,7 @@ Two more fetch automatically but are **off by default**, so they don't belong on
 [Power saving mode](/wasi-master/wmkeyboard/wiki/Power-saving) is the one-tap way to shut off the background half of that list. While it's active, clipboard link previews, QR-scan link previews and dictionary auto-lookup all drop back to off, and a separate switch in the same group drops the smart chips, so the currency and weather fetches stop with them. See that page for the rest of what it changes.
 
 <PhoneFrame caption="Convert currencies, on by default under Smart chips: the smart chip that fetches exchange rates on its own.">
-  ![Convert currencies, on by default under Smart chips: the smart chip that fetches exchange rates on its own.](@assets/screens/privacy/smart-chips-currency-toggle.webp)
+  ![Convert currencies, on by default under Smart chips: the smart chip that fetches exchange rates on its own.](assets/screens/privacy/smart-chips-currency-toggle.webp)
 </PhoneFrame>
 
 See [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy) for the complete tool-by-tool breakdown: exact endpoints, what payload each one sends, and how downloads (wordlists, CJK dictionaries, speech and AI models, addons) are fetched and verified.

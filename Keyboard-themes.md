@@ -2,7 +2,7 @@
 Two screens live behind **Keyboard themes**. One is a gallery for picking, creating, and managing themes. The other is an editor for building one from scratch. This page is the field reference for both. For the reasoning and the bigger picture, read [Theming overview](/wasi-master/wmkeyboard/wiki/Theming-overview) and [Theme editor](/wasi-master/wmkeyboard/wiki/Theme-editor) instead.
 
 <PhoneFrame caption="The theme gallery: Mode, Auto (light + dark), and the Themes grid.">
-![The theme gallery: Mode, Auto (light + dark), and the Themes grid.](@assets/screens/reference/settings/themes-gallery-overview.webp)
+![The theme gallery: Mode, Auto (light + dark), and the Themes grid.](assets/screens/reference/settings/themes-gallery-overview.webp)
 </PhoneFrame>
 
 ## Theme list
@@ -43,7 +43,7 @@ Each half of the pair is independent: one can hold a single theme while the othe
 </PhoneFrame>
 
 <PhoneFrame caption="Auto theme on, with Time of day chosen and both clock rows visible.">
-![Auto theme on, with Time of day chosen and both clock rows visible.](@assets/screens/reference/settings/themes-auto-schedule.webp)
+![Auto theme on, with Time of day chosen and both clock rows visible.](assets/screens/reference/settings/themes-auto-schedule.webp)
 </PhoneFrame>
 
 ### Themes
@@ -70,7 +70,7 @@ Each half of the pair is independent: one can hold a single theme while the othe
 The grid runs two cards per row. **Default (system)** comes first, with no edit, export, or delete, since it's generated live rather than stored. Then **Your themes**, which only shows once you have at least one. Then **Built-in**, under its own note: "Press a theme to use it. The pencil icon makes a copy that you can edit." Built-in cards never show a delete button. A second caption explains the pin: your own themes always show in the Themes tool, built-ins only when pinned.
 
 <PhoneFrame caption="Deleting a custom theme asks for confirmation before removing it.">
-![Deleting a custom theme asks for confirmation before removing it.](@assets/screens/reference/settings/themes-delete-confirm.webp)
+![Deleting a custom theme asks for confirmation before removing it.](assets/screens/reference/settings/themes-delete-confirm.webp)
 </PhoneFrame>
 
 There are 28 built-in themes: 19 original WM Keyboard designs, plus 9 ports of well-known editor colour schemes (Dracula, Nord, Solarized Dark, Solarized Light, Catppuccin Mocha, Catppuccin Latte, Catppuccin Frappé, Catppuccin Macchiato, Tokyo Night). Cyberpunk sits with the ports in the source but isn't one: it's ours, and it's the theme that uses the whole feature set at once (animated board gradient, cut keys, translucent faces, neon outline). Twenty-two of the 28 sit in five families (Nightfall, Pastel, Gradients, Solarized, Catppuccin), so the grouped grid shows eleven built-in cards. See [Theming overview](/wasi-master/wmkeyboard/wiki/Theming-overview) for the full list and what each one showcases.
@@ -82,7 +82,7 @@ There are 28 built-in themes: 19 original WM Keyboard designs, plus 9 ports of w
 Every field here writes and applies the instant you touch it, so there's no save step. A live keyboard preview is pinned at the top and redraws on every change. The gradient animation holds still in that preview. You only see it move on the real keyboard.
 
 <PhoneFrame caption="The theme editor, live preview pinned above the color and shape controls.">
-![The theme editor, live preview pinned above the color and shape controls.](@assets/screens/reference/settings/themes-editor-overview.webp)
+![The theme editor, live preview pinned above the color and shape controls.](assets/screens/reference/settings/themes-editor-overview.webp)
 </PhoneFrame>
 
 ### Looks
@@ -328,7 +328,7 @@ The **Gradient background** (Board) and **Key gradient** (Keys) rows share one e
 ### Cropping an image
 
 <PhoneFrame caption="Cropping a background image: pinch to zoom, drag to reposition, three aspect presets.">
-![Cropping a background image: pinch to zoom, drag to reposition, three aspect presets.](@assets/screens/reference/settings/themes-editor-crop.webp)
+![Cropping a background image: pinch to zoom, drag to reposition, three aspect presets.](assets/screens/reference/settings/themes-editor-crop.webp)
 </PhoneFrame>
 
 Pinch to zoom, up to 6×. Drag to pan. The image always scales to fill the frame, so there's never a gap at the edges. Four aspect presets: **Keyboard** (2.4:1, the default), **Wide** (1.7:1), **Square** (1:1), and **Free**, which takes the picture's own ratio so nothing is cut. Free is the one for a split or floating keyboard, which is none of the three fixed shapes. Confirming writes a new JPEG and deletes the source file. The crop isn't reversible from inside the editor, so re-picking the original photo starts a fresh crop.

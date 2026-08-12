@@ -67,7 +67,7 @@ The first-run wizard covers most of this already (see [Enable the keyboard](/was
 - **Revisit autocorrect strength** if your old keyboard's felt looser or tighter. WM Keyboard's confidence multiplier defaults to ×4 out of a ×1.5–×10 range. That sits nearer the eager end than the conservative one, but well short of the most aggressive setting.
 
 <PhoneFrame caption="Settings → Tools: one switch per tool, grouped, with no bulk shortcut. The wizard's Recommended and Everything buttons don't appear on this screen.">
-  ![Settings → Tools: one switch per tool, grouped, with no bulk shortcut.](@assets/screens/start/migrating-tools-recommended.webp)
+  ![Settings → Tools: one switch per tool, grouped, with no bulk shortcut.](assets/screens/start/migrating-tools-recommended.webp)
 </PhoneFrame>
 
 ## What WM Keyboard does differently

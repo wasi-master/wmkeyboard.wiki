@@ -101,7 +101,7 @@ Detection needs no permission and no guessing, because it reads straight off
 the field's declared input type.
 
 <PhoneFrame caption="A password field: no suggestion strip, no smart chips.">
-  ![A password field: no suggestion strip, no smart chips.](@assets/screens/privacy/secure-field-no-suggestions.webp)
+  ![A password field: no suggestion strip, no smart chips.](assets/screens/privacy/secure-field-no-suggestions.webp)
 </PhoneFrame>
 
 A secure field switches off, for as long as it has focus:
@@ -166,7 +166,7 @@ the rest of clipboard history rather than beside the sensitive-clip options
 below.
 
 <PhoneFrame caption="Sensitive-clip handling under Passwords & codes, both on by default.">
-  ![Passwords & codes: sensitive-clip handling and the paste-time purge, both on by default.](@assets/screens/privacy/clipboard-settings-passwords.webp)
+  ![Passwords & codes: sensitive-clip handling and the paste-time purge, both on by default.](assets/screens/privacy/clipboard-settings-passwords.webp)
 </PhoneFrame>
 
 Neither of these depends on incognito being on. They run any time the

@@ -5,7 +5,7 @@ it on. Both exist so a reinstall or a new phone doesn't mean retyping every
 setting and rebuilding every theme.
 
 <PhoneFrame caption="Backup & restore: pick what to include, then export or import a file.">
-  ![Backup & restore: pick what to include, then export or import a file.](@assets/screens/privacy/backup-restore-screen.webp)
+  ![Backup & restore: pick what to include, then export or import a file.](assets/screens/privacy/backup-restore-screen.webp)
 </PhoneFrame>
 
 ## Exporting a config file
@@ -64,7 +64,7 @@ Opening a `.wmconfig.json` file from a file manager works the same way. It
 launches the same confirmation dialog rather than importing silently.
 
 <PhoneFrame caption="The import confirmation, listing what a backup file contains before anything is applied.">
-  ![The import confirmation, listing what a backup file contains before anything is applied.](@assets/screens/privacy/backup-import-confirm.webp)
+  ![The import confirmation, listing what a backup file contains before anything is applied.](assets/screens/privacy/backup-import-confirm.webp)
 </PhoneFrame>
 
 Each section behaves differently once you confirm, and the difference matters

@@ -2,7 +2,7 @@
 Everything WM Keyboard remembers about you goes into the app's own private storage on this phone. That means words you've typed, things you've copied, and dictionaries you chose to download. None of it syncs anywhere unless you turn on a backup yourself, which has a page of its own: see [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore).
 
 <PhoneFrame caption="The Privacy screen: on-device learning toggles above, the Clear learned words button below.">
-  ![The Privacy screen: on-device learning toggles above, the Clear learned words button below.](@assets/screens/privacy/on-device-learning-toggles.webp)
+  ![The Privacy screen: on-device learning toggles above, the Clear learned words button below.](assets/screens/privacy/on-device-learning-toggles.webp)
 </PhoneFrame>
 
 ## What's stored, and where
@@ -53,7 +53,7 @@ Open **Privacy**. Tap **Delete the learned words**. A dialog lists what goes and
 Confirming deletes five files: your word and word-pair history, your emoji-usage history, your autocorrect revert memory, your Chinese/Japanese/Cantonese pick history, and the language-mix tracker. Your personal dictionary goes with the first of those, because words you add by hand live in the same file, and the dialog says so. Your snippets and your imported word lists stay.
 
 <PhoneFrame caption="Learned words, under Privacy → Your data.">
-  ![The Learned words row, under Privacy → Your data.](@assets/screens/privacy/clear-learned-words-button.webp)
+  ![The Learned words row, under Privacy → Your data.](assets/screens/privacy/clear-learned-words-button.webp)
 </PhoneFrame>
 
 Beyond that one bulk action, clearing works two ways: per-item where the data lives, and per-category on the storage screen.

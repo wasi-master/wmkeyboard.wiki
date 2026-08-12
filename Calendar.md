@@ -52,7 +52,7 @@ Accuracy varies by calendar: Chinese dates are computed astronomically (real new
 The same First calendar / Second calendar / Weekend pickers also appear on the first-run setup page during onboarding, if you've kept Calendar enabled: anything you set there is the same setting, just asked up front. All three already open on the region's guess, so that page is where you see it and correct it.
 
 <PhoneFrame caption="Calendar options: the two calendar pickers, the weekend picker, and the Hijri day adjustment slider.">
-  ![Calendar options: the two calendar pickers, the weekend picker, and the Hijri day adjustment slider.](@assets/screens/tools/calendar-options.webp)
+  ![Calendar options: the two calendar pickers, the weekend picker, and the Hijri day adjustment slider.](assets/screens/tools/calendar-options.webp)
 </PhoneFrame>
 
 ## Details & edge cases

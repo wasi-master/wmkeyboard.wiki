@@ -2,7 +2,7 @@
 Every theme, yours or a built-in, exports to a single self-contained file. Any `.wmtheme.json` file imports back in, no matter where it came from. An addon repository serves that same format, so publishing a theme takes no extra packaging step.
 
 <PhoneFrame caption="The theme gallery: the create and import actions above the cards, and an export icon on each card.">
-  ![The theme gallery: the create and import actions above the cards, and an export icon on each card.](@assets/screens/themes/gallery-export-import.webp)
+  ![The theme gallery: the create and import actions above the cards, and an export icon on each card.](assets/screens/themes/gallery-export-import.webp)
 </PhoneFrame>
 
 ## Exporting a theme

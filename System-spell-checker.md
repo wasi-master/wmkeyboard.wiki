@@ -51,7 +51,7 @@ One toggle covers both: **Suggest contact names** loads names and email addresse
 **Tools / Grammar check**
 
 <PhoneFrame caption="The System-wide group on the Grammar check screen: Use Harper everywhere, and Underline only for Android 12 and up.">
-  ![The System-wide group on the Grammar check screen: Use Harper everywhere, and Underline only for Android 12 and up.](@assets/screens/smart/spell-checker-options.webp)
+  ![The System-wide group on the Grammar check screen: Use Harper everywhere, and Underline only for Android 12 and up.](assets/screens/smart/spell-checker-options.webp)
 </PhoneFrame>
 
 | Setting | Default | Notes |
