@@ -41,9 +41,12 @@ Harper is a Rust engine compiled into `libharper_jni.so` and loaded directly int
 
 Re-checks are debounced. After you stop typing, the panel waits before re-linting rather than running on every keystroke (see the **Re-check delay** setting below). Opening the panel or switching dialects skips the wait and checks right away.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 The very first check after opening the panel can take a beat longer, since building Harper's linter costs roughly 100&nbsp;ms the first time. That cost is already paid by the time you open the panel if [Harper is also set as your system spell checker](/wasi-master/wmkeyboard/wiki/smart-spell-checker). Its own service warms the linter up on its own. Opening the Grammar tool alone doesn't pre-warm it.
-:::
+
+</details>
 
 ## Options
 

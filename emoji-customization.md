@@ -17,9 +17,12 @@ WM Keyboard ships no emoji font of its own. It draws emoji with whichever one yo
 
 Text you send is always plain Unicode, whichever font you pick. The app or phone on the other end draws it with its own emoji font. This setting only changes how emoji look while you're composing them.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 An emoji font converted from a color format usually has no variation-selector table, so ❤️ (U+2764 + the invisible U+FE0F that makes it draw as color) can't resolve in it. WM Keyboard strips that invisible selector before handing the glyph to your chosen font, rather than let it fall back to the system font and look inconsistent with the rest of the row.
-:::
+
+</details>
 
 ## Fixing emoji that won't display
 

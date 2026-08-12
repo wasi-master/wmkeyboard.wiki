@@ -36,9 +36,12 @@ The last row, **Other keyboards…**, isn't a layout. It opens Android's own "Ch
 
 ## Using the globe key
 
-:::caution[Not shown by default]
+<details>
+<summary><b>Not shown by default</b></summary>
+
 A fresh install replaces the bottom-row <KeyCap>🌐</KeyCap> key with an emoji key. Every built-in layout defines that key, but the **Emoji key instead of 🌐** setting is on by default, so it opens the emoji panel instead of switching language until you turn it off. Language switching still works the whole time. It lives on the spacebar (above) and the Languages screen (below) instead.
-:::
+
+</details>
 
 **Layout & size / Bottom row keys / Emoji key instead of 🌐**
 
@@ -49,9 +52,12 @@ Turn this toggle off in **Layout & size / Bottom row keys** to get the language 
 
   
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 There's a separate **Comma key opens emoji** toggle (off by default) that replaces the comma key with an emoji key instead. It's independent of the globe-key setting above. Don't confuse the two.
-:::
+
+</details>
 
 ## Reordering and trimming the ring
 
@@ -79,11 +85,14 @@ The settings below are about the opposite direction: getting Android's own switc
 - **Show app name first** (off by default, shown only while the toggle above is on) puts "WM Keyboard" ahead of the language in the switcher's label instead of after it. Android still controls which part of the label is bold or greyed; this only changes the text order.
 - **Select languages in the system settings** (also shown only while the first toggle is on) opens Android's own list of this keyboard's languages, where each one can be ticked or unticked. See the callout below for when you actually need it.
 
-:::caution[On Android 13 and older you have to tick the languages yourself]
+<details>
+<summary><b>On Android 13 and older you have to tick the languages yourself</b></summary>
+
 Registering a language with Android and that language being *switchable* are two different things. Android only lists the subtypes it considers enabled, and if nothing has enabled any, it picks them itself from your phone's system languages, which normally means exactly one. That is why the switcher can show a single entry however many layouts you have on.
 
 Android 14 added an API that lets a keyboard enable its own subtypes. On Android 14 and newer, WM Keyboard enables all of them for you and the switcher lists the lot with nothing to configure. Below that there is no such API. Open **Select languages in the system settings**. Tick each language you want in the sheet.
-:::
+
+</details>
 
   
 

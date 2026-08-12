@@ -45,9 +45,12 @@ The keypad shows up whenever the field kind calls for it, with one exception. If
 
 The floating character bubble that normally appears above a held key is off by default on these five keypads. Turn on **Popup on number pads**, shown only once **Key popup** itself is on, to bring it back. It's off by default because, over a PIN, echoing each digit large enough to read is closer to a shoulder-surfing risk than a help.
 
-:::note[Not the Numpad tool]
+<details>
+<summary><b>Not the Numpad tool</b></summary>
+
 Don't confuse this with the standalone **Numpad** tool in the toolbox, which is a separate keypad panel you open on purpose from any field. Its own phone-vs-calculator digit order is a toggle under that tool's own settings and has no effect on the field-adapted keypads described here. Those are always phone-pad ordered.
-:::
+
+</details>
 
 ## Typing in a password field
 
@@ -63,9 +66,12 @@ Don't confuse this with the standalone **Numpad** tool in the toolbox, which is 
 - **Clipboard history stops recording** while a secure field has focus, so new copies (and screenshot-to-clipboard captures) are skipped for as long as it's focused.
 - **Pasting into a password field can wipe the clip afterward.** See [Clipboard: passwords are handled deliberately](/wasi-master/wmkeyboard/wiki/tools-clipboard-#passwords-are-handled-deliberately) for the full paste-time purge behavior and its setting.
 
-:::note[Password manager suggestions are a separate feature]
+<details>
+<summary><b>Password manager suggestions are a separate feature</b></summary>
+
 **Typing / Suggestions / Password manager suggestions** shows your system autofill service's saved-login chips inline in the suggestion strip. It isn't gated by `secureField`, since it's tied to a login field rather than a secure one, and your password manager draws the chips itself: the keyboard is only told their size and never sees the username or password inside them. It needs Android 11+ and a password manager set as your system autofill service, and it turns itself off automatically while incognito mode is on. The system's [smart replies](/wasi-master/wmkeyboard/wiki/smart-autofill-#smart-replies) come down the same channel but have their own toggle, and aren't tied to field type at all.
-:::
+
+</details>
 
 ## When an app gets its own field wrong
 

@@ -21,7 +21,9 @@ That copy is canonical, because the schema's `$id` and the `"$schema"` key in ev
 manifest already point at its `raw.githubusercontent.com` URL. Repointing them would break
 manifests in the wild. Edit there first, then port the change here.
 
-:::note[The mirror is adapted, not byte-identical]
+<details>
+<summary><b>The mirror is adapted, not byte-identical</b></summary>
+
 The pages in this section are the Starlight presentation of the upstream
 Markdown (frontmatter, components, site links). When upstream changes, port the
 *content* of the diff by hand rather than copying files over these. The schema
@@ -30,7 +32,8 @@ itself is still a straight copy:
 ```bash
 cp ~/Work/wmkeyboard-addon-repository/docs/addons/wmkeyboard-repo.schema.json docs/public/schemas/
 ```
-:::
+
+</details>
 
 The mirror exists so the spec is readable alongside the code that implements it
 (`core/addons/`), and so a change to the client and a change to the spec can land in one commit.

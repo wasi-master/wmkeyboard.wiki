@@ -28,9 +28,12 @@ A picked file goes through two checks before it's accepted:
 
 Two limits apply: **50 fonts** in the library at once, and **32 MB** per file. Hitting either shows a plain-language dialog instead of a silent failure. Imported fonts live in the app's private storage under a generated id, never the file's original name, and if two fonts share a display name the newer one becomes "Name (2)".
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Older builds stored one custom English file and one custom Bengali file directly, before the multi-font library existed. Those two legacy files still work, and they still show up as selectable rows for anyone who set one before upgrading. New imports always go into the library instead.
-:::
+
+</details>
 
 ## Installing fonts from an addon repository
 
@@ -62,9 +65,12 @@ The font you pick here never touches emoji: key labels and emoji are two indepen
 
 A related but separate control: **Accessibility / Readable font** is a one-tap shortcut that sets the English font to Atkinson Hyperlegible, the Braille Institute's low-vision face where lookalike characters (capital I, lowercase l, digit 1) are drawn distinctly. It's the same setting as the English font picker above, just reached from Accessibility instead.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 **Font face and font size are different settings.** The size of the labels on the keys (a 0.7×–2.0× scale, independent of typeface) lives on the main Appearance screen, not here.
-:::
+
+</details>
 
 ## Details & edge cases
 

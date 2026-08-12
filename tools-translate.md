@@ -17,9 +17,12 @@ The panel has its own search bar at the top. What you type there is what gets tr
 
 Long input is capped: anything past 2,500 characters is silently cut off before it's sent, with no on-screen warning that it happened.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Hardware-keyboard focus-ring navigation reaches the whole panel: <KeyCap>Tab</KeyCap> and arrow-key cycling take in the target-language chip, the picker's rows while it's open, and both action buttons, the same way they do in the GIF or search panels. One rough edge is left. <KeyCap>Esc</KeyCap> while the language picker is open closes the whole panel rather than just the picker, so press <KeyCap>Enter</KeyCap> on the chip to bring the list back.
-:::
+
+</details>
 
 ## Options
 

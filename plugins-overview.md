@@ -41,11 +41,14 @@ Compute things, and draw its own panel. That is genuinely the whole list.
   information, no permissions of its own.
 - **Run in the background.** A plugin only runs while its panel is open.
 
-:::note[These are absences, not settings]
+<details>
+<summary><b>These are absences, not settings</b></summary>
+
 No version of a plugin gets around them. The sandbox has no function for any of
 it. See [Security](/wasi-master/wmkeyboard/wiki/plugins-security) for how that is enforced, and what the
 residual risks honestly are.
-:::
+
+</details>
 
 Text still gets into a plugin: you type into its box, or tap **Paste** on it.
 Results come back out when you tap **Insert** under a result. Both directions
@@ -64,9 +67,12 @@ are meant to be read:
 | **Todo List** | `wm.storage`. The one capability a plugin can ask for. |
 | **Text Tools** | The paste-in, transform, insert-out flow. |
 
-:::tip[Enabling plugins]
+<details>
+<summary><b>Enabling plugins</b></summary>
+
 Plugins are **off until you ask for them**. Turn them on here, with **Allow
 plugins**. Then install one from the Addons screen, or open a `.wmplugin` file:
 
 **Tools / Plugins / Manage plugins**
-:::
+
+</details>

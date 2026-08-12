@@ -76,9 +76,12 @@ A `.wmstickers` file is a ZIP with a `pack.json` manifest and one image per stic
 
 An import is also capped against oversized or booby-trapped files: at most 500 entries and 64 MB total per archive.
 
-:::note[Sticker packs are excluded from backups by default]
+<details>
+<summary><b>Sticker packs are excluded from backups by default</b></summary>
+
 Sticker packs are an optional section of the app's full settings backup. They're off by default, because images make the backup file large. Turn them on in the Backup screen if you want packs included, or export a pack individually from its own screen instead.
-:::
+
+</details>
 
 ## Options
 

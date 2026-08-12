@@ -5,7 +5,9 @@
 documentation site. WM Keyboard is written and published by Wasi Master, an
 individual developer.
 
-:::note[This page covers the lite edition]
+<details>
+<summary><b>This page covers the lite edition</b></summary>
+
 There are two builds of WM Keyboard and they are not the same app underneath,
 so they get one policy each rather than one policy with a page of footnotes.
 
@@ -19,7 +21,8 @@ If you installed from **Google Play**, you have the full edition, which does
 carry Google libraries. Read [Privacy policy (Google Play
 edition)](/wasi-master/wmkeyboard/wiki/privacy-policy) instead. The app tells you which one you have
 under About: the version line names the edition.
-:::
+
+</details>
 
 ## The summary
 

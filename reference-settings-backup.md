@@ -70,9 +70,12 @@ The **Include in export** group is twelve toggles, top to bottom. Eleven are ind
 | Emoji history | Your recent emoji, your favourites and the skin tone of each one | On |
 | Typing statistics | Your daily typing counts and your all-time speed | On |
 
-:::note[These switches are saved]
+<details>
+<summary><b>These switches are saved</b></summary>
+
 They used to be local to the screen, and they're stored settings now, because the automatic backup has to know what to put in a file when you aren't there to tell it. One list drives both: what you tick here is what a hand-made export contains and what an automatic backup contains.
-:::
+
+</details>
 
 Sticker packs and icon packs default off because their images make the file larger, not out of any privacy concern. Dictionary and Clipboard default off because they're your personal typing history rather than configuration. Emoji history is personal too, but it defaults on: it's a few hundred bytes, and unlike a word list or a model there's nowhere to download it back from. Add-on repositories carries only the repository addresses you've added, not the addons installed from them. An installed theme already travels inside Themes, and an installed icon pack inside Icon packs.
 

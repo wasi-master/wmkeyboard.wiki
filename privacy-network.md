@@ -171,13 +171,16 @@ unconditionally. See
 for the full export mechanics, including the exact warning text the app
 shows you.
 
-:::note[One gap worth knowing about]
+<details>
+<summary><b>One gap worth knowing about</b></summary>
+
 Ollama and LM Studio server addresses aren't treated as secrets the way API
 keys are. They're not excluded from a manual export, even with "Include API
 keys" off. That's usually just a LAN address, but if you've folded a token
 or password into that URL yourself, it travels in plain exports. Keep that
 in mind before sharing a backup file.
-:::
+
+</details>
 
 ## Downloads: dictionaries, models, and addons
 

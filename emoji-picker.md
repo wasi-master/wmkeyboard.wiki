@@ -18,9 +18,12 @@ Two more toggles replace a bottom-row key outright with an emoji key, so opening
 
 **Comma key opens emoji**, under the same group, is off by default. Turn it on and the bottom-row comma key becomes an emoji key too, with comma itself demoted to a long-press alternate. Its own info text warns that turning this on also removes the emoji tool from the toolbar, since the key is meant to replace it. Drag the tool back into the toolbar if you want both.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Typing `:cat:` is a different feature entirely: it searches or auto-commits an emoji from inside the suggestion strip while you type, without opening this panel at all. See [Inline emoji search and shortcodes](/wasi-master/wmkeyboard/wiki/emoji-customization-#inline-emoji-search-and-shortcodes).
-:::
+
+</details>
 
 ## Searching for an emoji
 
@@ -119,9 +122,12 @@ Left at **Sticker** (the default) WhatsApp receives it as a real sticker. Set it
 
 Like the animated button, this one only shows on a field that accepts images, and it can be switched off on its own.
 
-:::note[Attribution]
+<details>
+<summary><b>Attribution</b></summary>
+
 The animations are **Noto Animated Emoji** by Google, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The credit is repeated under the send button in the app, and the full notice is in Settings → About → Licences, under the downloaded data packs.
-:::
+
+</details>
 
 ## Details & edge cases
 

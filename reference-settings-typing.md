@@ -145,9 +145,12 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/smart-one-time-codes
 | The spacebar shows | Choice: Language / Layout / Both | Language | always |
 | Spacebar text | Text field | Blank (falls back to the live spacebar label) | always |
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 **Two settings are named almost the same thing.** This one, "Swipe down to hide the keyboard" under Typing → Gestures, dismisses the keyboard on a downward swipe of the **spacebar**. A separate, independent toggle under **Appearance / Toolbar / Swipe down to hide** does the same for a downward flick on the **toolbar** strip instead. Search results for "swipe down" bring back both. See [Gestures](/wasi-master/wmkeyboard/wiki/typing-gestures-#swiping-down-to-hide-the-keyboard) for the full disambiguation.
-:::
+
+</details>
 
 **Handwrite with swipes** is a two-option picker rather than a toggle. It decides what a letter-area swipe *means*, and it only appears in the full edition, which is the one that bundles the ML Kit handwriting model. **Extra time for a dot or a cross** is the mirror image of **Delay after typing**. One guards against reading a tap as the start of a glide, the other against reading a tap as a handwriting dot. Only one of the pair is ever on screen, since they hang off opposite `Handwrite with swipes` choices.
 

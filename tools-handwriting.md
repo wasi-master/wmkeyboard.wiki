@@ -52,9 +52,12 @@ If an enabled language has no ink model, it's called out separately underneath t
 - **Automatic space**: on by default. Inserts a space between words you write one after another, but never before punctuation.
 - **Recognition pause**: default **700 ms**, adjustable from 300–2000 ms. How long the canvas waits after your last stroke before it sends the word off for recognition. Shorter feels snappier. It can also cut a multi-stroke letter or a Bengali conjunct in half if you pause mid-letter, where a longer wait gives you room to breathe between strokes.
 
-:::note[Bangla gets a higher floor]
+<details>
+<summary><b>Bangla gets a higher floor</b></summary>
+
 Whatever the Recognition pause slider is set to, Bangla handwriting never commits sooner than 1200 ms after the last stroke. Bengali glyphs are frequently built from several separate strokes (conjuncts, the matra, vowel signs), and a natural pause between them would otherwise trigger an early, wrong commit.
-:::
+
+</details>
 
 ## Details & edge cases
 

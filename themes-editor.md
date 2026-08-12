@@ -74,9 +74,12 @@ Only the drawing changes. Touch targets stay rectangular for every shape, so the
 
 Slanted is the one shape that draws slightly outside its key. A parallelogram kept inside the key would lose about a third of the width at the top and the bottom, which on a phone-sized key reads as a row of thin straps. So it leans half its slant into the gap on each side instead. Every key stays exactly as wide as it would be with any other shape, and the gap between two keys keeps its width. The gap just runs on a diagonal. Where there is no gap to lean into, the lean is trimmed to fit.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Only Rounded, Pill, Cut and Squircle shipped with the first version of the format. The other eight, Square among them, came later, and a theme exported with one of them won't import into a version of the app that predates it: the importer drops a theme whose shape name it doesn't recognise rather than guessing. Stick to Rounded, Pill, Cut, or Squircle in a theme you plan to share widely.
-:::
+
+</details>
 
 ### Key textures
 
@@ -188,9 +191,12 @@ Only three built-in themes ship with animation turned on: Sunset drift and Cyber
 
 A miniature keyboard preview is pinned at the top of the editor. It redraws on every change you make: colors, shape, gradients, corners, all of it, without leaving the screen.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 The preview's gradient rendering is deliberately static. Turn on Flow or Hue cycle animation and you won't see it move here. It only animates on the real keyboard, once you switch to it or open a text field to test.
-:::
+
+</details>
 
 ## Duplicating and deleting
 

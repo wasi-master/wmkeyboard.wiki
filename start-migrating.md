@@ -23,9 +23,12 @@ Voice typing, glide typing, and several tools are covered in their own pages: [V
 
 Did your old keyboard cover handwriting, OCR text scanning, QR scanning, document scanning, offline dictation, or an on-device AI model? Check that you're running the  build.  leaves those out to save space. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/start-editions) for the complete comparison.
 
-:::note[Coming from FUTO Keyboard or something similar?]
+<details>
+<summary><b>Coming from FUTO Keyboard or something similar?</b></summary>
+
 There's no built-in comparison against FUTO Keyboard here, because the two projects share no code and no settings. If offline-first, no-telemetry behavior is what drew you to it, read [What WM Keyboard does differently](#what-wm-keyboard-does-differently) below. It covers what this keyboard does and doesn't send anywhere, checked against its own source rather than restated from memory.
-:::
+
+</details>
 
 ## Bringing your dictionary across
 
@@ -44,9 +47,12 @@ For seeding a large vocabulary at once (brand names, jargon, a whole word list y
 
 So if your old keyboard can export a plain word list, reformat it this way and import it here. WM Keyboard ships no converter for any other keyboard's proprietary export format. That reformatting step is on you. See [Dictionaries & words](/wasi-master/wmkeyboard/wiki/reference-settings-dictionaries) for the full screen reference.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Android's own system dictionary (the one some keyboards share words through) isn't a bridge here either. WM Keyboard can optionally *write* learned words into it for other apps to see, but it never *reads* plain words back out of it to seed its own suggestions; only dictionary-shortcut expansions (like "omw" → "on my way") round-trip that way.
-:::
+
+</details>
 
 ## Settings worth changing on day one
 

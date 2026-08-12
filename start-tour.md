@@ -73,8 +73,11 @@ The settings app is a flat list of screens, one per section, grouped into six cl
 
 Each screen is just a title and a back button. There's no deep nesting to get lost in. Every section here has a matching reference page under [Reference → Settings](/wasi-master/wmkeyboard/wiki/reference-settings) with the exact options and defaults. This tour only covers where things live, not every switch.
 
-:::tip
+<details>
+<summary><b>Tip</b></summary>
+
 Long-press the WM Keyboard launcher icon on your home screen for shortcuts straight into Tools, Languages, AI chat and Themes. Handy if you tweak settings often.
-:::
+
+</details>
 
 Handwriting, OCR, QR/document scanning, and grammar checking need native recognition libraries that only the full build links . Everything else on this tour is available in both editions , including all three default pinned tools, the toolbox, and every settings section. See [Editions](/wasi-master/wmkeyboard/wiki/start-editions) for the full comparison.

@@ -22,9 +22,12 @@ WM Keyboard is an ordinary Gradle/AGP Android project. There's no bootstrap scri
 
 5. **Turn the keyboard on.** Open the app. Follow the setup card to enable WM Keyboard as a system input method. See [installation](/wasi-master/wmkeyboard/wiki/start-installation) and [initial setup](/wasi-master/wmkeyboard/wiki/start-setup) for the in-app side of this.
 
-:::note[JDK 21 runs Gradle, not your code]
+<details>
+<summary><b>JDK 21 runs Gradle, not your code</b></summary>
+
 The auto-provisioned JDK 21 toolchain is not the project's bytecode target. Every Android module compiles to Java 11 bytecode, with `sourceCompatibility`, `targetCompatibility` and Kotlin's `jvmTarget` all set to 11. The exception is `:tools:dictc`, a host-only JVM tool that never ships inside the APK and builds on a JDK 17 toolchain. JDK 21 is only what the Gradle daemon itself runs on.
-:::
+
+</details>
 
 ## Building full vs. lite
 

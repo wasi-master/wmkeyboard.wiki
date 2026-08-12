@@ -41,13 +41,16 @@ file through Android's own save dialog. It goes wherever you choose, not to
 any WM Keyboard server. What you pick here is remembered, and it's the same
 list the automatic backup uses, so changing it changes both.
 
-:::note[Addon repositories, not addons]
+<details>
+<summary><b>Addon repositories, not addons</b></summary>
+
 The addon repositories section is only the list of repository addresses
 you've added, so a restore can point back at them. The addons you installed
 *from* those repositories already travel inside their own sections. An
 installed theme is in Themes, an installed icon pack is in Icon packs. See
 [Installing addons](/wasi-master/wmkeyboard/wiki/addons-installing) for how that catalogue works.
-:::
+
+</details>
 
 ## Importing a file
 

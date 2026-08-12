@@ -23,9 +23,12 @@ Every script section carries an **Import a font file (.ttf or .otf)** button and
 
 A related shortcut lives on **Accessibility / Keyboard font**: it opens this same screen. **Accessibility / Readable font** is a one-tap toggle that sets the English font to Atkinson Hyperlegible, not a setting of its own.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Font face and font size are different settings. The 0.7×–2.0× scale for key labels lives on the main Appearance screen, and again as a percentage on the Accessibility screen. It isn't on this screen.
-:::
+
+</details>
 
 For the full explanation of how Google Fonts are fetched and how imports and addon fonts share one library, see [Keyboard fonts](/wasi-master/wmkeyboard/wiki/themes-fonts).
 

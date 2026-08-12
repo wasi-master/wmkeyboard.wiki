@@ -44,9 +44,12 @@ A photo behind your keys can easily fight with legibility, so two sliders and a 
 
 There's no separate "dim" control. The board's own background color draws as a layer on top of the image, so raising that color's opacity tints or dims the photo. It's the same **Background** color row you'd use for a solid-color theme. A soft blur plus a translucent board color is usually enough to keep key labels legible over a busy photo.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Turning on **High contrast keys** in accessibility settings strips background images (and gradients and animation) from every theme while it's active, since a photo behind the keys works against the contrast that setting is trying to guarantee.
-:::
+
+</details>
 
 ## Separate landscape image
 

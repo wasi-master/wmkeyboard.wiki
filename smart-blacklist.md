@@ -28,9 +28,12 @@ A blacklisted word is matched case-insensitively and kept out of every place the
 
 The blacklist never touches the word itself as text. Typing it, editing it, and sending it all work exactly as normal. Blacklisting only removes a word from being *offered*, which makes it a suggestion filter rather than a content filter.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 "Block offensive words," a separate toggle under **Typing / Automatic corrections / Block offensive words**, uses this exact same filtering mechanism. It runs against a bundled list of profanity and slurs instead of words you typed in yourself. It's on by default, but it only shows up in the Typing screen while autocorrect is turned on, even though (like the blacklist) it also affects plain suggestions. See [Autocorrect](/wasi-master/wmkeyboard/wiki/smart-autocorrect) for the rest of the automatic-corrections settings.
-:::
+
+</details>
 
 ## Details & edge cases
 

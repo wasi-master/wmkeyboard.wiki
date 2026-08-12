@@ -66,9 +66,12 @@ Matching emoji append to the end of the word candidates once you finish typing a
 
 Every word you commit, and every pair of words you type back to back, feeds a private on-device vocabulary. Both the completion ranking above and next-word prediction draw from it. How strongly a word is taught depends on how deliberately you typed it. Tapping a suggestion from the strip teaches harder than a word that was merely typed and committed, and a word autocorrect chose *for* you earns no credit at all, only the word pair around it. The [Personal dictionary](/wasi-master/wmkeyboard/wiki/smart-personal-dictionary) page covers that grading in full, along with adding, removing, and clearing what's been learned. What belongs here is what learning does to ranking: a learned word carries a &times;500 weight (see the table [above](#completions-corrections-and-predictions)), so it competes with genuinely common dictionary words almost immediately instead of needing to be typed dozens of times first.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 If you type in more than one language, the keyboard separately tracks which secondary language you actually reach for and how often. Older commits decay geometrically, so the weighting follows your recent habit rather than your whole history. That's the 0.5&times;&ndash;2&times; scaling factor on secondary dictionaries in the table above. It's a deeper multi-language topic than this page covers, and it isn't tied to word-level personal-dictionary learning. A second, much faster signal reads the language of the field you're in right now and leans ranking toward it. That one has its own page: [Mixed-language typing](/wasi-master/wmkeyboard/wiki/smart-mixed-language).
-:::
+
+</details>
 
 ## Removing an unwanted suggestion
 

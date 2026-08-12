@@ -17,9 +17,12 @@ The Accessibility screen gathers the options into four groups: vision, motion, s
 
   ![TalkBack support set to Gestures, with the four modes shown in the picker.](@assets/screens/accessibility/screen-reader-modes.webp)
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 A fresh install already has **Explore** turned on, not Off: every key speaks its name from the first launch, and the drag-to-hear, lift-to-type gesture is there the moment a screen reader is.
-:::
+
+</details>
 
 ### The gesture pass-through service
 
@@ -51,9 +54,12 @@ Tap that row. A disclosure sheet explains what the service does and what it can'
 
   ![The Deutan colour vision filter applied to a keyboard theme.](@assets/screens/accessibility/color-vision-live.webp)
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 High contrast keys strips background images, gradients and animation from whatever theme is active while it's on. See [Image backgrounds](/wasi-master/wmkeyboard/wiki/themes-backgrounds) for what that means for a photo background specifically.
-:::
+
+</details>
 
 ## Reducing motion
 

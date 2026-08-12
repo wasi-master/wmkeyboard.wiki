@@ -2,9 +2,12 @@
 
 **Key layouts** is where you manage the key grids themselves for every layout you've switched on: which key sits where, what it types, what its long-press alternates are. This page is the field reference for its three screens. For the reasoning behind any of it, and a worked example, see [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/languages-custom-layouts) instead.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Don't confuse this with [Layout & size](/wasi-master/wmkeyboard/wiki/reference-settings-layout), a different screen (key/row height sliders, number row, split & floating) that shares part of its name but none of its screens.
-:::
+
+</details>
 
   
 
@@ -129,9 +132,12 @@ Behind that sits a second, separate pass that repairs rather than reports. It fo
 
 **Layout JSON** opens from the editor's "Edit as JSON" row, and it covers anything the grid editor has no control for. It's a single text field, syntax-highlighted, between 240dp and 420dp tall and scrolling inside itself, pre-filled with the layout exactly as it's stored.
 
-:::note[Name, language and composer moved out of here]
+<details>
+<summary><b>Name, language and composer moved out of here</b></summary>
+
 A layout's **name**, its **language** (`langId`) and its **composer** used to be reachable only through this screen, which was the wall most people hit straight after duplicating a layout. They're now three rows at the top of the grid editor: **Name**, **Language** and **Typing method**. This screen still edits all three as text, and it's still where you paste a whole layout someone sent you, but you no longer have to come here to rename a copy. In the JSON, `"langId"` takes a language id such as `"en"`, `"bn"` or `"fr"`, and `"composer"` takes a value like `TRANSLITERATE`, `TELEX`, `VNI`, `PINYIN` or `ROMAJI`. Leave `"composer"` out and the language's own default applies.
-:::
+
+</details>
 
 Tap **Apply** to parse what you wrote. Text that isn't valid layout JSON shows "That is not valid layout JSON." and nothing changes. Otherwise the id inside the pasted text is discarded and replaced with the id of the layout you're editing, so pasting another layout's JSON here can never overwrite that other layout by accident. The result then runs through the same repair pass import uses. If nothing needed fixing, the screen closes on its own. If something did, it stays open and lists each repair line under an "Applied, with changes" group.
 

@@ -35,9 +35,12 @@ The [typing speed test](/wasi-master/wmkeyboard/wiki/tools-utilities-#testing-yo
 
 Earned badges appear on the results screen, with a **New** accent on the run that unlocks them. The full list lives in **Tools / Typing speed test / Achievements**, locked ones included, so you know what to chase. **Clear records** on the same screen wipes the badges along with the bests and history.
 
-:::tip
+<details>
+<summary><b>Tip</b></summary>
+
 Badges survive app updates, but like everything else the keyboard stores, they don't survive uninstalling the app.
-:::
+
+</details>
 
 ## Send an SOS
 

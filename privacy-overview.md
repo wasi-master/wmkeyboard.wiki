@@ -18,9 +18,12 @@ A fresh install asks for no permissions at all. Each one belongs to a single opt
 
 If somebody else picks up your unlocked phone, the [Fingerprint lock](/wasi-master/wmkeyboard/wiki/reference-settings-app-lock) at **Privacy / Fingerprint lock** is what stands in their way: a system prompt in front of the settings screens and the delete buttons you pick. Be clear about its limits, because they are the point of this page. It hides screens inside the settings app and encrypts nothing, so an export file, the Android backup, USB debugging and a rooted phone all still read the same data.
 
-:::note[The in-app caption gets you most of the way]
+<details>
+<summary><b>The in-app caption gets you most of the way</b></summary>
+
 The Privacy screen's own caption names the network side by hand: translate, weather, web search, image search, GIFs, stickers, dictionary lookup and the AI tools, each one only on the tap that uses it. What a one-paragraph caption can't fit is the handful of fetches that happen without you pressing a tool. That's the part worth reading below.
-:::
+
+</details>
 
 ## The only things that touch the network
 
@@ -67,9 +70,12 @@ Releases ship as APKs on GitHub (see [Installation](/wasi-master/wmkeyboard/wiki
 
 The three other repositories the app talks to for downloads are public too. One holds word lists, CJK dictionaries and emoji-keyword packs, and the other two are the sample addon repositories seeded on first launch: the general one and a key-sounds one. That means you can inspect what a download contains before installing it, or instead of installing it. Full attribution for every bundled component, data pack and third-party service lives in the app itself; see [About & diagnostics](/wasi-master/wmkeyboard/wiki/reference-settings-about).
 
-:::note[One thing this page can't verify]
+<details>
+<summary><b>One thing this page can't verify</b></summary>
+
 Whether any particular build of the app ships with a working built-in key for Translate, KLIPY, GIPHY, Brave Search, Unsplash or Pexels is a build-time secret, not something visible in the public source. Those fields are populated from environment variables when the APK is built, including when you build it yourself. Don't assume a tool works out of the box, and don't assume it needs your own key. Either is possible depending on how a given build was produced.
-:::
+
+</details>
 
 ## Options
 

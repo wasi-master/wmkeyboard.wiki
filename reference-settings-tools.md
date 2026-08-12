@@ -18,9 +18,12 @@ Once you've recoloured at least one tool (either end of a gradient counts), a **
 
 Below that, every tool gets one row: icon, name, a one-line description, an optional tune icon, and a switch. Tap the switch to enable or disable the tool. Tap anywhere else on the row to open that tool's own settings screen.
 
-:::note[This screen doesn't control toolbar or toolbox placement]
+<details>
+<summary><b>This screen doesn't control toolbar or toolbox placement</b></summary>
+
 Disabling a tool here removes it from the toolbar, the toolbox, and its hardware leader-key letter all at once, and that part is this screen's job. But *which* enabled tools are pinned to the toolbar itself, versus waiting in the toolbox, is a separate mechanism. You drag tools between the two on the keyboard's own toolbox. And the toolbar's display options live under **Appearance / Toolbar**: height, spread vs. scroll, labels, grid size, and "Reset pinned tools". See [The toolbar](/wasi-master/wmkeyboard/wiki/tools-overview) for all of that.
-:::
+
+</details>
 
 ### Groups
 

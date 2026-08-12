@@ -31,12 +31,15 @@ F-Droid" row in About that would otherwise send an F-Droid user to their own
 install. The F-Droid recipe sets it explicitly, since `false` is the default
 everywhere else.
 
-:::caution[Keep the flags matched to the channel]
+<details>
+<summary><b>Keep the flags matched to the channel</b></summary>
+
 `wmkb.enablePlayStore=true` links Play's in-app update library. That library
 only works for an install that actually came from Play, and calling
 `completeUpdate()` restarts the process, which kills a running keyboard. Never
 ship a Play-flagged build anywhere but Play.
-:::
+
+</details>
 
 ## Cutting a GitHub release
 
@@ -92,10 +95,13 @@ release.
    warning if the `PLAY_SERVICE_ACCOUNT_JSON` secret is not set. Promoting to
    production stays a decision you make by hand.
 
-:::tip[Rehearse without publishing]
+<details>
+<summary><b>Rehearse without publishing</b></summary>
+
 Run the workflow from the Actions tab with **dry run** left on. Everything
 builds and uploads as workflow artifacts, and no release is created.
-:::
+
+</details>
 
 ## Getting into F-Droid
 
@@ -149,12 +155,15 @@ recipe and the build stay in step.
    `CurrentVersion`. Switching `UpdateCheckMode` to `Tags` lets their bot do
    that for you once the tag pattern has proven itself.
 
-:::note[Screenshots and description come from this repo]
+<details>
+<summary><b>Screenshots and description come from this repo</b></summary>
+
 F-Droid reads `fastlane/metadata/android/en-US/` directly out of the source
 tree: `title.txt`, `short_description.txt`, `full_description.txt`, the
 `changelogs/` folder and `images/`. Editing them here updates the F-Droid
 listing on the next build, with no metadata merge request.
-:::
+
+</details>
 
 ### Two listings, one repo
 
@@ -173,7 +182,9 @@ Only the three text files diverge. Images and changelogs stay in the shared
 tree, uploaded by `graphics` and `internal`, which read the default path. One
 copy of each, nothing to keep in step.
 
-:::caution[The lite description must not promise what lite does not ship]
+<details>
+<summary><b>The lite description must not promise what lite does not ship</b></summary>
+
 The lite flavour has no ML Kit, no Whisper and no Harper, so it has no
 handwriting, no text or QR scanning, no offline dictation and no on-device AI
 models. `fastlane/metadata/android/en-US/full_description.txt` names those as
@@ -186,7 +197,8 @@ means deciding, deliberately, whether it belongs in the other.
 Play's caps (30 / 80 / 4000 characters). It reads as UTF-8 explicitly rather
 than in the machine's locale, because the description quotes Bengali and a
 non-UTF-8 locale otherwise raises rather than counting.
-:::
+
+</details>
 
 ## Publishing to Play
 
@@ -308,7 +320,9 @@ straight out of the source tree, and the `graphics` lane uploads the same
 files to Play. `play/store-listing/` and `play/store-listing-tablet10/` are
 the composed slides those copies come from.
 
-:::caution[Screenshot shape is a hard Play rule]
+<details>
+<summary><b>Screenshot shape is a hard Play rule</b></summary>
+
 A Play screenshot's long side may not be more than **twice** its short side.
 The phone slides are composed on a 1080x2400 device canvas, which is 2.22x.
 The API refuses that, with an error naming neither the file nor the rule. Run
@@ -317,7 +331,8 @@ widens each one to 1200x2400 by replicating its edge columns, so the shape is
 legal and exactly 2:1, with no art scaled or cropped. The `graphics` lane
 re-checks every file before it uploads. The 2560x1440 tablet slides are 16:9
 and already fine.
-:::
+
+</details>
 
 ### One-time setup: the Play API key
 
@@ -359,7 +374,9 @@ that touches `docs/` deploys itself. The settings are:
 | Root directory | `docs` |
 | Node version | 22 (set `NODE_VERSION=22` if the default is older) |
 
-:::caution[Pages, not Workers]
+<details>
+<summary><b>Pages, not Workers</b></summary>
+
 Cloudflare's newer "Connect to Git" flow creates a *Worker* and deploys with
 `npx wrangler deploy`. Two things go wrong if you take it. A Worker is served
 from `workers.dev`, not `pages.dev`, and the `pages.dev` URL is compiled into
@@ -367,7 +384,8 @@ the app. And `wrangler deploy` on an unconfigured project runs
 `astro add cloudflare`, whose adapter does not support Astro 7 yet: the build
 fails on `beginContentEntryCollection` missing from Astro's exports.
 `docs/wrangler.jsonc` declares the project as Pages so that never runs.
-:::
+
+</details>
 
 CI builds the site with `npm run check` on every pull request, which turns on
 the link validator, so a broken internal link fails there rather than shipping.

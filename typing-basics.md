@@ -44,9 +44,12 @@ Those six keys are `a c v x z y` only because that is the QWERTY answer. Switch 
 
   ![With Press and hold C to copy turned on, holding C copies the selection instead of opening its accent popup.](@assets/screens/typing/hold-letter-clipboard.webp)
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 This is a different mechanism from <KeyCap>Ctrl</KeyCap>+letter on a physical keyboard, which has its own toggle for whether it sends the same clipboard action or a raw key event (some apps, like terminals, need the raw event). See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/typing-hardware-keyboard).
-:::
+
+</details>
 
 ## The Enter key
 

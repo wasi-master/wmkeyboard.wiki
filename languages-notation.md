@@ -42,13 +42,19 @@ Backspace while a sequence is pending edits the sequence itself, dropping its la
 
 Morse code doesn't have a script of its own: it rides the Latin script, so autocapitalize and your shift state still apply to the letters it decodes, even though there's no shift key on the Morse layout itself.
 
-:::note[About the commit pause]
-The pause between your last signal and the sequence committing is 750&nbsp;ms. It's the one number that decides whether the layout is usable at all: too short and sequences commit mid-letter, too long and you wait on every letter. The keyboard reads it from a stored value that accepts 300 to 2000&nbsp;ms, but no screen in the app draws a row for it yet, so 750&nbsp;ms is what you get today.
-:::
+<details>
+<summary><b>About the commit pause</b></summary>
 
-:::tip
+The pause between your last signal and the sequence committing is 750&nbsp;ms. It's the one number that decides whether the layout is usable at all: too short and sequences commit mid-letter, too long and you wait on every letter. The keyboard reads it from a stored value that accepts 300 to 2000&nbsp;ms, but no screen in the app draws a row for it yet, so 750&nbsp;ms is what you get today.
+
+</details>
+
+<details>
+<summary><b>Tip</b></summary>
+
 Try keying S, O, S as three consecutive letters. The strip has an opinion about it. See [Easter eggs](/wasi-master/wmkeyboard/wiki/reference-easter-eggs-#send-an-sos).
-:::
+
+</details>
 
 ## IPA
 

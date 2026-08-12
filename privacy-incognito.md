@@ -80,13 +80,16 @@ Privacy still blocks inline chips, still pauses AI history, still holds back
 the code chips, and still shows the badge. Those four are the effects neither
 switch can reach, because they follow incognito unconditionally.
 
-:::note[What incognito leaves alone]
+<details>
+<summary><b>What incognito leaves alone</b></summary>
+
 Incognito never turns off the suggestion strip, autocorrect or gesture
 typing. Those keep using whatever the keyboard already knows. Only the
 *writing* of new words and clips pauses. Reading what's already learned
 carries on. If you want the strip itself gone, that's what secure fields are
 for, below.
-:::
+
+</details>
 
 ## Password and secure fields
 
@@ -185,14 +188,17 @@ worth knowing specifically:
   on-device model doesn't cover. That fallback has nothing to do with
   incognito. Only the secure-field check above ever blocks it.
 
-:::tip[Hiding the toolbar on the lock screen]
+<details>
+<summary><b>Hiding the toolbar on the lock screen</b></summary>
+
 That's a related but separate setting:
 **Appearance / Toolbar / Hide toolbar & clipboard on lock screen**,
 off by default. It drops the whole suggestion-and-toolbar strip and blocks
 the clipboard panel while the device is locked, so copied one-time codes and
 passwords can't be read off a screen anyone can wake. It isn't tied to
 incognito or secure fields at all.
-:::
+
+</details>
 
 ## Options
 

@@ -32,12 +32,15 @@ addon repository, you get an error dialog rather than a half-added entry.
 Pasting a repository you've already added isn't an error either: it just
 opens the existing one, so following the same link twice is harmless.
 
-:::note[Links open, they don't install]
+<details>
+<summary><b>Links open, they don't install</b></summary>
+
 A `wmkeyboard://` link from a README or a chat message can pre-fill this
 dialog or jump straight to one addon's detail page, but it never adds a
 repository or installs anything on its own. You still tap **Add**, and then
 **Install**. See [Deep links](/wasi-master/wmkeyboard/wiki/reference-deep-links) for the full set.
-:::
+
+</details>
 
 ## Browsing the catalogue
 

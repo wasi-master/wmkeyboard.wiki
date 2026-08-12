@@ -41,9 +41,12 @@ Tiers that would all keep the same words collapse into one, and the picker disap
 
 The tier you pick is remembered, so it carries to the next language and survives leaving the screen. It starts at Large. Changing it doesn't touch a dictionary you've already fetched: to use a different tier for one that's already down, delete it and download it again. There's no separate "update" action or size switch on a downloaded row. A finished download reports what it actually kept, as an exact word count and file size.
 
-:::note[Portuguese has two lists, not two dictionaries]
+<details>
+<summary><b>Portuguese has two lists, not two dictionaries</b></summary>
+
 Portuguese is the one language with two downloadable entries (European and Brazilian), but they share a single download slot. Fetching the Brazilian list after the European one replaces it. Only one variant can be active for Portuguese at a time, and the row for the other one goes back to showing "Download."
-:::
+
+</details>
 
 ## Downloading, updating, and deleting
 

@@ -6,11 +6,14 @@ WM Keyboard can install extra **themes, layouts, dictionaries, emoji keyword pac
 
 A repository is nothing more than an **index over files the app already knows how to import**. The addon files are the same formats the app produces when you export a theme or a layout from the app itself. There is no packaging, signing or build step.
 
-:::tip[Start from the sample]
+<details>
+<summary><b>Start from the sample</b></summary>
+
 The full, forkable sample lives at
 **https://github.com/wasi-master/wmkeyboard-addon-repository**. Clone it as a
 starting point.
-:::
+
+</details>
 
 ## 1. Repository layout
 
@@ -73,13 +76,16 @@ Must sit at the repository root and validate against
 
 Unknown fields are ignored, so future versions can add fields without breaking old clients.
 
-:::caution[The published schema lags the format]
+<details>
+<summary><b>The published schema lags the format</b></summary>
+
 The schema's `type` enum does not list `sound_pack` yet, so a schema validator
 rejects an entry that uses it. `requires` is not described either, though it
 passes because the schema allows extra keys. The app accepts both. Fix the
 schema upstream before reading a validator failure on those two as a real
 problem with your manifest.
-:::
+
+</details>
 
 ## 3. Addon entry
 
@@ -187,10 +193,13 @@ A pasted address with no scheme is assumed to be `https`, because that is how
 people write them down. Relative paths resolve against the manifest URL's
 directory.
 
-:::caution[https only]
+<details>
+<summary><b>https only</b></summary>
+
 Plain `http` and non-URL schemes are rejected. That covers the manifest and every
 payload, preview and licence file it references.
-:::
+
+</details>
 
 ## 5. Payload formats
 
@@ -362,11 +371,14 @@ and CSS `<style>` blocks are skipped. An icon that leans on them renders as
 whatever is left rather than failing to import. Each SVG must be under 256 KB,
 and the archive under 8 MB with at most 400 entries.
 
-:::danger[No DOCTYPE declarations]
+<details>
+<summary><b>No DOCTYPE declarations</b></summary>
+
 A DOCTYPE causes the file to be **rejected outright**: packs are untrusted
 input, and an external entity there would be a file-disclosure hole. Do not ship
 SVGs with one. Most exporters can be told to omit it.
-:::
+
+</details>
 
 ### The registered-language constraint
 
@@ -386,11 +398,14 @@ app:
 The URL is percent-encoded and resolved by the same rules as pasted input
 (§4). **`https` only.**
 
-:::note[A link is a shortcut, not an install button]
+<details>
+<summary><b>A link is a shortcut, not an install button</b></summary>
+
 A link can never install anything or add a repository on its own. It navigates
 to a page showing the repository's host, the addon and its author, and the user
 taps Install. That tap is also what adds the repository to their list.
-:::
+
+</details>
 
 ## 7. Versioning & updates
 

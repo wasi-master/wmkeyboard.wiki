@@ -82,17 +82,23 @@ DeepSeek's reasoning models stream their thinking on a separate field. The app f
 - **Model**: required here, unlike the named providers. There's no sensible default to guess for a service the app knows nothing about.
 - **API key**: optional. A gateway on your own network often wants none.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 An `http://` address works, for a service on your own network, and that traffic is plain HTTP. Keep the server on a network you trust.
-:::
+
+</details>
 
 ### Self-hosted servers
 
 **Ollama** and **LM Studio** point at a server on your own network instead of a cloud API. No key is needed, only an address like `http://192.168.0.10:11434` (Ollama) or `http://192.168.0.10:1234` (LM Studio). Set `OLLAMA_HOST=0.0.0.0` so Ollama listens beyond localhost. Turn on LM Studio's local-server option. Both address fields are blank by default. Ollama defaults its model field to `qwen3` when you leave it blank. LM Studio has no default model to fall back to, so it uses whatever the server currently has loaded.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Traffic to a self-hosted server is plain HTTP, and the app allows cleartext traffic app-wide to support it. Keep the server on a network you trust.
-:::
+
+</details>
 
 ### Local models
 
@@ -152,9 +158,12 @@ Write `{target}` anywhere in a prompt and it becomes the translate target langua
 
 **Write the whole prompt** is the deliberate way out for anyone who wants to write the safety wording themselves. The app then sends your text exactly as you typed it.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Prompts you'd already customised carry over automatically, and the app checks its own work. A prompt it recognises is unpicked back into a task. Anything it doesn't recognise is kept verbatim under this switch rather than guessed at.
-:::
+
+</details>
 
 ## Chatting instead of transforming
 

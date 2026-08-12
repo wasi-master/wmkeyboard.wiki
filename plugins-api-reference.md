@@ -19,11 +19,14 @@ Everything a plugin can use. If it is not here, it does not exist.
 | `entry` | no | The script inside the archive. Defaults to `main.lua`. |
 | `permissions` | no | See [Permissions](/wasi-master/wmkeyboard/wiki/plugins-permissions). Usually `[]`. |
 
-:::note[Refused, not repaired]
+<details>
+<summary><b>Refused, not repaired</b></summary>
+
 A manifest this build does not fully understand is **refused**. That includes any
 permission string it does not recognize. Half-understood code does not get to
 run.
-:::
+
+</details>
 
 ## Your two functions
 
@@ -201,11 +204,14 @@ precompiled Lua is refused at install.
 
 **`collectgarbage`** exists but does nothing and returns 0.
 
-:::note[One incompatibility worth knowing]
+<details>
+<summary><b>One incompatibility worth knowing</b></summary>
+
 Adding to the `string` table works for `string.mine(s)` but not for `s:mine()`.
 Method syntax resolves through a process-wide table that is frozen so one plugin
 cannot rewrite string handling for every other one.
-:::
+
+</details>
 
 ## Limits
 

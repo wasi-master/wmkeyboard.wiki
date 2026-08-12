@@ -16,9 +16,12 @@ Anything the list has never heard of falls to a phonetic fold. Both your romaniz
 
 A sibling only takes the commit from the literal transliteration when it is at least twice as frequent. A near-tie leaves what the composing text already showed you, because a silent swap between two words of roughly equal currency reads as a bug rather than a correction. The exception is a literal that isn't a dictionary word at all: with nothing to protect, the siblings lead. The literal transliteration is always in the suggestion strip as a fallback either way, so you can pick it if the substitution guesses wrong.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Neither layer is part of autocorrect, and neither is controlled by the autocorrect toggle. Avro's phonetic commit runs regardless of whether [Autocorrect](/wasi-master/wmkeyboard/wiki/smart-autocorrect) is on or off. The fixed-spelling list has its own switch (see **Spellings** under [Options](#options) below). The phonetic fold has none.
-:::
+
+</details>
 
 A few more of the rules worth knowing:
 

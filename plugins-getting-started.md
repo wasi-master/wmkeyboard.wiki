@@ -58,10 +58,13 @@ Copy `cipher.wmplugin` to your phone. Open it from a file manager. Confirm the
 install. Then open the **Plugins** tool on the keyboard and tap Cipher Tool.
 Your greeting appears.
 
-:::tip[Keep the file manager open]
+<details>
+<summary><b>Keep the file manager open</b></summary>
+
 You will replace the ZIP and reinstall it as you go. Each round takes about ten
 seconds.
-:::
+
+</details>
 
 ## How a plugin actually works
 
@@ -245,7 +248,9 @@ list and read the last 40 lines there:
 If the script fails, the panel shows the error and the plugin stays loaded. Fix
 the script. Rebuild the ZIP. Reinstall it.
 
-:::caution[Two limits worth knowing before you hit them]
+<details>
+<summary><b>Two limits worth knowing before you hit them</b></summary>
+
 Your code gets 20 million instructions and two seconds per event, and a tighter
 4 million and half a second for each render. An accidental infinite loop is
 stopped and reported rather than left to hang the keyboard.
@@ -258,7 +263,8 @@ happening: turn **Switch off a plugin that hangs** off under
 default. The strikes are still counted and still shown, so you keep the evidence
 and give up only the automatic switch-off. That is the trade you want while you
 are writing plugins, or when a slow device is the real cause.
-:::
+
+</details>
 
 ## Publishing
 

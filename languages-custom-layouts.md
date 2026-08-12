@@ -71,9 +71,12 @@ The exported filename comes from the layout's name (stripped of anything that is
 
 Import is deliberately permissive about almost everything except one thing: the format tag inside the file. Malformed values, missing fields, an oversized row: all of that gets silently fixed by a repair pass, and the fixes are listed in the confirm dialog so you know what changed. Only a file that isn't recognizably a WM Keyboard layout at all gets rejected.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 File type detection reads the file's content, not its extension. If a `.wmlayout.json` actually contains a settings backup (people do rename files), it imports as a backup, not a broken layout.
-:::
+
+</details>
 
 ## Installing community layouts
 

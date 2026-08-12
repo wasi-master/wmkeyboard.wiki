@@ -33,9 +33,12 @@ Language names in the list are shown as `endonym · English`, for example "ব�
 
   
 
-:::tip[Typing a language in Latin letters]
+<details>
+<summary><b>Typing a language in Latin letters</b></summary>
+
 Fourteen languages (including Bangla, Hindi, Arabic, and Russian) have a separate Romanized entry in the catalogue: Banglish, Hinglish, Arabizi, Translit, and so on. These type on a plain Latin QWERTY layout and draw suggestions from a transliterated word list. Each one is its own selectable language rather than a mode switch on the native-script one. Bangla's own phonetic typing (Avro) is different again, and it's covered on [Bangla](/wasi-master/wmkeyboard/wiki/languages-bengali).
-:::
+
+</details>
 
 ## Each language has its own screen
 
@@ -67,9 +70,12 @@ Two settings on the Languages screen connect your language choices to the rest o
 
   
 
-:::note[Conjunct clusters]
+<details>
+<summary><b>Conjunct clusters</b></summary>
+
 A language on a script that forms conjunct clusters (Bengali, Devanagari, Tamil, Gurmukhi, and several others) gets a **Clusters** group on its own screen. Its **Conjunct-aware backspace** toggle is off by default, and turning it on makes one backspace remove a whole cluster like ক্ষ or क्ष instead of one code point at a time. It's per language, so you can have whole clusters go in one press in Bangla and code points in Hindi.
-:::
+
+</details>
 
 ## What ships
 

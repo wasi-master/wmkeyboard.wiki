@@ -38,9 +38,12 @@ could be configured differently. Each has a test.
 
 Anything a plugin holds, you gave it on purpose. It also has nowhere to send it.
 
-:::note[Data safety]
+<details>
+<summary><b>Data safety</b></summary>
+
 The app collects and shares nothing new because of this feature.
-:::
+
+</details>
 
 ## How it is enforced
 

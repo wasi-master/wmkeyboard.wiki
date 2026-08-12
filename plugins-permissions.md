@@ -26,10 +26,13 @@ local saved = wm.storage.get("items")
   update to your plugin leaves it alone, so a saved list survives a new version.
 - 128 keys, 64 characters per key, 8 KB per value, 64 KB in total.
 
-:::caution[Handle quota errors]
+<details>
+<summary><b>Handle quota errors</b></summary>
+
 `set` returns `nil` and a reason when you are over quota. Say something. Do not
 lose the user's data quietly.
-:::
+
+</details>
 
 Declared permissions are shown to the user *before* they install, on the addon
 page and in the file-import confirmation. There is no runtime prompt. With no
@@ -53,13 +56,16 @@ no API at all:
 | Android permissions | A plugin cannot request any; it does not have that reach. |
 | Background work | No timers. Execution stops when the panel closes. |
 
-:::note[Unknown permissions refuse the install]
+<details>
+<summary><b>Unknown permissions refuse the install</b></summary>
+
 Adding `"permissions": ["network"]` to your manifest enables nothing. It makes
 the app **refuse to install your plugin**, because the app will not install
 something whose capabilities it cannot explain to the user. That refusal is
 deliberate: it is also how an old app version safely declines a plugin built for
 a newer one.
-:::
+
+</details>
 
 ## Getting text without reading it
 

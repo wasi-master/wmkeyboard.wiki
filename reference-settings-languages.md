@@ -35,9 +35,12 @@ Tapping **Add language** opens a full-screen search:
 
 Further down the screen (after Switch order, covered next, if it's showing) sits a **Your layouts** group, listing toggles for your own custom key layouts specifically: layouts you've built or copied on the Key layouts screen, not an edited copy of a shipped layout (those stay attached to their original language instead of appearing twice). On a fresh install this group has no toggles at all, since no custom layouts exist yet. It's left with its two trailing rows: **Key layouts**, which opens **Key layouts**, documented in full on [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/languages-custom-layouts), and a **Download more** row that opens the add-on repositories' layouts. The Key layouts subtitle changes once you've built something: "Make your own key grid, or start from a built-in one" before, "Edit, add and delete layouts" after.
 
-:::note[Two different "Your layouts" groups]
+<details>
+<summary><b>Two different "Your layouts" groups</b></summary>
+
 The Key layouts screen has its own, differently-scoped **Your layouts** section: layouts you've made or edited there, each with its own edit button. This screen's group of the same name is enable/disable toggles only, and only for layouts that don't shadow a built-in or bundled one. Don't conflate the two when cross-referencing.
-:::
+
+</details>
 
 ## Reordering, per-app memory, and the system switcher
 
@@ -77,9 +80,12 @@ Tapping a language (from Your languages or straight after adding one) opens a sc
 
 That's 34 languages in all. The other 318, English among them, already write their numbers `0-9` and have nothing to choose here, so they get no Numerals group. This is not a Latin-script rule: Russian, Greek, Hebrew, Thai and Japanese all sit in that group too.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Older versions listed all six numeral systems for every language, so Bangla could be set to Persian digits. Nobody writes that combination, and the extra buttons were mostly a way to get the keyboard into a state you didn't mean. If you set one of them before the change, the keyboard still types those digits, and the row shows whichever of the two buttons it behaves like until you press one.
-:::
+
+</details>
 
 This only changes which glyphs the number row and keypad draw and (depending on the field) commit; it never touches the layout, script, or dictionary. Where a non-Latin choice actually gets typed into text fields versus kept as ASCII is a separate, global setting: **Layout & size / Numerals**, not per-language.
 

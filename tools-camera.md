@@ -58,9 +58,12 @@ Tapping **Allow camera** starts a small trampoline activity that exists for one 
 
 This same trampoline is shared by the [OCR and QR scanner tools](/wasi-master/wmkeyboard/wiki/tools-scanner): granting camera access from any one of the three covers all three, since they all request the same `android.permission.CAMERA`.
 
-:::note[If you've permanently denied the permission]
+<details>
+<summary><b>If you've permanently denied the permission</b></summary>
+
 Android stops showing its own prompt once you've denied camera access twice ("Don't ask again"). The disclosure still appears if that has happened, with a line saying so, and its button reads **Open system settings** instead of Continue. That takes you to WM Keyboard's permission page, which is the only place left to grant it.
-:::
+
+</details>
 
 On a device with no camera at all, the panel shows "Your device has no camera." in place of the viewfinder. WM Keyboard installs and runs fine either way. Nothing about the app requires a camera.
 

@@ -21,9 +21,12 @@ A swipe only turns into a glide when several things line up at once:
 
 The word list behind a glide is whatever dictionary is active for the language you're typing. That's the bundled one, or a bigger downloaded list if you've installed one under [Dictionaries](/wasi-master/wmkeyboard/wiki/languages-dictionaries), since a larger downloaded list always takes over from the bundled copy. Words you've typed and had WM Keyboard learn are folded in too, and weighted heavily, so a word you've typed even once becomes an easy swipe target next time.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 A letter-area swipe can do something other than glide a word:  lets you set it to **handwrite** instead, drawing letters over the keys for on-device recognition. That's a separate feature with its own page: see [Handwriting](/wasi-master/wmkeyboard/wiki/tools-handwriting-#handwriting-without-opening-the-panel). Glide typing itself, the "Type words" mode, ships in both editions.
-:::
+
+</details>
 
 ## The trail
 
@@ -31,9 +34,12 @@ While you swipe, a comet-style trail follows your finger: thick and opaque at th
 
 Three sliders under the same Gestures group tune it (trail width, how long it lingers, and its opacity). See [Options](#options) for their ranges and defaults.
 
-:::tip
+<details>
+<summary><b>Tip</b></summary>
+
 Power Saving mode drops the trail's opacity to zero to save battery while leaving glide typing itself working: see [Details & edge cases](#details--edge-cases).
-:::
+
+</details>
 
 ## Live preview while you swipe
 

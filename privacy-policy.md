@@ -4,7 +4,9 @@
 (`com.wasimaster.wmkeyboard`) and this documentation site. WM Keyboard is
 written and published by Wasi Master, an individual developer.
 
-:::note[This page covers the full edition]
+<details>
+<summary><b>This page covers the full edition</b></summary>
+
 There are two builds of WM Keyboard and they are not the same app underneath,
 so they get one policy each rather than one policy with a page of footnotes.
 
@@ -18,7 +20,8 @@ If you installed from **F-Droid**, you have the lite edition, which ships none
 of those, and no ML Kit, Play library or Google sign-in code at all. Read
 [Privacy policy (F-Droid edition)](/wasi-master/wmkeyboard/wiki/privacy-policy-fdroid) instead. The app
 tells you which one you have under About: the version line names the edition.
-:::
+
+</details>
 
 The rest of this section explains the same subject in more depth and with
 screenshots. This page is the short, formal version, the one the Play listing

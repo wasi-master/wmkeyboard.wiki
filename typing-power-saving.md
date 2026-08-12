@@ -25,9 +25,12 @@ Two things temper the automatic triggers. **Off while charging** (on by default)
 
   ![The Power saving group: the switch, the automatic trigger picker, and the battery slider.](@assets/screens/typing/power-saving-settings-triggers.webp)
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 This is a one-way follow. Turning on the keyboard's own power saving never touches Android's system Battery Saver setting: only the reverse.
-:::
+
+</details>
 
 The keyboard watches a handful of coarse system broadcasts (battery low, battery okay, charger connected and disconnected, battery-saver mode changed) rather than the noisy per-percent battery broadcast. Toggling the charger or the system's battery saver mid-sentence therefore takes effect immediately. The exact battery percentage is a different matter: it's re-read only each time the keyboard comes back on screen. On **The battery is low** trigger, crossing your threshold while the keyboard is already open doesn't switch power saving on until you switch fields or reopen it.
 

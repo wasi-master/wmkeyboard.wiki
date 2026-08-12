@@ -29,9 +29,12 @@ A word is never a correction target, whatever the confidence factor is set to, i
 
   
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Missing apostrophes ("dont" &rarr; "don't") are fixed by a separate, fixed lookup of common contractions. That lookup runs *before* autocorrect even looks at the word, so it's a known-contraction fix rather than a confidence-scored guess, and it wins whenever both could apply. The list is English, so it only fires while English is the active language. It has its own toggle, "Fix missing apostrophes," in the same settings group. Offensive-word filtering and the suggestion blacklist also keep those words out of the plain suggestion strip, not only out of autocorrect. See [Suggestion blacklist](/wasi-master/wmkeyboard/wiki/smart-blacklist) for the full mechanism.
-:::
+
+</details>
 
 ## Undoing a correction
 

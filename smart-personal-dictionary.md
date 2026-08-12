@@ -57,9 +57,12 @@ Like an add or a remove, the delete bumps the version marker a running keyboard 
 
   
 
-:::caution[This does empty the list on this page]
+<details>
+<summary><b>This does empty the list on this page</b></summary>
+
 The learned-word file this screen deletes *is* your personal dictionary, so this button empties the word list on this page along with everything else. The confirmation dialog says so: a word you add by hand goes into the same list as a word the keyboard picked up. What survives is your snippets and your imported word lists.
-:::
+
+</details>
 
 ## Where it lives, and who else can see it
 

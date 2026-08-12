@@ -33,9 +33,12 @@ A repository is an index over files the app already knows how to read, and nothi
 
 Installing and applying are two separate steps. Downloading an addon only puts the file on your device. It doesn't repaint your keyboard, swap your icon pack, or start a plugin running. For addon types with an obvious "slot" to fill (theme, icon pack, emoji font, key sound, sound pack, layout, plugin), the app asks you afterward whether to switch to what you just installed. Fonts, dictionaries, emoji keyword packs, snippet packs and sticker packs skip that prompt, because installing already is the whole effect: a font waits for you in a picker, and the rest are live the moment they land.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Browsing a repository, or even opening a `wmkeyboard://` link from someone else's page, can never change what your keyboard does on its own. Every install still ends on a screen where you tap Install yourself.
-:::
+
+</details>
 
 ## What a repository can and can't do
 
@@ -74,9 +77,12 @@ For the technical side of writing your own (the manifest schema, hosting require
 
 Plugins have their own subsystem switch, off by default. With it off, no plugin can run, whether you installed it locally or from a repository. Installing a new plugin from a repository is refused outright rather than silently landing disabled. Turn this on before you install your first plugin.
 
-:::caution
+<details>
+<summary><b>Caution</b></summary>
+
 The **Plugins tool** you can add to the toolbar is a separate setting from this switch. It only decides whether a Plugins panel shows up on the toolbar, not whether plugins are allowed to run at all. Turning the subsystem off here doesn't remove the toolbar tool, and adding the toolbar tool doesn't turn plugins on.
-:::
+
+</details>
 
 ## Details & edge cases
 

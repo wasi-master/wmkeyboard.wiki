@@ -36,9 +36,12 @@ Two more emoji-access toggles live on a different screen. See [Details & edge ca
 
 **Press an emoji suggestion** decides what happens when you tap one. **Replace word** swaps the typed word for the emoji entirely, Gboard-style: "birthday" plus a tap on 🎂 leaves just 🎂. **Keep word** adds the emoji after it instead, giving you "birthday 🎂". Long-pressing a suggestion runs whichever of the two this setting didn't pick, so the other behaviour is one hold away rather than a trip back to this screen.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 Typing `:cat:` to search or auto-commit an emoji from the suggestion strip is a separate toggle on the [Typing](/wasi-master/wmkeyboard/wiki/reference-settings-typing) screen, not this one. See [Details & edge cases](#details--edge-cases).
-:::
+
+</details>
 
 ### Skin tone
 

@@ -28,9 +28,12 @@ The keyboard only asks for calendar access the first time you tap **Allow** in t
 
 Access is read-only in both directions. The tool only ever issues a read query against the calendar provider, and it has no code path that inserts, edits or deletes anything on your calendar.
 
-:::note[Not available before you unlock]
+<details>
+<summary><b>Not available before you unlock</b></summary>
+
 Calendar is left out of the keyboard's direct-boot-safe tool set. It has to query a content provider that isn't available before your first unlock after a restart. Open the toolbox on a still-locked device and Calendar isn't listed there at all, so there's no broken panel to walk into. The arithmetic and sensor tools (the calculator, the unit converter, the compass, the level, the moon phase) are still there, but anything that reads the calendar provider is not.
-:::
+
+</details>
 
 ## Options
 

@@ -54,11 +54,14 @@ Only four of these seven routes have a home-screen shortcut. **Typing**,
 app links to them today: reaching them means constructing the explicit intent
 yourself, as above.
 
-:::note[Not reachable from the web]
+<details>
+<summary><b>Not reachable from the web</b></summary>
+
 Settings links only work as the explicit intent inside a launcher shortcut:
 the manifest declares no browsable filter for `wmkeyboard://settings/*`, so a
 link on a website or in a chat app can't open a settings screen this way.
-:::
+
+</details>
 
 ## Opening addon links
 
@@ -88,12 +91,15 @@ Keyboard. If the app is already open, a second link is delivered to the
 running instance instead of stacking a second copy. Following the same link
 twice, or the same link the app already handled, is harmless.
 
-:::note[Links open, they don't install]
+<details>
+<summary><b>Links open, they don't install</b></summary>
+
 A link only ever navigates. It never adds a repository and never installs an
 addon by itself: you still tap **Add**, and then **Install**, on the screen
 it lands you on. See [Installing addons](/wasi-master/wmkeyboard/wiki/addons-installing) for what
 happens after that.
-:::
+
+</details>
 
 ## Opening files WM Keyboard made
 

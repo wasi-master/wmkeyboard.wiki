@@ -32,11 +32,14 @@ Contacts access is different, because the Settings app asks for it rather than a
 
 The one case where nothing happens when you tap **Allow**, or turn one of these toggles on, is a permanently denied permission. Android stops showing its own prompt once you've denied a permission twice ("Don't ask again"). The fix is then the same regardless of how the permission was first requested. Grant it from your device's own app settings, outside the keyboard.
 
-:::tip[Recovering a permanently denied permission]
+<details>
+<summary><b>Recovering a permanently denied permission</b></summary>
+
 Open your device's Settings → Apps → WM Keyboard → Permissions. Turn on the one that's missing: Camera, Microphone, or Contacts. For Camera, Microphone, and Calendar, that's the whole fix. The tool's panel rechecks the grant as soon as it regains focus, so you don't need to restart the keyboard or reopen the panel. Switch back to whatever you were typing in.
 
 Contacts is the one exception, because its toggle only checks permission at the moment you tap it. Go back to **Suggest contact names** or **Suggest contact emails** under **Typing / Suggestions** and turn it on again. It succeeds silently this time, with no prompt.
-:::
+
+</details>
 
 Granting Camera access from the Camera tool also covers [text scan and the QR scanner](/wasi-master/wmkeyboard/wiki/tools-scanner), since those two ask for the same permission. The document scanner is the odd one out: it hands the job to Google's own scanning activity, which asks for whatever it needs on its own account, so WM Keyboard's camera grant has nothing to do with it.
 
@@ -98,9 +101,12 @@ A couple of things worth knowing beyond that quick answer:
 - Diagnostics behaves identically on Full and Lite editions: nothing about the report builder, crash list, or logs is edition-gated.
 - The app log and crash file are two different stores for a reason: the in-memory log is cheap enough to always be on (no switch to remember to flip before reproducing a bug), while the crash file is the one thing written to disk, because the in-memory log dies along with the process that crashed.
 
-:::danger[Clearing app storage is destructive]
+<details>
+<summary><b>Clearing app storage is destructive</b></summary>
+
 Clearing storage from Android's own app settings wipes downloaded dictionaries, addons, and themes, along with learned words and everything else covered in [Your data on device](/wasi-master/wmkeyboard/wiki/privacy-data). There's no undo. Treat it as a last resort rather than a routine fix. Android's own settings screen does it, not WM Keyboard.
-:::
+
+</details>
 
 ## Related pages
 

@@ -153,13 +153,16 @@ to run for you:
 See [Testing](/wasi-master/wmkeyboard/wiki/development-testing) for what that second task covers and
 where its tests live.
 
-:::note
+<details>
+<summary><b>Note</b></summary>
+
 GitHub Actions runs the unit tests, a full and lite debug assemble, the
 advisory evals and a docs link-check on every pull request
 (`.github/workflows/ci.yml`). `staticAnalysis` is not in CI, and there's no
 pull request template or `CODEOWNERS` file, so the static-analysis half of the
 checklist above is still a recommendation rather than a gate.
-:::
+
+</details>
 
 Issues and pull requests belong on
 [github.com/wasi-master/wmkeyboard](https://github.com/wasi-master/wmkeyboard),
