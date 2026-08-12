@@ -21,7 +21,7 @@ The panel's second column holds Select all, Copy, and Paste. There's no Cut butt
 - **Copy** copies the current selection and turns selection mode back off.
 - **Paste** inserts the clipboard content at the cursor (replacing any selection) and doesn't touch selection mode either way.
 
-Copy and paste run through the target field's own handling, the same as if you'd triggered them from that app's text-selection menu. What exactly gets copied, and whether a "Copied" system toast appears, therefore follows the app you're typing into. WM Keyboard can add its own **"Copied"** confirmation on top, off by default, under **Tools / Clipboard / History** (see [Clipboard manager](/wasi-master/wmkeyboard/wiki/Clipboard-manager)).
+Copy and paste run through the target field's own handling, the same as if you'd triggered them from that app's text-selection menu. What exactly gets copied, and whether a "Copied" system toast appears, therefore follows the app you're typing into. WM Keyboard can add its own **"Copied"** confirmation on top, off by default, under **Clipboard / History** (see [Clipboard manager](/wasi-master/wmkeyboard/wiki/Clipboard-manager)).
 
 Pasting into a password field clears the system clipboard afterward by default, so a copied password doesn't linger (also configured on the [Clipboard manager](/wasi-master/wmkeyboard/wiki/Clipboard-manager) page, not here).
 

@@ -138,7 +138,7 @@ reads as generated rather than typed, meaning a short one-time-code shape or
 a longer mix of cases, digits and symbols. A code quoted inside a message,
 or a copied link, is left alone.
 
-**Tools / Clipboard / Sensitive clips** decides what
+**Clipboard / Sensitive clips** decides what
 happens to a flagged clip: keep it like any other, hide it and delete it
 quickly (the default), or never save it at all. A hidden clip renders as a row
 of dots behind a lock icon, with a character count under them. Tap it and
@@ -157,7 +157,7 @@ clipboard behind it. Nothing is left sitting there for every other app on
 the device to read. This only fires for pastes the keyboard itself makes, so
 a paste through the field's own long-press menu isn't covered. It's
 controlled by **Forget after you paste a password**, on by default, under
-**Tools / Clipboard / History**. That switch sits with
+**Clipboard / History**. That switch sits with
 the rest of clipboard history rather than beside the sensitive-clip options
 below.
 
@@ -220,7 +220,7 @@ incognito or secure fields at all.
 - **Follow private browsing** is the same setting as above, shown again here
   because this is also where you'd look for it.
 
-**Tools / Clipboard / Passwords and codes**
+**Clipboard / Passwords and codes**
 
 - **Sensitive clips** (default **Hide it and delete it quickly**). The other
   options are "Keep it like any other clip" and "Never save it".
@@ -231,7 +231,7 @@ incognito or secure fields at all.
   to 120). Only shown while Sensitive clips is "Hide it and delete it
   quickly". Independent of the ordinary clipboard history expiry.
 
-**Tools / Clipboard / History**
+**Clipboard / History**
 
 - **Forget after you paste a password** (default **on**). Deletes a clip from
   history and from the system clipboard the moment it's pasted into a
