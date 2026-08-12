@@ -21,7 +21,7 @@ Everything below lives under the app's private storage. No other app can read th
 | Downloaded offline AI and speech models  | `models/`, `whisper/` | You download these yourself |
 | The addon repositories you added, and a record of what you installed from them | `addons/` | You add these yourself |
 | Installed addons themselves | wherever that kind of thing normally lives: `fonts/`, `keysounds/`, `iconpacks/`, `plugins/`, `stickers/`, and the settings file for themes and layouts | You install these yourself |
-| Your sticker packs, plus the photos you cut them out of and how you edited each one | `stickers/<pack>/` and `stickers/.originals/` | You add these yourself, from your gallery or from search results |
+| Your sticker packs, plus the photos you cut them out of and how you edited each one | `stickers//` and `stickers/.originals/` | You add these yourself, from your gallery or from search results |
 
 A few things worth knowing about that table:
 

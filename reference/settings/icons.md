@@ -14,8 +14,8 @@ The first group lists **Built-in icons** (always the top row, selected whenever 
 
 Every installed row also carries two trailing buttons the built-in row doesn't have:
 
-- **Export** opens a save dialog and writes that pack out as a `.wmicons` file, named after the pack. You'll see "The app saved `<pack name>`." on success, or "The app could not write that file." if the write fails.
-- **Delete** asks for confirmation first (a "Delete `<pack name>`?" dialog whose body reads "The app deletes its `<N>` icons from your device.") before removing the pack's files and any per-slot override pinned to it.
+- **Export** opens a save dialog and writes that pack out as a `.wmicons` file, named after the pack. You'll see "The app saved ``." on success, or "The app could not write that file." if the write fails.
+- **Delete** asks for confirmation first (a "Delete ``?" dialog whose body reads "The app deletes its `<N>` icons from your device.") before removing the pack's files and any per-slot override pinned to it.
 
   
 
@@ -44,7 +44,7 @@ Below that, the rest of the screen is the 96 replaceable slots, in four groups, 
 | Toolbar | Toolbox, back-to-keys, show-tools, emoji shortcut, close search, incognito badge | 6 |
 | Emoji tabs | Search, recent, most used, and one per emoji category | 13 |
 
-Each row's subtitle names where that icon currently comes from. You get the label of a built-in icon you picked by hand, or "From `<pack name>`" if it's pulling from a pack (per-slot override or the active pack), or "Default" once nothing overrides it. The Tools rows use each tool's own settings-screen name, so a row here and that tool's own icon setting always agree on what it's called.
+Each row's subtitle names where that icon currently comes from. You get the label of a built-in icon you picked by hand, or "From ``" if it's pulling from a pack (per-slot override or the active pack), or "Default" once nothing overrides it. The Tools rows use each tool's own settings-screen name, so a row here and that tool's own icon setting always agree on what it's called.
 
 ### Replacing one icon
 

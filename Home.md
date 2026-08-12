@@ -1,13 +1,11 @@
-<div class="wm-stats not-content">
 <a href="/languages/overview/"><strong>352</strong> languages</a>
-<a href="/languages/custom-layouts/"><strong>412</strong> layouts</a>
+<a href="/languages/custom-layouts/"><strong>1,274</strong> layouts</a>
 <a href="/languages/dictionaries/"><strong>333</strong> wordlists</a>
 <a href="/tools/overview/"><strong>63</strong> toolbar tools</a>
 <a href="/tools/whisper/"><strong>29</strong> Whisper models</a>
 <a href="/tools/ai/"><strong>8</strong> local LLMs</a>
-</div>
 
-<p class="wm-kicker">The short version</p>
+The short version
 
 ## Why WM Keyboard
 
@@ -46,7 +44,7 @@ Prediction, autocorrect and learning all happen offline. Every tool that touches
 the network says so up front and stays off until you switch it on. Learned words
 can be inspected, exported or cleared at any time.
 
-<p class="wm-kicker">Pick a door</p>
+Pick a door
 
 ## Jump in
 
@@ -59,12 +57,9 @@ can be inspected, exported or cleared at any time.
 [Privacy at a glance](/privacy/overview/) - What stays on device, what the network is used for, and how to turn it off.
 [Every setting, explained](/reference/settings/) - The reference section documents every screen, toggle and slider.
 
-<div class="wm-cta not-content">
-<p class="wm-cta-kicker">Free and open source</p>
-<h2>Get WM Keyboard</h2>
-<p>No ads, no tracking, MIT licensed. Grab the APK and make it yours.</p>
-<div class="wm-cta-actions">
+Free and open source
+## Get WM Keyboard
+No ads, no tracking, MIT licensed. Grab the APK and make it yours.
+
 [Install guide](/start/installation/)
 [Latest release](https://github.com/wasi-master/wmkeyboard/releases)
-</div>
-</div>

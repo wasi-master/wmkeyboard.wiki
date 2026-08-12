@@ -352,8 +352,8 @@ colours, exactly like a built-in icon. An SVG that sets real colours keeps them
 and stops following the theme. Prefer the first unless the pack is deliberately
 a colour set.
 
-**Supported SVG.** `<path>`, `<rect>`, `<circle>`, `<ellipse>`, `<line>`,
-`<polyline>`, `<polygon>`, `<g transform>` (translate/scale/rotate/matrix/skew),
+**Supported SVG.** ``, `<rect>`, `<circle>`, `<ellipse>`, `<line>`,
+``, ``, `<g transform>` (translate/scale/rotate/matrix/skew),
 presentation attributes and inline `style`, and `#rgb`/`#rrggbb`/`#rrggbbaa`/
 `rgb()`/named colours. Text, embedded images, `<use>`, gradients, filters, masks
 and CSS `<style>` blocks are skipped. An icon that leans on them renders as

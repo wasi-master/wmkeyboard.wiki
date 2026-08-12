@@ -18,7 +18,7 @@ If the field can't take images at all, the tool doesn't download first and fail 
 
 Long-pressing a Klipy or GIPHY result opens a menu with three kinds of row:
 
-- **Save to a pack**, shown as "Save to a new pack" if you have none yet, or "Save to `<pack name>`" for each pack you've made. This is the only save path. There's no way to pull a sticker back out of a chat someone sent you, only to keep one you were about to send yourself.
+- **Save to a pack**, shown as "Save to a new pack" if you have none yet, or "Save to ``" for each pack you've made. This is the only save path. There's no way to pull a sticker back out of a chat someone sent you, only to keep one you were about to send yourself.
 - **Copy** puts the sticker on the system clipboard instead of into the field, to paste wherever you like.
 - **Report** opens a mail draft to the maintainer naming the provider, your search term, and the sticker's id and URL, with room at the top to say what's wrong with it. Nothing leaves the device on its own. The draft sits in your mail app for you to read, edit, or drop. Klipy and GIPHY search their own catalogues, so results arrive unvetted, and this is where a bad one goes. [GIFs](/emoji/gifs/) have the same menu, minus the save rows.
 
