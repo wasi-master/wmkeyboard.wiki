@@ -2,7 +2,7 @@ WM Keyboard looks like a normal keyboard until you need more. Then a toolbar, a 
 
 ## The anatomy
 
-  {/* shot: tour/anatomy-default */}
+  
 
 The keyboard is built from a small set of stacked bars, plus the key area itself:
 
@@ -15,7 +15,7 @@ Don't confuse this opt-in symbol *row* with the `?123` key, which cycles the who
 
 ## Using the toolbar
 
-  {/* shot: tour/toolbar-pinned */}
+  
 
 Reading left to right, the toolbar has:
 
@@ -27,7 +27,7 @@ Out of the box a phone pins three tools: **Emoji**, **Clipboard**, and **Setting
 
 Everything else (GIFs, translation, the calculator, sensors, scanners, and dozens more) lives one tap away in the Toolbox grid, four columns wide and ordered roughly by how often people reach for each tool. The Toolbox's first-run hint explains the gesture. Hold a tool in the grid and drag it onto the toolbar to pin it. Drag a tool inside the grid to reorder it. Drag a pinned tool back down into the grid to unpin it.
 
-  {/* shot: tour/toolbox-grid */}
+  
 
 During onboarding you can widen this from a "Recommended" starter set to everything. That only changes which tools are *available* in the Toolbox. It adds nothing to the pinned bar. To keep more tools within one tap, drag them up yourself. See [Tools overview](/tools/overview/) for what each one does, and **Tools** to manage the enabled set later.
 
@@ -37,7 +37,7 @@ Tap a tool and the key area almost always becomes that tool's panel. The keyboar
 
 ## Long-press for more
 
-  {/* shot: tour/long-press-alternates */}
+  
 
 Long-press is the keyboard's "there's more here" gesture in a few different places:
 

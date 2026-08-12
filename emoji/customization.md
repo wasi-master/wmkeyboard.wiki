@@ -70,7 +70,7 @@ The chip doesn't vanish at the space, which is exactly when you'd reach for it. 
 - the `:shortcode:` names, which mostly earn their place on two-word matches nothing else can reach. "Alarm clock" offers ⏰, "crossed fingers" offers 🤞. Two-letter codes are left out on purpose, because `:it:` and `:us:` are flags, and firing them at anyone typing "it" or "us" is the wrong-emoji case this whole feature avoids;
 - exact keyword hits from the emoji catalog, in whatever languages you have keyword packs for.
 
-  {/* shot: emoji/word-suggestions */}
+  
 
 **Press an emoji suggestion**, the row under the switch, decides what happens when you tap one:
 
@@ -89,7 +89,7 @@ Typing a `:` isn't part of the suggestions setting above. It has its own toggle,
 
 With this on (the default), typing a colon at a word boundary turns the whole suggestion strip into an emoji search: `:cat` offers 🐱 and friends, replacing ordinary word suggestions entirely while the search is active. Backspacing over the colon returns to normal suggestions.
 
-  {/* shot: emoji/inline-colon-search */}
+  
 
 The same toggle also covers exact shortcode names. If you type the *closing* colon and the text between the two colons is an exact match (`:tada:`, `:thumbsup:`), the whole thing is replaced with the emoji immediately, with no tap needed. A name that's only a partial or unknown match is left as ordinary typed text. An unrecognized shortcode is never quietly eaten.
 
@@ -103,7 +103,7 @@ A row of your own emoji, similar to Gboard's, that sits between the toolbar and 
 - **Button**: adds a toggle to the toolbar strip that swaps it for the emoji row on tap.
 - **Own row**: keeps the emoji row permanently visible above the keys.
 
-  {/* shot: emoji/emoji-row-own */}
+  
 
 Once the row is showing (anything other than Off), three more settings appear:
 

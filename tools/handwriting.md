@@ -1,6 +1,6 @@
 Handwriting turns a full-width canvas into a keyboard. Write a letter or a word with a finger or a stylus, and the keyboard recognizes it on-device and drops it into your text. : it runs on Google ML Kit's digital ink models, which only ship in the full build.
 
-  {/* shot: tools/handwriting-panel-writing */}
+  
 
 ## Opening the panel
 

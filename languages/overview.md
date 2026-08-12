@@ -1,6 +1,6 @@
 WM Keyboard's language catalogue holds 352 entries. Alongside the languages you'd expect are InScript variants, minority Cyrillic alphabets, and a dozen constructed languages. Every one you enable becomes a full input mode with its own layout, dictionary, and settings, and you move between them without leaving the keyboard.
 
-  {/* shot: languages/list-overview */}
+  
 
 ## Suggested languages
 
@@ -29,7 +29,7 @@ Removing a language asks the mirror question when it has files on disk: delete i
 
 Language names in the list are shown as `endonym · English`, for example "বাংলা · Bangla" or "Русский · Russian". The native name comes first and the English name after it, so you can find a language whether or not you can already read its script. English itself is just "English", since repeating it would say nothing.
 
-  {/* shot: languages/add-language-search */}
+  
 
 :::tip[Typing a language in Latin letters]
 Fourteen languages (including Bangla, Hindi, Arabic, and Russian) have a separate Romanized entry in the catalogue: Banglish, Hinglish, Arabizi, Translit, and so on. These type on a plain Latin QWERTY layout and draw suggestions from a transliterated word list. Each one is its own selectable language rather than a mode switch on the native-script one. Bangla's own phonetic typing (Avro) is different again, and it's covered on [Bangla](/languages/bengali/).
@@ -47,7 +47,7 @@ Tap any enabled language to reach its screen. **Layouts**, **Dictionary** and **
 
 Three more groups turn up on the languages that have them: **Clusters** on a conjunct script (see the note below), **Spellings** on Bangla, whose "Use known spellings" switch turns "tmr" into তোমার and "table" into টেবিল, and **Style** on the Fancy Text entry, which is where its 22 styles are listed.
 
-  {/* shot: languages/language-detail-screen */}
+  
 
 A **Remove** button sits at the bottom once you have more than one language enabled. Removing a language turns off every layout that belongs to it.
 
@@ -63,7 +63,7 @@ Two settings on the Languages screen connect your language choices to the rest o
 
 **List languages in the Android switcher**, under System language switcher, is off by default. Turn it on and every enabled layout is registered as an Android input-method subtype, so the system's "Choose input method" sheet lists each one and can switch directly to it. It starts off because that sheet draws a subtype's label in the same slot where it draws the name of a keyboard with no subtypes, so a single language name sitting there just reads as the keyboard's name. Left off, switching stays entirely inside the keyboard and Android sees no subtypes at all. Turn it on and a second toggle appears: **Show app name first**, off by default, which puts "WM Keyboard" ahead of the language in the switcher's label instead of after it.
 
-  {/* shot: languages/list-per-app-and-switcher */}
+  
 
 :::note[Conjunct clusters]
 A language on a script that forms conjunct clusters (Bengali, Devanagari, Tamil, Gurmukhi, and several others) gets a **Clusters** group on its own screen. Its **Conjunct-aware backspace** toggle is off by default, and turning it on makes one backspace remove a whole cluster like ক্ষ or क्ष instead of one code point at a time. It's per language, so you can have whole clusters go in one press in Bangla and code points in Hindi.
@@ -112,11 +112,10 @@ Everything on this page is reachable from the app's **Languages** screen, and th
 
 ## Every language
 
-All {languages.length} registered languages. Filter by name, id or script;
+All 352 registered languages. Filter by name, id or script;
 click a heading to sort.
 
  [l.id, l.name, l.english, l.script])}
-	placeholder="Filter 352 languages…"
-	caption="Generated from the app's language registry."
+placeholder="Filter 352 languages…"
+caption="Generated from the app's language registry."
 />
-{/* keep it */}

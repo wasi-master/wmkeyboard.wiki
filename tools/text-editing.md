@@ -1,6 +1,6 @@
 Fixing a typo three lines up, selecting a whole paragraph, or nudging the cursor one character at a time is fiddly on a touchscreen with no physical arrow keys. WM Keyboard adds a dedicated text-editing panel, a set of one-tap cursor tools for the toolbar, and one-tap undo/redo. Together they stand in for the arrow keys and Ctrl-shortcuts a hardware keyboard would give you.
 
-  {/* shot: tools/text-edit-panel */}
+  
 
 ## Moving and selecting text
 
@@ -54,7 +54,7 @@ This isn't a typing history WM Keyboard keeps of its own. It has no way to reach
 
 **Numpad** opens a dedicated 4×4 number pad over whatever field you're in. Don't confuse it with the keyboard switching to a numeric layout on its own, which happens in a field already typed as a phone or number field. Numpad is a panel you open by hand, and it works over any field, numeric or not.
 
-  {/* shot: tools/numpad-panel */}
+  
 
 It comes in two layouts, switched under [Options](#options):
 

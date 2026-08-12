@@ -1,6 +1,6 @@
 Autocorrect fixes typos as you finish typing a word, but only when one candidate is clearly the right fix. A fat-fingered slip that's obviously "world" gets corrected. A word that sits genuinely between two real words is left alone for the suggestion strip to offer instead. This page is about that confidence gate, and about everything built around it: reverting a correction, the words autocorrect never touches, and the auto-space rules that ride along with it.
 
-  {/* shot: smart/autocorrect-confidence-fix */}
+  
 
 ## How a correction is chosen
 
@@ -25,7 +25,7 @@ A word is never a correction target, whatever the confidence factor is set to, i
 - **The active language isn't English and has no bundled dictionary of its own.** The bundled English dictionary feeds autocorrect only while your active language is English, or has English configured as a secondary language. Type in French, German, or another language and corrections come from that language's own dictionary and whatever you've personally taught the keyboard.
 - **The field is a password field, or any structured field**: email, web address, number pad, phone pad. Autocorrect, like the rest of typing intelligence, is off in all of them.
 
-  {/* shot: smart/autocorrect-skip-allcaps */}
+  
 
 :::note
 Missing apostrophes ("dont" &rarr; "don't") are fixed by a separate, fixed lookup of common contractions. That lookup runs *before* autocorrect even looks at the word, so it's a known-contraction fix rather than a confidence-scored guess, and it wins whenever both could apply. The list is English, so it only fires while English is the active language. It has its own toggle, "Fix missing apostrophes," in the same settings group. Offensive-word filtering and the suggestion blacklist also keep those words out of the plain suggestion strip, not only out of autocorrect. See [Suggestion blacklist](/smart/blacklist/) for the full mechanism.
@@ -35,7 +35,7 @@ Missing apostrophes ("dont" &rarr; "don't") are fixed by a separate, fixed looku
 
 <KeyCap>⌫</KeyCap> right after an autocorrected word undoes it, as long as nothing else has touched the text since. The cursor has to be sitting exactly where the correction left it, and the text right before it has to still read as the corrected word plus a space. Backspace then deletes both and retypes what you originally typed instead. Move the cursor, tap elsewhere, or keep typing first and the undo is gone. Only the immediate next backspace can trigger it.
 
-  {/* shot: smart/autocorrect-backspace-undo */}
+  
 
 Reverting a correction also teaches the original word to your personal dictionary with a strong boost. Deleting a fix is the clearest possible signal that you meant what you typed, so the same word won't be "corrected" again next time. This follow-on teaching only happens if [learning from typing](/smart/personal-dictionary/) is on, which it is by default. It's skipped in [incognito mode](/privacy/incognito/) (when incognito is set to pause learning) and in a secure field.
 

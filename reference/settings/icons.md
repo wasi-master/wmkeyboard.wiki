@@ -1,6 +1,6 @@
 The Icons screen lists every glyph the keyboard draws, grouped by where it appears, with the active pack's controls above the list. This page walks the screen top to bottom. For why you'd swap icons and how to build a pack of your own, see [Icon packs](/themes/icon-packs/) instead.
 
-  {/* shot: reference/settings/icons-overview */}
+  
 
 ## Options
 
@@ -17,7 +17,7 @@ Every installed row also carries two trailing buttons the built-in row doesn't h
 - **Export** opens a save dialog and writes that pack out as a `.wmicons` file, named after the pack. You'll see "The app saved `<pack name>`." on success, or "The app could not write that file." if the write fails.
 - **Delete** asks for confirmation first (a "Delete `<pack name>`?" dialog whose body reads "The app deletes its `<N>` icons from your device.") before removing the pack's files and any per-slot override pinned to it.
 
-  {/* shot: reference/settings/icons-delete-confirm */}
+  
 
 ### Download, import and reset
 
@@ -50,7 +50,7 @@ Each row's subtitle names where that icon currently comes from. You get the labe
 
 Tapping any slot row opens its picker: a search field (placeholder "Search Material Symbols") over a grid of the 181 built-in icons, filtered live as you type. Tapping one sets that slot immediately and closes the dialog.
 
-  {/* shot: reference/settings/icons-slot-picker */}
+  
 
 Below the grid, **Use my own SVG…** opens a file picker restricted to SVG-ish MIME types. A file that parses and fits under 256 KB goes into the reserved **My icons** pack, and the slot is pinned to it: "The app set a custom icon for `<slot>`." A file that doesn't gets "The app cannot use that file as an icon. The file must be an SVG smaller than 256 KB."
 

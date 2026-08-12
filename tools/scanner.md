@@ -1,6 +1,6 @@
 Three camera-driven tools live under one Scanners group. **Text scan (OCR)** reads printed words into your field. **QR and barcode scanner** decodes a code and inserts or opens its value. **Document scanner** captures a paper document as a cropped, cleaned-up image. : all three run on Google ML Kit and only ship in the full build.
 
-  {/* shot: tools/ocr-viewfinder */}
+  
 
 ## Scanning text (OCR)
 
@@ -8,7 +8,7 @@ Open **Text scan (OCR)** from the toolbar or toolbox to replace the keyboard wit
 
 After a capture, the recognized words appear as tappable chips grouped by line:
 
-  {/* shot: tools/ocr-result-chips */}
+  
 
 - With **Start with everything selected** on (the default), every word starts selected and tapping a chip deselects it, so you can trim the capture down to what you need. Turn it off and chips start empty, so you tap to pick words one at a time instead.
 - **Copy** and **Insert** act on whatever's currently selected.
@@ -20,7 +20,7 @@ If your device has no camera, the panel shows a message instead of a blank viewf
 
 **QR and barcode scanner** is also full-bleed and decodes continuously as you point the camera, with no shutter tap needed. It reads QR codes plus the common barcode formats: Aztec, Codabar, Code 39/93/128, Data Matrix, EAN-8/13, ITF, PDF417, and UPC-A/E, labeled by format in the result.
 
-  {/* shot: tools/qr-scan-live */}
+  
 
 The first code it decodes freezes into a result card with **Scan again**, **Copy** and **Insert**. If the decoded value is a plain URL (`https://…`, `http://…`, or `www.…`), an **Open** button appears above that row. Anything else is text only, so a scanned value like a Wi-Fi network payload inserts as raw text rather than turning into a connect action. Pinch to zoom while scanning, and a small pill reads out the zoom ("1.2x" style) above roughly 1.05x. One particular link gets a little extra recognition on the result card, over on [Easter eggs](/reference/easter-eggs/#scan-the-inevitable-qr-code).
 
@@ -50,7 +50,7 @@ Decoding for both OCR and the QR/barcode scanner runs entirely on-device with ML
 
 **Document scanner** hands the whole flow to Google's own scanner UI: edge detection, cropping, and cleanup happen there, outside the keyboard, since an IME can't host that kind of full-screen flow itself. Gallery import is allowed alongside the camera, and pages come back as JPEGs.
 
-  {/* shot: tools/doc-scan-capture */}
+  
 
 Once you're back in your app, each captured page is inserted exactly like a Camera-tool photo, sent to the field one page at a time. If Google Play services or the scanner module isn't available on your device, you get a toast saying so instead of a crash.
 

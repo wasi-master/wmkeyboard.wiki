@@ -28,7 +28,7 @@ The Accessibility screen collects every vision, motion, screen-reader, and touch
 
 **Text size** scales only the labels drawn on the keys, from 70% up to 200% of normal. To change the size of the keys themselves, use [Size, position & one-handed use](/typing/size-position/). The two are easy to confuse, and they live on different screens.
 
-  {/* shot: reference/settings/accessibility-color-vision-picker */}
+  
 
 ### Motion
 
@@ -64,7 +64,7 @@ Setting TalkBack support to **Gestures** reveals the **Keyboard gestures service
 
 Tap the row and a disclosure appears first, explaining what the service reads (nothing) and what it does. Continue from there and the app opens Android's Accessibility settings. Without the service granted, Gestures mode falls back to behaving like Explore.
 
-  {/* shot: reference/settings/accessibility-screen-reader-group */}
+  
 
 ### Touch
 
@@ -81,7 +81,7 @@ Tap the row and a disclosure appears first, explaining what the service reads (n
 
 **Key size & spacing** and **Haptics & sound** are plain navigation rows, not settings stored on this screen. They open [Layout & size](/reference/settings/layout/) and [Key press](/reference/settings/keypress/) respectively.
 
-  {/* shot: reference/settings/accessibility-touch-group */}
+  
 
 ## Details & edge cases
 

@@ -1,6 +1,6 @@
 Bangla is one of only two languages that ship a dictionary and emoji keywords inside the app itself. English is the other, and Bangla is the only one of the two with a purpose-built phonetic engine on top. It ships three layouts: Avro phonetic, Probhat, and Jatiya. Adding Bangla turns on Avro, and the other two are a tap away on its own screen. A phone whose Android language list already includes Bangla gets it enabled from the first run. Type romanized Bangla and the keyboard converts it to script as you go, or pick one of the two fixed keyboards if you'd rather type the script directly.
 
-  {/* shot: languages/avro-lenient-spelling */}
+  
 
 ## Typing phonetically with Avro
 
@@ -65,7 +65,7 @@ Bangla ships three layouts. A fresh install turns on one of them, Avro, and only
 - **প্রভাত (Probhat)**: the fixed Bangla layout popular on Linux, following the standard desktop keymap as shipped by Avro Keyboard and OpenBangla. You type Bengali letters directly, with nothing transliterated.
 - **জাতীয় (National / Jatiya)**: the Bangladesh national standard fixed layout, also following its desktop keymap.
 
-  {/* shot: languages/probhat-key-grid */}
+  
 
 On Probhat, shift mostly gives you the aspirated partner of a consonant (দ→ধ, ট→ঠ, গ→ঘ, ক→খ) but not uniformly. Some shift pairs are vowel-length pairs (ি→ই, ু→উ, ী→ঈ) and a few are unrelated letters that just share a key for space reasons (র→ড়, ন→ণ, স→ষ). The 10th key on the home row carries ে with ো on shift and ৈ/ৌ on long-press. A handful of less common marks (ৎ, ঞ, ঁ, ৃ, ৗ, ঽ) live as long-press alternates on a phonetically related key rather than getting a dedicated slot.
 
@@ -85,7 +85,7 @@ Turning on **Conjunct-aware backspace** changes this: a whole conjunct cluster i
 
 This toggle isn't unique to Bangla. Every language on a cluster-forming script gets its own copy of it, and Devanagari, Tamil, Khmer and others work the same way. It's set per language, so Bangla deleting whole conjuncts doesn't commit you to Hindi doing the same.
 
-  {/* shot: languages/conjunct-backspace-toggle */}
+  
 
 ## Emoji search in Bangla
 
@@ -97,7 +97,7 @@ Bangla is one of the two languages (with English) whose search keywords are bake
 
 Open Bangla's own screen from **Languages** in the app, or search for it from **Add language**:
 
-  {/* shot: languages/bengali-language-screen */}
+  
 
 - **Layouts**: toggle Avro, Probhat, and Jatiya independently. At least one layout has to stay enabled somewhere across your whole keyboard, so you can't switch off the last one from here.
 - **Numerals**: two buttons, **০-৯** and **0-9**, and Bengali digits win by default. Switch to `0-9` if you'd rather see Latin digits on the number row while typing Bangla. Where the digits you pick actually get typed is a separate, global setting under Layout & size → Numerals. It defaults to native digits in text fields only, and plain ASCII in number, phone, date and time fields.

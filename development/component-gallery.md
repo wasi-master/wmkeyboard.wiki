@@ -42,7 +42,7 @@ Client-filterable, sortable table for big datasets. It's live on the
 generated from the app's registries by `docs/scripts/extract_data.py`:
 
  [l.id, l.name, l.script])}
-	placeholder="Filter (first 40 languages shown here)…"
+placeholder="Filter (first 40 languages shown here)…"
 />
 
 ## GestureDemo

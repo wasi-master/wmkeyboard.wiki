@@ -1,6 +1,6 @@
 The Camera tool swaps the key rows for a live viewfinder, so you can snap a photo and send it into whatever you're typing in without ever leaving the keyboard. : it's built on plain CameraX, not ML Kit, so it ships in both editions.
 
-  {/* shot: tools/camera-viewfinder */}
+  
 
 ## Taking a photo
 
@@ -25,7 +25,7 @@ The capture itself stays modest. Photos are capped at the longest edge **Photo s
 
 ## Confirm, retake, or send
 
-  {/* shot: tools/camera-confirm */}
+  
 
 After the shutter fires, the frozen photo is drawn at the exact spot and size the live preview had it. The confirm screen looks identical to the moment you took the shot, apart from a **Retake** and **Send** button pair underneath.
 
@@ -46,7 +46,7 @@ By default that's the *only* copy that persists anywhere. The private file used 
 
 ## Granting camera access
 
-  {/* shot: tools/camera-permission-gate */}
+  
 
 The first time you open Camera, you'll likely see a short message instead of a live feed:
 

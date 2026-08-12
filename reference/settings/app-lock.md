@@ -2,7 +2,7 @@ The Fingerprint lock puts a system fingerprint prompt in front of the settings s
 
 This page is the field reference. For what the keyboard stores and where, see [Your data on device](/privacy/data/).
 
-  {/* shot: reference/settings/app-lock-screen */}
+  
 
 ## What the lock does and does not do
 

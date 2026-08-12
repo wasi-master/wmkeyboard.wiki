@@ -1,6 +1,6 @@
 Fancy Text isn't a language. It's 22 Unicode "font" styles on a single keyboard. Add it once, pick a style from the strip above the keys, and every letter key immediately shows the styled glyph. What you type is already 𝓯𝓪𝓷𝓬𝔂: there's no separate conversion step afterward.
 
-  {/* shot: languages/fancy-text-bold-field */}
+  
 
 ## Turning it on
 

@@ -1,7 +1,5 @@
 This page covers four separate tools, each with its own panel and its own settings screen: **Web search** and **Image search** (both backed by Brave), a three-tab **Wikipedia** reader, and an **English dictionary**. Web search, Image search, and Wikipedia never read what's already in your field. You type a query into the panel's own search bar, and nothing out of the field you're typing in is sent anywhere. Dictionary is the one exception. With its auto-lookup setting on, which is the default, opening the tool reads your current selection or the word at the cursor and looks that up. See [Looking up definitions](#looking-up-definitions) below.
 
-{/* shot: tools/web-search-results */}
-
 ## Web and image search
 
 Open **Web search** or **Image search** from the toolbar, or from the toolbox if you haven't pinned them. Neither is pinned by default. On a hardware keyboard, double-tap <KeyCap>Ctrl</KeyCap> for the [leader key](/reference/shortcuts/), then press <KeyCap>W</KeyCap> for web search or <KeyCap>I</KeyCap> for image search.
@@ -11,11 +9,7 @@ Both tools run on the Brave Search API. Typing routes into the panel's own heade
 - **Web search**: tap a result to insert its URL at the cursor. A separate open-in-browser icon on each row launches the link in your browser instead, which leaves the keyboard entirely. They're two distinct actions. Each row shows the title, host, and an HTML-stripped snippet.
 - **Image search**: tap a thumbnail to download the full image and insert it directly, on the same `commitContent` path the clipboard and GIF tools use. Long-press a thumbnail to insert its URL as plain text instead. The grid dedupes results by image URL before drawing them, since Brave can return the same full-size image for more than one widely-reposted result.
 
-{/* shot: tools/image-search-grid */}
-
 Without a usable key, neither tool appears on the keyboard at all. There's no button that opens a panel with nothing behind it. With no key the two tools are off the toolbar, out of the toolbox, and out of the smart chips, and a hardware shortcut bound to either one does nothing. On the **Tools** screen they're still listed, with their switch greyed out and "Needs an API key. Press this row to add one." in place of the usual description. Paste a key on that screen and both come straight back.
-
-{/* shot: tools/search-needs-key */}
 
 ### Options
 
@@ -35,8 +29,6 @@ The settings page's own caption: "Web and image search share everything here. Th
 ## Reading Wikipedia
 
 Open **Wikipedia** from the toolbar, or the toolbox if you haven't pinned it. It isn't pinned by default either. Unlike the other three tools on this page, Wikipedia has no [leader-key](/reference/shortcuts/) letter of its own out of the box. From a hardware keyboard the toolbox shortcut is the way in: double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>T</KeyCap>. You can also rebind a letter to it yourself. Search in the panel's header bar. Results list article titles with short descriptions, and tapping one opens the article.
-
-{/* shot: tools/wikipedia-article */}
 
 An open article has three tabs:
 
@@ -61,8 +53,6 @@ The settings page's caption: "The searches and the article text come from the fr
 ## Looking up definitions
 
 The dictionary looks up English words with the Free Dictionary API (dictionaryapi.dev). No key, no account. Open **Dictionary** with auto-lookup on, which is the default (see Options below), and it immediately looks up your current selection, or the word touching the cursor if nothing is selected.
-
-{/* shot: tools/dictionary-entry */}
 
 - Auto-lookup only picks up **Latin-script words**. A word holding any character outside that range, Bengali script for instance, is skipped quietly rather than looked up and shown "not found." The word also has to be 40 characters or fewer and hold at least one letter. Surrounding quotes and hyphens are trimmed off first.
 - If there's nothing to look up and no earlier result is still on screen, the tool drops straight into its own search field instead.

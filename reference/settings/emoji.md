@@ -1,6 +1,6 @@
 The Emoji screen collects every setting behind emoji access, suggestions, the panel, and emoji fonts in one place, grouped exactly as they appear on screen. This page is the field reference. For the emoji panel itself, with search, skin tones and favourites, see [Emoji picker & search](/emoji/picker/). For the reasoning behind fonts, keyword packs, suggestions, and the emoji row, see [Emoji customization](/emoji/customization/).
 
-  {/* shot: reference/settings/emoji-overview */}
+  
 
 ## Options
 
@@ -92,7 +92,7 @@ Typing `:cat:` to search or auto-commit an emoji from the suggestion strip is a 
 
 **Emoji keywords** is a navigation row, not a setting stored here: it opens the sub-screen documented below.
 
-  {/* shot: reference/settings/emoji-panel-group */}
+  
 
 ### Emoji row
 
@@ -115,7 +115,7 @@ Until you've used enough emoji to fill the row from your own history, it falls b
 
 When Emoji row is set to **Own row**, a caption on this screen points to **Rows & bars** for where the row sits relative to the toolbar and symbol row; by default it's first, above both.
 
-  {/* shot: reference/settings/emoji-row-group */}
+  
 
 ### Emoji style
 
@@ -144,7 +144,7 @@ While the download runs the button becomes a progress bar, and a failure leaves 
 
 **Hide emoji that your device cannot show** is off by default. It hides an emoji from the panel, search, and suggestions only when *neither* the chosen font *nor* the phone's own system font can draw it. An emoji missing from just the chosen font is drawn quietly in the system font instead, in a different style.
 
-  {/* shot: reference/settings/emoji-style-group */}
+  
 
 Long-pressing any emoji in the panel opens its favourite and skin-tone controls: two-person emoji like 🤝 let you set each person's tone independently.
 
@@ -171,7 +171,7 @@ Below that, one group appears per language you've enabled (plus any language tha
 
 Packs stack on top of the bundled English and Bangla keywords rather than replacing them, and a language can have several at once. The import format is a tab-separated file: one emoji per line, then its comma-separated keywords, and optionally a display name. Lines starting `# ` are ignored. The JSON emoji dictionaries from the [wmkeyboard-data](https://github.com/wasi-master/wmkeyboard-data) repository import as they are, with no conversion needed.
 
-  {/* shot: reference/settings/emoji-keywords-screen */}
+  
 
 The data repository currently covers 125 downloadable language packs: fewer than its raw language count because a handful of codes get remapped or merged with duplicates, and a few packs the source data leaves nearly empty are left out.
 

@@ -1,6 +1,6 @@
 WM Keyboard ships 63 tools (panels, sensors, generators, and one-tap actions), but only a handful sit on the toolbar at once. The rest wait one tap away in the toolbox, and you decide which is which by dragging tools between the two.
 
-  {/* shot: tools/toolbar-and-toolbox */}
+  
 
 ## Pinning and reordering
 
@@ -121,6 +121,3 @@ The leader is one switch in a broader hardware-keyboard group. Arrow-key navigat
 - With paging on, a drag reorders within the page you're holding it over. The pages don't flip under your finger, so moving a tool to another page means dragging it onto the toolbar first, then off again on the page you want. Dragging up onto the toolbar to pin works from any page.
 - The pill layout's arrow follows what the tool actually does, not what kind of tool it is. **Document scanner** gets one because it opens Google's full-screen scanner, and **Settings** gets one because it opens the settings app, even though neither is a keyboard panel.
 - Tool icon colors only apply in the toolbox and the settings list, and only when **Colorful tool icons** is on. With it off, those icons use the theme's plain foreground color, whatever per-tool override you've set.
-
-{/* shot: tools/toolbox-drag-reorder is an anim candidate for a future pass; the still above covers the reduced-motion case. */}
-{/* shot: tools/toolbox-pills (plain and colour-filled, side by side) and tools/toolbox-pages (dots visible) are both pending. */}

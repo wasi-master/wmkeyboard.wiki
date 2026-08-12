@@ -34,7 +34,7 @@ Tapping a `.wmtheme.json` file in a file manager, or choosing "open with" on one
 This file association is matched by filename, since a theme file carries no internal tag to identify it: a `.wmtheme.json` extension is the only signal. If you rename the file and drop that suffix (keeping just `.json`), Android stops offering WM Keyboard as a handler for it. The in-app Import button above isn't affected, since it doesn't check the filename.
 :::
 
-  {/* shot: themes/file-import-confirm */}
+  
 
 ### From an addon repository
 

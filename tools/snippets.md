@@ -1,6 +1,6 @@
 Snippets are reusable pieces of text (a mailing address, a canned reply, a sign-off) that you save once and reuse everywhere you type. Insert one with a tap from the panel, or type its trigger word and let it expand on its own as you finish typing.
 
-  {/* shot: tools/snippets-panel */}
+  
 
 ## Opening the panel
 

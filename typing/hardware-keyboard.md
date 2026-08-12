@@ -1,6 +1,6 @@
 Plug in a Bluetooth or USB keyboard and WM Keyboard keeps running underneath rather than getting out of the way. Autocorrect, suggestions and transliteration all work on physical keystrokes exactly as they do on the soft keys. A leader key opens any tool without your hand leaving the keys.
 
-  {/* shot: typing/hardware-typing-live */}
+  
 
 ## Typing on a physical keyboard
 
@@ -37,7 +37,7 @@ The badges spell their modifier out, `Ctrl+2` and `Shift+Q`, because those are t
 
 **Typing / Physical keyboard / Time to press a key** sets how long they stay up: eight seconds by default, anywhere from one to thirty. Keep it long while you're learning them and short once you aren't. The keyboard does nothing else until the time runs out or you press a key.
 
-  {/* shot: typing/hardware-tool-picker */}
+  
 
 <KeyCap>T</KeyCap> still opens the full toolbox from anywhere, and <KeyCap>?</KeyCap> opens the cheat sheet: a complete legend of every key, including the tools that aren't on screen to wear a badge. While the badges are up, a small `? for all keys` pill in the bottom-right corner points at it. The legend has a close button of its own, so you're never stuck in it without a keyboard.
 
@@ -128,7 +128,7 @@ The grammar strip is navigable too, with one difference. You're usually mid-sent
 
 A few tools work by typing rather than highlighting. The calculator and the unit and currency converters take digits and operators straight from the physical keys (type `2*3` and the display shows `2×3`), and in the calculator <KeyCap>Enter</KeyCap> is the <KeyCap>=</KeyCap> key. The text-editing and numpad panels stay touch-only on purpose, since a physical keyboard already does everything they offer. The compass, level and moon phase have no buttons at all, and the handwriting canvas is for fingers and pens.
 
-  {/* shot: typing/hardware-focus-ring */}
+  
 
 **Typing / Physical keyboard / Esc closes the tool**
 

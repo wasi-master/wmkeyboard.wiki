@@ -1,6 +1,6 @@
 Installing WM Keyboard doesn't make it your keyboard. Android keeps every installed input method switched off until you enable it and then pick it as the active one. The app's Home screen has a card that walks you through both steps, and it disappears the moment you're done.
 
-  {/* shot: start/setup-card-not-enabled */}
+  
 
 ## Using the setup card
 
@@ -50,7 +50,7 @@ The wizard tailors itself to a short quiz on its second page, so not everyone se
 
 11. **Try your keyboard.** A live text field, so the keyboard appears in the theme you just picked. Up to three "try this" prompts come with it, drawn from what you enabled. Type `12*8=` for a smart chip, type `translate` for its hotword chip, or open the toolbox.
 
-  {/* shot: start/wizard-gestures-page */}
+  
 
 ## What the quiz changes
 

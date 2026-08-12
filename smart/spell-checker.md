@@ -1,6 +1,6 @@
 WM Keyboard can also stand in as Android's own spell-check service, the one that draws the red underline in any app's text field, no matter which on-screen keyboard is active at the time.  It's built on Harper, the same offline grammar engine behind the in-keyboard [Grammar check](/smart/grammar/) tool. Turn it on and the same fixes reach every app, not only WM Keyboard's own suggestion strip.
 
-  {/* shot: smart/spell-checker-underline */}
+  
 
 ## Turning it on
 
@@ -12,7 +12,7 @@ Installing WM Keyboard doesn't make it your spell checker. That's a separate, OS
 
 3. Select **WM Keyboard (Harper)**.
 
-  {/* shot: smart/spell-checker-picker */}
+  
 
 WM Keyboard offers one subtype here, **English**, whatever other languages you type in day to day. Harper itself only checks English. Dialect (American, British, Canadian, Australian) isn't a separate subtype on that screen. It follows the same **English dialect** setting the in-keyboard Grammar tool uses, so the underlines you see in other apps match what the panel would have flagged.
 

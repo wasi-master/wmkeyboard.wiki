@@ -1,6 +1,6 @@
 Power saving drops the parts of WM Keyboard that cost the most battery: vibration, key sounds, animations, the glide trail, background network fetches. It goes on with one tap, or by itself once Android's own battery saver kicks in or your battery gets low. It's a view laid over your settings rather than a rewrite of them. Turn it off and everything comes back exactly as you had it, because nothing was ever changed.
 
-  {/* shot: typing/power-saving-toolbar-toggle */}
+  
 
 ## Turning it on
 

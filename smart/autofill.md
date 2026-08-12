@@ -6,7 +6,7 @@ The second is Android System Intelligence, which reads the conversation on scree
 
 They look similar, but the keyboard keeps them well apart. Each lane has its own toggle, its own limit on how many chips it may show, and its own rules about how much of the strip it gets. Wanting saved logins in the strip says nothing about wanting the system to read your messages, and the other way round.
 
-  {/* shot: smart/autofill-chips-strip */}
+  
 
 ## Password manager chips
 
@@ -14,7 +14,7 @@ Focus a login field with a password manager set as your system autofill service,
 
 There's a dismiss button (✕) at the end of the row if you'd rather ignore the chips and type or search normally. Tapping it clears the chips until the next response comes in, which in practice usually means the next field you focus. The strip can show up to six of them at once, sized to match the strip's height, and scrolls horizontally if your manager offers more than fit on screen.
 
-  {/* shot: smart/autofill-dismiss */}
+  
 
 Chips are also cleared automatically the moment you leave the field, so a login suggestion for one app never lingers into the next field you tap, in this app or another one.
 

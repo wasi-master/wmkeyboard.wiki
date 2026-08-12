@@ -1,6 +1,6 @@
 Most languages ship with no word list at all: suggestions come only from what you type. A downloadable dictionary adds instant completions in your chosen size, and protects its own words from autocorrect, entirely offline once it's on the device.
 
-  {/* shot: languages/dictionary-download-row */}
+  
 
 ## What a dictionary changes
 
@@ -49,7 +49,7 @@ Tap **Download** on a wordlist row to start it. Progress shows as an indetermina
 
 Once a dictionary is downloaded, the row's only action is delete. Deleting removes the file for that language. English and Bangla fall back to their built-in list, and every other language falls back to learned words plus any imported custom list.
 
-  {/* shot: languages/dictionary-download-progress */}
+  
 
 You don't need to restart the keyboard for a download to take effect. It goes live the next time you focus a text field after the download finishes.
 
@@ -83,20 +83,19 @@ There's no global dictionary settings screen. Each language's own screen has its
 
 ## Every wordlist
 
-All {wordlists.length} downloadable wordlists. Word counts are the full list;
+All 333 downloadable wordlists. Word counts are the full list;
 the Small/Medium/Large tiers keep the most frequent 50k/150k/300k words, and
 Everything keeps them all.
 
  [
-		w.id,
-		w.name,
-		w.words.toLocaleString('en-US'),
-		`${(w.gzBytes / 1024 / 1024).toFixed(w.gzBytes < 1024 * 1024 ? 2 : 1)} MB`,
-	])}
-	extras={wordlists.map((w) => w.english)}
-	placeholder="Filter 333 wordlists…"
-	caption="Generated from the app's dictionary catalog; sizes are the gzipped downloads."
+w.id,
+w.name,
+w.words.toLocaleString('en-US'),
+`${(w.gzBytes / 1024 / 1024).toFixed(w.gzBytes < 1024 * 1024 ? 2 : 1)} MB`,
+])}
+extras={wordlists.map((w) => w.english)}
+placeholder="Filter 333 wordlists…"
+caption="Generated from the app's dictionary catalog; sizes are the gzipped downloads."
 />
-{/* keep it */}
 
 See also [Languages overview](/languages/overview/) for enabling a language in the first place, and [Emoji customization](/emoji/customization/) for the keyword-pack side of this same pipeline.

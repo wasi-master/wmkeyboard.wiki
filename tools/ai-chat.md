@@ -8,7 +8,7 @@ The keyboard itself never chats. It has no room for a transcript and no reason t
 
 It sits in a group headed **Chat** on the AI tool's settings screen, under the reasoning and panel options. There's a faster way in too: long-press the app icon on your launcher and pick **AI chat**, which lands you on the conversation list without going through Home.
 
-  {/* shot: tools/ai-chat-list */}
+  
 
 The list is your saved conversations, most recently updated first. Each row is the chat's title and how long ago you touched it, with a delete button on the right that asks first and names the chat it's about to remove. **New chat** is both a button at the top of the list and a plus in the top bar.
 
@@ -20,7 +20,7 @@ Titles aren't something you type. The first line of your first message becomes t
 
 A scrolling row of chips above the transcript lists everything you can talk to right now: models you've downloaded on-device first, then every provider you've configured. "Configured" means the thing it needs is filled in. That's an API key for the cloud services, an address for Ollama or LM Studio, and both an address and a model name for **Other service**. With fewer than two to choose from, the row doesn't appear at all.
 
-  {/* shot: tools/ai-chat-conversation */}
+  
 
 Two things worth knowing about that row:
 

@@ -53,7 +53,7 @@ It reaches wider than this word list. Five files are cleared together, because e
 
 Like an add or a remove, the delete bumps the version marker a running keyboard watches, so a session open in another app re-reads your vocabulary from disk instead of saving the old copy back over the wipe. Typing statistics live under their own folder and aren't touched. Clear those from the Statistics screen instead.
 
-  {/* shot: smart/personal-dictionary-clear */}
+  
 
 :::caution[This does empty the list on this page]
 The learned-word file this screen deletes *is* your personal dictionary, so this button empties the word list on this page along with everything else. The confirmation dialog says so: a word you add by hand goes into the same list as a word the keyboard picked up. What survives is your snippets and your imported word lists.
@@ -68,7 +68,7 @@ Your personal dictionary is a single JSON file in the app's private storage, nev
 - **Android's own backup is opt-in.** Turning on "Back up with Android" includes your whole keyboard, learned words included, in Android's standard app-data backup and phone-to-phone transfer.
 - **A manual export leaves it out by default.** The Backup & restore screen's "Dictionary" section covers your personal vocabulary and next-word patterns, and it starts unchecked. A settings file you export and share out of habit carries no typing data along unless you deliberately opt in. Restoring that section does signal a running keyboard to reload, the same as adding or removing a word does.
 
-  {/* shot: smart/personal-dictionary-backup-toggle */}
+  
 
 See [Incognito & secure fields](/privacy/incognito/) for the rest of how incognito and secure fields work, and [Backup & restore](/privacy/backup/) for the full export/restore and Android-backup picture.
 

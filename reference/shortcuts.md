@@ -1,6 +1,6 @@
 This is the flattened, all-in-one-table version of what a physical keyboard can do in WM Keyboard: the leader key that opens tools, every default letter binding, and the keys that drive an open panel. For the walkthrough with explanations of each setting, see [Hardware keyboards](/typing/hardware-keyboard/).
 
-  {/* shot: reference/shortcuts-cheat-sheet */}
+  
 
 ## Opening the tool picker
 

@@ -1,6 +1,6 @@
 The AI tool runs a fixed set of one-tap writing actions against whatever text is in the field you're typing in: rewrite, summarize, translate, and more. Where they run is up to you. Pick a cloud provider with your own API key, a self-hosted Ollama or LM Studio server on your network, or a model that downloads once and answers entirely on the device.
 
-  {/* shot: tools/ai-panel-idle */}
+  
 
 ## Using it
 
@@ -25,7 +25,7 @@ If a model stops mid-answer because it hit the length ceiling, the panel says so
 
 ### Seeing what changed
 
-  {/* shot: tools/ai-result-changes */}
+  
 
 A finished result gets a **Result** / **Changes** pair of chips. Changes compares the answer against the text the action ran on and marks what the model added and what it took out, the way `git diff` does. It's the one thing the plain result can't show you: after a Fix grammar run, the spelling it corrected is simply gone from the screen.
 
@@ -35,7 +35,7 @@ Two cases can't be compared, so they don't offer the chips: **Continue**, which 
 
 The chips are on by default. **Open a result on the changes** (off by default) makes the panel start there instead.
 
-  {/* shot: tools/ai-result-ready */}
+  
 
 ### Reporting a result
 

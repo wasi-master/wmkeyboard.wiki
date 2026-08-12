@@ -3,7 +3,7 @@ a switch that you, or a private-browsing tab, control. Secure fields are
 declared outright by the app you're typing into. They pause different things,
 so it's worth keeping them apart.
 
-  {/* shot: privacy/incognito-toolbar-badge */}
+  
 
 ## Turning incognito on
 
@@ -140,7 +140,7 @@ it pastes straight into the field, the same as any other clip, so there's no
 reveal-in-place. Pinning one overrides all of that, because pinning is an
 explicit "keep this."
 
-  {/* shot: privacy/clipboard-sensitive-masked */}
+  
 
 **Pasting** is the other half, and it ignores the sensitivity detection
 above entirely. Paste anything into a password field (from the clipboard

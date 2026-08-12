@@ -19,10 +19,10 @@ That is a complete plugin, minus its `plugin.json`.
 
 ## Start here
 
-	[Getting started](/plugins/getting-started/) - Build a working cipher tool from an empty folder. Assumes you have never written Lua.
-	[API reference](/plugins/api-reference/) - The manifest, every widget, every event, every wm.* function, and every limit.
-	[Permissions](/plugins/permissions/) - The one thing a plugin can ask for, and the many it cannot.
-	[Security](/plugins/security/) - What the sandbox does, what it leaves out on purpose, and where the limits really are.
+[Getting started](/plugins/getting-started/) - Build a working cipher tool from an empty folder. Assumes you have never written Lua.
+[API reference](/plugins/api-reference/) - The manifest, every widget, every event, every wm.* function, and every limit.
+[Permissions](/plugins/permissions/) - The one thing a plugin can ask for, and the many it cannot.
+[Security](/plugins/security/) - What the sandbox does, what it leaves out on purpose, and where the limits really are.
 
 ## What a plugin can do
 

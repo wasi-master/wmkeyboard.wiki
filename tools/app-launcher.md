@@ -2,7 +2,7 @@ The app launcher puts your app drawer inside the keyboard: a searchable grid of 
 
 It's handy mid-conversation: someone asks for a booking reference, you hop to the airline app, copy it, and the keyboard is still where you left it when you come back.
 
-  {/* shot: tools/app-launcher-grid */}
+  
 
 ## Opening the panel
 

@@ -77,7 +77,7 @@ resolution table rather than duplicating it here. If the address doesn't
 resolve, or an `addon` link is missing its `repo` or `id` parameter, the link
 goes nowhere rather than opening a broken screen.
 
-  {/* shot: reference/addon-link-prefilled-repo */}
+  
 
 Unlike settings links, these **are** reachable from the web: the manifest
 declares a browsable `VIEW` filter for the `addons`, `repo`, and `addon`
@@ -153,7 +153,7 @@ dialog tells you what happens next:
   theme, or that uses the older Snygg v1 syntax, is refused with a reason.
 - **Plugin** (`.wmplugin`). This one has an extra gate. See below.
 
-  {/* shot: reference/file-import-dialog */}
+  
 
 A `.wmtheme.json` file has no internal tag: any JSON object decodes
 successfully to an all-defaults theme, so the file's name is the only signal
@@ -166,7 +166,7 @@ failing.
 Opening a `.wmplugin` file doesn't install it the way the other formats do;
 it's gated twice:
 
-  {/* shot: reference/plugin-import-gate */}
+  
 
 1. If the Plugins subsystem is off, the dialog just says plugins are turned
    off and how to enable them. It doesn't show the plugin's name or

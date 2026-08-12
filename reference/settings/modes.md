@@ -1,6 +1,6 @@
 **Keyboard modes** is a single screen with two levels: a list of modes, and a per-mode editor that decides what a mode changes and when it turns on. This page walks the settings screen itself. For the concepts behind modes, including how activation is resolved and how the on-keyboard Modes tool overrides the pick by hand, see [Modes & the symbol row](/typing/modes/).
 
-  {/* shot: reference/settings/modes-list */}
+  
 
 You reach this screen three ways: Home → **Keyboard modes**, the settings search index, or the on-keyboard **Modes** tool's own settings entry (**Edit the keyboard modes**, which shows the live mode count as its value). All three land on the same list.
 
@@ -18,7 +18,7 @@ Under it, each mode's row shows its icon, its name, and a one-line summary of wh
 
 Tapping a mode opens **Edit mode**, starting with its **Name** (shown in the Modes tool) and **Icon**: a picker of 36 bare-icon chips (tune, chat, forum, write, note, article, book, mail, lock, shield, key, web, search, code, terminal, work, school, science, home, person, group, call, shopping, money, calendar, game, music, video, camera, palette, travel, fitness, cloud, bolt, star, favorite) in a scrolling grid, no text labels or clear option.
 
-  {/* shot: reference/settings/mode-editor-top */}
+  
 
 ### What this mode changes
 
@@ -49,11 +49,11 @@ Every override here defaults to **Inherit** (unset, so the mode falls through to
 
 **Custom symbol sets** seeds from your current symbol-row sets (or the built-in defaults if none are enabled), offers every set (built-in and custom) as toggle chips, guards against emptying the list to zero, and reorders with **Change the symbol set order**. The first set in that order is what the symbol row opens on while the mode is active.
 
-  {/* shot: reference/settings/mode-editor-custom-tools */}
+  
 
 ### Activate automatically for
 
-  {/* shot: reference/settings/mode-editor-activation */}
+  
 
 **Field types** is a row of chips for the seven kinds a mode can match: Password, Email, URL, Number, Phone, Text, Notification replies.
 

@@ -25,7 +25,7 @@ Setting TalkBack support to **Gestures** reveals an extra row asking you to turn
 
 This service is deliberately narrow. It requests no accessibility events and can't read anything on screen. Its only job is to tell Android to route touches on the key grid straight to the keyboard, instead of through the screen reader's touch exploration. The carve-out covers the key grid alone. The suggestion strip, the toolbar and every panel stay explorable by your screen reader as usual, as does the rest of the device. The service never turns touch exploration on by itself, and it takes effect only while a screen reader you already enabled is exploring by touch.
 
-  {/* shot: accessibility/gestures-service-required */}
+  
 
 Tap that row. A disclosure sheet explains what the service does and what it can't do. Tap **Open system settings** on it to reach Android's own Accessibility screen, then turn the service on there like any other. Turning it back off is safe at any time, as is leaving it off. The keyboard falls back to Explore-by-touch for as long as TalkBack support is set to Gestures.
 

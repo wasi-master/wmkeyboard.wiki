@@ -46,7 +46,7 @@ These are the sizes GitHub shows on the release page, so they match what you see
 
 The build produces one APK per CPU architecture only when `wmkb.splitApks` is on, which is how the release APKs above are made. With the flag off, a release build packs all three architectures into one APK, and a debug build carries `arm64-v8a` alone. See [Building from source](/development/building/) for the full set of build flags.
 
-  {/* shot: start/first-launch */}
+  
 
 ## Choosing an edition
 

@@ -93,7 +93,7 @@ Sticker packs and icon packs default off because their images make the file larg
 | File can't be read from disk | "The app could not read that file." |
 | File doesn't decode as either format | "That file is not a WM Keyboard backup." |
 
-  {/* shot: reference/settings/backup-import-confirm */}
+  
 
 Confirming a current-format import applies each section independently and merges or replaces depending on which one it is:
 

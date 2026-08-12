@@ -1,7 +1,5 @@
 Translate opens a small typing window right above the keys. Type a sentence, watch the translation appear as you go, then send it to your field with a tap. It never reads what's already in the field. It translates whatever you type into the panel itself, so it works the same in a chat app, a note, or a search bar.
 
-{/* shot: tools/translate-panel */}
-
 ## Using it
 
 Open **Translate** from the toolbar, or from the toolbox if you haven't pinned it (it isn't pinned by default). On a hardware keyboard, use the [leader key](/reference/shortcuts/): double-tap <KeyCap>Ctrl</KeyCap>, then press <KeyCap>R</KeyCap>.

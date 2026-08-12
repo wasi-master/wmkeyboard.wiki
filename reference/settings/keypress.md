@@ -1,6 +1,6 @@
 The Key press screen collects everything about the physical act of pressing a key: vibration, sound, the preview bubble, timing, and press-and-hold shortcuts. This page lists them in the order they appear on screen. It's the field reference. For the reasoning behind each option, read [Sound & vibration](/typing/feedback/) and [Typing basics](/typing/basics/) instead.
 
-  {/* shot: reference/settings/keypress-overview */}
+  
 
 ## Options
 
@@ -33,7 +33,7 @@ The screen has five groups, top to bottom: Haptic feedback, Key press sound, Key
 
 Two of the per-event rows are odd ones out. **Click on key repeat** has nothing to do with vibration at all: it's the sound half of "Vibrate on key repeat", playing the key sound on every auto-repeat while <KeyCap>⌫</KeyCap> or <KeyCap>Space</KeyCap> is held, and it does nothing unless Key sound is on. **Follow the system touch feedback setting** isn't a per-event gate either. It hands the master switch over to Android's own touch-vibration toggle. It ships off, so turning off touch feedback in Android's sound settings leaves the keyboard buzzing. Turn this on if you expect the system switch to cover the keyboard too.
 
-  {/* shot: reference/settings/keypress-haptic-custom-sliders */}
+  
 
 ### Key press sound
 
@@ -78,7 +78,7 @@ Installing a [Sound addon](/addons/overview/) highlights this **Sound style** ro
 
 **Popup shape** and **Popup corner radius** reach past the preview bubble. They set the outline of every popup surface the keyboard draws, press-and-hold alternates, the language picker and the panel menus included. The radius applies only to the rounded and cut shapes. The rest size their corners off the popup itself. A theme can override either one.
 
-  {/* shot: reference/settings/keypress-popup-timing */}
+  
 
 ### Timing
 
@@ -131,7 +131,7 @@ The six **Press and hold [letter] to…** toggles are all off by default, and ea
 
 **Shortcut keys** is one row for all six bindings rather than six rows, and it only appears once you've switched at least one of them on. The shipped `a c v x z y` is a QWERTY answer, so a layout without those letters (Bangla, Russian) needs the whole set moved onto keys it actually draws. The row's subtitle lists the keys currently bound. Tap it to open a dialog with one field per switched-on action, saved in one go.
 
-  {/* shot: reference/settings/keypress-long-press-shortcuts */}
+  
 
 ## Details & edge cases
 

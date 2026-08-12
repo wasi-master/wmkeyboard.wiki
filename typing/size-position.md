@@ -43,7 +43,7 @@ Tap a shape's row to expand its editor:
 - **Number row**, the one override that isn't a number at all. Landscape is what it's there for: it has the least room for a sixth row and the most need for the keys underneath it, so plenty of people run the digits in portrait and turn them off sideways.
 - **Follow portrait again**, which appears only once a shape has at least one override set. It clears every override for that shape in one tap.
 
-  {/* shot: typing/size-position-per-screen */}
+  
 
 Everything in [one-handed, split and floating](#one-handed-mode) below is global instead. It applies the same whichever screen shape you're on.
 

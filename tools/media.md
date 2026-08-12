@@ -1,6 +1,6 @@
 Media controls turns the keyboard into a transport for whatever is playing elsewhere on your phone: album art, track title, a seek bar, and play/pause/skip. It's the same session your lock screen and quick-settings tile already show, so it saves you from switching apps just to pause a song.
 
-  {/* shot: tools/media-now-playing */}
+  
 
 ## Opening the panel
 
@@ -35,7 +35,7 @@ The Android API that hands over another app's media session is `MediaSessionMana
 
 > WM Keyboard needs notification access to show and control the media. This tool reads no notification content, only the media session. The same access powers the optional one-time code chip, which reads notification text only while you have that turned on.
 
-  {/* shot: tools/media-access-prompt */}
+  
 
 Tap **Allow access**. A short explanation appears first, restating what the access is for. Tap **Open system settings** on it. Your device's Notification access screen then opens on WM Keyboard's row. On Android 10 and older it opens the full list instead, so find WM Keyboard yourself. Look for **"WM Keyboard media controls and one-time codes."** That's the label the system lists it under, and it names both features because both ride on the one grant.
 

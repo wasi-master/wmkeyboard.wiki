@@ -55,8 +55,6 @@ Even the modules that look closest to framework-free aren't. `core/icons`, `core
 
 ## Testing on a device
 
-{/* shot: development/diagnostics-screen */}
-
 Once you've [built and installed](/development/building/) a flavor, set WM Keyboard as your active input method before you test gesture or layout changes. To check which IME is currently active, run `adb shell dumpsys input_method | grep mCurId`.
 
 When something breaks while you're testing by hand, check **About / Diagnostics** before you go looking for a logcat. It's an always-on, in-memory ring buffer the keyboard writes to itself, so there's no debug flag to remember to flip before you reproduce the problem. Alongside it sits a small crash record kept in device-protected storage, which means a crash on the lock screen survives the process dying.
