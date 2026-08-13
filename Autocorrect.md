@@ -19,7 +19,7 @@ The two candidates have to be genuinely far apart in score, which keeps autocorr
 A word is never a correction target, whatever the confidence factor is set to, if any of these apply:
 
 - **It's shorter than three letters.** Too little signal to guess at safely.
-- **It's already a known word.** Anything in the active dictionary, a downloaded or custom wordlist, a secondary-language dictionary, or your own personal dictionary is left exactly as typed. A known word is never "corrected." A learned word counts as known from the first time you type it, unless you raise **Learn a word after** under **Typing / Suggestions**, which asks for that many sightings before the word is shielded.
+- **It's already a known word.** Anything in the active dictionary, a downloaded or custom wordlist, a secondary-language dictionary, or your own personal dictionary is left exactly as typed. A known word is never "corrected." A word nothing recognises doesn't become known just by being typed once: it has to be typed and left alone three times before it joins your dictionary, which is what stops a typo shielding itself from the fix it needed. See [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary#new-words-wait-their-turn) for that, and **Learn a word after** under **Typing / Suggestions** for a further threshold on top of it.
 - **It's a contact's name or an installed app's label**, if [contact and app-name suggestions](/wasi-master/wmkeyboard/wiki/Contact‐aware-typing) have indexed it.
 - **It's in your [suggestion blacklist](/wasi-master/wmkeyboard/wiki/Suggestion-blacklist), or offensive-word filtering catches it.** A blacklisted or filtered word is dropped from the candidate pool before scoring, so it can never be silently forced in as a fix.
 - **It's typed in ALL CAPS.** Acronyms and shouted words (ASAP, NOOO) are usually capitals on purpose. This is its own toggle, on by default (see [Options](#options)). A leading capital on an otherwise-lowercase word ("Wprld") is still corrected normally; only a fully-capitalized word is spared.
@@ -41,9 +41,31 @@ Missing apostrophes ("dont" &rarr; "don't") are fixed by a separate, fixed looku
 
 
 
-Reverting a correction also teaches the original word to your personal dictionary with a strong boost. Deleting a fix is the clearest possible signal that you meant what you typed, so the same word won't be "corrected" again next time. This follow-on teaching only happens if [learning from typing](/wasi-master/wmkeyboard/wiki/Personal-dictionary) is on, which it is by default. It's skipped in [incognito mode](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields) (when incognito is set to pause learning) and in a secure field.
+The same word won't be "corrected" again next time either way: undoing a correction retires that exact pair on the spot, and a second undo of it blocks the pair for good. That part is unconditional, because a rejection has to hold even with learning switched off.
+
+Reverting also counts double towards teaching the original word to your personal dictionary, which is the strongest of the signals that feed [that count](/wasi-master/wmkeyboard/wiki/Personal-dictionary#new-words-wait-their-turn). It doesn't save the word outright any more. Undoing a correction is also what you do when the fix simply wasn't the word you wanted, and saving on the first undo turned out to be the shortest path from one stray swipe to a misspelling stuck in your dictionary. This follow-on teaching only happens if [learning from typing](/wasi-master/wmkeyboard/wiki/Personal-dictionary) is on, which it is by default. It's skipped in [incognito mode](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields) (when incognito is set to pause learning) and in a secure field.
 
 One related behavior is easy to mistake for this toggle. Arming Shift live re-cases every chip in the suggestion strip, not only an autocorrect candidate, to match what would actually be committed if you tapped it. Shift is a latch rather than a hold here, so the chips stay re-cased until the shift state clears. That's a strip-wide display rule rather than a way to reject a correction. See [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction) for how it works.
+
+## What counts as rejecting a correction
+
+Backspace is the fastest way to reject a correction, but it is not the only one, and for a long time it was the only one the keyboard could see. Fixing a word three words later, selecting it and retyping, or tidying the sentence before sending all rejected the correction just as clearly and taught the keyboard nothing. Worse, they counted as successes, so the adaptive gate read a better record than autocorrect was actually earning and loosened where it should have tightened.
+
+A correction is now judged once the text around it has settled, on the same signals the [personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary#new-words-wait-their-turn) uses: you close the keyboard, send or clear the field, move to another field, or simply type far enough past it.
+
+- **You never went back into that text.** The correction stands, and counts as accepted.
+- **You did go back into it.** The keyboard reads the field once, at that point only, and looks for which spelling is there now. Your original word standing where the fix was is a rejection, exactly as though you had backspaced. The corrected word still there is an accept.
+- **Neither is there, or the text is gone.** No verdict at all. Deleting the sentence, or sending a message before anything could be checked, teaches nothing rather than something invented.
+
+The read only ever happens at one of those settling points, never while you are typing.
+
+## Corrections it offers instead of applying
+
+Applying a correction and offering one are not the same question. Applying has to be nearly certain, because being wrong rewrites what you wrote and you may not notice. Offering costs you a chip you can ignore. So everything that came close to the bar without clearing it, which used to be discarded silently, is now offered as a chip at the start of the suggestion strip instead. Tap it to apply the fix; carry on typing and it goes away.
+
+The bar for a chip is about a third of the bar for a silent replacement, and it moves with every knob above it: raise the confidence slider and both go up together. A correction you have already rejected once is never offered, because being asked twice is worse than not being helped. Turn the chips off with **Offer corrections it isn't sure about** under **Typing / Suggestions**.
+
+Tapping the chip is itself evidence that the gate is too tight for that pair, so it feeds back the same way an accepted correction does. Backspace undoes it like any other correction.
 
 ## Auto-space and punctuation
 
@@ -96,7 +118,7 @@ The **Autocorrect** toggle is the master switch for the eleven rows marked "Auto
 
 Three more rows change what autocorrect does without you touching the slider:
 
-- **Adaptive confidence** (on) watches how often you undo corrections and raises the bar when you undo a lot. It stays out of the way until it has seen twenty corrections fire, and it can move the gate anywhere from 0.85&times; the slider (a spotless record) up to 2.5&times; it, with the result always held inside the slider's own 1.5&times;&ndash;10&times; range. It also remembers each correction you reverted: one you've undone once fights uphill from then on, and one you've undone twice never fires again. Undoing a correction also blocks that exact pair for the rest of the session, whatever the counts on disk say.
+- **Adaptive confidence** (on) watches how often corrections get rejected and raises the bar when a lot of them do. It stays out of the way until twenty corrections have been judged, and it can move the gate anywhere from 0.85&times; the slider (a spotless record) up to 2.5&times; it, with the result always held inside the slider's own 1.5&times;&ndash;10&times; range. It also remembers each correction you rejected: one rejected once fights uphill from then on, and one rejected twice never fires again. Undoing a correction blocks that exact pair for the rest of the session too, whatever the counts on disk say. Corrections you let stand count as well, and three of them buy back one rejection, so a pair you undid in a hurry is not sentenced for the six months the expiry clock takes. See [What counts as rejecting a correction](#what-counts-as-rejecting-a-correction).
 - **Typing rhythm** (0%, so off until you move it) measures how fast you typed the word. A quick sloppy burst makes autocorrect a bit braver. Slow deliberate typing, as with an unusual name or a word from another language, makes it hold back. The slider is how much the rhythm is allowed to sway things.
 - **Detection strength** decides how hard the language the keyboard reads the field as leans on ranking, from a light nudge at Gentle through Balanced to a heavy tilt at Aggressive. It reweights the word lists rather than moving the confidence gate, so it changes *which* word autocorrect reaches for, not how sure it has to be. See [Mixed-language typing](/wasi-master/wmkeyboard/wiki/Mixed‐language-typing).
 
