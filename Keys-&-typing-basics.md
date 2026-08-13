@@ -11,6 +11,10 @@ While you hold a key, its character floats in a bubble above your finger. That b
 
 Hold past the **long-press delay** (300&nbsp;ms by default) and the key's alternates pop up, if it has any. `Q`–`P` lead with the digits 1–0. `A`–`L` and `Z`–`M` lead with a symbol (`@`, `#`, `$`, `&`…). Some letters carry accented forms after that first alternate: `e`, `u`, `i`, `o` after their digit (`e` → è é ê ë, `u` → ù ú û ü, and so on), and `a`, `s`, `z`, `c`, `n` after their symbol. The first alternate also prints as a small corner hint on the key itself, so you can see what a hold will lead with before you commit to it. That's the **Press and hold hints** toggle, on by default.
 
+A popup with more alternates than fit across the screen wraps onto a second row and a third, so nothing ever sits off the edge where you can't reach it. That's the case you meet with "All accents on press and hold" turned on, or with a raised popup text size, or on a key you gave a long list of your own.
+
+The popup isn't only for characters. A key in a [custom layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) can carry action alternates too, so a hold on Enter can offer Tab, and a hold on any key can open voice typing or the editing pad. Every key can have alternates except the four that hold for something else already: ⌫, ⌦ and Space hold to repeat, and a braille dot holds as part of its chord.
+
 <img src="assets/screens/typing/long-press-popup.webp" alt="Holding a letter opens its accent and symbol alternates." width="200">
 
 
