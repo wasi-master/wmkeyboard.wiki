@@ -77,7 +77,7 @@ When exactly one model is on disk, the app quietly adopts it as that fallback, s
 
 ## Options
 
-**Tools / Voice typing**
+**Voice typing**
 
 The Whisper-specific controls live inside the same **Voice typing** screen as the system-recognizer settings. There's no separate destination for them. The **Recognition engine** picker appears , since it's what lets you switch to Whisper in the first place. The rest of the table only shows up once you've selected the offline engine there.
 

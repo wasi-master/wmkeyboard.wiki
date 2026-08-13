@@ -28,6 +28,7 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
 **Features**
 - [Emoji](/wasi-master/wmkeyboard/wiki/Emoji): suggestions, emoji row, emoji style, favourites
 - [Clipboard](/wasi-master/wmkeyboard/wiki/Clipboard-manager#options): history, the paste chip, screenshots, sensitive clips. A Home row whose settings are documented on the Clipboard guide page, since they describe the panel they drive
+- [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing#options): the recognition engine, the microphone view, spoken punctuation, and the offline models. Documented on the Voice typing guide page for the same reason
 - [Text Expander](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion#options): your snippets, their triggers and patterns, and the template variables. Documented on the Snippets guide page for the same reason
 - [Tools](/wasi-master/wmkeyboard/wiki/Tools): the master tool list. Each tool's own screen is documented on its guide page, not here
   - [Phone number formats](/wasi-master/wmkeyboard/wiki/Phone-number-formats): the clipboard's phone-number masks, reached from the Clipboard screen. It's the one per-tool sub-screen with a page here, because the mask syntax needs the room
@@ -46,7 +47,7 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
 - [About & diagnostics](/wasi-master/wmkeyboard/wiki/About-&-diagnostics): version, licence, open-source notices, updates, storage, diagnostics
   - [Statistics](/wasi-master/wmkeyboard/wiki/Statistics): how much you type, and the switch that stops the counting
 
-That's 25 screens in total: the 18 Home rows, plus seven sub-screens (Dictionaries, Themes, Fonts, Icons, Permissions, Statistics, Phone number formats) that earned their own page instead of folding into a parent's.
+That's 26 screens in total: the 19 Home rows, plus seven sub-screens (Dictionaries, Themes, Fonts, Icons, Permissions, Statistics, Phone number formats) that earned their own page instead of folding into a parent's.
 
 ## Searching instead of browsing
 

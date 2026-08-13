@@ -21,7 +21,7 @@ Set a slot to **Cursor** and the drag moves the text cursor instead of typing. T
 
 **2-D cursor touchpad** (off by default) turns the same drag into a touchpad. A vertical component now steps the cursor up and down through the text too, on the same Cursor speed distance. Both axes send real arrow-key events rather than computing a raw text offset, so vertical movement follows whatever line-wrapping the app is doing instead of guessing at it. The toggle only appears once one of the two swipe slots above is set to Cursor, and Cursor speed appears beside it.
 
-The same drag **selects** text instead of moving through it while selection mode is on, on either axis. Turn the mode on from the toolbar's [Selection mode](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#selection-mode) tool, or hold that tool down and scrub the spacebar with your other thumb.
+The same drag **selects** text instead of moving through it while selection mode is on, on either axis. Turn the mode on from the toolbar's [Selection mode](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#selection-mode) tool, or hold that tool down and scrub the spacebar with your other thumb. A Shift you pressed yourself does it too, lock included, exactly as [Shift+Arrow](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#hold-shift-to-select) would: lock Shift, then scrub. A Shift the keyboard armed by itself at a sentence start doesn't count, so an ordinary drag never selects behind your back.
 
 ## Swiping down to hide the keyboard
 
@@ -66,7 +66,7 @@ See [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration) for the 
 
 **Typing / Volume keys**
 
-**Volume keys move the cursor** (off by default) repurposes the hardware volume rocker while the keyboard is on screen: volume down moves the cursor one character left, volume up moves it one character right. Holding a volume key repeats for free, riding Android's own hardware key-repeat rather than a separate timer. Both the press and the release are swallowed, so the app underneath never sees a stray volume keypress. It applies only while the keyboard is actually shown. Once it closes, the volume keys go back to controlling volume. With [Selection mode](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#selection-mode) on, each press selects a character instead of stepping past it, so the rocker drags a selection out.
+**Volume keys move the cursor** (off by default) repurposes the hardware volume rocker while the keyboard is on screen: volume down moves the cursor one character left, volume up moves it one character right. Holding a volume key repeats for free, riding Android's own hardware key-repeat rather than a separate timer. Both the press and the release are swallowed, so the app underneath never sees a stray volume keypress. It applies only while the keyboard is actually shown. Once it closes, the volume keys go back to controlling volume. With [Selection mode](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#selection-mode) on, or with a Shift you pressed yourself still up, each press selects a character instead of stepping past it, so the rocker drags a selection out.
 
 
 
