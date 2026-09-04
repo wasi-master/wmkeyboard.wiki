@@ -73,7 +73,7 @@ A handful of tools carry something bigger than a row of toggles: a model downloa
 | Handwriting | A recognition-model manager, one entry per typed language | Each model is an on-demand ML Kit download of about 20&nbsp;MB. See [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting). |
 | Snippets | Full add/edit/delete list, plus import and export | Stored as a JSON file the tool manages itself. See [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion). |
 | Weather | A location picker, plus a Fahrenheit toggle (off by default) | See [Instruments](/wasi-master/wmkeyboard/wiki/Instruments). |
-| Typing speed test | A Records group (tests completed, recent average, best score per test length, and a "Clear records" row once there's something to clear), then an Achievements group | See [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools). |
+| Typing speed test | The default test's mode and length, its Punctuation and Numbers switches, a Typing aids group (Glide typing, Suggestions), a Records group (tests completed, recent average, best score per test length and language, and a "Clear records" row once there's something to clear), then an Achievements group | See [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools). |
 | Plugins | A "Manage plugins" row | **This one opens a separate screen.** **Tools / Plugins** is just an entry point into [Plugins overview](/wasi-master/wmkeyboard/wiki/WM-Keyboard-plugins), not an inline manager. |
 | Stickers | A "Sticker packs" row alongside the tool's own settings | **Also a separate screen.** See [Stickers](/wasi-master/wmkeyboard/wiki/Stickers). |
 
