@@ -104,7 +104,7 @@ A few related settings live under each tool instead:
 - **Degrees** (Calculator, default **on**) and **Result precision** (0–12 decimal places, default **8**). Precision also shapes the unit converter's output.
 - **Decimal places** for currency (0–6, default **2**) and **Refresh the rates every** (1–48 hours, default **6**), under **Tools / Currency converter / Options**.
 - **Convert coins** (default **on**), **Coin decimal places** (Auto to 12, default **Auto**), **Refresh coin prices every** (1–60 minutes, default **5**) and the **Coins** chip grid, under **Tools / Currency converter / Cryptocurrency**. The same screen picks which source each kind of rate is fetched from.
-- **Detect codes, numbers and links** (default **on**), under **Clipboard**, governs the Clipboard panel's entity strip. The fresh-copy code chip is a separate pair of switches on that same screen: **Suggest the last copy** (default **on**), since the code chip is a variant of that chip, and **Suggest copied codes in code boxes** (also default **on**), which is what allows a copied code onto the strip at all.
+- **Detect codes, numbers and links** (default **on**), under **Clipboard**, governs the Clipboard panel's entity strip. The fresh-copy code chip is a separate pair of settings on that same screen: **Suggest the last copy** (default **on**), since the code chip is a variant of that chip, and **Suggest copied codes** (default **Any field**), which is what allows a copied code onto the strip at all.
 
 <img src="assets/screens/smart/options.webp" alt="Smart chips settings under Typing: master switch and the per-family toggles." width="200">
 
