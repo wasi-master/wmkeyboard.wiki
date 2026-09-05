@@ -80,7 +80,7 @@ Two more things migrating users tend to look for:
 ## Options
 
 **Typing / Personal dictionary**
-**Typing / Custom dictionaries**
+**Typing / Suggestions / Custom dictionaries**
 
 - Personal dictionary lists every word the keyboard has learned, with a button to add one manually and a way to remove any entry.
 - Custom dictionaries import word lists per language, from a file or a URL, as described above.

@@ -5,7 +5,7 @@ Both directions are honest about being lossy. An import always ends on a dialog 
 
 ## Bringing snippets in
 
-**Text Expander**
+**Text expansion**
 
 **Import** offers three sources:
 

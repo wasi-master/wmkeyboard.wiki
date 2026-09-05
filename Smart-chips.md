@@ -97,7 +97,7 @@ Each detector has guards against the shapes of text that look like a trigger but
 - **Translate hints**: default **on**.
 - **GIFs for celebrations**: default **on**.
 
-The same three toggles (calculate/currencies/units) reappear inside each tool's own Options screen (**Tools / Calculator / Options**, **Tools / Unit converter / Options**, **Tools / Currency converter / Options**) as "Calculate as you type" / "Convert as you type". Each pair is one setting surfaced in two places for convenience, so changing it in either place changes both.
+Each tool's own page (Calculator, Unit converter, Currency converter) links back here with a **Suggestion chip** row that shows whether its chip is on. The switches themselves live only under Smart chips.
 
 A few related settings live under each tool instead:
 

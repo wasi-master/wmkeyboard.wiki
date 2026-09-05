@@ -6,7 +6,7 @@ Wi-Fi everything you chose is back, untouched. Same trick as
 [Power saving](/wasi-master/wmkeyboard/wiki/Power-saving), pointed at the network instead of the
 battery.
 
-**Data saver**
+**Advanced / Data saver**
 
 ## Three answers, not two
 

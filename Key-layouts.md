@@ -12,9 +12,9 @@ Don't confuse this with [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-si
 
 ## Managing your layouts
 
-**Key layouts**
+**Languages & layouts / Key layouts**
 
-Reach it from Settings home's Keyboard group, from the **Key layouts** row at the foot of **Languages / Your layouts**, or by searching "Key layouts" in settings search. The screen opens with a one-line caption: a layout types the language it's based on, so a rearranged Bangla grid still uses the Bangla dictionary. Below that sit two named groups, with a pair of import rows between them:
+Reach it from Settings home's Keyboard group, from the **Key layouts** row at the foot of **Languages & layouts / Your layouts**, or by searching "Key layouts" in settings search. The screen opens with a one-line caption: a layout types the language it's based on, so a rearranged Bangla grid still uses the Bangla dictionary. Below that sit two named groups, with a pair of import rows between them:
 
 - **Your layouts**: leads with a **Start a new layout** row ("Begin from an empty grid with the usual rows"), which makes a layout called "My layout" from the default letters grid with every character key blanked out, then opens it. Enter, shift, space and delete are left in place, since re-adding them is nobody's idea of a start. Below that row sits every layout you've made or edited yourself, on or off. Addon-installed layouts stay out of this group even when enabled. They're grids you installed rather than grids you built here, so they live under [Languages](/wasi-master/wmkeyboard/wiki/Switching-languages) instead. With nothing of your own yet, one row reads "No layouts of your own yet," with "Copy a layout below to start from a grid that already works" underneath.
 - **Secondary layouts**: leads with a **Start a secondary layout** row ("A grid of your own that a key or the Custom layout tool opens, such as a symbols page or a macro pad"), which makes a layout called "My secondary layout" from three rows of blank keys plus an ABC key, then opens it. Below that sits every secondary layout you've made, with the same three trailing buttons. A caption under the group explains that a secondary layout isn't a language and is reached from an "Open a layout" key or the Custom layout tool. See [Secondary layouts](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#secondary-layouts).
@@ -162,7 +162,7 @@ Separately from the envelope version, the layout's own internal spec carries a v
 
 ## Options
 
-**Key layouts**
+**Languages & layouts / Key layouts**
 
 The list screen itself holds no toggles: it manages a layout registry, not preferences. The one real default worth knowing is which layouts a fresh install starts with:
 
@@ -171,7 +171,7 @@ The list screen itself holds no toggles: it manages a layout registry, not prefe
 | Enabled layouts | Seeded on first run from your phone's language list, plus QWERTY, at most four (see [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview#what-ships)) |
 | Your own layouts | None |
 
-**Key layouts / Edit layout**
+**Languages & layouts / Key layouts / Edit layout**
 
 | Setting | Control | Default |
 |---|---|---|
@@ -188,7 +188,7 @@ The list screen itself holds no toggles: it manages a layout registry, not prefe
 | Field adaptation (text keys) | Choice: None / Comma slot / Full stop slot | None |
 | Braille dot number | 1–6 | 1 |
 
-**Key layouts / Edit layout / Layout JSON**
+**Languages & layouts / Key layouts / Edit layout / Layout JSON**
 
 No separate settings: it edits the same stored layout the visual editor does, just as text.
 

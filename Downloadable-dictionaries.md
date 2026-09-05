@@ -65,13 +65,13 @@ Emoji search ships with English and Bangla keywords built in. A separate, much s
 
 ## Options
 
-**Languages / (a language) / Dictionary**
+**Languages & layouts / (a language) / Dictionary**
 
 There's no global dictionary settings screen. Each language's own screen has its own Dictionary section, reached from **Languages** in the app. A few related settings live elsewhere:
 
-- **Download data automatically**, at **Languages / Language data / Download data automatically**, is **on** by default. It's the master switch over everything the keyboard fetches by itself: emoji keyword packs and word-pair data. Word dictionaries aren't in that set, so it never downloads one.
+- **Download data automatically**, at **Languages & layouts / Language data / Download data automatically**, is **on** by default. It's the master switch over everything the keyboard fetches by itself: emoji keyword packs and word-pair data. Word dictionaries aren't in that set, so it never downloads one.
 - **Emoji keywords auto-download**, at **Emoji / Emoji keywords / Download automatically**, is **on** by default. It's the emoji half of the switch above, and both have to be on for a pack to arrive by itself. It governs the emoji keyword packs, not word dictionaries.
-- **Download all data**, at **Languages / (a language) / Language data / Download all data**, is one button per language that fetches its word list, emoji keywords and word-pair data together. Unlike the two toggles, it *does* pull the word list, at the Large tier. Off Wi-Fi it confirms first and names the size, unless you've set [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Data-saver)'s **Downloads** row to **Allow**.
+- **Download all data**, at **Languages & layouts / (a language) / Language data / Download all data**, is one button per language that fetches its word list, emoji keywords and word-pair data together. Unlike the two toggles, it *does* pull the word list, at the Large tier. Off Wi-Fi it confirms first and names the size, unless you've set [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Data-saver)'s **Downloads** row to **Allow**.
 - **Custom dictionaries** (import your own word list), under **Typing / Suggestions / Custom dictionaries**. The same screen is also one tap from a language's own Dictionary section, above.
 - **Personal dictionary** (words the keyboard has learned from your typing), under **Typing / Suggestions / Personal dictionary**. This is a different, unrelated store from anything on this page.
 

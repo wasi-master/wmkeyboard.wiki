@@ -106,13 +106,13 @@ The registry also carries a handful of entries that aren't spoken languages at a
 
 ## Options
 
-**Languages**
+**Languages & layouts**
 
 Everything on this page is reachable from the app's **Languages** screen, and the exhaustive setting-by-setting reference lives on [Languages](/wasi-master/wmkeyboard/wiki/Languages) in the Settings reference. A few settings that touch languages live elsewhere:
 
 - **Emoji keyword downloads** sit under **Emoji / Emoji keywords** and are covered on [Emoji customization](/wasi-master/wmkeyboard/wiki/Emoji-customization).
-- **Word-list downloads and custom dictionaries** sit under **Languages / (a language) / Dictionary** and are covered on [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries).
-- **Your own layouts**, including edits of a shipped layout, live under **Languages / Key layouts** and are covered on [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor).
+- **Word-list downloads and custom dictionaries** sit under **Languages & layouts / (a language) / Dictionary** and are covered on [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries).
+- **Your own layouts**, including edits of a shipped layout, live under **Languages & layouts / Key layouts** and are covered on [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor).
 
 ## Details & edge cases
 

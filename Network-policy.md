@@ -255,7 +255,7 @@ never asks anybody anything.
   [Power saving](/wasi-master/wmkeyboard/wiki/Power-saving#what-gets-dropped) for the complete
   list of what else it drops.
 
-**Data saver**
+**Advanced / Data saver**
 
 - **Data saver** is the network-shaped version of the same idea, and the one
   to reach for if what you're protecting is a data allowance rather than a

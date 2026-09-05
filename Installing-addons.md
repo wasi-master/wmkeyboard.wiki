@@ -176,7 +176,7 @@ than emptying out.
 
 ## Options
 
-**Add-ons**
+**Advanced / Add-ons**
 
 Reach the Add-ons screen from the home grid, or find it through settings
 search. Adding and browsing repositories, and installing from them, all happen

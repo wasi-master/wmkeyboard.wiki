@@ -66,7 +66,7 @@ There's a separate **Comma key opens emoji** toggle (off by default) that replac
 
 ## Reordering and trimming the ring
 
-**Languages**
+**Languages & layouts**
 
 Every key and gesture above cycles through the same ordered list: your enabled layouts, in switch order. A fresh install seeds that list from your phone's own language settings, taking one layout per language it recognises, and then adds QWERTY. The whole list is capped at four layouts, so a phone set to four other languages fills up before QWERTY gets a slot. A phone set to Bangla and English starts with Avro and QWERTY. A phone set to English alone starts with QWERTY on its own and has nothing to cycle to yet. Everything else in the catalogue sits inactive until you add it. See [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview) for how the full catalogue works and what's in it.
 
@@ -109,7 +109,7 @@ A separate, unrelated toggle, **Remember language per app** (under Per-app langu
 
 ## Options
 
-**Languages**
+**Languages & layouts**
 
 | Setting | Where | Default |
 |---|---|---|

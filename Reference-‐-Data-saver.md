@@ -11,7 +11,7 @@ panel on screen and nobody there to answer.
 
 ## Options
 
-**Data saver**
+**Advanced / Data saver**
 
 ### When to save data
 
@@ -32,7 +32,7 @@ nothing doesn't fire it.
 
 ### Fetched on its own
 
-**Data saver / Fetched on its own**
+**Advanced / Data saver / Fetched on its own**
 
 | Setting | Control | Default |
 |---|---|---|
@@ -54,7 +54,7 @@ week's rate is worse than the fetch.
 
 ### Started by you
 
-**Data saver / Started by you**
+**Advanced / Data saver / Started by you**
 
 | Setting | Control | Default |
 |---|---|---|

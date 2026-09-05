@@ -5,7 +5,7 @@ Fancy Text isn't a language. It's 22 Unicode "font" styles on a single keyboard.
 
 ## Turning it on
 
-**Languages / Add language**
+**Languages & layouts / Add language**
 
 Fancy Text lives in the same language catalogue as everything else, and [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview) covers how that catalogue works in general. Search for "fancy" (or scroll to "𝓕𝓪𝓷𝓬𝔂 · Fancy Text") and tap the row. That's the whole setup: one entry in your language list, one layout, one stop on the 🌐 cycle and the OS keyboard switcher.
 

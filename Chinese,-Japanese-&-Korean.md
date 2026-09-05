@@ -89,7 +89,7 @@ Turning it off, using incognito mode, or typing into a field that opts out of le
 
 ## Options
 
-**Languages / (a CJK language) / (language) options**
+**Languages & layouts / (a CJK language) / (language) options**
 
 Opening a Chinese, Cantonese, or Japanese entry from the Languages screen shows a dedicated options group (this group doesn't appear for Korean, since there's no conversion dictionary to configure):
 

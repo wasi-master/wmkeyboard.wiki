@@ -62,7 +62,7 @@ Uninstalling is best-effort and different per type. The end state is always the 
 
 ## Options
 
-**Add-ons**
+**Advanced / Add-ons**
 
 The Addons screen holds the addon subsystem's own settings, and they live in its own files rather than in the main settings store, since a repository list and an installed-addons record are files rather than preferences. From here:
 

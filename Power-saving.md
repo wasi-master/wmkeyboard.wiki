@@ -39,7 +39,7 @@ The keyboard watches a handful of coarse system broadcasts (battery low, battery
 
 Power saving is thirteen independent switches rather than one bundle of "reduce everything". Each defaults to whatever gives up the least for the most battery back. Turn any of them back on individually if that trade-off doesn't suit you.
 
-<img src="assets/screens/typing/power-saving-what-to-drop.webp" alt="The What to drop group, thirteen independent switches." width="200">
+<img src="assets/screens/typing/power-saving-what-to-drop.webp" alt="The three drop cards: effects, typing helpers and background work." width="200">
 
 
 
@@ -76,7 +76,7 @@ The **Power saving** group holds the four controls above:
 | Low battery is | 20% (5%–50% range) |
 | Off while charging | On |
 
-The **What to drop** group below it is the thirteen switches from the table above, listed in this order: Key vibration, Key sounds, Animations, Glide trail, Key popup, Glide typing, Emoji suggestions, Smart chips, Background network, Screenshot watching, On-device models, Typing statistics, Media tool pin.
+Below it the thirteen switches sit in three cards: **Effects to drop** (Key vibration, Key sounds, Animations, Glide trail, Key popup), **Typing helpers to drop** (Glide typing, Emoji suggestions, Smart chips) and **Background work to drop** (Background network, Screenshot watching, On-device models, Typing statistics, Media tool pin).
 
 ## Details & edge cases
 

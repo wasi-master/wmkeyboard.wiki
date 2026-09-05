@@ -1,5 +1,5 @@
 
-WM Keyboard's settings app opens on a Home screen: fifteen rows, sorted into six groups. Tap a row to open its screen. Tap the magnifier at the top to search across almost everything in one field.
+WM Keyboard's settings app opens on a Home screen: sixteen rows, sorted into six groups. Tap a row to open its screen. Tap the magnifier at the top to search across almost everything in one field.
 
 <img src="assets/screens/reference/settings/home-screen.webp" alt="The Home screen: Typing, Keyboard, Features, Accessibility, Data and About, each its own card." width="200">
 
@@ -10,10 +10,11 @@ WM Keyboard's settings app opens on a Home screen: fifteen rows, sorted into six
 Home has no toggles of its own. It's pure navigation, plus the [setup card](/wasi-master/wmkeyboard/wiki/Enable-the-keyboard) above the groups, which stays there until the keyboard is enabled and active and then goes away. Each row below opens one screen, and each screen has its own page in this section:
 
 **Typing**
+- [Languages & layouts](/wasi-master/wmkeyboard/wiki/Languages): installed languages and layouts. First on purpose: it is the first thing anyone looks for on a new keyboard
+  - [Key layouts](/wasi-master/wmkeyboard/wiki/Key-layouts): design your own key grid, or start from a built-in one. Reached from Languages & layouts, its one door
 - [Typing](/wasi-master/wmkeyboard/wiki/Typing): autocorrect, suggestions, gestures
   - [Dictionaries & words](/wasi-master/wmkeyboard/wiki/Dictionaries-&-words): personal dictionary, custom word lists, the blacklist, emoji keywords. A sub-screen reached from both Typing and Emoji, not a Home row of its own
 - [Key press](/wasi-master/wmkeyboard/wiki/Key-press): haptics, key popup, long-press shortcuts
-- [Languages](/wasi-master/wmkeyboard/wiki/Languages): installed languages and layouts
 
 **Keyboard**
 - [Appearance](/wasi-master/wmkeyboard/wiki/Appearance): themes, fonts, toolbar style
@@ -21,18 +22,15 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
   - [Keyboard font](/wasi-master/wmkeyboard/wiki/Keyboard-font): Google Fonts, imported fonts
   - [Icons](/wasi-master/wmkeyboard/wiki/Icons): icon packs and per-slot overrides
 - [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-size): key size, number row, one-handed, split & floating
-- [Key layouts](/wasi-master/wmkeyboard/wiki/Key-layouts): design your own key grid, or start from a built-in one
-- [Rows & bars](/wasi-master/wmkeyboard/wiki/Rows-&-bars): symbol row, emoji row, row order & symbol sets
-- [Keyboard modes](/wasi-master/wmkeyboard/wiki/Keyboard-modes): per-app setups for email, browser, coding and passwords
+- [Rows & bars](/wasi-master/wmkeyboard/wiki/Rows-&-bars): row order, the symbol row and its symbol sets
 
 **Features**
 - [Emoji](/wasi-master/wmkeyboard/wiki/Emoji): suggestions, emoji row, emoji style, favourites
 - [Clipboard](/wasi-master/wmkeyboard/wiki/Clipboard-manager#options): history, the paste chip, screenshots, sensitive clips. A Home row whose settings are documented on the Clipboard guide page, since they describe the panel they drive
 - [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing#options): the recognition engine, the microphone view, spoken punctuation, and the offline models. Documented on the Voice typing guide page for the same reason
-- [Text Expander](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion#options): your snippets, their triggers and patterns, and the template variables. Documented on the Snippets guide page for the same reason
+- [Text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion#options): your snippets, their triggers and patterns, and the template variables. Documented on the Snippets guide page for the same reason
 - [Tools](/wasi-master/wmkeyboard/wiki/Tools): the master tool list. Each tool's own screen is documented on its guide page, not here
   - [Phone number formats](/wasi-master/wmkeyboard/wiki/Phone-number-formats): the clipboard's phone-number masks, reached from the Clipboard screen. It's the one per-tool sub-screen with a page here, because the mask syntax needs the room
-- [Addons](/wasi-master/wmkeyboard/wiki/Addons-&-plugins): repositories, installed addons, sticker packs, and the plugin manager. The sticker-pack and plugin managers are also addon-install destinations, so they're covered here rather than under Tools
 
 **Accessibility**
 - [Accessibility](/wasi-master/wmkeyboard/wiki/Reference-‐-Accessibility): contrast, colour vision, TalkBack, reduced motion
@@ -40,8 +38,12 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
 **Data**
 - [Privacy](/wasi-master/wmkeyboard/wiki/Privacy): on-device learning, incognito
   - [Permissions](/wasi-master/wmkeyboard/wiki/Reference-‐-Permissions): everything the keyboard can reach and what it holds right now. A sub-screen off the top row of Privacy, not a Home row of its own
-- [Data saver](/wasi-master/wmkeyboard/wiki/Reference-‐-Data-saver): what the keyboard may fetch while the connection is metered, feature by feature
 - [Backup & restore](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore): export your settings to a file, restore one, or set up the automatic backup that does it on a timer
+- Advanced: the screens a first-week user never needs, one press away
+  - [Keyboard modes](/wasi-master/wmkeyboard/wiki/Keyboard-modes): per-app setups for email, browser, coding and passwords
+  - [Addons](/wasi-master/wmkeyboard/wiki/Addons-&-plugins): repositories, installed addons, sticker packs, and the plugin manager. The sticker-pack and plugin managers are also addon-install destinations, so they're covered here rather than under Tools
+  - [Data saver](/wasi-master/wmkeyboard/wiki/Reference-‐-Data-saver): what the keyboard may fetch while the connection is metered, feature by feature
+  - Physical keyboard shortcuts: the shortcut key and the letter each tool answers to. Documented under [Typing](/wasi-master/wmkeyboard/wiki/Typing)
 
 **About**
 - [About & diagnostics](/wasi-master/wmkeyboard/wiki/About-&-diagnostics): version, licence, open-source notices, updates, storage, diagnostics
