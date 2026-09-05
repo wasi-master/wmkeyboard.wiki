@@ -61,6 +61,7 @@
   * [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion)
   * [Text editing & cursor tools](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools)
   * [Instruments](/wasi-master/wmkeyboard/wiki/Instruments)
+  * [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad)
   * [Calendar](/wasi-master/wmkeyboard/wiki/Calendar)
   * [App launcher](/wasi-master/wmkeyboard/wiki/App-launcher)
   * [Resize the keyboard](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)
