@@ -41,7 +41,7 @@ Only the values you actually moved get written. Nudge the keyboard up without to
 - **It only works docked.** With the [floating keyboard](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use) on, the tool refuses and says "Dock the keyboard to resize it": floating has its own drag grip on the frame, and these handles are laid out against the docked shape.
 - **One-handed mode switches off when you enter.** So does any open panel, which closes through the normal path rather than just vanishing, so nothing is left behind it.
 - **It does nothing while the voice bar is up.** Finish or dismiss the dictation strip first.
-- **It works before you unlock.** Resize is one of the 38 tools available during [direct boot](/wasi-master/wmkeyboard/wiki/The-toolbar#which-tools-work-before-you-unlock-your-phone), since it only touches the keyboard's own geometry.
+- **It works before you unlock.** Resize is one of the 43 tools available during [direct boot](/wasi-master/wmkeyboard/wiki/The-toolbar#which-tools-work-before-you-unlock-your-phone), since it only touches the keyboard's own geometry.
 - **A theme that pins its own key height wins afterwards.** Some themes ship a key height as part of their look. The drag previews fine and the value is saved, but the theme's number is what gets drawn once you're out of resize mode. A per-screen override beats the theme, so the same drag does stick in landscape or unfolded.
 - **No hardware shortcut letter by default.** About two dozen tools have a default leader-key letter and Resize isn't one of them, but you can bind one under **Typing / Physical keyboard**. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards).
 - **The pill toolbox draws no arrow on it.** Resize doesn't open a panel or an activity, so it reads as an action rather than a destination, alongside Undo and Flashlight.
@@ -50,4 +50,4 @@ Only the values you actually moved get written. Nudge the keyboard up without to
 
 - [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use): every sizing slider the tool drags, plus per-screen overrides, split and floating.
 - [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar): pinning, the toolbox, and direct boot.
-- [Tools](/wasi-master/wmkeyboard/wiki/Tools): the master list of all 65 tools and what each row on the Tools screen does.
+- [Tools](/wasi-master/wmkeyboard/wiki/Tools): the master list of all 69 tools and what each row on the Tools screen does.
