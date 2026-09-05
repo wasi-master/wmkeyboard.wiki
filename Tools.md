@@ -38,13 +38,13 @@ Tools are grouped by what they do, in this order:
 | Create and convert | Special symbols, Calculator, Unit converter, QR code generator, Password generator, Typing speed test |
 | Keyboard modes | Keyboard modes, One-handed mode, Split keyboard, Floating keyboard, Resize |
 | Cursor | The twelve one-tap cursor moves, Selection mode, plus Hide keyboard |
-| Quick actions | Undo, Redo, Autocorrect, Fancy text, Incognito, Sound & haptics, Themes, Power saving, Settings shortcut |
+| Quick actions | Undo, Redo, Autocorrect, Fancy text, Custom layout, Incognito, Sound & haptics, Themes, Power saving, Settings shortcut |
 | Utilities | Flashlight, Compass, Bubble level, Calendar, Weather, Moon phase |
 | Other | Media controls, Plugins |
 
 A tool that a future group forgets to claim still shows. It falls into the trailing **Other** catch-all, which is why Media controls and Plugins land there rather than in a group of their own. Nothing ever goes missing from the list.
 
-A tune icon marks the tools with settings beyond the switch. Six are toggle-only here, because their real options live somewhere else: **Settings** (shortcut), **Themes**, **Sound & haptics**, **One-handed mode**, **Media controls**, and **[Resize](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)**, whose values are all sliders under **Layout & size** anyway.
+A tune icon marks the tools with settings beyond the switch. Five are toggle-only here, because their real options live somewhere else: **Settings** (shortcut), **Themes**, **Sound & haptics**, **One-handed mode**, and **[Resize](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)**, whose values are all sliders under **Layout & size** anyway.
 
  hides the **Scanners** group entirely. Text scan, QR scan, and Document scanner are all unavailable, so the group has nothing left to show and doesn't render. **Panels** shrinks by two rows when Handwriting and Grammar check drop out, but it keeps its name and the rest of its tools. See [Lite edition](#lite-edition) below for the complete gating rule.
 
@@ -64,7 +64,7 @@ Everything past that is specific to the tool, and most of it is already covered 
 
 ## Managers built into a tool's screen
 
-A handful of tools carry something bigger than a row of toggles: a model downloader, a list editor, a location picker. All of them live inline, inside that tool's own detail screen. None of them is a separate destination in Settings' navigation, apart from the two exceptions called out at the bottom of this table.
+A handful of tools carry something bigger than a row of toggles: a model downloader, a list editor, a location picker. All of them live inline, inside that tool's own detail screen. None of them is a separate destination in Settings' navigation, apart from the three exceptions called out at the bottom of this table.
 
 | Tool | What's there | Notes |
 |---|---|---|
@@ -76,6 +76,7 @@ A handful of tools carry something bigger than a row of toggles: a model downloa
 | Typing speed test | The default test's mode and length, its Punctuation and Numbers switches, a Typing aids group (Glide typing, Suggestions), a Records group (tests completed, recent average, best score per test length and language, and a "Clear records" row once there's something to clear), then an Achievements group | See [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools). |
 | Plugins | A "Manage plugins" row | **This one opens a separate screen.** **Tools / Plugins** is just an entry point into [Plugins overview](/wasi-master/wmkeyboard/wiki/WM-Keyboard-plugins), not an inline manager. |
 | Stickers | A "Sticker packs" row alongside the tool's own settings | **Also a separate screen.** See [Stickers](/wasi-master/wmkeyboard/wiki/Stickers). |
+| Media controls | A "Music players" row, plus a notification-access row that reports the grant | **Also a separate screen.** The picker lists every installed app, players first. See [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls#which-apps-count-as-music). |
 
 ## Lite edition
 
@@ -87,7 +88,7 @@ A handful of tools carry something bigger than a row of toggles: a model downloa
 - Document scanner
 - Grammar check
 
-Two more flags narrow what's *inside* a tool without removing the tool itself. The **On your device** AI provider chip and the whole **Offline Whisper** engine option are both full-only. AI writing tools and Voice typing still exist on lite, and still have a settings row, just with fewer choices on it. Lite ships 59 of the 64 tools.
+Two more flags narrow what's *inside* a tool without removing the tool itself. The **On your device** AI provider chip and the whole **Offline Whisper** engine option are both full-only. AI writing tools and Voice typing still exist on lite, and still have a settings row, just with fewer choices on it. Lite ships 60 of the 65 tools.
 
 One tool is gated by the device rather than the build. **Document scanner** is a Google Play services activity, so it's hidden on any phone without Play services, even on . Text scan and QR scan stay, since their models are in the APK.
 
@@ -97,7 +98,8 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 
 | Guide page | Tools covered |
 |---|---|
-| [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) | Pinning, toolbox groups, direct boot, hardware leader key (mechanics for all 64) |
+| [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) | Pinning, toolbox groups, direct boot, hardware leader key (mechanics for all 65) |
+| [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) | Custom layout |
 | [Clipboard manager](/wasi-master/wmkeyboard/wiki/Clipboard-manager) | Clipboard |
 | [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion) | Snippets |
 | [Text editing & cursor tools](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) | Text editing, all thirteen cursor tools, Undo, Redo, Numpad |
@@ -133,7 +135,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 
 ## Details & edge cases
 
-- **Setup decides what starts enabled, not the shipped default.** The default really is all 64 tools on, but you only ever see it after a settings reset. The [setup wizard](/wasi-master/wmkeyboard/wiki/Enable-the-keyboard) overwrites it the moment you answer its "how much keyboard do you want" question: 8 tools for "keep it simple", 21 for the middle answer, 35 for "show me everything", or all 64 if you tap **Everything** on its Tools page. Answering "extra strict" on privacy adds Incognito. A set that loses tools this build or device can't run (grammar, handwriting, the scanners) gets Wikipedia and Power saving in their place, so the exact count moves a little. The wizard only writes over an untouched default, so a reinstall with your settings intact keeps your selection.
+- **Setup decides what starts enabled, not the shipped default.** The default really is all 65 tools on, but you only ever see it after a settings reset. The [setup wizard](/wasi-master/wmkeyboard/wiki/Enable-the-keyboard) overwrites it the moment you answer its "how much keyboard do you want" question: 8 tools for "keep it simple", 21 for the middle answer, 35 for "show me everything", or all 65 if you tap **Everything** on its Tools page. Answering "extra strict" on privacy adds Incognito. A set that loses tools this build or device can't run (grammar, handwriting, the scanners) gets Wikipedia and Power saving in their place, so the exact count moves a little. The wizard only writes over an untouched default, so a reinstall with your settings intact keeps your selection.
 - **Disabling a tool is one switch, not three.** The tool disappears from the toolbar, the toolbox, and its hardware leader-key letter at the same moment. You can't keep one of those and drop the others.
 - **The tune icon is a hint, not a guarantee of depth.** Some tools with a tune icon add only one or two settings past the shared Turn on, Icon colour and Keyword shortcut rows. The icon means "there's at least one more setting," not "there's a lot here."
 - **A tool's icon colour override survives disabling and re-enabling it.** Turning a tool off and back on doesn't reset any customisation made on its detail screen.
