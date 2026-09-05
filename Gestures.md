@@ -76,6 +76,21 @@ A few things a word-delete step does specially, rather than falling back to plai
 
 See [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration) for the **Vibrate on delete swipe** haptic that ticks on each word this gesture removes.
 
+## Dragging from a modifier key to fire a shortcut
+
+Drag from a Ctrl, Alt or Meta key onto another key and lift, and the keyboard sends that combination: Ctrl to C copies, Ctrl to Z undoes, Ctrl to Enter sends the message in the apps that bind it. A gesture trail follows your finger while you drag, the same trail [glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) draws.
+
+A tap on a modifier key still arms it for the next key you press, and a double tap still locks it. The drag is the same thing in one movement instead of two, and it never leaves a modifier armed behind it.
+
+None of the shipped layouts have a modifier key on them. Add one from the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#editing-a-key), or import a layout that already carries a modifier row.
+
+A few rules keep the drag from firing when you didn't mean it:
+
+- Lift outside the key grid and nothing happens. That's the slide-away cancel every key has.
+- Wander off the modifier and back onto it, and it arms the way a plain tap would.
+- Keys that only change what the keyboard shows have no combination to send, so ?123, the emoji key, the globe and Shift do nothing under a drag.
+- A letter your device's keyboard map can't name (Bengali letters, currency signs, combining marks) sends nothing rather than typing itself under the modifier.
+
 ## Volume keys as a cursor control
 
 **Typing / Volume keys**
@@ -123,6 +138,8 @@ Open the **Typing** tile in settings, or search "Gestures", "Backspace" or "Volu
 - **The 2-D cursor touchpad only takes precedence over swipe-down-to-hide once a drag has resolved to Cursor.** Hold time decides which slot governs a drag. With the defaults (quick swipe = Language, press and hold then swipe = Cursor), a fast downward flick inside the long-press delay belongs to the quick-swipe slot and dismisses the keyboard instead of moving the cursor down through lines.
 - **Backspace's word-delete acceleration resets on a reversal, not on release.** Dragging right mid-swipe doesn't bring back a deleted word. It only means the *next* leftward word costs full travel again instead of the shrunk amount.
 - **Volume-key cursor control re-checks "is audio playing" on every key press**, not once at the start of the drag, so control passes back and forth live as playback starts and stops.
+- **A drag off a modifier key is never read as a word.** Glide typing and handwriting both measure where your finger landed, and a touch that started on a modifier belongs to the shortcut drag even when the modifier sits within a key's width of the letters.
+- **Ctrl to A, C, V or X goes through the same route as the toolbar's copy and paste.** Those four reach text fields that a raw key event doesn't, such as web views and Compose fields. **Ctrl shortcuts as raw key events**, under Typing / Key press, opts back out of that for terminal apps.
 - **Word deletion falls back to character-by-character inside overlay search boxes** (emoji, clipboard or dictionary search, a plugin text field, the typing-test box, or an in-progress handwriting stroke), since word-deleting the real field hidden behind the overlay would be invisible and wrong.
 
 See [Keys & typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics) for tap and long-press behavior on single keys, [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) for the spacebar's Language swipe and the hold-drag picker, [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) for swiping across the letters, and [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) for the numpad panel and the other cursor tools.
