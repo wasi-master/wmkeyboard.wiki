@@ -148,7 +148,7 @@ A handful of related settings live elsewhere:
 
 - **Automatic capital letters** is on by default, under **Typing / Automatic corrections**.
 - **Smart detection of key hits** (**Typing / Suggestions**) and **Shift and Enter type a new line** (**Typing / Enter key**) are both on by default.
-- **Swipe to delete words** is on by default, under **Typing / Backspace**.
+- **Swipe to delete** is on by default, under **Typing / Backspace**, and starts out deleting a word per step of the swipe.
 - **Number row** (**Layout & size / Number row**) is on, and the numeral commit scope (**Layout & size / Numerals**) starts on "Text fields". Full breakdown at [Layout & size settings](/wasi-master/wmkeyboard/wiki/Layout-&-size).
 - **Numeral system per language** starts on Auto, under **Languages & layouts / (a language) / Numerals**. See [Languages](/wasi-master/wmkeyboard/wiki/Languages-overview).
 - **Ignore repeated presses** is off by default, under **Accessibility / Touch**. See also [Accessibility](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility).
