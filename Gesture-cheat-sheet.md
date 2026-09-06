@@ -57,15 +57,17 @@ The full field-by-field list (haptics, sound, popup timing, and every long-press
 
 ## Dragging from a modifier key
 
-A Ctrl, Alt or Meta key only exists on a layout you built or imported, since none of the shipped ones carry a modifier row. Add one from the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#editing-a-key). Full mechanics on [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#dragging-from-a-modifier-key-to-fire-a-shortcut).
+Every layout has a Shift key. A Ctrl, Alt or Meta key only exists on a layout you built or imported, since none of the shipped ones carry a modifier row. Add one from the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#editing-a-key). Full mechanics on [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#dragging-from-a-modifier-key).
 
 | Gesture | Where | What it does | Setting |
 | --- | --- | --- | --- |
-| Tap | A modifier key | Arms it for the next key you press | None |
-| Double-tap | A modifier key | Locks it until you tap it again | None |
-| Drag onto another key and lift | A modifier key | Sends that combination, then clears the modifier | None |
-| Drag off and back, then lift | A modifier key | Arms it, the same as a tap | None |
-| Drag off the key grid and lift | A modifier key | Cancels, and nothing is sent | None |
+| Tap | Shift or a modifier key | Arms it for the next key you press | None |
+| Double-tap | Shift or a modifier key | Caps lock, or locks the modifier until you tap it again | None |
+| Drag onto a letter and lift | Shift | Types the capital, through the composing buffer | None |
+| Drag onto anything else and lift | Shift | Sends Shift plus that key (Shift+Enter, Shift+Tab) | None |
+| Drag onto another key and lift | Ctrl, Alt or Meta | Sends that combination, then clears the modifier | None |
+| Drag off and back, then lift | Either | Arms it, the same as a tap | None |
+| Drag off the key grid and lift | Either | Cancels, and nothing is sent | None |
 
 ## Using the volume keys as a cursor
 

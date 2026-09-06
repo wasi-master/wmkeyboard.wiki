@@ -59,7 +59,7 @@ are a deliberate tap, on a control the keyboard drew.
 
 ## Trying the examples
 
-The four demo plugins in the
+The five demo plugins in the
 [addon repository](https://github.com/wasi-master/wmkeyboard-addon-repository)
 are meant to be read:
 
@@ -69,6 +69,7 @@ are meant to be read:
 | **UI Kitchen Sink** | Every widget and every event, with a live event log. |
 | **Todo List** | `wm.storage`. The one capability a plugin can ask for. |
 | **Text Tools** | The paste-in, transform, insert-out flow. |
+| **Math Mode** | A real text engine: a tokenizer, symbol tables, a live result on every keystroke, and options kept in `wm.storage`. |
 
 <details>
 <summary><b>Enabling plugins</b></summary>

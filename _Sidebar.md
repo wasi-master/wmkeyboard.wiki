@@ -39,6 +39,7 @@
   * [Password manager chips & smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies)
   * [Mixed-language typing](/wasi-master/wmkeyboard/wiki/Mixed‐language-typing)
   * [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes)
+  * [Suggestions & correction - Selection actions](/wasi-master/wmkeyboard/wiki/Suggestions-&-correction-‐-Selection-actions)
 * **Emoji & expression**
   * [Emoji picker & search](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search)
   * [Emoji customization](/wasi-master/wmkeyboard/wiki/Emoji-customization)
@@ -64,6 +65,7 @@
   * [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad)
   * [Calendar](/wasi-master/wmkeyboard/wiki/Calendar)
   * [App launcher](/wasi-master/wmkeyboard/wiki/App-launcher)
+  * [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary)
   * [Resize the keyboard](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)
   * [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar)
 * **Themes & appearance**
@@ -129,6 +131,7 @@
   * [Reference - Data saver](/wasi-master/wmkeyboard/wiki/Reference-‐-Data-saver)
   * [Reference - Permissions](/wasi-master/wmkeyboard/wiki/Reference-‐-Permissions)
   * [Privacy](/wasi-master/wmkeyboard/wiki/Privacy)
+  * [Reference - Selection actions](/wasi-master/wmkeyboard/wiki/Reference-‐-Selection-actions)
   * [Reference - Backup & restore](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore)
   * [About & diagnostics](/wasi-master/wmkeyboard/wiki/About-&-diagnostics)
   * [Statistics](/wasi-master/wmkeyboard/wiki/Statistics)
