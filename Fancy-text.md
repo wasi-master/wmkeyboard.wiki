@@ -1,5 +1,5 @@
 
-Fancy Text isn't a language. It's 22 Unicode "font" styles on a single keyboard. Add it once, pick a style from the strip above the keys, and every letter key immediately shows the styled glyph. What you type is already 𝓯𝓪𝓷𝓬𝔂: there's no separate conversion step afterward.
+Fancy Text isn't a language. It's 22 Unicode "font" styles on a single keyboard, plus a Normal style that types plain letters. Add it once, pick a style from the strip above the keys, and every letter key immediately shows the styled glyph. What you type is already 𝓯𝓪𝓷𝓬𝔂: there's no separate conversion step afterward.
 
 
 
@@ -21,9 +21,11 @@ Its own screen, at **Tools / Fancy text**, has three settings:
 
 On a hardware keyboard the tool answers to the leader key followed by F; see [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards).
 
+The same switch also lives in Settings as the **Fancy text** toggle on **Rows & bars**, next to the row order, where the style strip can be dragged above or below the other rows.
+
 ## Picking a style
 
-While the fancy keyboard is active, a strip appears above the keys with every style written in itself: 𝐁𝐨𝐥𝐝, 𝘐𝘵𝘢𝘭𝘪𝘤, 𝔉𝔯𝔞𝔨𝔱𝔲𝔯, 🅒🅘🅡🅒🅛🅔🅓 and so on. Tap a chip and the keys restyle instantly. The pick is remembered until you change it. The plain-text dropdown on the strip's left edge lists the same styles by name, which helps when a sample doesn't render on your device (see the font notes below).
+While the fancy keyboard is active, a strip appears above the keys with every style written in itself: Normal, 𝐁𝐨𝐥𝐝, 𝘐𝘵𝘢𝘭𝘪𝘤, 𝔉𝔯𝔞𝔨𝔱𝔲𝔯, 🅒🅘🅡🅒🅛🅔🅓 and so on. Tap a chip and the keys restyle instantly. Normal, first in the strip, puts the plain letters back without leaving the fancy keyboard. The strip sits nearest the keys by default; **Rows & bars / Row order** moves it above the other rows. The pick is remembered until you change it. The plain-text dropdown on the strip's left edge lists the same styles by name, which helps when a sample doesn't render on your device (see the font notes below).
 
 The same choice also lives in Settings, on the Fancy Text language screen, as a **Style** row.
 

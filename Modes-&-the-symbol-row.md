@@ -50,7 +50,11 @@ The row hides itself automatically whenever the special-characters panel or anot
 
 **Rows & bars / Row order**
 
-Three rows can stack above the key grid: the **emoji row**, the **toolbar** and the **symbol row**. By default they run top to bottom as emoji, toolbar, symbol row, with emoji on top because it's reached for most often. Reorder the emoji and symbol rows with the up/down arrows in **Row order**. The toolbar has no arrows of its own, but moving the row next to it still swaps it out of place, since each arrow trades places with whatever is in the neighboring slot. A hidden row (symbol row off, emoji row set to off or button-only) keeps its slot empty rather than collapsing the stack, and turning it back on doesn't change where it lands.
+Five rows can stack above the key grid: the **emoji row**, the **tools row**, the **toolbar**, the **symbol row** and the **fancy text styles** row. By default they run top to bottom as emoji, tools row, toolbar, symbol row, fancy text styles, with emoji on top because it's reached for most often and the style strip at the bottom, next to the keys whose letters it changes. Drag the rows into any order in **Row order**. A hidden row (symbol row off, emoji row set to off or button-only, fancy text styles while the fancy keyboard isn't the one typing, the tools row while the tools share the strip) keeps its slot empty rather than collapsing the stack, and turning it back on doesn't change where it lands.
+
+The tools row is the one **Where the tools go** adds under its **A button** and **Always** choices. Where you put it decides which way the strip's arrow points: up for a row above the strip, down for one below.
+
+The **Fancy text** toggle on the same screen turns the fancy keyboard on and off, the same as the [Fancy text tool](/wasi-master/wmkeyboard/wiki/Fancy-text#the-fancy-text-tool) on the toolbar, which is when the styles row appears.
 
 This is a global setting. A keyboard mode (below) can turn the symbol row on or off and change which sets it offers, but it can't reorder the rows. Row order is the same everywhere.
 
@@ -135,8 +139,9 @@ These settings live on four separate screens.
 | Setting | Default |
 | --- | --- |
 | Symbol row | Off |
+| Fancy text | Off |
 | Enabled symbol sets | All 5 built-ins |
-| Row order (emoji / toolbar / symbol) | Emoji, Toolbar, Symbol |
+| Row order (emoji / tools / toolbar / symbol / fancy text styles) | Emoji, Tools row, Toolbar, Symbol, Fancy text styles |
 
 **Advanced / Keyboard modes**
 
