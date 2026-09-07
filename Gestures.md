@@ -91,7 +91,7 @@ See [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration) for the 
 
 ## Dragging from a modifier key
 
-Drag from Shift onto a letter and lift, and you get the capital: one movement instead of a shift tap and then the letter. A gesture trail follows your finger while you drag, the same trail [glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) draws.
+Drag from Shift onto a letter and lift, and you get the capital: one movement instead of a shift tap and then the letter. A band stretches from the key you started on to your fingertip while you drag, drawn in the [glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) trail's colour and width. It stays a straight line rather than tracing the path your finger took, because the chord is the two keys at its ends and the route between them means nothing.
 
 Ctrl, Alt and Meta keys work the same way, and send the combination to the app: Ctrl to C copies, Ctrl to Z undoes, Ctrl to Enter sends the message in the apps that bind it. Shift does that too on any key that isn't a letter, so Shift to Enter is a real Shift+Enter and Shift to Tab tabs backwards.
 
