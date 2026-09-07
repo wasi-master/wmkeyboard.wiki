@@ -18,7 +18,7 @@ If a term below doesn't match what your old keyboard called it, this is where to
 | Emoji suggestions replacing the typed word | Emoji insert mode set to replace the word, with a long press on the suggestion keeping the word instead | On |
 | "Virtual key" haptic feel | A Haptic style picker. **Tap**, the default, asks the platform for its keyboard-tap effect, which is the one an OEM tunes for its own keyboard. **Key** is the generic virtual-key buzz | On, style Tap |
 
-Voice typing, glide typing, and several tools are covered in their own pages: [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing), [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing), [Clipboard](/wasi-master/wmkeyboard/wiki/Clipboard-manager), and [Themes](/wasi-master/wmkeyboard/wiki/Theming-overview). Autocorrect and gesture settings live under [Typing settings](/wasi-master/wmkeyboard/wiki/typing). Tune the confidence multiplier there if the default feels too eager or too quiet.
+Voice typing, glide typing, and several tools are covered in their own pages: [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing), [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing), [Clipboard](/wasi-master/wmkeyboard/wiki/Clipboard-manager), and [Themes](/wasi-master/wmkeyboard/wiki/Theming-overview). Autocorrect and gesture settings live under [Typing settings](/wasi-master/wmkeyboard/wiki/Typing). Tune the confidence multiplier there if the default feels too eager or too quiet.
 
 Did your old keyboard cover handwriting, OCR text scanning, QR scanning, document scanning, offline dictation, or an on-device AI model? Check that you're running the  build.  leaves those out to save space. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/Full-vs-Lite) for the complete comparison.
 

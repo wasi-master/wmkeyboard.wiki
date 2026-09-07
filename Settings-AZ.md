@@ -12,7 +12,7 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
 **Typing**
 - [Languages & layouts](/wasi-master/wmkeyboard/wiki/Languages): installed languages and layouts. First on purpose: it is the first thing anyone looks for on a new keyboard
   - [Key layouts](/wasi-master/wmkeyboard/wiki/Key-layouts): design your own key grid, or start from a built-in one. Reached from Languages & layouts, its one door
-- [Typing](/wasi-master/wmkeyboard/wiki/typing): autocorrect, suggestions, gestures
+- [Typing](/wasi-master/wmkeyboard/wiki/Typing): autocorrect, suggestions, gestures
   - [Dictionaries & words](/wasi-master/wmkeyboard/wiki/Dictionaries-&-words): personal dictionary, custom word lists, the blacklist, emoji keywords. A sub-screen reached from both Typing and Emoji, not a Home row of its own
 - [Key press](/wasi-master/wmkeyboard/wiki/Key-press): haptics, key popup, long-press shortcuts
 
@@ -44,7 +44,7 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
   - [Addons](/wasi-master/wmkeyboard/wiki/Addons-&-plugins): repositories, installed addons, sticker packs, and the plugin manager. The sticker-pack and plugin managers are also addon-install destinations, so they're covered here rather than under Tools
   - [Data saver](/wasi-master/wmkeyboard/wiki/Reference-‐-Data-saver): what the keyboard may fetch while the connection is metered, feature by feature
   - [Selection actions](/wasi-master/wmkeyboard/wiki/Reference-‐-Selection-actions): the bar of actions the keyboard offers for the text you select, and which of them it may offer
-  - Physical keyboard shortcuts: the shortcut key and the letter each tool answers to. Documented under [Typing](/wasi-master/wmkeyboard/wiki/typing)
+  - Physical keyboard shortcuts: the shortcut key and the letter each tool answers to. Documented under [Typing](/wasi-master/wmkeyboard/wiki/Typing)
 
 **About**
 - [About & diagnostics](/wasi-master/wmkeyboard/wiki/About-&-diagnostics): version, licence, open-source notices, updates, storage, diagnostics

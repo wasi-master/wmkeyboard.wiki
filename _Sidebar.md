@@ -102,6 +102,7 @@
   * [Accessibility - Accessibility](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility)
 * **Reference**
   * [Gesture cheat sheet](/wasi-master/wmkeyboard/wiki/Gesture-cheat-sheet)
+  * [Typing](/wasi-master/wmkeyboard/wiki/Typing)
   * [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts)
   * [Deep links & launcher shortcuts](/wasi-master/wmkeyboard/wiki/Deep-links-&-launcher-shortcuts)
   * [Key press](/wasi-master/wmkeyboard/wiki/Key-press)
@@ -135,7 +136,6 @@
   * [About & diagnostics](/wasi-master/wmkeyboard/wiki/About-&-diagnostics)
   * [Statistics](/wasi-master/wmkeyboard/wiki/Statistics)
   * [Settings A–Z](/wasi-master/wmkeyboard/wiki/Settings-AZ)
-  * [typing](/wasi-master/wmkeyboard/wiki/typing)
 * **Development**
   * [Building from source](/wasi-master/wmkeyboard/wiki/Building-from-source)
   * [Sound packs](/wasi-master/wmkeyboard/wiki/Sound-packs)

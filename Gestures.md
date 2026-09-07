@@ -147,7 +147,7 @@ A printable table of every gesture on one page lives at [Gesture cheat sheet](/w
 | Volume keys move the cursor | Off |
 | Release the keys while audio plays | On |
 
-Open the **Typing** tile in settings, or search "Gestures", "Backspace" or "Volume keys". Cursor speed only appears while a swipe slot is set to Cursor. Swipe deletes, Show what you will delete and the two step distances only appear while Swipe to delete is on, and the two distances are one setting each: Words mode shows Word delete distance, Characters mode shows Character delete distance. The Gestures group's language-switching settings (Arrows on the spacebar, The spacebar shows, Spacebar text) are covered on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages#swiping-the-spacebar) instead of here. For the field-by-field breakdown see [Typing settings](/wasi-master/wmkeyboard/wiki/typing).
+Open the **Typing** tile in settings, or search "Gestures", "Backspace" or "Volume keys". Cursor speed only appears while a swipe slot is set to Cursor. Swipe deletes, Show what you will delete and the two step distances only appear while Swipe to delete is on, and the two distances are one setting each: Words mode shows Word delete distance, Characters mode shows Character delete distance. The Gestures group's language-switching settings (Arrows on the spacebar, The spacebar shows, Spacebar text) are covered on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages#swiping-the-spacebar) instead of here. For the field-by-field breakdown see [Typing settings](/wasi-master/wmkeyboard/wiki/Typing).
 
 ## Details & edge cases
 
