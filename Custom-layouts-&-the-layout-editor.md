@@ -1,5 +1,5 @@
 
-A layout is the key grid itself: which key sits where, what it types, what its long-press alternates are. WM Keyboard ships 1,274 of them, and every one is editable: rearrange a few keys, add a Ctrl key for a terminal app, or build a language layout from scratch, then share the result as a file.
+A layout is the key grid itself: which key sits where, what it types, what its long-press alternates are. WM Keyboard ships 1,277 of them, and every one is editable: rearrange a few keys, add a Ctrl key for a terminal app, or build a language layout from scratch, then share the result as a file.
 
 
 
@@ -11,7 +11,7 @@ Layouts of your own are always listed, on or off. Shipped ones appear once you'v
 
 
 
-A layout has up to nine layers (Letters, Symbols, Symbols 2, Number, Phone, Date, Time, Date & time, and Fn), switchable with tabs across the top, followed by a tab for each of the four [panels](#panel-layouts). None of them has to be defined. Any layer you leave untouched falls back to the built-in grid for it, the shipped QWERTY's, so a layout that only rearranges letters still gets a working number pad and symbol page without you drawing three hundred keys yourself. The Number layer is also what the Numpad tool, and a long press on ?123, put on screen, so a layout that authors one gets its own pad there too, in the order it drew it. Letters gets one extra guarantee the others don't, though. See [Details & edge cases](#details--edge-cases). A pencil icon on a tab marks a layer this layout has authored its own copy of. An unauthored tab shows the built-in grid live, with a note that editing it will fork a copy just for this layout.
+A layout has up to nine layers (Letters, Symbols, Symbols 2, Number, Phone, Date, Time, Date & time, and Fn), switchable with tabs across the top, followed by a tab for each of the five [panels](#panel-layouts). None of them has to be defined. Any layer you leave untouched falls back to the built-in grid for it, the shipped QWERTY's, so a layout that only rearranges letters still gets a working number pad and symbol page without you drawing three hundred keys yourself. The Number layer is also what the Numpad tool, and a long press on ?123, put on screen, so a layout that authors one gets its own pad there too, in the order it drew it. Letters gets one extra guarantee the others don't, though. See [Details & edge cases](#details--edge-cases). A pencil icon on a tab marks a layer this layout has authored its own copy of. An unauthored tab shows the built-in grid live, with a note that editing it will fork a copy just for this layout.
 
 A "Show the shift plane" toggle redraws every key with its `shiftLabel` (or an uppercased label) instead of the primary one, so you can check the shifted layer without switching layers.
 
@@ -75,7 +75,7 @@ All three are stored in the layout, so they export with it and they apply only w
 
 A layout can name a theme, and so can each of its layers. The **Theme** row sits under the layout's name, and a **Theme for the … layer** row sits with the other layer-scoped controls under the grid. Both open the same picker the [keyboard modes](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) use, with every built-in theme and every theme you've made, so a custom theme is as pickable as a shipped one. **Inherit** is the default on both and means what it says: the layout takes whatever theme is set, and the layer takes the layout's.
 
-While a layout with a theme is on screen, the keyboard draws in it. It replaces the theme you set elsewhere and it replaces an automatic light-and-dark pair for as long as the layout shows, and your own selection doesn't change: switch to another language and its theme comes back. A layer's theme beats the layout's, so a symbols page can wear its own colours over a layout that has some of its own. The preview in the editor draws in the theme the grid you're editing asks for. A theme you've since deleted is ignored rather than removed from the layout, so a layout exported with its theme still remembers the pairing.
+While a layout with a theme is on screen, the keyboard draws in it. It replaces the theme you set elsewhere and it replaces an automatic light-and-dark pair for as long as the layout shows, and your own selection doesn't change: switch to another language and its theme comes back. A layer's theme beats the layout's, so a symbols page can wear its own colours over a layout that has some of its own. The [panels](#panel-layouts) have the same row, **Theme for this panel**, on their tabs and in the shared panel editors: while that panel is open the keyboard draws in its theme, and a panel with none inherits the layout's. The preview in the editor draws in the theme the grid you're editing asks for. A theme you've since deleted is ignored rather than removed from the layout, so a layout exported with its theme still remembers the pairing.
 
 ### Tablet keys
 
@@ -114,11 +114,11 @@ Secondary layouts export and import like any other layout file, keys and all. Th
 
 ## Panel layouts
 
-The emoji panel, the clipboard panel, the text editing panel and the trackpad are layouts too: grids drawn by the same editor, with the same row tools, key sheet and undo, and the keyboard draws each panel from its grid.
+The emoji panel, the clipboard panel, the text editing panel, the trackpad and the Numpad are layouts too: grids drawn by the same editor, with the same row tools, key sheet and undo, and the keyboard draws each panel from its grid.
 
 They live in two places, and the second inherits from the first:
 
-- **Shared panel layouts.** **Languages & layouts / Key layouts / Panel layouts** lists the four panels and says **Standard** or **Your own** under each. These are what every layout uses unless it has a grid of its own. The same editor opens from the Emoji screen, the Clipboard screen and the Text editing tool's page. **Use the standard layout** at the bottom puts the shipped grid back.
+- **Shared panel layouts.** **Languages & layouts / Key layouts / Panel layouts** lists the five panels and says **Standard** or **Your own** under each. These are what every layout uses unless it has a grid of its own. The same editor opens from the Emoji screen, the Clipboard screen, and the Text editing, Trackpad and Numpad tools' pages. **Use the standard layout** at the bottom puts the shipped grid back.
 - **A layout's own panels.** Every key layout's editor has a tab for each panel, after the Fn tab, on the same strip as Letters and Symbols. A panel tab shows the shared grid until you change something there, then it forks a copy that belongs to this layout only, exactly the way an untouched Symbols tab inherits the shipped page. A pencil on the tab marks a panel this layout owns. **Use the shared panel** at the bottom drops the copy again. So a Bangla layout can carry its own text editing pad while your other layouts keep the shared one, and the panel's own font size, "keep this layer open" switch and rows are all per layout there.
 
 Which grid the keyboard draws is decided when a field opens: the layout you're typing with, its own grid if it has one, else the shared one, else the shipped one.
@@ -160,7 +160,7 @@ Addon-installed layouts don't show up in the "Your layouts" group on the Key lay
 
 **Languages & layouts / Key layouts**
 
-This screen has two sections plus two import rows between them. **Your layouts** starts with **Start a new layout** and then lists every layout you've made or edited yourself, on or off. Both Duplicate and Import leave their result switched off, and hiding it would mean the thing you just made disappearing. **Built in** lists the shipped layouts you've enabled (1,274 ship in total: 18 compiled built-ins, including QWERTY's English alternates like Dvorak and Colemak, plus 1,256 JSON assets covering the long tail of languages and scripts, including regional Latin standards like BÉPO and 862 converted Keyman keyboards). That's the one filtered group, so enable a layout for a language first under [Languages → Switching](/wasi-master/wmkeyboard/wiki/Switching-languages) and it shows up here to edit.
+This screen has two sections plus two import rows between them. **Your layouts** starts with **Start a new layout** and then lists every layout you've made or edited yourself, on or off. Both Duplicate and Import leave their result switched off, and hiding it would mean the thing you just made disappearing. **Built in** lists the shipped layouts you've enabled (1,277 ship in total: 18 compiled built-ins, including QWERTY's English alternates like Dvorak and Colemak, plus 1,259 JSON assets covering the long tail of languages and scripts, including regional Latin standards like BÉPO and 862 converted Keyman keyboards). That's the one filtered group, so enable a layout for a language first under [Languages → Switching](/wasi-master/wmkeyboard/wiki/Switching-languages) and it shows up here to edit.
 
 There's no default value to quote for "which layouts exist": a fresh install starts with no custom layouts of your own. The active layout defaults to QWERTY, and the initial enabled set is seeded from your phone's own language list plus QWERTY. See [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview#what-ships) for how that seeding works.
 
