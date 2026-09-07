@@ -141,4 +141,4 @@ One more shift-related detail: only the **first** word of a multi-word glide hon
 
 **The bigram context updates correctly when you swap an alternate.** Tap an alternate to replace a glide's word and the "what word came before" tracking re-links to the word before the one you just replaced, rather than to the discarded guess. Next-word prediction stays accurate after a correction.
 
-See also the [gesture cheat sheet](/wasi-master/wmkeyboard/wiki/Gesture-cheat-sheet) for every gesture on one page, and [Reference → Settings → Typing](/wasi-master/wmkeyboard/wiki/Typing) for the full Typing screen.
+See also the [gesture cheat sheet](/wasi-master/wmkeyboard/wiki/Gesture-cheat-sheet) for every gesture on one page, and [Reference → Settings → Typing](/wasi-master/wmkeyboard/wiki/typing) for the full Typing screen.

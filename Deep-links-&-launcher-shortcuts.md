@@ -92,7 +92,7 @@ The rows you can address this way are exactly the rows settings search can
 find, around six hundred of them, across every screen. To get a row's name,
 search for it in the app and note which screen it lands on, then read the name
 off `app/src/main/res/values/strings.xml`, or off the
-[Settings reference](/wasi-master/wmkeyboard/wiki/Typing) pages, which are organized by
+[Settings reference](/wasi-master/wmkeyboard/wiki/typing) pages, which are organized by
 the same screens. A name the app doesn't have is ignored: with a screen named
 alongside it the screen still opens, and on its own the link goes nowhere.
 

@@ -38,7 +38,7 @@ Two more emoji-access toggles live on a different screen. See [Details & edge ca
 <details>
 <summary><b>Note</b></summary>
 
-Typing `:cat:` to search or auto-commit an emoji from the suggestion strip is a separate toggle on the [Typing](/wasi-master/wmkeyboard/wiki/Typing) screen, not this one. See [Details & edge cases](#details--edge-cases).
+Typing `:cat:` to search or auto-commit an emoji from the suggestion strip is a separate toggle on the [Typing](/wasi-master/wmkeyboard/wiki/typing) screen, not this one. See [Details & edge cases](#details--edge-cases).
 
 </details>
 
@@ -201,7 +201,7 @@ Each enabled language's own settings screen also carries a matching **Emoji** gr
 - [Emoji customization](/wasi-master/wmkeyboard/wiki/Emoji-customization): the reasoning behind fonts, keyword packs, suggestions, and the emoji row.
 - [Kaomoji & text art](/wasi-master/wmkeyboard/wiki/Kaomoji-&-text-art): what the Kaomoji and Emoticons tabs add.
 - [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-size): the 🌐-key and comma-key emoji shortcuts.
-- [Typing](/wasi-master/wmkeyboard/wiki/Typing): inline `:word:` emoji search and shortcodes.
+- [Typing](/wasi-master/wmkeyboard/wiki/typing): inline `:word:` emoji search and shortcodes.
 - [Rows & bars](/wasi-master/wmkeyboard/wiki/Rows-&-bars): where the emoji row sits relative to the toolbar and symbol row.
 - [Addons](/wasi-master/wmkeyboard/wiki/Installing-addons): installing emoji fonts for the Installed choice.
 - [Power saving](/wasi-master/wmkeyboard/wiki/Power-saving): dropping emoji suggestions to save battery.
