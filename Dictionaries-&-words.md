@@ -19,6 +19,8 @@ The dialog takes anything you type, but the store won't: a word over 32 characte
 
 
 
+A row whose capitals are kept as written reads "capitals kept" after its count; the edit dialog's **Keep these capitals** switch turns that on or off. When you have moved words up or down from the keyboard's word card, a **Rank adjustments** group at the bottom lists them, each with a button to reset it. See [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary#from-the-suggestion-strip) for the card.
+
 Before you've typed or added anything, the screen says there's nothing here yet, that words appear as you type when "Learn from typing" is on in Privacy, and that you can add one above. The screen itself carries no toggles. Everything that governs *whether* a word gets learned in the first place (Learn from typing, Incognito, Follow private browsing) lives on the Privacy screen instead. See [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary) for the full learning-weight mechanics, what disqualifies a field, and how to clear everything at once.
 
 ### The list is capped at 10,000 words
@@ -51,7 +53,7 @@ Lists are additive, so several can sit under one language, and for English and B
 
 **Typing / Suggestions / Suggestion blacklist**
 
-Words the keyboard must never suggest or autocorrect to, listed alphabetically with a trash icon per row. **Add word** opens the same single-field dialog shape as the personal dictionary; whatever you type is stored trimmed and lowercased, so capitalization and stray spaces don't create duplicate entries. The list is empty by default, and nothing is blacklisted until you add something yourself. Once it has entries, a **Clear the blacklist** row appears above them and empties the lot behind a confirmation. Clearing only unblocks the words; nothing you've taught the keyboard is touched.
+Words the keyboard must never suggest or autocorrect to, listed alphabetically with a trash icon per row. **Add word** opens the same single-field dialog shape as the personal dictionary; whatever you type is stored trimmed and lowercased, so capitalization and stray spaces don't create duplicate entries. The list is empty by default, and nothing is blacklisted until you add something yourself. Once it has entries, a **Clear the blacklist** row appears above them and empties the lot behind a confirmation. Clearing only unblocks the words; nothing you've taught the keyboard is touched. Words also arrive here from the keyboard: **Never suggest** on a held suggestion, and **Delete** on a word that is still in a read-only word list.
 
 <img src="assets/screens/reference/settings/dictionary-blacklist.webp" alt="The Suggestion blacklist editor, empty until you add a word." width="200">
 
