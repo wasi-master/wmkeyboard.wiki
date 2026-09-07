@@ -192,6 +192,7 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 | Preview text size | Slider, 12–32 sp | 18 sp | Word preview on |
 | Preview color | Color picker, or Automatic | Automatic | Word preview on |
 | Preview text color | Color picker, or Automatic | Automatic | Word preview on |
+| One word on the strip | Toggle | Off | Glide typing on and swipe mode is Type words |
 | Quick swipe on the spacebar | Choice: Nothing / Language / Cursor / Numpad | Language | always |
 | Press and hold, then swipe | Choice: Nothing / Language / Cursor / Numpad | Cursor | always |
 | 2-D cursor touchpad | Toggle | Off | either swipe slot above is Cursor |
