@@ -11,6 +11,7 @@
   * [Gestures](/wasi-master/wmkeyboard/wiki/Gestures)
   * [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing)
   * [Modes & the symbol row](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row)
+  * [Words on the keys](/wasi-master/wmkeyboard/wiki/Words-on-the-keys)
   * [The keyboard adapts to the field](/wasi-master/wmkeyboard/wiki/The-keyboard-adapts-to-the-field)
   * [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use)
   * [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration)
