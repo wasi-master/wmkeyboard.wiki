@@ -19,12 +19,16 @@ The Typing screen is a hub. Six of its groups are pages of their own (Automatic 
 | Undo a correction from the strip | Toggle | On | Autocorrect on |
 | How often to offer the undo | Slider, 0%–100% | 50% | Autocorrect on and Undo a correction from the strip on |
 | Remember my undos | Choice: Off / Light / Normal / Strict | Normal | Autocorrect on |
+| Learn from my fixes | Toggle | On | Autocorrect on |
+| Learned corrections | Screen | | Autocorrect on |
+| Learn where my taps land | Toggle, with a Forget button | On | Autocorrect on |
 | Skip words in capital letters | Toggle | On | Autocorrect on |
 | Block offensive words | Toggle | On | Autocorrect on |
 | Context-aware suggestions | Toggle | On | Autocorrect on |
 | Add missing spaces | Toggle | On | Autocorrect on |
 | Detect the language you type | Toggle | On | Autocorrect on |
 | Detection strength | Choice: Gentle / Balanced / Aggressive | Balanced | Autocorrect on and Detect the language you type on |
+| Remember each app's language | Toggle | On | Autocorrect on and Detect the language you type on |
 | Fix number row slips | Toggle | On | Autocorrect on and the number row is shown |
 | Adapt to app tone | Toggle | On | always |
 | Fix missing apostrophes | Toggle | On | always |
@@ -41,6 +45,8 @@ The Typing screen is a hub. Six of its groups are pages of their own (Automatic 
 **Undo a correction from the strip** puts the word you typed on a chip so you can take a correction back after backspace can no longer reach it, and **How often to offer the undo** is the bar a correction has to fall under to earn that chip. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#taking-a-correction-back-later).
 
 **Remember my undos** is one choice of four, and it governs how long the keyboard holds on to a correction you undid, not whether undoing works. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#how-long-an-undo-lasts).
+
+**Learn from my fixes** remembers the typos you repair by hand, and the slips behind them, and **Learn where my taps land** learns where your finger lands on each key from the words you keep. **Learned corrections** opens the list of both. See [Learning from your own fixes](/wasi-master/wmkeyboard/wiki/Autocorrect#learning-from-your-own-fixes).
 
 **Double space** is one choice: Two spaces, Full stop or Tab. The **Double space speed** slider only appears while it is Full stop or Tab. **Space after a suggestion** lives in this group even though it governs the suggestion strip, not autocorrect. That's where the app's own settings screen files it, so that's where it is here.
 
@@ -181,6 +187,8 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 | Time to hold still | Slider, 150–1000 ms | 350 ms | Ask when a glide is unclear on |
 | Hold longer to always ask | Toggle | On | Ask when a glide is unclear on, and When to ask is not Every pause |
 | Words to choose from | Slider, 2–5 | 3 | Ask when a glide is unclear on |
+| Learn my swipe style | Toggle | On | Glide typing on |
+| Forget my swipe style | Action, with a confirm | | Glide typing on |
 | Space after a glided word | Toggle | On | Glide typing on and swipe mode is Type words |
 | Apostrophe in a glide | Choice: Off / Comma / Full stop / Spacebar / Apostrophe key | Off | Glide typing on and swipe mode is Type words |
 | Swipe to add 's | Toggle | On | Apostrophe in a glide is Comma, Full stop or Apostrophe key |
