@@ -25,9 +25,11 @@ The typed part of a word is faded and the part still to come is in the accent co
 
 ## How many
 
-The **How many words** slider runs from 3 to 26.
+The **How many words** slider runs from 3 to 26, and starts at 6.
 
-At 3 or 4, which is the BlackBerry's own setting, only words the keyboard is confident about appear, and the board often stays empty. That is deliberate: it has nothing to say and says nothing. Higher values fill more keys, and past 9 the keyboard looks up a word for every key it can, which is closer to how the Octopus keyboard did it.
+The words are the suggestion strip's own, in the strip's own order, so whatever the strip is about to offer is what the keys offer: one flick away instead of one look away. Drop to 3 or 4 for the BlackBerry's quieter board. Past 9 the keyboard also looks up a word for every remaining key it can reach, which is closer to how the Octopus keyboard did it.
+
+Two words that carry on with the same letter cannot both appear, because a key can only say one word. The strip's order decides which one gets the key.
 
 A word too wide for its key is left out rather than shortened, so a busy board never becomes a row of `…`.
 
@@ -35,16 +37,18 @@ A word too wide for its key is left out rather than shortened, so a busy board n
 
 Two gestures, each of which can be switched off:
 
-- **Flick up** from the key. The flick has to be quick and close to straight up.
+- **Flick up** from the key. What counts is the direction, not the speed: up, and fairly straight.
 - **Tap** the small word itself.
 
 One press of ⌫ takes the whole thing back, word and trailing space together.
 
 ### With glide typing on
 
-A glide also begins by dragging off a key, so the keyboard has to tell the two apart. A quick, near-vertical flick takes the word; anything slower or more sideways becomes a glide stroke. A flick that misses simply types the letter.
+A glide also begins by dragging off a key, so the keyboard has to tell the two apart. It does that on direction alone: a stroke that goes up and goes there fairly straight takes the word, and one that leans or curves becomes a glide. A flick that misses simply types the letter.
 
-**Flick sensitivity** moves that line. Choose **Strict** if you glide a lot and find your swipes being taken as picks, and **Relaxed** on a keyboard with glide typing switched off, where almost nothing else claims an upward stroke.
+The consequence is worth stating plainly: with words on the keys turned on, a glide that begins straight upward off a key that is carrying one is harder to start. That is deliberate. A board with words on its keys is a board whose owner asked for them.
+
+**Flick sensitivity** moves the line. Each setting is a cone around straight up plus how straight the stroke has to be. Choose **Strict** if you glide a lot and find your swipes being taken as picks, and **Relaxed** if the words matter more to you than the swipes.
 
 ### During a glide
 
@@ -60,7 +64,7 @@ Three choices under **Where the words sit**:
 
 ## The corner hints
 
-The small character in a key's top corner and a floating word are close enough together to read as one thing, so by default a key showing a word hides its corner hint for as long as the word is there. Keys with nothing to say keep theirs. Turn **Hide the corner hint** off to keep both.
+On most boards the word sits clear of the corner hint and the two do not collide, so **Hide the corner hint** is off by default. Turn it on if your key size or word size brings them close enough to read as one thing; a key showing a word then hides its hint for as long as the word is there, and keys with nothing to say keep theirs.
 
 On a phonetic layout such as Avro, the corner hint is the reading of what you have typed rather than a long-press alternate, and it is never hidden.
 
