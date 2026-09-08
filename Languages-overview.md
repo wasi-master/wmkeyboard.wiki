@@ -85,11 +85,11 @@ A language on a script that forms conjunct clusters (Bengali, Devanagari, Tamil,
 
 ## What ships
 
-WM Keyboard ships 1,277 layouts in total, in three groups.
+WM Keyboard ships 1,279 layouts in total, in three groups.
 
-18 are built into the app: QWERTY, AZERTY, Dvorak, Colemak, Workman, Halmak, Avro, Probhat, Jatiya, plus dedicated layouts for French, German, Spanish, Korean, Russian, Arabic, Greek, Hebrew, and Hindi.
+20 are built into the app: QWERTY, AZERTY, Dvorak, Colemak, Workman, Halmak, Avro, Probhat, Jatiya, plus dedicated layouts for French, German, Spanish, Korean, Russian, Arabic, Greek, Hebrew, and Hindi — and two boards that put more than one letter on a key, T9 and Compact QWERTY. See [Ambiguous layouts](/wasi-master/wmkeyboard/wiki/T9-&-Compact-QWERTY) for how those two work.
 
-394 more are bundled as individual layout files, one per language or variant that isn't among those 18.
+394 more are bundled as individual layout files, one per language or variant that isn't among those 20.
 
 The remaining 862 are key grids converted from the [Keyman keyboards repository](https://github.com/keymanapp/keyboards), which is where most of the long tail comes from. They're what takes the language count past 800. See [Keyman layouts](/wasi-master/wmkeyboard/wiki/Keyman-layouts) for what they are and what they can and can't do yet.
 

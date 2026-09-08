@@ -95,7 +95,7 @@ Full writeup: [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) covers the
 
 **Learn a word after** is a further threshold, applied to words already in your dictionary: how many reinforcements before autocorrect leaves the word alone. At the default of 1 the slider reads "Once". Suggestions are untouched either way: a word under the count can still be offered, it just isn't shielded from correction.
 
-All three are covered in full on [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary#new-words-wait-their-turn).
+All three are covered in full on [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary#words-wait-their-turn).
 
 **Word menu** picks which of the three optional items the press-and-hold menu on a suggested word offers; **Adjust rank** is always on it. **Adjust rank changes** decides what the word card's rank control edits: the learned weight (the personal dictionary's own count) or a separate rank adjustment that can move any word up or down. Both are covered on [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary#from-the-suggestion-strip).
 

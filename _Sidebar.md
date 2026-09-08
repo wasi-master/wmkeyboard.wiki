@@ -22,6 +22,7 @@
   * [Chinese, Japanese & Korean](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean)
   * [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries)
   * [Music, braille & Morse](/wasi-master/wmkeyboard/wiki/Music,-braille-&-Morse)
+  * [T9 & Compact QWERTY](/wasi-master/wmkeyboard/wiki/T9-&-Compact-QWERTY)
   * [Fancy text](/wasi-master/wmkeyboard/wiki/Fancy-text)
   * [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor)
   * [Keyman layouts](/wasi-master/wmkeyboard/wiki/Keyman-layouts)
