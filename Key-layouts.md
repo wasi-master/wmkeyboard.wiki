@@ -144,7 +144,9 @@ Behind that sits a second, separate pass that repairs rather than reports. It fo
 
 
 
-**Layout JSON** opens from the editor's "Edit as JSON" row, and it covers anything the grid editor has no control for. It's a single text field, syntax-highlighted, between 240dp and 420dp tall and scrolling inside itself, pre-filled with the layout exactly as it's stored.
+**Layout JSON** opens from the editor's "Edit as JSON" row, and it covers anything the grid editor has no control for. It's a code editor, between 240dp and 420dp tall and scrolling inside itself, pre-filled with the layout exactly as it's stored: monospaced on a code background, with a numbered margin, the cursor's line lit, bracket pairs boxed, and the standard editor colors for keys, strings, numbers and keywords in place of the theme's own. Long lines scroll sideways instead of wrapping, unless the wrap button says otherwise.
+
+Above the text sit undo, redo, format, wrap, copy and paste. Below it, a status line gives the cursor's line and column, the character count, and whether the text parses; a parse failure marks the line in the margin and jumps there when you press it. Editing follows the usual code habits: a newline carries the indentation on and deepens after `{` or `[`, an opening bracket or quote brings its closing half, a typed closer steps over one already there, and backspace over an empty pair takes both. A hardware keyboard gets Ctrl+Z, Ctrl+Shift+Z and Tab (Shift+Tab to move back out, and with a selection Tab moves every line it touches).
 
 <details>
 <summary><b>Name, language and composer moved out of here</b></summary>

@@ -69,6 +69,20 @@ Every layout has a Shift key. A Ctrl, Alt or Meta key only exists on a layout yo
 | Drag off and back, then lift | Either | Arms it, the same as a tap | None |
 | Drag off the key grid and lift | Either | Cancels, and nothing is sent | None |
 
+## Dragging from ?123 or ABC
+
+The layer shows for as long as you hold, and the keyboard is back on the layer you started from the moment you lift. Full mechanics on [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#dragging-from-123-or-abc).
+
+| Gesture | Where | What it does | Setting |
+| --- | --- | --- | --- |
+| Drag onto a key and lift | ?123 | Shows the symbols, types the one you lift on | None |
+| Drag onto a key and lift | ABC on a symbol or custom layer | Shows the letters, types the one you lift on | None |
+| Drag off the first symbols page | ?123 while symbols are up | Shows the second symbols page instead | None |
+| Hold still over a key mid-drag | Any key with alternates | Opens its popup, which your finger then steers | Ignores Choose without lifting |
+| Drag onto a layer, mode or tool key and lift | Any of them | Nothing is typed, and the layer goes back | None |
+| Drag off the key grid and lift | Anywhere outside | Cancels, and nothing is typed | None |
+| Tap without moving | ?123 or ABC | Switches layer and stays there, as always | None |
+
 ## Using the volume keys as a cursor
 
 **Typing / Volume keys**
@@ -126,6 +140,7 @@ Every default on this page, gathered in one place. "Where" is the settings scree
 | Caps lock double press | Key press → Timing | 350 ms (150–600 ms) |
 | Press and hold hints | Key press → Press and hold shortcuts | On |
 | All accents on press and hold | Key press → Press and hold shortcuts | Off |
+| Shifted letter on press and hold | Key press → Press and hold shortcuts | Off |
 | Press and hold ?123 for the number pad | Key press → Press and hold shortcuts | **On** |
 | Press and hold A/C/X/V/Z/Y to … | Key press → Press and hold shortcuts | **On** (each) |
 | Choose without lifting | Key press → Alternate keys | **On** |
