@@ -66,6 +66,8 @@ There's a separate **Comma key opens emoji** toggle (off by default) that replac
 
 </details>
 
+To take the key off the bottom row altogether, turn off **Show the 🌐 key** in the same group. The spacebar gets its width. Switching still works from the spacebar, so keep a swipe set to Language if you type in more than one.
+
 ## Reordering and trimming the ring
 
 **Languages & layouts**
@@ -121,6 +123,7 @@ A separate, unrelated toggle, **Remember language per app** (under Per-app langu
 | The spacebar shows | Typing → Gestures | Language |
 | Spacebar text | Typing → Gestures | Blank (live name) |
 | Spacebar long press keys | Typing → Gestures | Blank (the hold opens the picker) |
+| Show the 🌐 key | Layout & size → Bottom row keys | On |
 | Emoji key instead of 🌐 | Layout & size → Bottom row keys | On |
 | Comma key opens emoji | Layout & size → Bottom row keys | Off |
 | Your languages / Switch order | Languages | Seeded from your phone's language list, then QWERTY, capped at 4 layouts |
