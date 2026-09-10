@@ -43,6 +43,7 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
   - [Keyboard modes](/wasi-master/wmkeyboard/wiki/Keyboard-modes): per-app setups for email, browser, coding and passwords
   - [Addons](/wasi-master/wmkeyboard/wiki/Addons-&-plugins): repositories, installed addons, sticker packs, and the plugin manager. The sticker-pack and plugin managers are also addon-install destinations, so they're covered here rather than under Tools
   - [Data saver](/wasi-master/wmkeyboard/wiki/Reference-‐-Data-saver): what the keyboard may fetch while the connection is metered, feature by feature
+  - [Servers](/wasi-master/wmkeyboard/wiki/Servers): F-Droid edition only. Where each online service and each download repository is called
   - [Selection actions](/wasi-master/wmkeyboard/wiki/Reference-‐-Selection-actions): the bar of actions the keyboard offers for the text you select, and which of them it may offer
   - Physical keyboard shortcuts: the shortcut key and the letter each tool answers to. Documented under [Typing](/wasi-master/wmkeyboard/wiki/Typing)
 

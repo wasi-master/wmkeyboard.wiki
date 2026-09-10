@@ -134,6 +134,7 @@
   * [Reference - Permissions](/wasi-master/wmkeyboard/wiki/Reference-‐-Permissions)
   * [Privacy](/wasi-master/wmkeyboard/wiki/Privacy)
   * [Reference - Selection actions](/wasi-master/wmkeyboard/wiki/Reference-‐-Selection-actions)
+  * [Servers](/wasi-master/wmkeyboard/wiki/Servers)
   * [Reference - Backup & restore](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore)
   * [About & diagnostics](/wasi-master/wmkeyboard/wiki/About-&-diagnostics)
   * [Statistics](/wasi-master/wmkeyboard/wiki/Statistics)
