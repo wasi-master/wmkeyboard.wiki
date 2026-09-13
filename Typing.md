@@ -36,6 +36,8 @@ The Typing screen is a hub. Six of its groups are pages of their own (Automatic 
 | Double space | Choice: Two spaces / Full stop / Tab | Full stop | always |
 | Double space speed | Slider, 200–800 ms | 400 ms | Double space is Full stop or Tab |
 | Automatic space after punctuation | Toggle | Off | always |
+| Remove a space before punctuation | Toggle | Off | always |
+| Marks that pull the space out | Text | `.,?!;:।` | Remove a space before punctuation on |
 | Space after a suggestion | Toggle | On | always |
 | Wrap the selection with brackets | Toggle | On | always |
 | Shift changes the case of the selection | Toggle | On | always |
@@ -72,6 +74,7 @@ Full writeup: [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) covers the
 | Suggestions in every field | Toggle | On | always |
 | Suggestion strip always visible | Toggle | Off | always |
 | Best suggestion in the middle | Toggle | On | always |
+| Shorten long words | In the middle / At the end | In the middle | Scroll the suggestions off |
 | Suggest contact names | Toggle | Off | always (requests Contacts permission) |
 | Suggest contact emails | Toggle | Off | always (requests Contacts permission) |
 | Contact emails in email fields too | Toggle | On | Suggest contact emails on |
@@ -86,7 +89,7 @@ Full writeup: [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) covers the
 | Word menu | Chips | Never suggest, Add, Delete | always |
 | Adjust rank changes | Choice | Both | always |
 
-**Suggestions** is the master switch for the whole strip: word completions, typo corrections offered as candidates, and next-word prediction. **Punctuation marks** sets which marks the punctuation chips offer, one per character, in the order you want them. Leave it blank and it falls back to the shipped `.,?!'`. **Number of suggestions** splits the strip evenly, so raising it on a narrow screen buys candidates at the cost of reading each one. **Scroll the suggestions** lifts that trade: each word keeps its natural size and the strip scrolls sideways when they overrun it, so five or six candidates read fine on a narrow phone. Short words still fill the strip exactly as before. The color the strip paints a correction in lives with the rest of its looks, under [Look & feel / Toolbar](/wasi-master/wmkeyboard/wiki/Appearance).
+**Suggestions** is the master switch for the whole strip: word completions, typo corrections offered as candidates, and next-word prediction. **Punctuation marks** sets which marks the punctuation chips offer, one per character, in the order you want them. Leave it blank and it falls back to the shipped `.,?!'`. **Number of suggestions** splits the strip evenly, so raising it on a narrow screen buys candidates at the cost of reading each one. **Scroll the suggestions** lifts that trade: each word keeps its natural size and the strip scrolls sideways when they overrun it, so five or six candidates read fine on a narrow phone. Short words still fill the strip exactly as before. **Shorten long words** picks where a word that still overruns its slot is cut: in the middle, so both its start and its ending stay readable (`Punct…tion`), or at the end (`Punctuat…`). The color the strip paints a correction in lives with the rest of its looks, under [Look & feel / Toolbar](/wasi-master/wmkeyboard/wiki/Appearance).
 
 **Remember a new word after** is how many times you have to type a word *nothing recognises* before it's saved to your personal dictionary at all. It only counts a use once you've moved on and left the word alone, so a typo you go back and fix never counts. Set it to 1 to save every new word straight away, which is what versions before this did. Words already in a dictionary skip this entirely and are counted the moment you type them.
 
