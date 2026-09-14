@@ -56,7 +56,7 @@ Only a Shift you pressed yourself counts. The keyboard arms Shift by itself at t
 
 Auto-capitalize leaves your Shift alone while a selection is live, so the second tap extends the selection instead of dropping it.
 
-A held or locked Shift reaches every cursor move you make from the keyboard itself, not only the toolbar's tools: the [spacebar cursor swipe](/wasi-master/wmkeyboard/wiki/Gestures) on both axes, the [volume keys](/wasi-master/wmkeyboard/wiki/Gestures) when they're set to move the cursor, and a layout's own arrow keys. Lock Shift and scrub the spacebar and you're dragging a selection out with one thumb each. Inside the text-editing panel the Shift key isn't on screen at all, so the panel's own Select toggle stays the only answer there.
+A held or locked Shift reaches every cursor move you make from the keyboard itself, not only the toolbar's tools: the [spacebar cursor swipe](/wasi-master/wmkeyboard/wiki/Gestures) on both axes, the [volume keys](/wasi-master/wmkeyboard/wiki/Gestures) when they're set to move the cursor, and a layout's own arrow keys. Lock Shift and scrub the spacebar and you're dragging a selection out with one thumb each. The text-editing panel as shipped has no Shift key, so its own Select toggle is the answer there, unless you put a Shift key on the panel in its [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#panel-layouts), where it works exactly like this.
 
 ### Selection mode
 
