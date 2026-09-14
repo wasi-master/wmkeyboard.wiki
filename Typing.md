@@ -212,6 +212,7 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 | 2-D cursor touchpad | Toggle | Off | either swipe slot above is Cursor |
 | Cursor speed | Slider, 8–32 dp | 16 dp | either swipe slot above is Cursor |
 | Swipe down to hide the keyboard | Toggle | Off | always (this is the **spacebar's** swipe, see note below) |
+| Swipe down to type the hint | Toggle | Off | always |
 | Spacebar long press keys | Text field | Blank (the hold opens the language picker) | always |
 | Arrows on the spacebar | Toggle | On | either swipe slot above is Language |
 | The spacebar shows | Choice: Language / Layout / Both | Language | always |
