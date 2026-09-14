@@ -59,6 +59,6 @@ The trackpad is a [panel layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-t
 - The trackpad is a panel, so opening it closes whatever panel was open and puts down any pending shift, Ctrl or Alt.
 - The bottom row's space is an ordinary spacebar, swipes included, so the language switch and the spacebar cursor swipe still work from inside the panel.
 - The panel never goes full-bleed, because the toolbar has to stay for the hold gesture that may have opened it.
-- With a hardware keyboard, the panel has no focus ring: it is a pointing surface with nothing to arrow between, like the handwriting canvas. Bind a leader letter to open it under **Hardware keyboard**; the tool ships without one because every letter is taken.
+- With a hardware keyboard, the panel has no focus ring: it is a pointing surface with nothing to arrow between, like the handwriting canvas. Bind a leader letter to open it under **Typing / Physical keyboard**; the tool ships without one because every letter is taken.
 - The trackpad works before the first unlock after a restart, since it only touches the field it is typing into.
 - If the keyboard closes while you are holding the tool, the hold ends with it; there is no release to wait for.

@@ -38,7 +38,7 @@ Tools are grouped by what they do, in this order:
 | Create and convert | Special symbols, Calculator, Unit converter, QR code generator, Password generator, Typing speed test |
 | Keyboard modes | Keyboard modes, One-handed mode, Split keyboard, Floating keyboard, Keep on screen, Resize |
 | Cursor | The twelve one-tap cursor moves, Selection mode, plus Hide keyboard |
-| Quick actions | Undo, Redo, Copy, Cut, Paste, Autocorrect, Fancy text, Custom layout, Incognito, Sound & haptics, Themes, Power saving, Settings shortcut |
+| Quick actions | Undo, Redo, Copy, Cut, Paste, Autocorrect, Fancy text, Secondary layout, Incognito, Sound & haptics, Themes, Power saving, Settings shortcut |
 | Utilities | Flashlight, Compass, Bubble level, Calendar, Weather, Moon phase |
 | Other | Media controls, Plugins |
 
@@ -99,7 +99,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 | Guide page | Tools covered |
 |---|---|
 | [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) | Pinning, toolbox groups, direct boot, hardware leader key (mechanics for all 70) |
-| [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) | Custom layout |
+| [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) | Secondary layout |
 | [Clipboard manager](/wasi-master/wmkeyboard/wiki/Clipboard-manager) | Clipboard |
 | [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion) | Snippets |
 | [Text editing & cursor tools](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) | Text editing, all thirteen cursor tools, Undo, Redo, Numpad |

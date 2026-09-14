@@ -13,7 +13,7 @@ Tap Select to turn selection mode on. The key lights up while it's active. With 
 
 Select answers the same three gestures the tool does. One tap toggles, **two quick taps** select the word at the cursor, **three** select the line, and a **press and hold** turns selection mode on only for as long as your finger stays down. Both extra gestures read the same two switches under **Tools / Selection mode / Options** the tool does, so turning either off turns it off on both surfaces. The one thing that overrides the hold is a long press you assigned yourself: give a Select key alternates in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) and the hold opens those instead, which the editor warns you about as you bind them. Tapping is never affected.
 
-Once something is selected, the keyboard can offer what to do with it: [Selection actions](/wasi-master/wmkeyboard/wiki/Suggestions-&-correction-‐-Selection-actions) puts Call, Open, QR and the case options above the keys, depending on what you selected. That bar is off by default and lives under Advanced.
+Once something is selected, the keyboard can offer what to do with it: [Selection actions](/wasi-master/wmkeyboard/wiki/Suggestions-&-correction-‐-Selection-actions) puts the edits, a find and replace, the case options, Call, Open, QR and a good deal more above the keys, depending on what you selected. That bar is off by default and lives under Advanced.
 
 Holding ◀, ▶, ▲, ▼, or Backspace auto-repeats after a fixed 400 ms delay, then keeps repeating at an interval you can tune (see [Options](#options) below).
 

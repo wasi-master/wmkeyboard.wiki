@@ -35,7 +35,7 @@ the app, and each takes effect immediately and permanently.
 |---|---|---|
 | Learned words and word pairs | **Privacy**, **Delete the learned words** | every word, bigram and trigram the keyboard picked up from your typing, plus your emoji history, the corrections you undid, and your Chinese, Japanese and Cantonese picks. Your personal dictionary goes with them, because a word you add by hand lives in the same file, and the dialog says so. Your snippets and imported word lists are left alone |
 | Clipboard history | **About / Storage**, the **Clipboard** row | saved clips, pinned clips, and copied images |
-| Typing statistics | **Typing / Statistics**, **Delete all statistics**, or the **Typing statistics** row under **About / Storage** | daily counts and all-time speed records |
+| Typing statistics | **About / Statistics**, **Delete all statistics**, or the **Typing statistics** row under **About / Storage** | daily counts and all-time speed records |
 | Emoji history and favourites | **Emoji**, the clear-history row | recent emoji, usage counts, favourites and remembered skin tones |
 | AI results history | **Tools / AI**, **Delete all history** | every prompt and answer the AI tools kept |
 | AI chat conversations | **Tools / AI**, **Delete all chats** | every saved conversation |

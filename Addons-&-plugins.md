@@ -93,7 +93,7 @@ Opening a plugin (route `plugin/{pluginId}`, title "Plugin") shows its name, des
 
 ## Options
 
-**Addons**
+**Advanced / Add-ons**
 
 | Setting | Control | Default |
 |---|---|---|
