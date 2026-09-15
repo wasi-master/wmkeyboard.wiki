@@ -134,6 +134,8 @@ Drag off ?123 and the symbols come up under your finger. Lift on one and it type
 
 ABC works the same way in the other direction. Drag off it and the letters show for as long as you hold, so a layer of your own can type one letter without leaving. Starting from the ?123 key of the first symbols page reaches the second one, where the arrows and the maths signs live, exactly as a tap on it would.
 
+The drag works from a panel too. Put ?123 or ABC on the text editing pad, the Numpad or any other [panel layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#panel-layouts), drag off it, and that layer shows over the panel for as long as you hold. Lift and the panel is back, with the emoji or clipboard list still where you left it. A panel isn't one of the keyboard's layers, so ABC on a panel always shows the letters.
+
 While you drag, the key under your finger lights up the way a pressed key does, and a straight band stretches from the key you started on to your fingertip, the same one the [modifier drag](#dragging-from-a-modifier-key) draws.
 
 Hold still over a key and its press-and-hold popup opens. Slide onto the character you want, lift, and that's what you get. This popup always follows your finger, whatever **Choose without lifting** is set to, because lifting is what ends the gesture: a popup waiting for a separate tap could never be answered here.
