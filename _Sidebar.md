@@ -67,6 +67,7 @@
   * [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad)
   * [Calendar](/wasi-master/wmkeyboard/wiki/Calendar)
   * [App launcher](/wasi-master/wmkeyboard/wiki/App-launcher)
+  * [Learn from text](/wasi-master/wmkeyboard/wiki/Learn-from-text)
   * [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary)
   * [Resize the keyboard](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)
   * [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar)
