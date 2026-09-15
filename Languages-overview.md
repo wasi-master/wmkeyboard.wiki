@@ -5,7 +5,7 @@ WM Keyboard's language catalogue holds 843 entries. Alongside the languages you'
 
 ## Suggested languages
 
-Both the Languages screen and the Add language screen open with a short **Suggested for you** group, so the language you came for is usually already on screen. Each row says why it's there: "One of the languages on your device", or "Many people type this language in Bangladesh". Tapping one adds it exactly like tapping a search result does.
+The Add language screen opens with a short **Suggested for you** group, so the language you came for is usually already on screen. Each row says why it's there: "One of the languages on your device", or "Many people type this language in Bangladesh". Tapping one adds it exactly like tapping a search result does.
 
 Two things on the device feed that list, in this order:
 
@@ -22,7 +22,7 @@ Suggestions stay suggestions: nothing is enabled until you tap it. A brand-new i
 
 ## Adding a language
 
-Below the suggestions, tap **Add language** to search the whole registry. The search box matches on endonym, English name, id, locale tag, and the names and ids of the layouts the language ships, so "german", "Deutsch", "de", "de-DE" and "QWERTZ" all find the same entry. Tap an unadded language and it's enabled immediately on its first layout, then that language's own screen opens so you can pick a different layout or turn on suggestions from another enabled language.
+Tap **Add language** to search the whole registry. The screen that opens leads with the suggestions above the search results. The search box matches on endonym, English name, id, locale tag, and the names and ids of the layouts the language ships, so "german", "Deutsch", "de", "de-DE" and "QWERTZ" all find the same entry. Tap an unadded language and it's enabled immediately on its first layout, then that language's own screen opens so you can pick a different layout or turn on suggestions from another enabled language.
 
 If the language has data to download (a word list, emoji keywords, an n-gram pack of word pairs, or any mix of the three) you're asked once, right there, with the rough size for the lot on the dialog. **Download** starts all of them in the background. **Not now** adds the language without them. **Cancel** backs out of the whole thing, for the tap that landed on the wrong row. Nothing is enabled until you answer, so Cancel really does leave your language list as it was. You can start any of them by hand later from the language's own screen. Emoji keywords also have an automatic download of their own, covered in [Emoji search in your language](/wasi-master/wmkeyboard/wiki/Emoji-customization#emoji-search-in-your-language), but the prompt is the one chance to get the word list at the same time.
 
@@ -49,7 +49,7 @@ Tap any enabled language to reach its screen. **Layouts**, **Dictionary** and **
 - **Dictionary**, **Emoji**, and, for Chinese, Japanese, and Cantonese, a conversion-dictionary group. Between them they cover downloadable word lists, emoji keyword packs, and for those three languages a larger conversion dictionary plus script and input-scheme options. [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries) covers all three in full, and [Chinese, Japanese & Korean](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean) covers Chinese and Japanese input specifically.
 - **Language data**, a single button that fetches everything the language has to download at once, with the size for the lot printed on it. It's there for any language that has something to download, and the download managers skip whatever is already on disk.
 
-Three more groups turn up on the languages that have them: **Clusters** on a conjunct script (see the note below), **Spellings** on Bangla, whose "Use known spellings" switch turns "tmr" into তোমার and "table" into টেবিল, and **Style** on the Fancy Text entry, which is where its 22 styles are listed.
+Three more groups turn up on the languages that have them: **Clusters** on a conjunct script (see the note below), **Spellings** on Bangla, whose "Use known spellings" switch turns "tmr" into তোমার and "table" into টেবিল, and **Style** on the Fancy Text entry, which is where its 31 styles are listed.
 
 
 
@@ -87,9 +87,9 @@ A language on a script that forms conjunct clusters (Bengali, Devanagari, Tamil,
 
 WM Keyboard ships 1,279 layouts in total, in three groups.
 
-20 are built into the app: QWERTY, AZERTY, Dvorak, Colemak, Workman, Halmak, Avro, Probhat, Jatiya, plus dedicated layouts for French, German, Spanish, Korean, Russian, Arabic, Greek, Hebrew, and Hindi — and two boards that put more than one letter on a key, T9 and Compact QWERTY. See [Ambiguous layouts](/wasi-master/wmkeyboard/wiki/T9-&-Compact-QWERTY) for how those two work.
+20 are built into the app: QWERTY, AZERTY, Dvorak, Colemak, Workman, Halmak, Avro, Probhat, Jatiya, and dedicated layouts for French, German, Spanish, Korean, Russian, Arabic, Greek, Hebrew, and Hindi. Two more boards put more than one letter on a key: T9 and Compact QWERTY. See [Ambiguous layouts](/wasi-master/wmkeyboard/wiki/T9-&-Compact-QWERTY) for how those two work.
 
-394 more are bundled as individual layout files, one per language or variant that isn't among those 20.
+397 more are bundled as individual layout files, one per language or variant that isn't among those 20.
 
 The remaining 862 are key grids converted from the [Keyman keyboards repository](https://github.com/keymanapp/keyboards), which is where most of the long tail comes from. They're what takes the language count past 800. See [Keyman layouts](/wasi-master/wmkeyboard/wiki/Keyman-layouts) for what they are and what they can and can't do yet.
 
@@ -109,7 +109,7 @@ Past the languages most keyboards cover, the catalogue reaches into territory mo
 
 
 
-The registry also carries a handful of entries that aren't spoken languages at all but behave like one in every setting on this page: IPA, musical notation, chorded Braille, and Morse code, plus a Unicode "fancy text" keyboard with 22 switchable styles. These get their own pages, [Music, braille & Morse](/wasi-master/wmkeyboard/wiki/Music,-braille-&-Morse) and [Fancy text](/wasi-master/wmkeyboard/wiki/Fancy-text), because typing on them works differently enough to need separate walkthroughs.
+The registry also carries a handful of entries that aren't spoken languages at all but behave like one in every setting on this page: IPA, musical notation, chorded Braille, and Morse code, plus a Unicode "fancy text" keyboard with 31 switchable styles. These get their own pages, [Music, braille & Morse](/wasi-master/wmkeyboard/wiki/Music,-braille-&-Morse) and [Fancy text](/wasi-master/wmkeyboard/wiki/Fancy-text), because typing on them works differently enough to need separate walkthroughs.
 
 ## Options
 
@@ -119,7 +119,7 @@ Everything on this page is reachable from the app's **Languages** screen, and th
 
 - **Emoji keyword downloads** sit under **Emoji / Emoji keywords** and are covered on [Emoji customization](/wasi-master/wmkeyboard/wiki/Emoji-customization).
 - **Word-list downloads and custom dictionaries** sit under **Languages & layouts / (a language) / Dictionary** and are covered on [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries).
-- **Your own layouts**, including edits of a shipped layout, live under **Languages & layouts / Key layouts** and are covered on [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor).
+- **Your own layouts**, including edits of a shipped layout, live under **Layout & size / Key layouts** and are covered on [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor).
 
 ## Details & edge cases
 

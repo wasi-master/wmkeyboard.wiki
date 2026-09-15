@@ -9,7 +9,22 @@ You can reach this screen from the home screen's **Layout & size** tile, from Ac
 
 **Layout & size**
 
-A small keyboard preview stays pinned under the title while you scroll. Size and position (with the per-screen overrides) and One-handed, split and floating are pages of their own; Number row, Symbols layer, Numerals and Bottom-row keys stay on the hub.
+A small keyboard preview stays pinned under the title while you scroll. Size and position (with the per-screen overrides) and One-handed, split and floating are pages of their own; Your layouts, Number row, Symbols layer, Numerals and Bottom-row keys stay on the hub.
+
+### Your layouts
+
+**Layout & size / Your layouts**
+
+One toggle per layout you've made or installed yourself, each subtitled with the dictionary it types with, for example "Types with the English · QWERTY dictionary". It's your own layouts specifically: an edited copy of a shipped layout stays attached to its original language instead of showing here twice, and a secondary layout is left out too, since it can't be switched on at all. Turning one on is gated on it validating; switching one off never is. On a fresh install, with nothing of your own yet, the group has no toggles.
+
+A **Key layouts** row follows, opening **Layout & size / Key layouts**, documented in full on [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor). Its subtitle reads "Make your own key grid, or start from a built-in one" before you've built anything, and "Edit, add and delete layouts" after. A **Download more** row closes the group, opening the layout add-on repositories.
+
+<details>
+<summary><b>Two "Your layouts" groups</b></summary>
+
+The Key layouts screen has its own, differently scoped **Your layouts** section: layouts you've made or edited there, each with its own edit button. Layout & size's Your layouts group above is enable/disable toggles only, for any custom layout, addon-installed ones included. See [Key layouts](/wasi-master/wmkeyboard/wiki/Key-layouts) for the distinction in full.
+
+</details>
 
 ### Number row
 
@@ -106,11 +121,11 @@ A **Follow portrait again** row appears at the bottom of the editor once any fie
 | Setting | Control | Range | Default |
 |---|---|---|---|
 | One-handed mode | Choice | Off / Left / Right | Off |
-| Portrait · width | Slider | 40–85% | 78% |
-| Portrait · height | Slider | 60–100% | 100% |
+| Portrait · width *(shown only when One-handed mode is not Off)* | Slider | 40–85% | 78% |
+| Portrait · height *(shown only when One-handed mode is not Off)* | Slider | 60–100% | 100% |
 | Portrait · side | Choice | Left / Right | Right |
-| Landscape · width | Slider | 40–85% | 55% |
-| Landscape · height | Slider | 60–100% | 100% |
+| Landscape · width *(shown only when One-handed mode is not Off)* | Slider | 40–85% | 55% |
+| Landscape · height *(shown only when One-handed mode is not Off)* | Slider | 60–100% | 100% |
 | Landscape · side | Choice | Left / Right | Right |
 | Split keyboard | Toggle | On / Off | Off |
 | Split only on wide screens *(shown only when Split keyboard is on)* | Toggle | On / Off | Off |

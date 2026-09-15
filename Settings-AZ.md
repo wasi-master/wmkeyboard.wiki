@@ -11,7 +11,6 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
 
 **Typing**
 - [Languages & layouts](/wasi-master/wmkeyboard/wiki/Languages): installed languages and layouts. First on purpose: it is the first thing anyone looks for on a new keyboard
-  - [Key layouts](/wasi-master/wmkeyboard/wiki/Key-layouts): design your own key grid, or start from a built-in one. Reached from Languages & layouts, its one door
 - [Typing](/wasi-master/wmkeyboard/wiki/Typing): autocorrect, suggestions, gestures
   - [Dictionaries & words](/wasi-master/wmkeyboard/wiki/Dictionaries-&-words): personal dictionary, custom word lists, the blacklist, emoji keywords. A sub-screen reached from both Typing and Emoji, not a Home row of its own
 - [Key press](/wasi-master/wmkeyboard/wiki/Key-press): haptics, key popup, long-press shortcuts
@@ -22,6 +21,7 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
   - [Keyboard font](/wasi-master/wmkeyboard/wiki/Keyboard-font): Google Fonts, imported fonts
   - [Icons](/wasi-master/wmkeyboard/wiki/Icons): icon packs and per-slot overrides
 - [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-size): key size, number row, one-handed, split & floating
+  - [Key layouts](/wasi-master/wmkeyboard/wiki/Key-layouts): design your own key grid, or start from a built-in one. Reached from Layout & size, and from the Secondary layout tool's own detail screen
 - [Rows & bars](/wasi-master/wmkeyboard/wiki/Rows-&-bars): row order, the symbol row and its symbol sets
 
 **Features**
@@ -44,14 +44,14 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
   - [Addons](/wasi-master/wmkeyboard/wiki/Addons-&-plugins): repositories, installed addons, sticker packs, and the plugin manager. The sticker-pack and plugin managers are also addon-install destinations, so they're covered here rather than under Tools
   - [Data saver](/wasi-master/wmkeyboard/wiki/Reference-‐-Data-saver): what the keyboard may fetch while the connection is metered, feature by feature
   - [Servers](/wasi-master/wmkeyboard/wiki/Servers): F-Droid edition only. Where each online service and each download repository is called
+  - Notifications: what the keyboard may post, toggled by kind: downloads, app updates, backup problems, and a persistent Keyboard controls entry for bringing it back
   - [Selection actions](/wasi-master/wmkeyboard/wiki/Reference-‐-Selection-actions): the bar of actions the keyboard offers for the text you select, with its Actions list, AI buttons and Time zones screens
-  - Physical keyboard shortcuts: the shortcut key and the letter each tool answers to. Documented under [Typing](/wasi-master/wmkeyboard/wiki/Typing)
 
 **About**
 - [About & diagnostics](/wasi-master/wmkeyboard/wiki/About-&-diagnostics): version, licence, open-source notices, updates, storage, diagnostics
   - [Statistics](/wasi-master/wmkeyboard/wiki/Statistics): how much you type, and the switch that stops the counting
 
-That's 27 screens in total: the 19 Home rows, plus eight sub-screens (Dictionaries, Themes, Fonts, Icons, Permissions, Statistics, Phone number formats, Selection actions) that earned their own page instead of folding into a parent's.
+That's 30 screens in total: the 16 Home rows, plus fourteen sub-screens (Dictionaries, Themes, Fonts, Icons, Key layouts, Phone number formats, Permissions, Keyboard modes, Addons, Data saver, Servers, Notifications, Selection actions, Statistics). Every one of them has its own page in this section except Notifications, which is covered above instead.
 
 ## Searching instead of browsing
 
@@ -64,6 +64,8 @@ Tap the magnifier on Home. A full-screen search field opens and takes focus, so 
 Rows that carry every word of your query win outright. When nothing carries all of them, the rows carrying the most words answer instead, as long as that's at least half the query, so "emoji row" still finds the emoji rows rather than emptying the screen. Results rank exact and prefix title matches above description-only matches, and each result carries a breadcrumb under its title (like "Tools › Camera") so you know where a row lives before you tap it.
 
 Tap a result and the owning screen opens, scrolled to that row, with a brief highlight on it. You never have to hunt for the setting you searched for. Toolbar tools are searchable too: every tool this build ships gets an entry automatically, whether or not you've turned it on, so a newly shipped tool is findable straight away, with no docs or search-index update behind it.
+
+A search can also succeed on a name another keyboard uses for the same feature. "Octopus" or "z10" finds Words on the keys, and "swype" or "flow" finds Glide typing. Neither word appears in the row's own title, and a row's own name still wins when it also matches.
 
 ## Putting one setting back
 
@@ -90,4 +92,5 @@ Two related topics live on their own pages rather than here:
 
 - Per-tool settings live on each tool's own guide page under [Tools](/wasi-master/wmkeyboard/wiki/The-toolbar), cross-linked from [the Tools screen page](/wasi-master/wmkeyboard/wiki/Tools). Three screens are exceptions. The sticker-pack manager and plugin manager both open from a tool's detail screen *and* from Addons, since installing a sticker pack or a plugin addon lands you in the same manager, so they're covered under [Addons](/wasi-master/wmkeyboard/wiki/Addons-&-plugins) instead. The clipboard's [Phone number formats](/wasi-master/wmkeyboard/wiki/Phone-number-formats) gets a page of its own because its mask syntax is reference material rather than a guide.
 - Screen transitions are a 340&nbsp;ms horizontal push: the arriving screen slides the whole way in from the right while the one behind it drifts a third of the way left. Both surfaces are opaque, so nothing cross-fades. Turn on reduced motion under [Accessibility](/wasi-master/wmkeyboard/wiki/Reference-‐-Accessibility) and that collapses to an instant cut with no animation at all.
+- Every screen but Home draws a tappable path strip below its heading, one pill for each step back. Tap an earlier step to jump straight to it, instead of pressing back repeatedly.
 - Every screen in this section is reachable from Home in three taps at most, and most of them in one or two. [Phone number formats](/wasi-master/wmkeyboard/wiki/Phone-number-formats) is the deepest, at Home → Clipboard → Phone number formats. Nothing here needs a hidden gesture or a developer option.

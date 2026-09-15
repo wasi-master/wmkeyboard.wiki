@@ -66,6 +66,8 @@ Backspace only reaches a correction in the moment it happens. One more letter an
 
 So the keyboard puts the word you actually typed on a chip at the start of the suggestion strip. Press it and your word goes back, and the keyboard reads that exactly as it reads a backspace: the pair is retired, and your word counts towards your [personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary). The chip stands until you end the sentence. It shows between words rather than in the middle of one, because putting the word back means editing text behind where you are typing.
 
+There's a second way back, one that outlasts the sentence. Every autocorrected word also carries a mark the app itself can read, naming the word you actually typed. In an app that supports it, this draws the same brief underline other keyboards use. Tap the word anywhere in the document, however long after, and it offers your original spelling back. It has no expiry, because it lives in the text rather than on the strip. Not every app reads the mark, so where it doesn't, the chip above is the only way back.
+
 Not every correction gets a chip, and that is the point. A chip after every correction is one more thing to look past, and by the time the one that matters arrives you have stopped reading the strip. So the keyboard scores each correction it applies on two things:
 
 - **How sure it was.** A correction that only just cleared the confidence gate scores low. One that both the dictionary and your own lexicon named scores high.
@@ -121,7 +123,7 @@ Tapping the chip is itself evidence that the gate is too tight for that pair, so
 Two related rules ride along with autocorrect and share its "sentence in progress" bookkeeping. Each has its own toggle:
 
 - **Double space inserts a period.** Type two spaces in a row within a fraction of a second and the first space becomes `. `. Deleting a space and retyping it "undoes" nothing here; a following [Shift](#shift-cancels-a-pending-auto-space) is what cancels it. A separate, off-by-default setting can make a double space insert a tab instead, which takes priority over the period rule when both are on.
-- **Punctuation auto-inserts the space after it.** Off by default. When it's on, a sentence-ending or clause mark inserts a trailing space automatically: period, exclamation point, question mark, comma, semicolon, colon, and the Bengali `।`. You don't need a separate spacebar tap before the next word. A run of marks like "..." or "?!" isn't pulled apart into "... !", because the space from the previous mark is taken back before the next one lands. A closing mark does the same thing: type `"hi.` and the closing quote hugs the full stop rather than landing a space past it. This is also gated off in password and structured fields, same as autocorrect itself.
+- **Punctuation auto-inserts the space after it.** Off by default. When it's on, a sentence-ending or clause mark inserts a trailing space automatically: period, exclamation point, question mark, comma, semicolon, colon, and the Bengali `।`. You don't need a separate spacebar tap before the next word. A mark typed straight after a digit is part of the number and gets no space, so `5,000`, `3.14` and `5:00` stay whole. A run of marks like "..." or "?!" isn't pulled apart into "... !", because the space from the previous mark is taken back before the next one lands. A closing mark does the same thing: type `"hi.` and the closing quote hugs the full stop rather than landing a space past it. This is also gated off in password and structured fields, same as autocorrect itself.
 
 ### Shift cancels a pending auto-space
 
@@ -139,11 +141,11 @@ The straight double quote is the one mark that has to look at what came before i
 
 Getting to the mark does not spend the space. A colon and a slash live on the symbols page, so reaching either one means pressing `?123` first, and that press changes only what is drawn. The same goes for shift, the Fn and number pages, and the globe key. Any key that puts text in the field does spend it, panels included, because what comes out of a panel is text like any other.
 
-### A mark takes your own space back, if you ask
+### A mark takes your own space back
 
-The rule above never touches a space you typed. **Remove a space before punctuation** is the opt-in that does: with it on, `Hey .` lands as `Hey.` and `yes , no` as `yes, no`, the moment the mark is typed. It is narrow on purpose. The mark has to come after a word, a number or something that closes one (a bracket, a quote), so a mark at the start of a line or after another mark keeps its space, and a line break is never treated as a slip. A space in a password, an address or a number pad is left alone, same as every other rule here. One backspace straight after puts the space back.
+The rule above never touches a space you typed. **Remove a space before punctuation** is the setting that does, and it is on by default: with it on, `Hey .` lands as `Hey.` and `yes , no` as `yes, no`, the moment the mark is typed. It is narrow on purpose. The mark has to come after a word, a number or something that closes one (a bracket, a quote), so a mark at the start of a line or after another mark keeps its space, and a line break is never treated as a slip. A space in a password, an address or a number pad is left alone, same as every other rule here. One backspace straight after puts the space back.
 
-Which marks do this is yours to set. The list under the switch takes one character per mark with nothing between them, and starts out as the sentence and clause marks: `.,?!;:` and the Bengali `।`. It is off by default because some languages want that space. French sets a space in front of `?`, `!`, `:` and `;`, and a rule that eats it unasked is wrong there rather than helpful. Take those four off the list, or leave the switch off.
+Which marks do this is yours to set. The list under the switch takes one character per mark with nothing between them, and starts out as the sentence and clause marks: `.,?!;:` and the Bengali `।`. Some languages want that space. French sets a space in front of `?`, `!`, `:` and `;`, so if you write French, take those four off the list or turn the switch off.
 
 ### A glided word joins an opening bracket
 
@@ -189,7 +191,7 @@ Autopilot nudges which key a *borderline* tap resolves to, biasing toward whiche
 | Double space | Full stop (Two spaces / Full stop / Tab) | always |
 | Double space speed | 400 ms (range 200&ndash;800 ms) | Double space is Full stop or Tab |
 | Automatic space after punctuation | Off | always |
-| Remove a space before punctuation | Off | always |
+| Remove a space before punctuation | On | always |
 | Marks that pull the space out | `.,?!;:।` | Remove a space before punctuation on |
 
 The table covers the rows this page is about. The same group also carries **Adapt to app tone** and **Space after a suggestion** (both described on [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction)), **Automatic capital letters**, and the two selection rules, wrap-with-a-pair and shift-re-cases-the-selection.

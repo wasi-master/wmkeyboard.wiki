@@ -36,13 +36,13 @@ Unlike deleting a pack, Reset all icons runs immediately with no confirmation di
 
 ### The slot list
 
-Below that, the rest of the screen is the 97 replaceable slots, in four groups, each its own section:
+Below that, the rest of the screen is the 107 replaceable slots, in four groups, each its own section:
 
 | Section | Covers | Slots |
 |---|---|---|
-| Tools | Every toolbar tool's own icon | 64 |
-| Keys | Shift, Shift (on), Caps lock, backspace, forward delete, switch language, emoji key, the plain Enter, and Enter in each of its six action wordings (search, send, go, next, previous, done) | 14 |
-| Toolbar | Toolbox, back-to-keys, show-tools, emoji shortcut, close search, incognito badge | 6 |
+| Tools | Every toolbar tool's own icon | 72 |
+| Keys | Shift, Shift (on), Caps lock, backspace, forward delete, switch language, switch keyboard, emoji key, the plain Enter, and Enter in each of its six action wordings (search, send, go, next, previous, done) | 15 |
+| Toolbar | Toolbox, back-to-keys, show-tools, emoji shortcut, close search, incognito badge, power saving badge | 7 |
 | Emoji tabs | Search, recent, most used, and one per emoji category | 13 |
 
 Each row's subtitle names where that icon currently comes from. You get the label of a built-in icon you picked by hand, or "From `<pack name>`" if it's pulling from a pack (per-slot override or the active pack), or "Default" once nothing overrides it. The Tools rows use each tool's own settings-screen name, so a row here and that tool's own icon setting always agree on what it's called.

@@ -1,7 +1,7 @@
 
 862 of the layouts in WM Keyboard started life as [Keyman](https://keyman.com/) keyboards. That's where most of the language catalogue's long tail comes from: Adyghe, Hatran, Osage, Cypro-Minoan, and several hundred more that no other Android keyboard ships a layout for.
 
-They behave like any other layout once enabled. They appear under their language in **Languages & layouts**, they're editable in the layout editor, and you can export one as a file like any other.
+They behave like any other layout once enabled. Each appears under its language in **Languages & layouts**, is editable in the layout editor, and exports as a file like any other. Before that, most sit behind a **More layouts** row on the language's own screen, since Amharic or Arabic alone can have hundreds.
 
 
 
@@ -56,7 +56,7 @@ Five keyboards in the upstream repository declare no language at all. Rather tha
 
 ## Importing one yourself
 
-**Languages & layouts / Key layouts / Import from another keyboard**
+**Layout & size / Key layouts / Import from another keyboard**
 
 Pick a `.keyman-touch-layout` file. The app reads the grid, then shows you what the conversion did and asks which language the layout belongs to. See [Importing from other keyboards](/wasi-master/wmkeyboard/wiki/Importing-from-other-keyboards) for how that dialog works.
 

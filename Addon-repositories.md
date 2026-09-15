@@ -1,7 +1,7 @@
 
 The format WM Keyboard uses to install themes, layouts, dictionaries, emoji keyword packs,
-snippets, sticker packs, icon packs, fonts, emoji fonts, key sounds, sound packs and plugins
-from a URL the user pastes in.
+snippets, Espanso packs, sticker packs, icon packs, fonts, emoji fonts, key sounds, sound packs,
+plugins and vocabulary packs from a URL the user pastes in.
 
 - [**Repository format**](/wasi-master/wmkeyboard/wiki/Addon-repository-format)
   The published spec: what a repository author writes.

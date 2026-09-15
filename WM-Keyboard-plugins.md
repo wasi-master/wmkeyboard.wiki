@@ -18,6 +18,8 @@ end
 
 That is a complete plugin, minus its `plugin.json`.
 
+You can also write one on the phone. **Tools / Plugins / Write a plugin** opens an in-app editor with a live preview and starter templates, and its Install button installs the result directly, with no ZIP file.
+
 ## Start here
 
 - [**Getting started**](/wasi-master/wmkeyboard/wiki/Writing-your-first-plugin)

@@ -16,7 +16,7 @@ Tapping ?123 steps through the symbol pages. ABC always jumps straight back to l
 
 Pressing ?123 to leave letters also drops any in-progress handwriting ink on the writing surface, since letters is the only layer that hosts it. The keyboard's height doesn't jump when you cycle: its row count is fixed to the tallest reachable grid (letters, symbols, symbols-2, Fn and the field's own keypad), so shorter pages pad rather than resize.
 
-**Key press / Press and hold ?123 for the number pad**
+**Key press / Press and hold shortcuts / Press and hold ?123 for the number pad**
 
 **Press and hold ?123 for the number pad** turns a long press on ?123 into a shortcut straight to the number pad panel, skipping the symbol pages. It's on by default. A quick tap always cycles the layers as described above, whatever this setting says; only the long press changes.
 
@@ -125,7 +125,7 @@ You can also override the automatic pick from the keyboard itself. Open the **Mo
 
 ## Rearranging tools inside a mode
 
-**Advanced / Keyboard modes / Rearranging tools**
+**Advanced / Keyboard modes / Rearrange tools**
 
 When a mode prescribes its own pinned toolbar tools or toolbox order, a tool you drag on the keyboard while that mode is active needs somewhere to go. **Drags edit the active mode**, on by default, sends that drag into the mode itself. The rearrangement then sticks for apps that resolve to that mode, and every other app keeps its own arrangement. The first time this happens you'll see a one-off toast naming the mode. For the Chat mode it reads "The keyboard saved the tool order only for the Chat mode. Other apps keep their own order."
 

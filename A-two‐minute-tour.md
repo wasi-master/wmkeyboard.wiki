@@ -65,14 +65,14 @@ There are three ways to reach the settings app from the keyboard itself:
 
 The settings app is a flat list of screens, one per section, grouped into six clusters on the home screen:
 
-- **Typing:** Typing, Key press, Languages
-- **Keyboard:** Appearance, Layout & size, Key layouts, Rows & bars, Keyboard modes
-- **Features:** Emoji, Tools, Add-ons
+- **Typing:** Languages & layouts, Typing, Key press
+- **Keyboard:** Appearance, Layout & size, Rows & bars
+- **Features:** Emoji, Voice typing, Clipboard, Text expansion, Tools
 - **Accessibility:** Accessibility
-- **Data:** Privacy, Backup & restore
+- **Data:** Privacy, Backup & restore, Advanced
 - **About:** About
 
-Each screen is just a title and a back button. There's no deep nesting to get lost in. Every section here has a matching reference page under [Reference → Settings](/wasi-master/wmkeyboard/wiki/Settings-AZ) with the exact options and defaults. This tour only covers where things live, not every switch.
+Most screens are just a title and a back button, with one exception. **Advanced** bundles five screens few people open day to day: Keyboard modes, Add-ons, Data saver, Notifications and Selection actions. Key layouts lives inside Layout & size instead of its own home-screen row. Every section here has a matching reference page under [Reference → Settings](/wasi-master/wmkeyboard/wiki/Settings-AZ) with the exact options and defaults. This tour only covers where things live, not every switch.
 
 <details>
 <summary><b>Tip</b></summary>
