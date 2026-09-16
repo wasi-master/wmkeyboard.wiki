@@ -53,4 +53,4 @@ Only the values you actually moved get written. Nudge the keyboard up without to
 
 - [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use): every sizing slider the tool drags, plus per-screen overrides, split and floating.
 - [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar): pinning, the toolbox, and direct boot.
-- [Tools](/wasi-master/wmkeyboard/wiki/Tools): the master list of all 73 tools and what each row on the Tools screen does.
+- [Tools](/wasi-master/wmkeyboard/wiki/Tools): the master list of all 74 tools and what each row on the Tools screen does.
