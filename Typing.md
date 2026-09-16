@@ -275,9 +275,9 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 
 Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) for the spacebar/backspace/volume-key drags, [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) for the glide sub-settings, and [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting#handwriting-without-opening-the-panel) for handwrite mode.
 
-## Backspace
+## Delete keys
 
-**Typing / Backspace**
+**Typing / Delete keys**
 
 | Setting | Type | Default | Shown when |
 | --- | --- | --- | --- |
@@ -286,8 +286,11 @@ Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) for the spacebar
 | Show what you will delete | Toggle | On | Swipe to delete on |
 | Word delete distance | Slider, 32–120 dp | 72 dp | Swipe deletes = Words |
 | Character delete distance | Slider, 8–48 dp | 20 dp | Swipe deletes = Characters |
+| Swipe on forward delete | Toggle | On | always |
 
-A leftward drag on ⌫ deletes more than the one character a press does, and **Swipe deletes** sets what one step of it takes off. **Word delete distance** is how far you drag before the first word goes, with later words coming off faster on a fixed curve, so that one number tunes the whole gesture; **Character delete distance** is the flat cost of one character, with no curve. **Show what you will delete** makes the swipe select the text and delete it when you lift your finger, so a swipe that went too far can be dragged back. Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#deleting-more-than-a-character-with-backspace).
+A leftward drag on ⌫ deletes more than the one character a press does, and **Swipe deletes** sets what one step of it takes off. **Word delete distance** is how far you drag before the first word goes, with later words coming off faster on a fixed curve, so that one number tunes the whole gesture; **Character delete distance** is the flat cost of one character, with no curve. **Show what you will delete** makes the swipe select the text and delete it when you lift your finger, so a swipe that went too far can be dragged back.
+
+**Swipe on forward delete** gives ⌦ the same drag pointed the other way: rightward, over the text after the cursor. It has its own on/off switch and then borrows every other row above, so the two delete keys cannot end up tuned differently. No built-in layout carries a ⌦ key; add one in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor). Holding either delete key to clear whole words is a Key press setting instead, under [Timing](/wasi-master/wmkeyboard/wiki/Key-press#timing). Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#deleting-more-than-a-character-with-backspace).
 
 ## Enter key
 

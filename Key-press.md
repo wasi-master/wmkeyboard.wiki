@@ -124,12 +124,16 @@ This one is the keyboard-wide default. A single key can carry a count of its own
 | Press and hold delay | Slider | 150–800 ms (drag past 700 ms and it snaps back to 700 on release) | 300 ms |
 | Time before a key repeats | Slider | 150–800 ms | 300 ms |
 | Delete repeat interval | Slider | 20–200 ms | 50 ms |
+| Holding delete clears words | Toggle | On / Off | Off |
+| Word delete interval | Slider | 60–500 ms (shown while the toggle above is on) | 140 ms |
 | Space repeat interval | Slider | 20–200 ms | 100 ms |
 | Caps lock double press | Slider | 150–600 ms | 350 ms |
 
 **Press and hold delay** is how long you hold a key before its alternates popup (accents, digits, symbols) appears. **Time before a key repeats** is the separate wait before a held ⌫ or Space starts repeating. The two used to share one number, so slowing down accent popups for a tremor slowed down backspace with it.
 
 The repeat interval is two sliders, because delete and space are held for opposite reasons. **Delete repeat interval** sets how fast a held ⌫ clears text, and faster is usually better. **Space repeat interval** does the same for a held Space. A runaway row of spaces has to be undone afterwards, so that one is worth setting slower, and it ships slower: delete at 50 ms, space at 100 ms.
+
+**Holding delete clears words** changes what the repeat takes: one whole word per tick instead of one letter, on ⌫ and ⌦ alike, each clearing the way its own key points. A single press is untouched and still deletes one character. Word clearing runs on **Word delete interval** rather than the letter one, and ships slower on purpose: at 50 ms a word a held key empties a paragraph before you can lift your finger. The words come off the way a delete swipe takes them, so the whitespace beside the cursor goes with the word beyond it. Both settings are off and hidden respectively out of the box; the swipe gestures are separate, under [Typing → Delete keys](/wasi-master/wmkeyboard/wiki/Typing#delete-keys).
 
 **Caps lock double press** is the window for two Shift taps to lock caps. It only matters on the way into caps lock. A single tap while Shift or Caps Lock is already on always turns it off, whatever the timing.
 

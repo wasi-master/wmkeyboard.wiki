@@ -113,13 +113,13 @@ This screen's **Type native digits in** setting answers a different question: wh
 
 Every finger on the keyboard is tracked on its own, so pressing a second key before you release the first works correctly. Both register, whether that's rollover typing across the letters or two fast taps on the very same key.
 
-On the default layout, ⌫ and Space are the two keys that auto-repeat on a hold. Repeating has its own wait, **Time before a key repeats** (300&nbsp;ms by default, adjustable 150–800&nbsp;ms), separate from the long-press delay above. The two used to be one number, which meant lengthening the wait before accent popups also slowed backspace down. Past that wait each key fires again on its own cadence, **Delete repeat interval** and **Space repeat interval** (50&nbsp;ms and 100&nbsp;ms by default, both adjustable 20–200&nbsp;ms), because a runaway row of spaces costs more to undo than a fast delete does. A held backspace stops on its own once there's nothing left to delete. A forward-delete key (⌦) repeats the same way if you add one to a [custom layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor). No built-in layout places one, and a physical keyboard's Delete-forward key goes straight to the system rather than through this engine. Every other key long-presses into its popup or shortcut instead of repeating.
+On the default layout, ⌫ and Space are the two keys that auto-repeat on a hold. Repeating has its own wait, **Time before a key repeats** (300&nbsp;ms by default, adjustable 150–800&nbsp;ms), separate from the long-press delay above. The two used to be one number, which meant lengthening the wait before accent popups also slowed backspace down. Past that wait each key fires again on its own cadence, **Delete repeat interval** and **Space repeat interval** (50&nbsp;ms and 100&nbsp;ms by default, both adjustable 20–200&nbsp;ms), because a runaway row of spaces costs more to undo than a fast delete does. A held backspace stops on its own once there's nothing left to delete. **Holding delete clears words** (off by default, on the same Timing group) turns that repeat into one whole word per tick, at its own slower **Word delete interval** (140&nbsp;ms, adjustable 60–500&nbsp;ms); a single press still deletes one character either way. A forward-delete key (⌦) repeats the same way if you add one to a [custom layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor), and clears words the same way too. No built-in layout places one, and a physical keyboard's Delete-forward key goes straight to the system rather than through this engine. Every other key long-presses into its popup or shortcut instead of repeating.
 
 **Accessibility / Touch**
 
 **Ignore repeated presses** (off by default) filters out the accidental double-taps a hand tremor causes. Auto-repeat deliberately bypasses that filter: the software repeat is already deterministic, so filtering it would only cap how fast delete or space can go.
 
-Backspace also has a drag-to-delete-whole-words gesture, on by default, separate from this hold-and-repeat. [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) covers it.
+Both delete keys also have a drag-to-delete-whole-words gesture, on by default, separate from this hold-and-repeat: leftward on ⌫, rightward on ⌦. [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) covers them.
 
 ## Options
 
@@ -159,7 +159,7 @@ A handful of related settings live elsewhere:
 
 - **Automatic capital letters** is on by default, under **Typing / Automatic corrections**.
 - **Autopilot** (**Typing / Suggestions / Autopilot**) and **Shift and Enter type a new line** (**Typing / Enter key**) are both on by default.
-- **Swipe to delete** is on by default, under **Typing / Backspace**, and starts out deleting a word per step of the swipe.
+- **Swipe to delete** is on by default, under **Typing / Delete keys**, and starts out deleting a word per step of the swipe.
 - **Number row** (**Layout & size / Number row**) is on, and the numeral commit scope (**Layout & size / Numerals**) starts on "Text fields". Full breakdown at [Layout & size settings](/wasi-master/wmkeyboard/wiki/Layout-&-size).
 - **Numeral system per language** starts on Auto, under **Languages & layouts / (a language) / Numerals**. See [Languages](/wasi-master/wmkeyboard/wiki/Languages-overview).
 - **Ignore repeated presses** is off by default, under **Accessibility / Touch**. See also [Accessibility](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility).
