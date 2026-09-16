@@ -33,6 +33,9 @@ wmkeyboard://settings/<route>
 Tap one anywhere on the device and WM Keyboard opens on that screen. A bare
 `wmkeyboard://settings` opens the settings home list. Every launcher shortcut
 carries one of these links, and so does every route in the table further down.
+The [link builder](/wasi-master/wmkeyboard/wiki/Link-builder) writes any of them for you, with
+the screen list, a setting search and every alternative spelling, and reads an
+existing link back into plain words.
 
 So does every settings-location chip on this site, when you read it on an
 Android phone that has WM Keyboard installed. Tap
@@ -322,6 +325,12 @@ resolve, or an `addon` link is missing its `repo` or `id` parameter, the link
 goes nowhere rather than opening a broken screen.
 
 
+
+Where a custom scheme cannot be a link at all, such as most chat apps, put
+`https://wmkeyboard.pages.dev/open/#` in front of any of these addresses. That
+page offers to open the link, and offers to install the app when it is
+missing. The [link builder](/wasi-master/wmkeyboard/wiki/Link-builder) writes that form for
+you.
 
 Like settings links, these are reachable from the web: the manifest declares
 a browsable `VIEW` filter for the `addons`, `repo`, and `addon` hosts, so

@@ -1,5 +1,5 @@
 
-Grab a signed APK from the releases page and install it like any other app. Building it yourself works too, and takes a few minutes if you already have the Android SDK. WM Keyboard isn't on Google Play or F-Droid yet.
+Install it from [F-Droid](https://f-droid.org/packages/com.wasimaster.wmkeyboard/), or grab a signed APK from the releases page and install that like any other app. Building it yourself works too, and takes a few minutes if you already have the Android SDK. Google Play is coming.
 
 ## Downloading a release APK
 
