@@ -128,7 +128,7 @@ Ringer mode and DND are independent Android states. Sound only checks the ringer
 
 ## A toolbar shortcut
 
-Sound and haptics settings are reachable straight from the keyboard, without opening the Settings app. Add the **Sound & haptics** tool to your toolbar and its panel gives you the master toggles in a compact view: haptic style with its intensity and strength sliders, sound style and volume. The per-event toggles and long-press options stay on the full settings screen. Every change here writes to the same settings either way.
+Sound and haptics settings are reachable straight from the keyboard, without opening the Settings app. Add the **Sound & haptics** tool to your toolbar and its panel gives you the master toggles in a compact view: haptic style with its intensity and strength sliders, sound style and volume. The per-event toggles and long-press options stay on the full settings screen. Every change here writes to the same settings either way. As on the settings screen, a slider on this panel stores its value when you lift your finger rather than on every step of the drag; see [Settings overview](/wasi-master/wmkeyboard/wiki/Settings-AZ#details--edge-cases).
 
 <img src="assets/screens/typing/sound-haptics-toolbar-panel.webp" alt="The Sound & haptics toolbar panel, with the ringer warning banner shown." width="200">
 
