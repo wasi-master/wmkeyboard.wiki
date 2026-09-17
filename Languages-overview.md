@@ -69,6 +69,37 @@ Two settings on the Languages screen connect your language choices to the rest o
 
 
 
+## The language the app itself speaks
+
+Everything above is about the languages you *type*. The words the app *shows
+you*, on its settings screens, its panels and its keys, are a separate thing,
+and they now come in 48 languages besides English.
+
+The app follows your phone's language on its own. Set the phone to German and
+the settings screens are in German the next time you open them. To give the app
+a language of its own, without changing the phone, open Settings, then Apps,
+then WM Keyboard, then Language, and pick one there. That entry is an Android
+13 feature and does not appear on older releases, which follow the phone.
+
+The 48 are Arabic, Bengali, Bulgarian, Catalan, Chinese, Croatian, Czech,
+Danish, Dutch, Estonian, Finnish, French, German, Greek, Gujarati, Hebrew,
+Hindi, Hungarian, Icelandic, Indonesian, Italian, Japanese, Kannada, Korean,
+Latvian, Lithuanian, Malayalam, Marathi, Norwegian, Persian, Polish,
+Portuguese, Punjabi, Romanian, Russian, Slovak, Slovenian, Spanish, Swahili,
+Swedish, Tamil, Telugu, Thai, Turkish, Ukrainian, Urdu, Vietnamese and Zulu.
+
+<details>
+<summary><b>These are machine translations</b></summary>
+
+Google Play translated them, and nobody has read them line by line. Expect a
+clumsy sentence, and expect a term that does not match the one your phone uses
+for the same idea. A string that has no translation yet falls back to English,
+so a screen can show both at once. Corrections are welcome: report the string
+and the language, and see [Contributing](/wasi-master/wmkeyboard/wiki/Contributing) for how
+translations get regenerated.
+
+</details>
+
 <details>
 <summary><b>Visarga on the colon key</b></summary>
 
