@@ -17,6 +17,7 @@
   * [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration)
   * [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards)
   * [Power saving](/wasi-master/wmkeyboard/wiki/Power-saving)
+  * [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV)
 * **Languages**
   * [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages)
   * [Bangla](/wasi-master/wmkeyboard/wiki/Bangla)
