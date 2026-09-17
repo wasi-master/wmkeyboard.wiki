@@ -80,7 +80,7 @@ A layout can carry its own set instead. Open a layout in the [layout editor](/wa
 
 ## Deleting more than a character with backspace
 
-**Typing / Delete keys**
+**Key press / Delete keys**
 
 **Swipe to delete** (on by default) lets a leftward drag on ⌫ take out more than the one character a press does. Backspace treats tap, hold-to-repeat and this swipe as one gesture. A press that stays still starts the normal hold-to-repeat once **Time before a key repeats** has elapsed, exactly as described on [Keys & typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics#multi-touch-and-key-repeat). Moving left past a small slop cancels that repeat and switches to the swipe.
 
@@ -113,7 +113,7 @@ The words come off exactly as a swipe step takes them, so the whitespace next to
 
 ## Deleting forward with ⌦
 
-**Typing / Delete keys**
+**Key press / Delete keys**
 
 ⌦ is not on any built-in layout. Add one to a row, or to a key's press-and-hold alternates, in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor), and it gets the same three gestures backspace has, each pointed the other way: a press deletes the character *after* the cursor, a hold repeats, and **Swipe on forward delete** (on by default) lets a **rightward** drag take whole words or characters ahead of the cursor.
 

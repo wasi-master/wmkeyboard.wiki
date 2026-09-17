@@ -1,5 +1,5 @@
 
-The Key press screen collects everything about the physical act of pressing a key: vibration, sound, the preview bubble, timing, and press-and-hold shortcuts. This page lists them in the order they appear on screen. It's the field reference. For the reasoning behind each option, read [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration) and [Typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics) instead.
+The Key press screen collects everything about the physical act of pressing a key: vibration, sound, the backspace swipe, the preview bubble, timing, and press-and-hold shortcuts. This page lists them in the order they appear on screen. It's the field reference. For the reasoning behind each option, read [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration) and [Typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics) instead.
 
 
 
@@ -91,6 +91,23 @@ A theme can carry a key sound of its own, and where it does, it wins over everyt
 
 
 
+### Delete keys
+
+**Key press / Delete keys**
+
+| Setting | Type | Default | Shown when |
+| --- | --- | --- | --- |
+| Swipe to delete | Toggle | On | always |
+| Swipe deletes | Words / Characters | Words | Swipe to delete on |
+| Show what you will delete | Toggle | On | Swipe to delete on |
+| Word delete distance | Slider, 32–120 dp | 72 dp | Swipe deletes = Words |
+| Character delete distance | Slider, 8–48 dp | 20 dp | Swipe deletes = Characters |
+| Swipe on forward delete | Toggle | On | always |
+
+A leftward drag on ⌫ deletes more than the one character a press does, and **Swipe deletes** sets what one step of it takes off. **Word delete distance** is how far you drag before the first word goes, with later words coming off faster on a fixed curve, so that one number tunes the whole gesture; **Character delete distance** is the flat cost of one character, with no curve. **Show what you will delete** makes the swipe select the text and delete it when you lift your finger, so a swipe that went too far can be dragged back.
+
+**Swipe on forward delete** gives ⌦ the same drag pointed the other way: rightward, over the text after the cursor. It has its own on/off switch and then borrows every other row above, so the two delete keys cannot end up tuned differently. No built-in layout carries a ⌦ key; add one in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor). Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#deleting-more-than-a-character-with-backspace). This group moved here from the [Typing](/wasi-master/wmkeyboard/wiki/Typing) screen: what a key does under a swipe is a key-press matter.
+
 ### Alternate keys
 
 **Key press / Alternate keys**
@@ -123,7 +140,7 @@ This one is the keyboard-wide default. A single key can carry a count of its own
 
 | Setting | Control | Options / range | Default |
 |---|---|---|---|
-| Press and hold delay | Slider | 150–800 ms (drag past 700 ms and it snaps back to 700 on release) | 300 ms |
+| Press and hold delay | Slider | 100–800 ms | 300 ms |
 | Time before a key repeats | Slider | 150–800 ms | 300 ms |
 | Delete repeat interval | Slider | 20–200 ms | 50 ms |
 | Holding delete clears words | Toggle | On / Off | Off |
@@ -136,7 +153,7 @@ This one is the keyboard-wide default. A single key can carry a count of its own
 
 The repeat interval is two sliders, because delete and space are held for opposite reasons. **Delete repeat interval** sets how fast a held ⌫ clears text, and faster is usually better. **Space repeat interval** does the same for a held Space. A runaway row of spaces has to be undone afterwards, so that one is worth setting slower, and it ships slower: delete at 50 ms, space at 100 ms.
 
-**Holding delete clears words** changes what the repeat takes: one whole word per tick instead of one letter, on ⌫ and ⌦ alike, each clearing the way its own key points. A single press is untouched and still deletes one character. Word clearing runs on **Word delete interval** rather than the letter one, and ships slower on purpose: at 50 ms a word a held key empties a paragraph before you can lift your finger. The words come off the way a delete swipe takes them, so the whitespace beside the cursor goes with the word beyond it. Both settings are off and hidden respectively out of the box; the swipe gestures are separate, under [Typing → Delete keys](/wasi-master/wmkeyboard/wiki/Typing#delete-keys).
+**Holding delete clears words** changes what the repeat takes: one whole word per tick instead of one letter, on ⌫ and ⌦ alike, each clearing the way its own key points. A single press is untouched and still deletes one character. Word clearing runs on **Word delete interval** rather than the letter one, and ships slower on purpose: at 50 ms a word a held key empties a paragraph before you can lift your finger. The words come off the way a delete swipe takes them, so the whitespace beside the cursor goes with the word beyond it. Both settings are off and hidden respectively out of the box; the swipe gestures are separate, under [Delete keys](#delete-keys) above.
 
 **Repeating key interval** is the third of those speeds, and it belongs to the keys you set to repeat yourself — a row of arrow keys is the usual one. It ships at delete's 50 ms, because an arrow key and a backspace are held for the same reason: keep going until the cursor is where you want it. Delete and space keep their own numbers, so changing this one leaves them alone.
 
@@ -181,7 +198,7 @@ The repeat interval is two sliders, because delete and space are held for opposi
 ## Details & edge cases
 
 - **The five per-event toggles fold away rather than grey out.** With Key press haptics off, Vibrate on space, Vibrate on delete swipe, Vibrate on key repeat, Follow the system touch feedback setting and Mute haptics in Do Not Disturb all leave the screen. Click on key repeat follows Key sound instead, not Key press haptics, so it disappears only when Key sound is off.
-- **Press and hold delay lives here only.** The Timing slider shows a 150–800 ms range, but the stored value still clamps to 150–700 ms. Drag past 700 ms and it snaps back to 700 on release. Accessibility → Touch shows the current value and links back to this screen.
+- **Press and hold delay lives here only.** The Timing slider runs 100–800 ms and the stored value takes the whole range. Accessibility → Touch shows the current value and links back to this screen.
 - **A few rows on this screen aren't reachable from in-app settings search.** Haptic style, Click on key repeat, Follow the system touch feedback setting, Sound style, Key release sound, Time before a key repeats and Shortcut keys are all real, rendered rows here. They're just missing from the search index. Everything else is indexed, Key sound, Sound volume, Maximum popup duration, Popup shape, Popup corner radius and Press and hold ?123 among them.
 - **Most rows here grow a restore button once you move them, but four never do.** Change a toggle, a slider or the Shortcut keys row and a small restore control appears beside it, putting just that setting back. The two chip rows (Haptic style, Sound style), the Popup shape picker and the Currency keys field are hand-built controls with no restore of their own. Clearing Currency keys back to blank is how you get its built-in set again. See [Putting one setting back](/wasi-master/wmkeyboard/wiki/Settings-AZ#putting-one-setting-back).
 - **The "Sound & haptics" toolbar tool isn't a separate settings surface.** Its page carries the Key sound switch, plus a nav row into the Haptics and sound page, so a change on either surface writes to the same settings. See [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration#a-toolbar-shortcut).
