@@ -5,7 +5,7 @@ last two only appear once something has turned data saving on. With **Save
 data now** off and **Turn on by itself** left at **Only when I turn it on**,
 the screen shows just the first group. This page is the field reference. For
 what it's for and how the ask-first answer behaves in practice, start at
-[Data saver](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Data-saver).
+[Data saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver).
 
 Every row in the last two groups is a choice, not a switch. The full set of
 answers is **Allow**, **Ask each time** and **Turn off**. The middle one is

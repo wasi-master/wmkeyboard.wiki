@@ -1,5 +1,5 @@
 
-Everything WM Keyboard remembers about you goes into the app's own private storage on this phone. That means words you've typed, things you've copied, and dictionaries you chose to download. None of it syncs anywhere unless you turn on a backup yourself, which has a page of its own: see [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore).
+Everything WM Keyboard remembers about you goes into the app's own private storage on this phone. That means words you've typed, things you've copied, and dictionaries you chose to download. None of it syncs anywhere unless you turn on a backup yourself, which has a page of its own: see [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore).
 
 <img src="assets/screens/privacy/on-device-learning-toggles.webp" alt="The Privacy screen: on-device learning toggles above, the Clear learned words button below." width="200">
 
@@ -81,7 +81,7 @@ The storage screen has no single button for wiping the lot at once. **Free up sp
 
 ## What Android's own backup can include
 
-Turning on Android's own backup is a separate opt-in, off by default, and covered in full on [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore). This page only covers what that choice means for the data listed above. With it off, nothing in the table leaves the device this way. Turn it on and an Android backup carries your settings and learned words along with everything else it covers. Seven things are always left out regardless of the toggle: downloaded dictionaries, CJK packs, emoji-keyword packs, offline AI and speech models, clipboard images, the photos your stickers were cut from, and the scratch files the camera and document scanner leave behind. They're excluded because they're large and easy to make again, not because they're sensitive.
+Turning on Android's own backup is a separate opt-in, off by default, and covered in full on [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore). This page only covers what that choice means for the data listed above. With it off, nothing in the table leaves the device this way. Turn it on and an Android backup carries your settings and learned words along with everything else it covers. Seven things are always left out regardless of the toggle: downloaded dictionaries, CJK packs, emoji-keyword packs, offline AI and speech models, clipboard images, the photos your stickers were cut from, and the scratch files the camera and document scanner leave behind. They're excluded because they're large and easy to make again, not because they're sensitive.
 
 ## Options
 
@@ -95,7 +95,7 @@ Turning on Android's own backup is a separate opt-in, off by default, and covere
 
 **Privacy / Android backup / Back up with Android**
 
-- **Back up with Android** (default **off**). Covered in [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore).
+- **Back up with Android** (default **off**). Covered in [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore).
 
 ## Details & edge cases
 

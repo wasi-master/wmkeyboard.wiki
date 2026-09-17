@@ -233,7 +233,7 @@ Someone can package a set of snippets as an installable addon: a `.wmsnippets.js
 
 Uninstalling a pack removes exactly the snippets that pack added and leaves your own snippets and any other installed pack untouched. Its folder goes with it, unless you've moved something else into that folder, in which case the folder is yours now and stays. Packs you installed before folders existed are filed into one the next time you open the Addons screen, using the name the pack was installed under. If you've already sorted a pack's snippets by hand, that arrangement is left exactly as you made it. See [installing addons](/wasi-master/wmkeyboard/wiki/Installing-addons) for the general install/preview/uninstall flow.
 
-That's a different mechanism from the whole-app [config backup](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore) (`.wmconfig.json`). That backup has its own optional Snippets section you can include or leave out when backing up everything at once, alongside themes, dictionary, clipboard, stickers and your settings. The plain settings backup (`.wmsettings.json`) is different again: it deliberately leaves snippets out, since these two flows already cover them.
+That's a different mechanism from the whole-app [config backup](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore) (`.wmconfig.json`). That backup has its own optional Snippets section you can include or leave out when backing up everything at once, alongside themes, dictionary, clipboard, stickers and your settings. The plain settings backup (`.wmsettings.json`) is different again: it deliberately leaves snippets out, since these two flows already cover them.
 
 ## Details & edge cases
 

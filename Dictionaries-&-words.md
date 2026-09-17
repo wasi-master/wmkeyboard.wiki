@@ -101,4 +101,4 @@ See [Emoji search in your language](/wasi-master/wmkeyboard/wiki/Emoji-customiza
 - [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction): how completions, corrections and next-word prediction fit together.
 - [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries): the other word-list mechanism, reached via Languages, with size tiers and the full wordlist table.
 - [Emoji customization](/wasi-master/wmkeyboard/wiki/Emoji-customization): the conceptual explanation behind emoji keyword packs.
-- [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore): the Dictionary section of a manual export, off by default, and Android-backup opt-in.
+- [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore): the Dictionary section of a manual export, off by default, and Android-backup opt-in.

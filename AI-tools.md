@@ -144,7 +144,7 @@ A **Context size** row sets how much text the model is loaded with, prompt and a
 
 The eleven chips on the panel are a list you own. The screen lists them in panel order, with a checkbox to turn one off, an edit button, and a **New action** row at the bottom. Drag the handles in **Order of the actions** to rearrange them. The panel follows that order exactly.
 
-Any of these can also be a button on the [selection actions](/wasi-master/wmkeyboard/wiki/Suggestions-&-correction-‐-Selection-actions#language) bar: pick them under Advanced, Selection actions, AI buttons, and one tap runs the action on whatever is selected, with the result landing here ready to apply. Formal, Shorter and Friendly were added with that in mind.
+Any of these can also be a button on the [selection actions](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions#language) bar: pick them under Advanced, Selection actions, AI buttons, and one tap runs the action on whatever is selected, with the result landing here ready to apply. Formal, Shorter and Friendly were added with that in mind.
 
 An action that ships with the keyboard is never deleted, only changed. Editing one saves your version under the same identity, so **Reset** in its editor drops your version and the original comes straight back. Turning one off leaves it on this screen, greyed on the panel and one checkbox away from returning. Only actions you wrote yourself get a **Delete**.
 
@@ -220,7 +220,7 @@ Like every tool, AI has an **Enabled** toggle (on by default) and, if [colorful 
 
 **Tools / AI writing tools / History**
 
-One more row lives on the History screen, under a **Downloading models** heading. Model downloads on a metered connection are set in [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Data-saver) now, on the **Downloads** row, which starts at **Ask each time**: the size-keyed prompt (500 MB for a language model, 150 MB for a Whisper one) still fires on top, so a smaller model asks too rather than coming down without a word. Set the row to **Turn off** and no model downloads on mobile data at all.
+One more row lives on the History screen, under a **Downloading models** heading. Model downloads on a metered connection are set in [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver) now, on the **Downloads** row, which starts at **Ask each time**: the size-keyed prompt (500 MB for a language model, 150 MB for a Whisper one) still fires on top, so a smaller model asks too rather than coming down without a word. Set the row to **Turn off** and no model downloads on mobile data at all.
 
 - **How much the AI reads back**: 4,000 characters by default, anywhere from 500 to 32,000. This is how far back from the cursor a carry-on action such as **Continue** reads. More characters give the model more of your writing to follow, and cost more tokens and more time on every run. It has no effect when you've selected something, because a selection is always sent as it is.
 

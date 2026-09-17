@@ -152,7 +152,7 @@ what's already in the table above:
   `graph.microsoft.com`), or the S3, WebDAV or FTP server whose address you
   typed in yourself. Backups are off until you pick a destination, so none of
   these are contacted on a fresh install. What travels is your settings file
-  and nothing else. See [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore).
+  and nothing else. See [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore).
 - **Whatever addon repository you add.** Two are pre-added the first time you
   open the Addons screen, the two named above, but adding a reference doesn't
   fetch anything by itself. See [Installing addons](/wasi-master/wmkeyboard/wiki/Installing-addons) for
@@ -191,7 +191,7 @@ adds on top.
 Keys are excluded from a manual backup export unless you turn on **Include
 API keys**, and from Android's own device backup path they're excluded
 unconditionally. See
-[Secrets stay out by default](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore#secrets-stay-out-by-default)
+[Secrets stay out by default](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore#secrets-stay-out-by-default)
 for the full export mechanics, including the exact warning text the app
 shows you.
 
@@ -214,7 +214,7 @@ some are.
 
 | Download | Source | Integrity check | Confirms before using mobile data? |
 |---|---|---|---|
-| Dictionaries and wordlists | the project's GitHub data repository | none beyond the gzip stream's own format check | Only from the "download everything for this language" button, which asks while [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Data-saver) is on and its **Downloads** row is set to *Ask each time* (the default) |
+| Dictionaries and wordlists | the project's GitHub data repository | none beyond the gzip stream's own format check | Only from the "download everything for this language" button, which asks while [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver) is on and its **Downloads** row is set to *Ask each time* (the default) |
 | Emoji keyword packs | same data repository | none beyond decode success | Same button, same setting |
 | CJK conversion tables (pinyin, kana, stroke, cangjie, jyutping) | same data repository | **SHA-256 verified** before the file is used | No |
 | Offline Whisper speech models | Hugging Face | no checksum, a file-size floor only | Yes, around 150 MB. See [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)#downloading-and-managing-models) |
@@ -288,7 +288,7 @@ never asks anybody anything.
   happen on their own default to off, and the ones you start yourself
   default to asking, so a GIF grid on mobile data explains itself and offers
   a **Use mobile data** button rather than coming up empty. See
-  [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Data-saver) for the full table.
+  [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver) for the full table.
 
 There's no single "airplane mode for the keyboard" switch beyond those.
 The closest equivalent is turning off every networked tool individually, or
@@ -336,5 +336,5 @@ place.
   self-hosted AI server and an S3 backup endpoint you type with `http://`.
 
 See [Data collection](/wasi-master/wmkeyboard/wiki/Your-data-on-device) for what the keyboard learns from you
-locally, and [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore) for how API keys and the
+locally, and [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore) for how API keys and the
 rest of your settings move between devices.

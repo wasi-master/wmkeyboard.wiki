@@ -177,7 +177,7 @@ Your personal dictionary is a single JSON file in the app's private storage, nev
 
 
 
-See [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields) for the rest of how incognito and secure fields work, and [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore) for the full export/restore and Android-backup picture.
+See [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields) for the rest of how incognito and secure fields work, and [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore) for the full export/restore and Android-backup picture.
 
 ## Options
 

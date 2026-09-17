@@ -66,7 +66,7 @@ Worth knowing before you turn it on: the lock hides screens inside the settings 
 
 
 
-This is a different screen from the sibling **Backup & restore** item on the Settings home screen (route `backup`), which exports and imports a settings file by hand and never touches Google at all. See [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore) for both paths side by side, and the [Backup & restore reference](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore) for that screen's own fields.
+This is a different screen from the sibling **Backup & restore** item on the Settings home screen (route `backup`), which exports and imports a settings file by hand and never touches Google at all. See [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore) for both paths side by side, and the [Backup & restore reference](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore) for that screen's own fields.
 
 ### Your data
 
@@ -84,7 +84,7 @@ This is the only bulk clear on this screen. Personal dictionary entries, clipboa
 
 - **"Delete the learned words" is one bulk action, not a per-category picker.** No dialog lets you choose which of the thirteen files to wipe. Confirming deletes all thirteen at once, with no undo.
 - **"Follow private browsing" isn't two settings.** The row here and the row of the same name under **Tools / Incognito** both read and write `autoIncognito`; flip it in either place and the other reflects the change.
-- **Saved API keys are included in an Android backup**, not excluded the way large downloads are. If that matters to you, use [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore)'s manual export instead, which never leaves the device.
+- **Saved API keys are included in an Android backup**, not excluded the way large downloads are. If that matters to you, use [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore)'s manual export instead, which never leaves the device.
 - **A cloud backup needs an encryptable screen lock.** On a device without one, turning "Back up with Android" on has nothing to actually back up into: Android's own backup system requires it.
 - **The footer caption names the whole network side.** The screen's own note reads: "Typing works fully on this device. The word lists, prediction, autocorrect, transliteration and emoji search are part of the app, and none of them needs a network connection. The app collects nothing about you and has no analytics of its own. Handwriting, text scanning and QR scanning are built on Google's ML Kit, which reports its own diagnostics to Google while you use them. Only a tool uses the network, and only at the moment that you press it: translate, weather, web search, image search, GIFs, stickers, dictionary lookup and the AI tools. You can turn off each one of them on the Tools screen." See [Privacy at a glance](/wasi-master/wmkeyboard/wiki/Privacy-at-a-glance) for the same list with per-tool detail, plus the few fetches that happen without you pressing a tool.
 - **No edition differences.** Every setting on this screen behaves the same on both the full and lite builds.
@@ -97,6 +97,6 @@ This is the only bulk clear on this screen. Personal dictionary entries, clipboa
 - [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device): everything stored locally, where it sits, and every way to clear it. Not just the one button on this screen.
 - [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields): incognito mode, private-browsing detection, and password/secure-field handling in full.
 - [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy): the complete tool-by-tool table of what reaches the network and why.
-- [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore): the guide covering both this screen's "Back up with Android" and the separate manual export/import screen.
+- [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore): the guide covering both this screen's "Back up with Android" and the separate manual export/import screen.
 - [Backup & restore reference](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore): the field list for that separate screen.
 - [Tool settings reference](/wasi-master/wmkeyboard/wiki/Tools): the master tool list. The "Tools / Incognito" toggles that live outside this screen are covered above and in [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields). Clipboard's own settings are on its [tool guide](/wasi-master/wmkeyboard/wiki/Clipboard-manager).

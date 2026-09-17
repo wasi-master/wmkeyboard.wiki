@@ -1,5 +1,5 @@
 
-The Backup & restore screen is where you write your keyboard to a file and read one back in. This page is the field reference for every switch, button, and message on it. For the reasoning behind the merge-vs-replace split and a walkthrough of moving to a new phone, see [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore) instead.
+The Backup & restore screen is where you write your keyboard to a file and read one back in. This page is the field reference for every switch, button, and message on it. For the reasoning behind the merge-vs-replace split and a walkthrough of moving to a new phone, see [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore) instead.
 
 <img src="assets/screens/reference/settings/backup-screen.webp" alt="The Backup & restore screen: what to include, plus the export and import buttons." width="200">
 
@@ -131,7 +131,7 @@ Opening a `.wmconfig.json` or `.wmsettings.json` file from a file manager routes
 
 - **An emoji-history import lands live.** The keyboard holds its emoji history in memory while it runs and writes it out when a field closes, so a restore could have been overwritten seconds later. Importing bumps a counter the running keyboard watches, which makes it drop its copy and re-read the file. The panel's Recent and Favourites tabs refresh on the spot, with nothing to restart.
 - **Two file formats, one import path.** `.wmconfig.json` is the current, full-bundle format that **Export backup** writes today. `.wmsettings.json` is an older, settings-only format the app still accepts on import, for files made by earlier versions. Nothing in the current app writes one anymore.
-- **The Themes toggle's own in-app description undersells it.** Its info text says a theme's background image doesn't travel to another phone, and that only the theme itself does. In the current app the image does travel. It's embedded in the export and written back to local storage on import, so a restored theme keeps its picture. See [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore#exporting-a-config-file) for the accurate version.
+- **The Themes toggle's own in-app description undersells it.** Its info text says a theme's background image doesn't travel to another phone, and that only the theme itself does. In the current app the image does travel. It's embedded in the export and written back to local storage on import, so a restored theme keeps its picture. See [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore#exporting-a-config-file) for the accurate version.
 - **The API-keys warning applies to a manual export only.** It has no effect on Android's own backup system, which is a separate opt-in covered on the [Privacy](/wasi-master/wmkeyboard/wiki/Privacy) screen and copies saved API keys regardless of anything on this page.
 - **Add-on repositories is a bookmark list, not the addons themselves.** What an installed addon leaves behind on this screen is in whichever section matches its type: a theme, icon pack, or sticker pack you installed from a repository is already covered by that section.
 - **The automatic backup asks the system for two things, both yours to turn off.** A charger, from **Only while charging**, and an unmetered connection, from **Only on Wi-Fi**. It never asks for an idle device, because the work is a few seconds of copying rather than the kind of job that wants the phone asleep. The Wi-Fi requirement is dropped for a **Folder** destination, which needs no connection at all, and the toggle is hidden there for the same reason. An interval is a period, not an alarm clock, so a run lands somewhere inside the window rather than on the hour. **Back up now** ignores all of it and runs immediately.
@@ -142,6 +142,6 @@ Opening a `.wmconfig.json` or `.wmsettings.json` file from a file manager routes
 
 ## Related pages
 
-- [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore): the guide. Why each default is what it is, Android's own backup system, and a step-by-step for moving to a new phone.
+- [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore): the guide. Why each default is what it is, Android's own backup system, and a step-by-step for moving to a new phone.
 - [Privacy](/wasi-master/wmkeyboard/wiki/Privacy): the **Back up with Android** toggle that folds the keyboard into Android's own backup, separate from the export on this page.
 - [What are addons?](/wasi-master/wmkeyboard/wiki/What-are-addons): how installed addons relate to the repositories this screen's Add-on repositories toggle backs up.

@@ -92,7 +92,7 @@ They are the weather smart chip, the currency smart chip, automatic language
 data downloads, and the dictionary tool's look-up-at-cursor. Each has its own
 switch. [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy)
 documents every one of these in full, including what is cached and for how
-long, and [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Permissions) covers what each Android
+long, and [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions) covers what each Android
 permission is for.
 
 When you use one of these tools, your data is handled by that service under
@@ -106,7 +106,7 @@ local storage, a cloud drive you connect, a WebDAV server, an S3-compatible
 bucket, or an FTP server you run. By default the file is plain JSON. Turn on
 a backup passphrase and it is encrypted with AES-GCM under a PBKDF2-derived
 key. Nothing is uploaded anywhere by default and no copy is sent to the
-developer. See [Backup and restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore).
+developer. See [Backup and restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore).
 
 ## Children
 

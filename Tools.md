@@ -129,7 +129,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 | [Modes & the symbol row](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) | Keyboard modes |
 | [Sound & haptics](/wasi-master/wmkeyboard/wiki/Sound-&-vibration) | Sound & haptics |
 | [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) | Autocorrect |
-| [Selection actions](/wasi-master/wmkeyboard/wiki/Suggestions-&-correction-‐-Selection-actions) | Selection actions |
+| [Selection actions](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions) | Selection actions |
 | [Grammar](/wasi-master/wmkeyboard/wiki/Grammar-check) | Grammar check |
 | [Themes overview](/wasi-master/wmkeyboard/wiki/Theming-overview) | Themes |
 | [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields) | Incognito |

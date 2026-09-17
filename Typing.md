@@ -207,7 +207,7 @@ Full writeup: [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips).
 
 **Type codes one character at a time** sits outside the enabled block on purpose. It governs how *every* code is typed, including one tapped from a clipboard chip, which needs no notification access at all.
 
-Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), and [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Permissions) for the grant itself.
+Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), and [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions) for the grant itself.
 
 ## Gestures
 

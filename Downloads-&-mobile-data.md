@@ -33,7 +33,7 @@ Pressing the button is the consent, and nothing here starts on its own. Some of 
 
 ## The one that checks your connection
 
-The **Downloads** row in [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Data-saver)
+The **Downloads** row in [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver)
 (**Advanced / Data saver / Downloads**, default **Ask each time**)
 puts a size-naming confirmation in front of **Download all data** while data
 saver is on. Data saver never turns on by itself unless you pick a trigger
@@ -64,7 +64,7 @@ Three downloads outside the language screens treat a metered connection differen
 | On-device AI models  | Metered connection **and** the model is 500 MB or larger | The same dialog |
 | Rotating photo backgrounds | Never asks. It's a setting instead: **Use mobile data**, off by default, in a theme's Online photos group | A rotation waits for Wi-Fi rather than prompting |
 
-Models under those thresholds go through without a word, as long as Data saver is set to allow downloads. The smallest Whisper model is about 42&nbsp;MB and the smallest on-device AI model about 143&nbsp;MB. One setting overrides the size line for both: the **Downloads** row in [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Data-saver), which is **Ask each time** by default, so while data saver is on every model raises the same dialog whatever its size. Set it to **Turn off** and no model downloads while data saver is on. Full detail on those two is on [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)) and [AI writing tools](/wasi-master/wmkeyboard/wiki/AI-tools).
+Models under those thresholds go through without a word, as long as Data saver is set to allow downloads. The smallest Whisper model is about 42&nbsp;MB and the smallest on-device AI model about 143&nbsp;MB. One setting overrides the size line for both: the **Downloads** row in [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver), which is **Ask each time** by default, so while data saver is on every model raises the same dialog whatever its size. Set it to **Turn off** and no model downloads while data saver is on. Full detail on those two is on [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)) and [AI writing tools](/wasi-master/wmkeyboard/wiki/AI-tools).
 
 ## Options
 

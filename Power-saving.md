@@ -63,7 +63,7 @@ Power saving also always turns off [Words on the keys](/wasi-master/wmkeyboard/w
 
 Power saving only does anything *useful* if at least one of these is on. Turn every switch off and the tile's toast admits it plainly: "Power saving is on. No feature is set to stop yet."
 
-If what you're protecting is a data allowance rather than a battery, [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Data-saver) is the same idea pointed at the network, with a per-feature ask-first answer power saving has no use for. Both can be on at once, and either one holding a fetch back is enough.
+If what you're protecting is a data allowance rather than a battery, [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver) is the same idea pointed at the network, with a per-feature ask-first answer power saving has no use for. Both can be on at once, and either one holding a fetch back is enough.
 
 ## Options
 

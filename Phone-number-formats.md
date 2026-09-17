@@ -87,7 +87,7 @@ The list has no cap: add one per country you deal with. It's a set rather than a
 
 - **Delete has no confirmation.** The trash icon on a row removes that mask on the tap, with no prompt and no undo. Deleting your last one puts you back to catching every number.
 - **This screen is a filter, not a switch.** Turning **Detect codes, numbers and links** off hides it and stops all the chips, formats or no formats.
-- **Masks are settings, so they travel.** They're stored with the rest of your preferences and ride along in a [settings export](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore), not in the clipboard section of a backup (that section carries clips).
+- **Masks are settings, so they travel.** They're stored with the rest of your preferences and ride along in a [settings export](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore), not in the clipboard section of a backup (that section carries clips).
 - **Written formats keep your separators, examples keep the example's.** The mask is stored as typed apart from the `x`/`#` folding, so `+880 1XXX-XXXXXX` and `+8801XXXXXXXXX` both sit in the list looking like what you gave it, and match identically.
 - **The dial-code rules are rules, not a table of countries.** They cover every dial code in three lines instead of two hundred rows, which is why a mask you wrote without separators is split where E.164 says rather than where a particular country's list says.
 - **No edition differences.** The screen and the matching behave the same on the full and lite builds.

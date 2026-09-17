@@ -118,7 +118,7 @@ data downloads only when you accept the prompt or press the button. Each has its
 own switch. Every service in the table can also be pointed at another server,
 including one you run yourself, under Advanced › Servers. [Network
 policy](/wasi-master/wmkeyboard/wiki/Network-policy) documents every one of these in full, including what
-is cached and for how long, and [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Permissions) covers
+is cached and for how long, and [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions) covers
 what each Android permission is for.
 
 Every one of them is an ordinary HTTPS request made by this app's own code. You
@@ -158,7 +158,7 @@ screenshot capture, notification access for media controls and one-time-code
 chips, usage access for the clipboard's "show source app". Each shows a plain
 explanation inside the app before Android's own prompt appears, and refusing
 leaves the rest of the keyboard working. The full list is on
-[Permissions](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Permissions).
+[Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions).
 
 ## Backups
 
@@ -168,7 +168,7 @@ bucket, or an FTP server you run. Google Drive is not offered in this edition.
 By default the file is plain JSON. Turn on a backup passphrase and it is
 encrypted with AES-GCM under a PBKDF2-derived key. Nothing is uploaded
 anywhere by default and no copy is sent to the developer. See
-[Backup and restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore).
+[Backup and restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore).
 
 ## Children
 

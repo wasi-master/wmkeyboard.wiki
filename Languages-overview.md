@@ -16,7 +16,7 @@ Where a language has a [Romanized variant](#adding-a-language), it sits directly
 
 Four things can say what your region is: the **SIM's** country, the **network's** country, your phone's **time zone**, and last the region attached to your locale. Only the first of them with anything to offer is used. They disagree more often than you'd think. A phone set to English (United Kingdom) sitting in Dhaka carries both BD and GB, and reading both would bury Bangla under Welsh, Irish and Scottish Gaelic. The SIM and the time zone say where the phone actually is, while a locale's region is very often just the ROM it shipped with.
 
-Nothing else is read. The keyboard doesn't look at what you've typed, your contacts, your accounts, or which apps you have installed. None of this needs a permission, and no part of it leaves the device. See [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Permissions) for the full accounting.
+Nothing else is read. The keyboard doesn't look at what you've typed, your contacts, your accounts, or which apps you have installed. None of this needs a permission, and no part of it leaves the device. See [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions) for the full accounting.
 
 Suggestions stay suggestions: nothing is enabled until you tap it. A brand-new install is the one exception, since it starts out in the languages your phone is already set to. See [What ships](#what-ships).
 

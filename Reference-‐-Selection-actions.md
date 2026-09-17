@@ -1,5 +1,5 @@
 
-The Selection actions screen is the switch and two choices, then three doors: the Actions list, the AI buttons and the Time zones. This page is the field reference. For what the feature is and how each action behaves, start at [Selection actions](/wasi-master/wmkeyboard/wiki/Suggestions-&-correction-‐-Selection-actions).
+The Selection actions screen is the switch and two choices, then three doors: the Actions list, the AI buttons and the Time zones. This page is the field reference. For what the feature is and how each action behaves, start at [Selection actions](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions).
 
 ## Options
 
@@ -89,4 +89,4 @@ The zones the Zones action renders a selected time in, reorderable, with a delet
 - **Search, Translate, QR, Grammar and AI follow their tools.** Each is hidden when its tool is switched off on the [Tools](/wasi-master/wmkeyboard/wiki/Tools) screen, which includes tools that [power saving](/wasi-master/wmkeyboard/wiki/Power-saving) or the lock screen have already taken away.
 - **The screens are reachable by link** at `wmkeyboard://settings/selection_macros`, `selection_macros/actions`, `selection_macros/ai` and `selection_macros/zones`. See [Deep links](/wasi-master/wmkeyboard/wiki/Deep-links-&-launcher-shortcuts).
 - **The list resets once on this version.** The list of actions and its order are stored with a version. A list saved by an older version reads as the shipped list, so everyone gets the new actions; the same happens to a backup restored from an older version. Every change you make after that is kept.
-- **Nothing here is read before your first unlock**, beyond the actions that only touch the field you are typing in. See [Selection actions](/wasi-master/wmkeyboard/wiki/Suggestions-&-correction-‐-Selection-actions#details-and-edge-cases).
+- **Nothing here is read before your first unlock**, beyond the actions that only touch the field you are typing in. See [Selection actions](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions#details-and-edge-cases).

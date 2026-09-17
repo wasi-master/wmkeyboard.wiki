@@ -1,7 +1,7 @@
 
 The Permissions screen is an inventory, not a setup wizard. Every feature that needs a permission still asks for it where the feature lives, so nothing funnels you through here. What this screen answers is "what can this keyboard reach, and what does it hold right now?", without you having to read a manifest. It's also the one place you can grant something ahead of the feature that wants it.
 
-This page is the field reference. For what each permission is actually used for, and what refusing costs you, see [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Permissions).
+This page is the field reference. For what each permission is actually used for, and what refusing costs you, see [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions).
 
 
 
@@ -74,11 +74,11 @@ The screen closes on a caption saying as much. Android gives that last group out
 - **Nothing on this screen is a setting**, so no row grows the usual restore button. What a row reflects is a grant held by Android, not a value stored by the app; see [Putting one setting back](/wasi-master/wmkeyboard/wiki/Settings-AZ#putting-one-setting-back) for where that button does apply.
 - **Contacts is one permission behind two features.** Contact-name suggestions and contact-email suggestions both read the same grant. This screen asks for it once, with the name-suggestions wording. The two settings on the [Typing](/wasi-master/wmkeyboard/wiki/Typing) screen each have their own.
 - **The notification row's explanation covers both of its features.** It says the listener reads nothing at all for media controls. The optional one-time-code chip is the only thing that ever reads notification text, on the device, looking for a code. Turning that chip on is a separate decision on the Typing screen. See [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes).
-- **A permission Android has stopped prompting for still works from here.** Refuse the same one twice and Android quietly stops showing the dialog. The disclosure notices, and turns the button into **Open settings** rather than firing a request that would do nothing visible. See [If Android stops asking](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Permissions#if-android-stops-asking).
+- **A permission Android has stopped prompting for still works from here.** Refuse the same one twice and Android quietly stops showing the dialog. The disclosure notices, and turns the button into **Open settings** rather than firing a request that would do nothing visible. See [If Android stops asking](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions#if-android-stops-asking).
 - **No edition differences.** The same rows appear on both the full and lite builds, even though a few of the features behind them are  only.
 
 ## Related pages
 
-- [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Permissions): the guide. What each permission is for, what refusing does, and the three grants that aren't permissions.
+- [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions): the guide. What each permission is for, what refusing does, and the three grants that aren't permissions.
 - [Privacy](/wasi-master/wmkeyboard/wiki/Privacy): the screen this one hangs off, and the rest of its rows.
 - [Privacy at a glance](/wasi-master/wmkeyboard/wiki/Privacy-at-a-glance): why a fresh install asks for nothing.

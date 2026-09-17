@@ -121,7 +121,7 @@ The tool page carries only what belongs to the button:
 
 ## Backups and exports
 
-The whole-app [config backup](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore) has its own Clipboard section, off by default when you export. It only ever includes pinned and recent *text* clips. Images and files are deliberately left out, since they live on the device they were copied on and wouldn't open anywhere else. Sensitive clips are excluded from an export regardless of that toggle.
+The whole-app [config backup](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore) has its own Clipboard section, off by default when you export. It only ever includes pinned and recent *text* clips. Images and files are deliberately left out, since they live on the device they were copied on and wouldn't open anywhere else. Sensitive clips are excluded from an export regardless of that toggle.
 
 ## Details & edge cases
 

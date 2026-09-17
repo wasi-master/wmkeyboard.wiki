@@ -148,5 +148,5 @@ This is deliberate, and it is the most important rule in the feature. If you rem
 - [Privacy](/wasi-master/wmkeyboard/wiki/Privacy): the screen that holds the way in to this one.
 - [Permissions](/wasi-master/wmkeyboard/wiki/Reference-‐-Permissions): the inventory, which lists the fingerprint permission the lock uses.
 - [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device): everything stored locally, where it sits, and every way to clear it.
-- [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-&-security-‐-Backup-&-restore): what an export file holds, including the API keys.
+- [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore): what an export file holds, including the API keys.
 - [Storage](/wasi-master/wmkeyboard/wiki/About-&-diagnostics): the screen behind the delete buttons in the second group.
