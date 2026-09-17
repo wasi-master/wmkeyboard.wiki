@@ -1,6 +1,8 @@
 
 Once more than one layout is enabled, there are four ways to move between them on the touchscreen: swipe the spacebar, hold the spacebar and drag through a list, use a dedicated key, or reach for Android's own input-method switcher. All four call the same underlying switch. Pick whichever suits your hands, because nothing about what a switch *does* changes. A physical keyboard adds a fifth: its own language key, or Ctrl+Space. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards#switching-language) for those.
 
+However you make it, the switch lands right away. A half-typed word is committed as it stands, the keys redraw, and the suggestion strip refills from the new language's dictionary immediately, so you don't have to type a letter first to stop being offered words from the language you just left.
+
 
 
 ## Swiping the spacebar
