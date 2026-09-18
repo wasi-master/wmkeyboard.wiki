@@ -152,7 +152,7 @@ to run for you:
 
 ```sh
 ./gradlew staticAnalysis
-./gradlew testFullDebugUnitTest
+./gradlew unitTests
 ```
 
 See [Testing](/wasi-master/wmkeyboard/wiki/Testing) for what that second task covers and
