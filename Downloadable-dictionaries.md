@@ -1,5 +1,5 @@
 
-Most languages ship with no word list at all: suggestions come only from what you type. A downloadable dictionary adds instant completions in your chosen size, and protects its own words from autocorrect, entirely offline once it's on the device.
+Most languages ship with no word list at all: suggestions come only from what you type. A downloadable dictionary adds instant completions in your chosen size, and protects its own words from autocorrect, entirely offline once it's on the device. The exception is the common typos a big list contains, such as "thw", which are still corrected (see [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect)).
 
 
 
