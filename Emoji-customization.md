@@ -47,7 +47,7 @@ This toggle (off by default) checks both your chosen font and the phone's own sy
 
 **Emoji / Emoji panel / Emoji keywords**
 
-Emoji search ships with English and Bangla keywords built in, so it works out of the box in both languages. For anything else, download a keyword pack. WM Keyboard's data repository carries packs for 125 languages, each a small gzipped file of `{emoji, name, keywords, category}` entries sourced from Unicode CLDR.
+Emoji search ships with English and Bangla keywords built in, so it works out of the box in both languages. For anything else, download a keyword pack. WM Keyboard's data repository carries packs for 126 languages, each a small gzipped file of `{emoji, name, keywords, category}` entries sourced from Unicode CLDR.
 
 <img src="assets/screens/emoji/keyword-packs.webp" alt="The Emoji keywords screen, with per-language download and delete controls." width="200">
 
