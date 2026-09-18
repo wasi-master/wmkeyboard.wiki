@@ -74,7 +74,7 @@ While you swipe, a line runs from the key to your finger, the same line a [modif
 
 It's a gesture in its own right, not a glide-typing feature. It works after a tapped word, after a glided one, and on the word you're still typing, with glide typing on or off. A space after the word moves behind the `'s`, so you get "developer's " and never "developer 's". The chosen key still types its own character when you press it. Holding it still opens its long-press popup as usual, but once your finger starts to move the swipe owns the stroke, so a slow swipe no longer opens the popup and types `!`. A stroke that isn't the swipe types the key if you lift back on it, and nothing if you lift anywhere else. A short flick down still types the hint when [Swipe down to type the hint](#swiping-down-on-a-key-for-its-hint) is on.
 
-The shape is what separates it from a glide: **short** and **straight**, its path no more than 1.6× the straight line between the two keys. A real word glided from the same key to one of those letters wanders further than that, so it decodes as a word. The spacebar can't start this swipe, since a stroke off the spacebar is always a spacebar swipe, and it's English only.
+The shape is what separates it from a glide: **short** and **straight**, its path no more than 1.6× the straight line between the two keys. A real word glided from the same key to one of those letters wanders further than that, so it decodes as a word. The spacebar can't start this swipe, since a stroke off the spacebar is always a spacebar swipe, and it's English only. Glide typing and handwriting never start from the chosen key, so the swipe works even on a layout that puts that key right beside a letter.
 
 ## Opening the numpad with a swipe
 
@@ -98,7 +98,7 @@ A layout can carry its own set instead. Open a layout in the [layout editor](/wa
 
 **Key press / Delete keys**
 
-**Swipe to delete** (on by default) lets a leftward drag on ⌫ take out more than the one character a press does. Backspace treats tap, hold-to-repeat and this swipe as one gesture. A press that stays still starts the normal hold-to-repeat once **Time before a key repeats** has elapsed, exactly as described on [Keys & typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics#multi-touch-and-key-repeat). Moving left past a small slop cancels that repeat and switches to the swipe.
+**Swipe to delete** (on by default) lets a leftward drag on ⌫ take out more than the one character a press does. Backspace treats tap, hold-to-repeat and this swipe as one gesture. A press that stays still starts the normal hold-to-repeat once **Time before a key repeats** has elapsed, exactly as described on [Keys & typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics#multi-touch-and-key-repeat). Moving left past a small slop cancels that repeat and switches to the swipe. The swipe owns the whole stroke: glide typing, handwriting and the floating-word flick never start from backspace while it is on, even though the key sits right beside the bottom letter row, so a swipe never types a word on top of what it deletes. The same goes for ⌦ while its own swipe is on.
 
 **Swipe deletes** picks what one step of that swipe takes off:
 
