@@ -316,6 +316,7 @@ A repository's README, a forum post, or a message can link straight into the
 | `wmkeyboard://addons` | The Addons screen |
 | `wmkeyboard://repo?url=<address>` | Addons, with the add-repository dialog pre-filled |
 | `wmkeyboard://addon?repo=<address>&id=<addonId>` | That addon's detail page |
+| `wmkeyboard://import?url=<address>` | The import dialog for any `https://` address: a file in a repository, a release asset, a gist, a build artifact. See [Importing from a link](/wasi-master/wmkeyboard/wiki/Importing-from-a-link). |
 
 The `url` and `repo` values go through the same address resolution as pasting
 one by hand: a bare `github.com/user/repo` becomes a raw-content URL, a
@@ -381,7 +382,13 @@ Keyboard from another app's share sheet.
 This opens a separate, minimal activity, not the settings app itself, since
 tapping a theme in a file manager shouldn't drop you into full settings. It
 always shows exactly one confirmation dialog before doing anything, and the
-dialog tells you what happens next:
+dialog tells you what happens next.
+
+Most formats are also previewed above that wording. Themes and layouts are
+drawn as a miniature keyboard, sticker packs show their images, sound packs
+give a play button per recording, and snippet and vocabulary packs list their
+first few entries. Backups and plugins are not previewed: the sections and the
+permissions listed below are the whole question for those two.
 
 - **Theme.** Added to your themes and applied immediately as the active
   keyboard theme.

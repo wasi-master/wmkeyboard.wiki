@@ -3,6 +3,7 @@
   * [Accessibility - Accessibility](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility)
 * **Addons**
   * [Installing addons](/wasi-master/wmkeyboard/wiki/Installing-addons)
+  * [Importing from a link](/wasi-master/wmkeyboard/wiki/Importing-from-a-link)
   * [Updates & management](/wasi-master/wmkeyboard/wiki/Updates-&-management)
   * [What are addons?](/wasi-master/wmkeyboard/wiki/What-are-addons)
 * **Development**

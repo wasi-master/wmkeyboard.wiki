@@ -33,6 +33,15 @@ Pasting a repository you've already added isn't an error either: it just
 opens the existing one, so following the same link twice is harmless.
 
 <details>
+<summary><b>You can also share the link</b></summary>
+
+A repository, a release, a gist or a single file can be shared straight into
+the app from a browser or a chat app, with no repository to add first. See
+[Importing from a link](/wasi-master/wmkeyboard/wiki/Importing-from-a-link).
+
+</details>
+
+<details>
 <summary><b>Links open, they don't install</b></summary>
 
 A `wmkeyboard://` link from a README or a chat message can pre-fill this
