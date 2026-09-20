@@ -114,13 +114,20 @@ A language on a script that forms conjunct clusters (Bengali, Devanagari, Tamil,
 
 </details>
 
+<details>
+<summary><b>The Persian half-space</b></summary>
+
+Persian writes می‌رود and کتاب‌ها with a zero-width non-joiner between the parts: the letters stay unjoined but no space is typed. The Persian board has a key for it next to the space bar, drawn as ◌│◌. Its grid follows the standard Iranian arrangement, so چ sits at the end of the third row and ژ is the long-press on ز.
+
+</details>
+
 ## What ships
 
-WM Keyboard ships 1,279 layouts in total, in three groups. On a television every one of them is drawn as an even grid for the remote — see [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV).
+WM Keyboard ships 1,280 layouts in total, in three groups. On a television every one of them is drawn as an even grid for the remote — see [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV).
 
 21 are built into the app: QWERTY, AZERTY, Dvorak, Colemak, Workman, Halmak, Avro, Probhat, Jatiya, dedicated layouts for French, German, Spanish, Korean, Russian, Arabic, Greek, Hebrew, and Hindi, and Hindi phonetic. Two more boards put more than one letter on a key: T9 and Compact QWERTY. See [Ambiguous layouts](/wasi-master/wmkeyboard/wiki/T9-&-Compact-QWERTY) for how those two work.
 
-397 more are bundled as individual layout files, one per language or variant that isn't among those 20.
+397 more are bundled as individual layout files, one per language or variant that isn't among those 21.
 
 The remaining 862 are key grids converted from the [Keyman keyboards repository](https://github.com/keymanapp/keyboards), which is where most of the long tail comes from. They're what takes the language count past 800. See [Keyman layouts](/wasi-master/wmkeyboard/wiki/Keyman-layouts) for what they are and what they can and can't do yet.
 

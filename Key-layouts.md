@@ -45,7 +45,7 @@ Tapping the row itself (not a button) opens the visual editor.
 
 
 
-WM Keyboard ships **1,279 layouts** in total: 20 compiled built-ins and 1,259 JSON asset layouts, 862 of which are [converted Keyman keyboards](/wasi-master/wmkeyboard/wiki/Keyman-layouts) covering the long tail of languages and scripts. The built-ins are QWERTY plus its English alternates like Dvorak and Colemak, Avro/Probhat/Jatiya for Bangla, and one-off grids for languages like French, Korean, Russian, Arabic, Greek, Hebrew and Hindi. Only a handful show up here at once, so see [Options](#options) for which ones a fresh install enables.
+WM Keyboard ships **1,280 layouts** in total: 21 compiled built-ins and 1,259 JSON asset layouts, 862 of which are [converted Keyman keyboards](/wasi-master/wmkeyboard/wiki/Keyman-layouts) covering the long tail of languages and scripts. The built-ins are QWERTY plus its English alternates like Dvorak and Colemak, Avro/Probhat/Jatiya for Bangla, and one-off grids for languages like French, Korean, Russian, Arabic, Greek, Hebrew and Hindi. Only a handful show up here at once, so see [Options](#options) for which ones a fresh install enables.
 
 ## Editing a layout
 

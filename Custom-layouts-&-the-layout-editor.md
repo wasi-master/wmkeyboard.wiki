@@ -1,5 +1,5 @@
 
-A layout is the key grid itself: which key sits where, what it types, what its long-press alternates are. WM Keyboard ships 1,279 of them, and every one is editable: rearrange a few keys, add a Ctrl key for a terminal app, or build a language layout from scratch, then share the result as a file.
+A layout is the key grid itself: which key sits where, what it types, what its long-press alternates are. WM Keyboard ships 1,280 of them, and every one is editable: rearrange a few keys, add a Ctrl key for a terminal app, or build a language layout from scratch, then share the result as a file.
 
 
 
@@ -48,6 +48,8 @@ The sheet also has buttons to delete the key, duplicate it, or move it. Left and
 Select a key and a row action bar appears above the grid: add a key to that row, duplicate the row, or delete it (disabled once only one row is left). A red warning line shows if the row's total width doesn't match the layer's overall grid weight, and a **Fit the row to the grid** button under it clears that in one press: it scales every key in the row by the same factor, so a row whose keys are deliberately several different sizes keeps those proportions and still lands exactly on the grid. That's the one to use on a mixed-size row. "Fill the row" in the key sheet is the other answer, and it gives all the slack to the one key you have open.
 
 A row height slider (×0.4–×2.5, with a stepper and 0.75/1/1.25/1.5/2 presets) adjusts just that row, and the preview draws each row at the height you set it to.
+
+A row narrower than the grid is centred, with equal gaps at both ends — that's how a nine-key home row sits under a ten-key top row. The one exception is a row with a space bar on it: the space bar stretches to take up the slack instead, so the bottom row always reaches both edges of the keyboard however wide the letters above it are. It's the same rule the tablet widening uses. A row with no space bar, or with two, is centred as before.
 
 Below the grid: "Add a row" appends an empty one, "Reorder rows" opens a drag-reorder dialog, "Reorder keys in row N" appears once a multi-key row is selected, and "Reset this layer" (shown only on an authored layer) drops your changes and falls back to the inherited grid.
 
@@ -230,7 +232,7 @@ Addon-installed layouts don't show up in the "Your layouts" group on the Key lay
 
 **Layout & size / Key layouts**
 
-This screen has two sections plus two import rows between them. **Your layouts** starts with **Start a new layout** and then lists every layout you've made or edited yourself, on or off. Both Duplicate and Import leave their result switched off, and hiding it would mean the thing you just made disappearing. **Built in** lists the shipped layouts you've enabled (1,279 ship in total: 20 compiled built-ins, including QWERTY's English alternates like Dvorak and Colemak, plus 1,259 JSON assets covering the long tail of languages and scripts, including regional Latin standards like BÉPO and 862 converted Keyman keyboards). That's the one filtered group, so enable a layout for a language first under [Languages → Switching](/wasi-master/wmkeyboard/wiki/Switching-languages) and it shows up here to edit.
+This screen has two sections plus two import rows between them. **Your layouts** starts with **Start a new layout** and then lists every layout you've made or edited yourself, on or off. Both Duplicate and Import leave their result switched off, and hiding it would mean the thing you just made disappearing. **Built in** lists the shipped layouts you've enabled (1,280 ship in total: 21 compiled built-ins, including QWERTY's English alternates like Dvorak and Colemak, plus 1,259 JSON assets covering the long tail of languages and scripts, including regional Latin standards like BÉPO and 862 converted Keyman keyboards). That's the one filtered group, so enable a layout for a language first under [Languages → Switching](/wasi-master/wmkeyboard/wiki/Switching-languages) and it shows up here to edit.
 
 There's no default value to quote for "which layouts exist": a fresh install starts with no custom layouts of your own. The active layout defaults to QWERTY, and the initial enabled set is seeded from your phone's own language list plus QWERTY. See [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview#what-ships) for how that seeding works.
 
