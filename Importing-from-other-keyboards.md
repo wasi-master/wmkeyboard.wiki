@@ -76,16 +76,22 @@ A FlorisBoard extension that holds both a day and a night version becomes **one*
 
 ### How much comes across
 
-Open the `.flex` from a file manager and the dialog puts a number on it: *"The app can use 34 of the 52 style rules in this file."* That dialog is also where the list below shows up, one line per thing that had nowhere to go.
+Open the `.flex` from a file manager and the dialog puts a number on it: *"The app can use 34 of the 52 style rules in this file."* That number counts the rules that changed something the app draws, not the rules it merely recognised. A rule that only sets text wrapping names a part this app has and still changes nothing, so it does not count. That dialog is also where the list below shows up, one line per thing that had nowhere to go.
 
 Colours mostly land. These all have somewhere to go:
 
 - The board, the keys, the pressed key, the enter key, the function keys, borders and per-key colours.
-- The key popup and its border, and the corner hint.
-- The toolbar: the tool icons, the circle behind them, and the active toggle.
-- The suggestion strip: the suggestion text, the clip chip, and a chip's selected colours.
+- The key popup and its border, and the corner hint. A theme that styles only the emoji popup gets that bubble for both.
+- The toolbar: the tool icons, the circle behind them, the active toggle and the glyph on it.
+- The suggestion strip: the suggestion text, the quieter second line, the dividers, the clip chip, and a chip's selected colours.
 - The panel cards, the bottom sheets, the navigation bar band and the glide trail.
 - Key and hint text sizes, bold labels, and the corner shape of keys, popups, chips, cards and menus.
+- **The shape of a single key.** A theme that makes only the enter key round keeps it round here.
+- **Shadows.** The lift under the keys, the popup, the panel cards and the toolbar tools. Nearly every bordered theme raises its keys 2 dp, and without this they came across flat.
+- **The selected highlight** in a popup: the colour behind the letter your finger is on when you hold a key, and behind the selected row of the language list.
+- **The one-handed rail** beside the keyboard, which had no way to differ from the board before.
+- The floating keyboard's handle, which takes the toolbar's own colours here.
+- **The panels.** A clipboard notice's heading and body, the buttons inside a panel, the icon buttons on a panel's header, the rows of the language list, the emoji keys, and the clipboard's dialogs. None of these is a separate colour here, so each lands on the one the keyboard already draws it with.
 - A board background image and a key texture.
 
 **Colours that follow the wallpaper are read too.** A FlorisBoard theme may name a Material You role, such as `dynamic-dark-color(surfaceContainerLow)`, instead of a fixed colour. On Android 12 and later the app resolves those against the same system palette FlorisBoard reads, so a theme written that way arrives with its colours rather than empty. Two of the most-used theme packs are written entirely this way.
@@ -94,11 +100,12 @@ The catch is that the result is a snapshot. A theme here stores fixed colours, s
 
 FlorisBoard styles a much larger set of keyboard parts than this app draws, so the rest is reported rather than approximated:
 
-- **Key shadows.** This app draws keys without one.
 - **Per-corner radii.** Keys here have a single corner size.
 - **Spacing on single elements.** The key gap is set for the whole keyboard.
 - **Fonts.** A theme here does name a font, but it names one that is already installed as a separate add-on, so there is nothing for a font file inside a `.flex` to become. The dialog says so. Install the font yourself and pick it in the theme editor.
-- **Elements this keyboard does not have.** FlorisBoard has a floating window, a clipboard browser and a one-handed panel that this app either draws differently or does not have.
+- **Shadow colours.** The lift carries, the colour it is drawn in does not, and Android ignores one below version 9 anyway.
+- **Text wrapping and alignment.** How many lines a label may take, where it is cut and how it is aligned are set by this app, not by the theme.
+- **The landscape text editor.** When a field fills the screen in landscape, Android draws that editor, not this app, so a theme cannot colour it here.
 
 If a key's text colour would be genuinely unreadable on what sits behind it, the app drops the imported colour and picks a readable one, and says so. The test is made against what you actually see: a borderless theme's keys are transparent, so its labels are judged against the board showing through rather than against the empty key.
 
