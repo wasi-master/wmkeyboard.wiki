@@ -35,7 +35,7 @@ Language names in the list are shown as `endonym · English`, for example "ব�
 <details>
 <summary><b>Typing a language in Latin letters</b></summary>
 
-Fourteen languages (including Bangla, Hindi, Arabic, and Russian) have a separate Romanized entry in the catalogue: Banglish, Hinglish, Arabizi, Translit, and so on. These type on a plain Latin QWERTY layout and draw suggestions from a transliterated word list. Each one is its own selectable language rather than a mode switch on the native-script one. Bangla's own phonetic typing (Avro) is different again, and it's covered on [Bangla](/wasi-master/wmkeyboard/wiki/Bangla).
+Fourteen languages (including Bangla, Hindi, Arabic, and Russian) have a separate Romanized entry in the catalogue: Banglish, Hinglish, Arabizi, Translit, and so on. These type on a plain Latin QWERTY layout and draw suggestions from a transliterated word list. Each one is its own selectable language rather than a mode switch on the native-script one. Phonetic typing is different again: Bangla's Avro and Hindi phonetic take Latin letters and commit native script. They're covered on [Bangla](/wasi-master/wmkeyboard/wiki/Bangla) and [Hindi](/wasi-master/wmkeyboard/wiki/Hindi).
 
 </details>
 
@@ -118,7 +118,7 @@ A language on a script that forms conjunct clusters (Bengali, Devanagari, Tamil,
 
 WM Keyboard ships 1,279 layouts in total, in three groups. On a television every one of them is drawn as an even grid for the remote — see [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV).
 
-20 are built into the app: QWERTY, AZERTY, Dvorak, Colemak, Workman, Halmak, Avro, Probhat, Jatiya, and dedicated layouts for French, German, Spanish, Korean, Russian, Arabic, Greek, Hebrew, and Hindi. Two more boards put more than one letter on a key: T9 and Compact QWERTY. See [Ambiguous layouts](/wasi-master/wmkeyboard/wiki/T9-&-Compact-QWERTY) for how those two work.
+21 are built into the app: QWERTY, AZERTY, Dvorak, Colemak, Workman, Halmak, Avro, Probhat, Jatiya, dedicated layouts for French, German, Spanish, Korean, Russian, Arabic, Greek, Hebrew, and Hindi, and Hindi phonetic. Two more boards put more than one letter on a key: T9 and Compact QWERTY. See [Ambiguous layouts](/wasi-master/wmkeyboard/wiki/T9-&-Compact-QWERTY) for how those two work.
 
 397 more are bundled as individual layout files, one per language or variant that isn't among those 20.
 

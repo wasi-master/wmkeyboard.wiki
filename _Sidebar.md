@@ -26,6 +26,7 @@
 * **Languages**
   * [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages)
   * [Bangla](/wasi-master/wmkeyboard/wiki/Bangla)
+  * [Hindi](/wasi-master/wmkeyboard/wiki/Hindi)
   * [Chinese, Japanese & Korean](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean)
   * [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries)
   * [Music, braille & Morse](/wasi-master/wmkeyboard/wiki/Music,-braille-&-Morse)
