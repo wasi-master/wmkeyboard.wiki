@@ -57,6 +57,7 @@ Two things sit outside the order. **Undo** is always first while there is someth
 | Call, Message, WhatsApp | A phone number | On |
 | Email | An address | On |
 | Open | A link or an address | On |
+| Remove trackers | A link with tracking parameters | On |
 | QR | A link, with the QR generator on | On |
 | Contact | A phone number or an address | On |
 | Fancy | Text | On |
@@ -138,6 +139,7 @@ Mono on several lines uses the app's fenced block where it has one. These four a
 - **Digits** turns figures in another script into `0` to `9`: `০১৭১২` becomes `01712`, and Devanagari, Arabic-Indic or Persian figures the same.
 - **Colour** appears on a colour code (`#336699`, `#f00`, `0xFF336699`, `rgb(51, 102, 153)`, `hsl(210, 50%, 40%)`), wears a swatch of the colour, and opens its other spellings; tap one to write it in place.
 - **JSON** pretty-prints a minified object or array with two-space indents, or minifies a pretty one. Key order and number literals survive either way.
+- **Remove trackers** appears on a link that carries tracking parameters (`utm_source`, `fbclid`, `gclid`, `si` and the like) and takes them off, leaving everything that says which page it is. `youtu.be/abc?si=XyZ` becomes `youtu.be/abc`. It is on to start with; if you have already picked your own set of actions, switch it on under Actions.
 - **Base64** decodes Base64 text, and **Decode** a percent-encoded link (`hello%20world` to `hello world`). Both are careful about what counts: an ordinary word is never mistaken for Base64, and `50% off` is not encoded.
 
 ## Language
@@ -156,7 +158,7 @@ Mono on several lines uses the app's fenced block where it has one. These four a
 
 ## Open in
 
-**Call** and **Message** open your dialler and your messaging app with the number filled in. **WhatsApp** opens a chat with that number. **Contact** adds the number or address to your contacts. **Open** hands a link to your browser, and an address to your mail app. **Email** writes a new message to the selected address. **QR** opens the [QR generator](/wasi-master/wmkeyboard/wiki/Utility-tools) with the link already in it. **Map** opens coordinates (`23.8103, 90.4125`) or something that looks like a street address in your maps app. **Calendar** adds a selected date or time (`14 Sep 2026`, `tomorrow 5pm`, `১৪ সেপ্টেম্বর`) as an event.
+**Call** and **Message** open your dialler and your messaging app with the number filled in. **WhatsApp** opens a chat with that number. **Contact** adds the number or address to your contacts. **Open** hands a link to your browser, and an address to your mail app. When the link belongs to an app instead (a YouTube link with YouTube installed, say), the chip wears that app's icon and a small outward arrow, so you know where the tap goes before you make it. **Email** writes a new message to the selected address. **QR** opens the [QR generator](/wasi-master/wmkeyboard/wiki/Utility-tools) with the link already in it. **Map** opens coordinates (`23.8103, 90.4125`) or something that looks like a street address in your maps app. **Calendar** adds a selected date or time (`14 Sep 2026`, `tomorrow 5pm`, `১৪ সেপ্টেম্বর`) as an event.
 
 None of these send anything anywhere themselves: each hands the text to an app you picked and stops.
 
