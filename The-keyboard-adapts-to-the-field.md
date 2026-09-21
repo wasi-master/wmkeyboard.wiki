@@ -115,7 +115,7 @@ Two related things exist, but neither is a correction for a misreporting app:
 | Contact emails in email fields too | On | **Typing / Suggestions / Contact emails in email fields too** |
 | Password manager suggestions | On (Android 11+) | **Typing / Suggestions / Password manager suggestions** |
 | Popup on number pads | Off | **Key press / Key popup / Popup on number pads** |
-| Forget after you paste a password | On | **Clipboard / Passwords and codes / Forget after you paste a password** |
+| Forget after you paste a password | Off | **Clipboard / Passwords and codes / Forget after you paste a password** |
 | Learn from typing | On | **Privacy / Learning on this device / Learn from typing** |
 | Add words to the system dictionary | Off | **Privacy / Learning on this device / Add words to the system dictionary** |
 
