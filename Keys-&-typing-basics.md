@@ -21,8 +21,6 @@ Five settings under **Alternate keys** shape that popup. **Alternate key size** 
 
 The popup isn't only for characters. A key in a [custom layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) can carry action alternates too, so a hold on Enter can offer Tab, and a hold on any key can open voice typing or the editing pad. Every key can have alternates except the four that hold for something else already: ⌫, ⌦ and Space hold to repeat, and a braille dot holds as part of its chord.
 
-<img src="assets/screens/typing/long-press-popup.webp" alt="Holding a letter opens its accent and symbol alternates." width="200">
-
 
 
 A few more long-press behaviors live under the same **Press and hold shortcuts** settings group:
@@ -77,8 +75,6 @@ The key's icon and behavior follow whatever the focused field asks for: Search, 
 
 A message box that asks for a line break gets one, even when the app also watches for the Enter key press itself. Discord's is the example: it declares Done and then asks the keyboard not to use it, so the key draws the newline symbol — and now types the break straight into the box rather than pressing a key the app would have read as Send.
 
-<img src="assets/screens/typing/enter-action-icons.webp" alt="Enter drawing a field's own action icon." width="200">
-
 
 
 **Shift and Enter type a new line** (on by default) lets you press Shift then Enter, or hold Shift on a physical keyboard, to force a line break in a field that would otherwise send or search. The key itself changes to the newline symbol while Shift is armed, so it never promises a Send it isn't about to do. Only a Shift you pressed yourself counts. The one-shot Shift that auto-capitalize arms at the start of a message is ignored, so the first line of a chat still sends normally, and Caps Lock is ignored too.
@@ -92,8 +88,6 @@ There's a second way in that doesn't need the setting at all: in any field where
 **Layout & size / Number row**
 
 **Number row** (on by default) gives the digits 1–0 a dedicated row above the letters, so they don't need a long-press. While it's there, the digit that would otherwise be the top row's first long-press alternate is dropped, since the row makes it redundant. A few sub-settings sit under it. **Number row height** runs 32–100&nbsp;dp. **Symbols on shift** (off by default) swaps the row to `= \ < > [ ] { } | ~` while Shift is held, instead of digits. **Number row in symbols** (on by default) keeps the digit row up on the ?123 layer too. The symbols layer's own second page carries its arrow and comparison symbols either way. You can change the keys of the number row on each layer, and the row that takes the place of the digits on the symbols layer, in the [layout editor](/wasi-master/wmkeyboard/wiki/Key-layouts#the-number-row-and-the-row-in-place-of-the-digits).
-
-<img src="assets/screens/typing/number-row.webp" alt="The number row above the letters." width="200">
 
 
 

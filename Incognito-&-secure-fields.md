@@ -99,8 +99,6 @@ password boxes, visible-password fields and PIN-style number fields alike.
 Detection needs no permission and no guessing, because it reads straight off
 the field's declared input type.
 
-<img src="assets/screens/privacy/secure-field-no-suggestions.webp" alt="A password field: no suggestion strip, no smart chips." width="200">
-
 
 
 A secure field switches off, for as long as it has focus:

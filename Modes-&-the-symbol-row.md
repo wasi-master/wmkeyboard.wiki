@@ -1,8 +1,6 @@
 
 "Mode" means two different things on this page: the letters/symbols layer under your thumb, and the keyboard-wide profile (theme, tools, symbol row) that switches itself on for a given app or field. Both are covered here, along with the symbol row that sits between them.
 
-<img src="assets/screens/typing/symbols-page-open.webp" alt="The symbol page open over a message field, with the second symbol page one tap away." width="200">
-
 
 
 ## Switching between letters and symbols

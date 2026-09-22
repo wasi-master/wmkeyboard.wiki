@@ -49,11 +49,7 @@ Tap that row. A disclosure sheet explains what the service does and what it can'
 
 **Text size** scales the labels on the keys from 70% to 200% of normal, defaulting to 100%. It affects the glyphs only. To make the keys themselves bigger, use [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use) instead.
 
-<img src="assets/screens/accessibility/high-contrast-live.webp" alt="High contrast keys turned on: a flat board with maximum-contrast labels." width="200">
 
-
-
-<img src="assets/screens/accessibility/color-vision-live.webp" alt="The Deutan colour vision filter applied to a keyboard theme." width="200">
 
 
 
