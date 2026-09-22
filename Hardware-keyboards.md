@@ -113,7 +113,7 @@ One deliberate difference from the on-screen long-press shortcuts: ⌘+C with no
 
 **Typing / Physical keyboard / Ctrl+Space changes the language**
 
-A keyboard with its own language key (some have a globe or 한/영-style key) can always switch. Press it and the keyboard moves to the next enabled language, flashing a small list so you can see where you landed. That needs no setting and can't collide with anything, since apps have no use for the key.
+A keyboard with its own language key (some have a globe or 한/영-style key) can always switch. Press it and the keyboard moves to the next enabled language, flashing a small list so you can see where you landed. With [🌐 goes back to the last language](/wasi-master/wmkeyboard/wiki/Switching-languages#going-back-to-the-last-language) on, it goes back to the language you used last instead, and quick presses go further back. That needs no setting and can't collide with anything, since apps have no use for the key.
 
 For every other keyboard there's **Ctrl+Space changes the language**, on by default. Ctrl+Space works the way Alt+Tab does for windows. Keep Ctrl held and each press of Space steps through the list on screen. Add Shift to step backward. Release Ctrl and you switch to whatever is highlighted. A quick tap-and-release is a one-step switch. Esc cancels, and the rows in the list can be tapped too.
 

@@ -15,14 +15,14 @@ A password field is a separate signal entirely. It doesn't get its own `FieldKin
 
 ## Typing in email and web address fields
 
-<img src="assets/screens/typing/field-adaptation-uri.webp" alt="A URL field: the comma key has become /, with ? # & = on its long-press." width="200">
+<img src="assets/screens/typing/field-adaptation-uri.webp" alt="A URL field: / ? # & = on the comma key's long-press." width="200">
 
 
 
 Email and URL fields keep the ordinary letter layout, since you're typing words either way, but two keys on the **bottom row only** change to match:
 
 - **Email fields** (`FieldKind.EMAIL`): the comma key becomes @, and the period key's long-press gains domain endings ahead of its usual alternates: `.com`, `.net`, `.org`, `.edu`, `.co`.
-- **URL fields** (`FieldKind.URI`): the comma key becomes / (long-press `?`, `#`, `&`, `=`), and the period key's long-press gains `.com`, `.org`, `.net`, `www.`, `https://`, and the `,` the comma key gave up, since a browser's address bar doubles as its search box.
+- **URL fields** (`FieldKind.URI`): the comma key stays a comma, since a browser's address bar doubles as its search box, but its long-press becomes `/`, `?`, `#`, `&`, `=`, and the period key's long-press gains `.com`, `.org`, `.net`, `www.`, `https://`, `/`.
 
 The swap only touches the bottom row on purpose. A Dvorak layout has real `.` and `,` letter keys elsewhere on the board, and those stay untouched. It's scoped to the letters layer as well, so switching to the symbols page shows the normal punctuation. Like field detection itself, this has no toggle in settings. It's on whenever the field kind matches.
 
