@@ -199,8 +199,9 @@ Actions → New repository secret:
 3. **Add the API-key secrets** you want baked into public builds:
 `WMKB_KLIPY_API_KEY`, `WMKB_GIPHY_API_KEY`, `WMKB_BRAVE_API_KEY`,
 `WMKB_TRANSLATE_API_KEY`, `WMKB_UNSPLASH_API_KEY`, `WMKB_PEXELS_API_KEY`,
-`WMKB_DROPBOX_APP_KEY`. Any you leave out just make that tool show its
-"needs an API key" state, so a release without them still builds and runs.
+`WMKB_DROPBOX_APP_KEY`, `WMKB_ONEDRIVE_CLIENT_ID`. Any you leave out just
+make that tool show its "needs an API key" state, or leave that backup
+destination off the list, so a release without them still builds and runs.
 
 ### Every release
 
@@ -235,12 +236,15 @@ the Play *internal* track through fastlane instead, or skips itself with a
 warning if the `PLAY_SERVICE_ACCOUNT_JSON` secret is not set. Promoting to
 production stays a decision you make by hand.
 
-6. **Date the settings links.** In `docs/`, run
-`node scripts/extract-settings-since.mjs` and commit
-`src/data/settings-since.json`. It reads the tags to find which release
-first has each settings screen and row, which the `/open/` page, the link
-builder and the settings chips show as "Added in version …". Until it runs,
-what the new tag shipped still reads **Not released yet** on the site.
+6. **Pull the settings-link refresh.** Pushing the tag also starts the
+**Settings links** workflow (`.github/workflows/settings-links.yml`). It
+reruns `scripts/extract_settings_links.sh` and
+`scripts/extract-settings-since.mjs`, which read the tags to find which
+release first has each settings screen and row, and commits
+`src/data/settings-since.json` back to `main`. The `/open/` page, the link
+builder and the settings chips show that as "Added in version …". Until the
+workflow finishes, what the new tag shipped still reads **Not released yet**
+on the site. Pull `main` before you push again.
 
 ### What the release body looks like
 

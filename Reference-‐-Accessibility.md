@@ -45,6 +45,18 @@ The Accessibility screen collects every vision, motion, screen-reader, and touch
 
 [Power saving mode](/wasi-master/wmkeyboard/wiki/Power-saving) can flip this same behaviour on as a side effect of its own "Animations" toggle, without touching this switch. Check there too if animation is off and you didn't turn it off here.
 
+### Settings app
+
+**Accessibility / Settings app**
+
+| Setting | Control | Options / range | Default |
+|---|---|---|---|
+| Icons in settings | Toggle | On / Off | On |
+
+**Icons in settings** draws the coloured icon beside every settings row, on the home list, beside search results and in each screen's heading. Turn it off for plain rows with words only, the way the settings looked in earlier versions. The icons on the screen you are on shrink away as the words slide over; with **Reduce motion** on they go at once.
+
+It affects this settings app only. The keyboard and its toolbar keep their icons, and so do lists whose icon *is* the content: the Tools list, a tool's own page heading, addons and modes.
+
 ### Screen reader
 
 **Accessibility / Screen reader**
@@ -97,6 +109,7 @@ Tap the row and a disclosure appears first, explaining what the service reads (n
 - **Text size here and the key-preview popup's font scale are two different settings.** Both scale text, but changing one doesn't change the other.
 - **Ignore repeated presses only filters a repeat of the same key.** It cannot slow down typing in general by blocking different keys pressed close together.
 - **The gesture pass-through service needs Android 11 (API 30).** WM Keyboard's minimum supported version is Android 7.0 (API 24). Anywhere from Android 7 through Android 10 you can still grant the "WM Keyboard gestures" service, but the system call it depends on is unavailable, so the service does nothing. Gestures mode quietly behaves like Explore even with the service on.
+- **Icons in settings is a settings-app preference, not a keyboard one.** Nothing you see while typing changes with it.
 - **No edition differences.** Every setting on this screen, and the pass-through service behind it, works the same on both the full and lite builds.
 
 ## Related pages
