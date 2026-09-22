@@ -46,6 +46,7 @@
 * **Privacy**
   * [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields)
   * [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device)
+  * [Network activity](/wasi-master/wmkeyboard/wiki/Network-activity)
   * [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy)
   * [Privacy - Data saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver)
   * [Privacy - Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore)
