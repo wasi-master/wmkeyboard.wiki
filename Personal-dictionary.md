@@ -199,7 +199,7 @@ See [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-
 | Word menu | Never suggest, Add, Delete | Typing / Suggestions |
 | Adjust rank changes | Both | Typing / Suggestions |
 | Back up with Android | Off | Privacy / Android backup |
-| Include "Dictionary" in export | Off | Backup & restore / Include in export |
+| Include "Dictionary" in export | Off | Backup & restore / What goes in an export |
 
 The dictionary screen itself has no settings beyond the word list, its sort order, its two buttons, the two Android rows and the per-word edit dialog. Every toggle that controls *whether* something gets learned lives on the Privacy screen rather than here, with two exceptions: pausing learning during incognito is under the Incognito tool's own settings, and the three thresholds that decide when a word gets in and when it's shielded sit with the rest of the suggestion sliders.
 
