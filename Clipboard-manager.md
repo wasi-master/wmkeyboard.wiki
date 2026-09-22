@@ -101,8 +101,6 @@ The clipboard is already out of reach while the lock screen is showing, and no s
 
 Everything below lives on the Clipboard screen, under Features on the settings home screen, rather than on the tool page. Your copies land in the history whether or not the panel's button is on the toolbar, so these aren't really the tool's settings.
 
-<img src="assets/screens/tools/clipboard-settings.webp" alt="Clipboard settings: the History group and, below it, Passwords and codes." width="200">
-
 
 
 **History**, in the order the rows appear:

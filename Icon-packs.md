@@ -1,8 +1,6 @@
 
 Every glyph the keyboard draws around your keys (toolbar tools, the Shift and Enter keys, the emoji tab strip) is a named icon slot you can replace. Change one icon at a time, or install a pack that redraws the whole set.
 
-<img src="assets/screens/themes/icons-screen-overview.webp" alt="The Icons screen: the active pack, and every replaceable slot grouped by where it appears." width="200">
-
 
 
 ## What you can replace

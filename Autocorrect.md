@@ -191,8 +191,6 @@ Autopilot nudges which key a *borderline* tap resolves to, biasing toward whiche
 
 **Typing / Automatic corrections**
 
-<img src="assets/screens/smart/autocorrect-options.webp" alt="The Automatic corrections group in Typing settings, including the confidence slider." width="200">
-
 
 
 | Setting | Default | Shown when |

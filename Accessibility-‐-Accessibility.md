@@ -1,8 +1,6 @@
 
 The Accessibility screen gathers the options into four groups: vision, motion, screen reader and touch. Turn on only what you need, whether that's a colour filter, a screen-reader mode or a slower press-and-hold delay. Two related settings live on their own screens, key size on **Layout & size** and feedback on **Key press**, and this screen has a link straight to each.
 
-<img src="assets/screens/accessibility/vision-group.webp" alt="The Vision group at the top of the Accessibility screen." width="200">
-
 
 
 ## Typing with a screen reader
@@ -15,8 +13,6 @@ The Accessibility screen gathers the options into four groups: vision, motion, s
 - **Labels.** Every key gets a spoken name, punctuation included (`.` reads as "period", `@` as "at sign", and so on through the symbol set). Typing still happens by direct touch. Use this mode if you turn a screen reader on only occasionally, or if you drive the keyboard with switch access instead of touch.
 - **Explore.** The standard screen-reader keyboard pattern. Slide your finger across the keys to hear each one, then double-tap to type it (or lift, depending on your screen reader). This changes behavior only while a screen reader is running touch exploration. With none running, the keyboard types normally either way.
 - **Gestures.** Keeps the keyboard's own touch handling active even while a screen reader runs, so the Space cursor slide, the ⌫ word-swipe, glide typing and handwriting all keep working. Each key still announces itself when you touch it, and types only when you lift your finger. This mode needs the pass-through service described below. Without that service it behaves exactly like Explore.
-
-<img src="assets/screens/accessibility/screen-reader-modes.webp" alt="TalkBack support set to Gestures, with the four modes shown in the picker." width="200">
 
 
 
@@ -72,7 +68,7 @@ High contrast keys strips background images, gradients and animation from whatev
 
 **Accessibility / Motion / Reduce motion**
 
-**Reduce motion** turns off the toolbar's sliding and scaling transitions, animated theme backgrounds, the blinking text cursor, the microphone's pulse ring while dictating, and the transitions inside the settings app itself — including the way a row, a theme card or a photo tile grows into the screen it opens. With it on, the screen simply appears.
+**Reduce motion** turns off the toolbar's sliding and scaling transitions, animated theme backgrounds, the blinking text cursor, the microphone's pulse ring while dictating, and the transitions inside the settings app itself — including the way a row, a theme card or a photo tile grows into the screen it opens. With it on, the screen simply appears. On the keyboard it also stills the smaller motions: a panel (emoji, clipboard, a tool) fading in, the key labels coming up when you switch to symbols and back, the Shift key easing between its states, the long-press popup growing out of its key, the board sliding into and out of one-handed mode, the floating keyboard fading up, and clips and snippets gliding into place as you pin or delete them. The same goes for the settings app's smaller motions: rows fading and sliding into place as you add or delete them, a spinner fading into the button it was waiting on, the ring and tick moving to the theme card you pick, and the statistics, storage and network activity charts growing in. With Reduce motion on, each of these happens at once.
 
 It deliberately leaves in place any feedback that tells you something: the key-preview bubble, the pressed-key color, the glide-typing trail. Removing those would make the keyboard harder to use, not easier. The cursor and microphone ring stay visible. They just hold still instead of animating.
 
@@ -99,8 +95,6 @@ This changes only the settings app. The keyboard, its toolbar and the Tools list
 **Press and hold delay** controls how long you hold a key before its alternate-character popup opens, from 100 ms up to 800 ms, defaulting to 300 ms. Raise it if you trigger the popups by accident. Lower it if holding a key feels sluggish.
 
 Two links round out the group. **Key size and spacing** opens [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use) for taller keys and wider gaps. **Haptics and sound** opens the Key press screen, covered on [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration), for feedback on every press.
-
-<img src="assets/screens/accessibility/touch-group.webp" alt="The Touch group: ignore repeated presses and press and hold delay." width="200">
 
 
 

@@ -51,8 +51,6 @@ The list of available models isn't hardcoded in WM Keyboard. It's read straight 
 
 If an enabled language has no ink model, it's called out separately underneath the list: writing in that language falls back to the nearest language that does have one, rather than failing outright. And if none of your enabled languages has a model, the list itself is replaced by a note asking you to add a language on the Languages screen first. A **Languages and layouts** row at the bottom of the section takes you straight there either way.
 
-<img src="assets/screens/tools/handwriting-model-manager.webp" alt="Recognition models: one row per enabled language, each with its own download status." width="200">
-
 
 
 ## Options

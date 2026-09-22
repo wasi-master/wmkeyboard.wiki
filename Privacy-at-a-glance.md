@@ -1,8 +1,6 @@
 
 Typing never touches the network on this keyboard, in any language and on any layout. That covers composing, prediction, autocorrect, gesture typing, spell check and learning. A short list of optional tools does reach the network. This page names every one of them, what sets it off, and how to switch it off.
 
-<img src="assets/screens/privacy/privacy-screen-groups.webp" alt="The Privacy screen: On-device learning, Android backup, and Your data groups." width="200">
-
 
 
 ## The short version
@@ -58,8 +56,6 @@ Three kinds of fetch happen automatically, under their default settings, without
 Two more fetch automatically but are **off by default**, so they don't belong on that list until you turn them on: **Link previews** under **Clipboard**, and QR-scan link previews. Each fetches a page's preview metadata the moment you copy or scan a matching link.
 
 [Power saving mode](/wasi-master/wmkeyboard/wiki/Power-saving) is the one-tap way to shut off the background half of that list. While it's active, clipboard link previews, QR-scan link previews and dictionary auto-lookup all drop back to off, and a separate switch in the same group drops the smart chips, so the currency and weather fetches stop with them. See that page for the rest of what it changes.
-
-<img src="assets/screens/privacy/smart-chips-currency-toggle.webp" alt="Convert currencies, on by default under Smart chips: the smart chip that fetches exchange rates on its own." width="200">
 
 
 

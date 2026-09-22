@@ -18,8 +18,6 @@ time, and no runtime code is involved. They only exist on Android 7.1
 (API 24), where the platform ignores the shortcuts file entirely and
 long-pressing the icon does nothing extra.
 
-<img src="assets/screens/reference/settings-deep-link-destination.webp" alt="A settings screen reached from a launcher shortcut. This one opened straight to Themes." width="200">
-
 
 
 ## Opening a settings screen with a link
@@ -110,6 +108,15 @@ answer as an unknown route: with a screen named alongside it the screen still
 opens, and either way the app says it doesn't have that setting and looks for a
 newer version. A name the app has on a different screen from the one the link
 names is not missing: the named screen opens, without the row flashing.
+
+With a screen named, `setting=` can also be a group's heading, and then the
+whole group scrolls into view and flashes. Settings search doesn't list the
+headings, so this only works in the long form, where the link says which screen
+the group is on:
+
+```
+wmkeyboard://settings/accessibility?setting=accessibility_vision_title
+```
 
 ### Links from a newer version
 

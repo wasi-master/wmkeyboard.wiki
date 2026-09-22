@@ -1,8 +1,6 @@
 
 Every drag, long-press, and hold on WM Keyboard, flattened onto one page: what it does, where it lives, and the setting that controls it. Each family gets its own short table here. For the reasoning and the numbers behind each one, follow the link into its full page.
 
-<img src="assets/screens/reference/gestures-typing-screen.webp" alt="The Gestures group on the Typing settings screen, home to most of the spacebar and backspace gestures below." width="200">
-
 
 
 This page covers touch gestures only. For the physical-keyboard leader key, its letter bindings, and panel navigation, see [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts) instead.

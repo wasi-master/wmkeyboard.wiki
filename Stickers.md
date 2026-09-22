@@ -46,8 +46,6 @@ Building and managing packs happens in the app, not the keyboard, under **Tools 
 - Per pack, you can rename it, **export** it as a `.wmstickers` file to share or back up, or delete it. Deleting warns you to export first if you want to keep a copy.
 - A pack tops out at 200 stickers. You can have up to 50 packs in total.
 
-<img src="assets/screens/emoji/sticker-pack-manage.webp" alt="A sticker pack's management screen, with reorder and export controls." width="200">
-
 
 
 ### The sticker editor

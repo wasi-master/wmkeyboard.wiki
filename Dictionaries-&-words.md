@@ -17,8 +17,6 @@ Past 12 words the list grows a search box above it, with a clear button in the f
 
 The dialog takes anything you type, but the store won't: a word over 32 characters (measured after lowercasing) is dropped silently, so the dialog closes and the list is exactly as it was. The same limit applies to words learned from typing.
 
-<img src="assets/screens/reference/settings/dictionary-personal.webp" alt="The Personal dictionary screen: learned and manually-added words, most-used first." width="200">
-
 
 
 A row whose capitals are kept as written reads "capitals kept" after its count; the edit dialog's **Keep these capitals** switch turns that on or off. When you have moved words up or down from the keyboard's word card, a **Rank adjustments** group at the bottom lists them, each with a button to reset it. See [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary#from-the-suggestion-strip) for the card.
@@ -40,8 +38,6 @@ Smaller caps sit alongside it, on the next-word data rather than on the words: 5
 A **Download more** row leads, opening the add-on repositories' dictionaries. Under it, one group per enabled language, each listing the word lists you've imported for it. A row's headline is the filename without its extension, its subtitle is the word count (plus its word pairs and shortcuts, for a list imported from an AOSP dictionary), and it carries two controls: a switch and a trash icon. The switch turns a list off without deleting it (the file is renamed, not removed), and a switched-off row reads "Switched off, still on the device" in place of its word count. That's the cheap way to find out whether a bad import is what's polluting your suggestions. **Import word list** (or **Import another**, once one exists) opens a file picker, where you can select more than one file. **From URL** opens a dialog to pull one down instead. A language with no lists yet still gets its own group and both buttons, ready for a first import.
 
 A language you've since switched off keeps its group, headed "*language* (language switched off)", so its lists stay reachable rather than sitting on disk with nothing pointing at them. That group has no import buttons, since a list imported there wouldn't be read, but the switches and trash icons still work.
-
-<img src="assets/screens/reference/settings/dictionary-custom.webp" alt="Custom dictionaries, grouped by language, with Import and From URL actions." width="200">
 
 
 
@@ -72,8 +68,6 @@ Lists are additive, so several can sit under one language, and for English and B
 
 Words the keyboard must never suggest or autocorrect to, listed alphabetically with a trash icon per row. **Add word** opens the same single-field dialog shape as the personal dictionary; whatever you type is stored trimmed and lowercased, so capitalization and stray spaces don't create duplicate entries. The list is empty by default, and nothing is blacklisted until you add something yourself. Once it has entries, a **Clear the blacklist** row appears above them and empties the lot behind a confirmation. Clearing only unblocks the words; nothing you've taught the keyboard is touched. Words also arrive here from the keyboard: **Never suggest** on a held suggestion, and **Delete** on a word that is still in a read-only word list.
 
-<img src="assets/screens/reference/settings/dictionary-blacklist.webp" alt="The Suggestion blacklist editor, empty until you add a word." width="200">
-
 
 
 Before you add anything, the screen reads "No words in this list yet. Add a word above." Back on the Typing screen, the nav row's subtitle changes with the list: "Words to never suggest or autocorrect to" while empty, or "N words never suggested" once it has entries. See [Suggestion blacklist](/wasi-master/wmkeyboard/wiki/Suggestion-blacklist) for exactly which suggestion paths it filters and how it interacts with the personal dictionary.
@@ -90,8 +84,6 @@ Each language group can carry a bundled-catalog row (only shown for the 126 lang
 
 - **Bundled catalog row**: reads "N emoji, size to download" before you download it (for example "3,943 emoji, 74 KB to download"), "Waiting…" while it's queued, then a progress bar and a Cancel button while it transfers, then "N emoji, size" plus a delete icon once it's there. A failure leaves an error message and a Retry button.
 - **Imported packs**: one row per file, headline the filename minus extension, subtitle "N emoji", trash to remove. **Import pack**/**Import another** and **From URL** buttons work exactly as they do on Custom dictionaries.
-
-<img src="assets/screens/reference/settings/dictionary-emoji-keywords.webp" alt="Emoji keywords: the Downloads toggle, a bundled-catalog row, and an imported pack for one language." width="200">
 
 
 

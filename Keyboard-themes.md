@@ -1,8 +1,6 @@
 
 Two screens live behind **Keyboard themes**. One is a gallery for picking, creating, and managing themes. The other is an editor for building one from scratch. This page is the field reference for both. For the reasoning and the bigger picture, read [Theming overview](/wasi-master/wmkeyboard/wiki/Theming-overview) and [Theme editor](/wasi-master/wmkeyboard/wiki/Theme-editor) instead.
 
-<img src="assets/screens/reference/settings/themes-gallery-overview.webp" alt="The theme gallery: Mode, Auto (light + dark), and the Themes grid." width="200">
-
 
 
 ## Theme list
@@ -41,8 +39,6 @@ Each half of the pair is independent: one can hold a single theme while the othe
 
 
 
-<img src="assets/screens/reference/settings/themes-auto-schedule.webp" alt="Auto theme on, with Time of day chosen and both clock rows visible." width="200">
-
 
 
 ### Themes
@@ -67,8 +63,6 @@ Each half of the pair is independent: one can hold a single theme while the othe
 | Card delete *(custom themes only)* | Confirms first, then removes the theme. Its background and texture images are swept off disk once nothing else still points at them, since looks and family copies share image files. Deleting a variant's own card (Separate style) removes just that look and falls the selection back to the family; deleting a family card, or the first look's card, removes the whole family and falls back to Default |
 
 The grid runs two cards per row. **Default (system)** comes first, with no edit, export, or delete, since it's generated live rather than stored. Then **Your themes**, which only shows once you have at least one. Then **Built-in**, under its own note: "Press a theme to use it. The pencil icon makes a copy that you can edit." Built-in cards never show a delete button. A second caption explains the pin: your own themes always show in the Appearance tool, built-ins only when pinned.
-
-<img src="assets/screens/reference/settings/themes-delete-confirm.webp" alt="Deleting a custom theme asks for confirmation before removing it." width="200">
 
 
 

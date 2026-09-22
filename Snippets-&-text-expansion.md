@@ -163,8 +163,6 @@ A snippet's text can include any of these tokens. They're substituted the moment
 
 Find the list under Settings → Text expansion (see [Options](#options) below for the exact path). The Snippets tool page has one row that opens the same screen.
 
-<img src="assets/screens/tools/snippets-settings.webp" alt="Snippets settings: the variable reference card, saved snippets with live insert previews, and Add / Import / Export." width="200">
-
 
 
 The settings screen opens with a reference card listing all 18 variables plus `{date:pattern}`, each with a live example. Below it:
@@ -176,8 +174,6 @@ The settings screen opens with a reference card listing all 18 variables plus `{
 - Pressing a saved snippet reopens the same screen, filled in, to **edit** it. Nothing is saved until you press Save.
 - The trash icon at the end of the row **deletes** it immediately, and so does swiping the row aside in either direction. There is no confirmation prompt. Instead a bar appears at the foot of the screen naming what went, with **Undo** on it for a few seconds; undo puts the snippet back with its own id, its place in the list, and the links any other snippet had to it. Once that bar goes, the delete stands, so keep an [export](#import-and-export) around for anything that took a while to write. Deleting a second snippet replaces the bar rather than queueing behind it — only the last delete can be undone.
 - Every row also shows a live "Inserts as: …" preview whenever the expanded text would differ from what you typed, and "Expands by itself from: …" if you've set a trigger (or the pattern itself, if you set one of those). A snippet set to ask first says "Offers itself after: …" instead. A snippet with more than one expansion, or with links, counts them on a line of its own.
-
-<img src="assets/screens/tools/snippets-add-dialog.webp" alt="Adding a snippet: label, text with variables, and an optional trigger word." width="200">
 
 
 

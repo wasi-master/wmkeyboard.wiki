@@ -59,8 +59,6 @@ For bugs in the keyboard itself rather than something a model wrote, use the **F
 
 A row of provider chips sits at the top of the tool's settings: **Claude**, **OpenAI**, **Gemini**, **Grok**, **DeepSeek**, **Ollama**, **LM Studio**, **Other service**, and **On-device**. The pick isn't for life. Switching providers is another tap.
 
-<img src="assets/screens/tools/ai-settings-providers.webp" alt="The AI settings screen's provider list." width="200">
-
 
 
 ### Cloud providers
@@ -108,8 +106,6 @@ Traffic to a self-hosted server is plain HTTP, and the app allows cleartext traf
 
 
 The **On-device** provider runs a model entirely on the phone, no network involved. It's the only provider option that needs a download first, and it's the one provider chip that doesn't appear at all in a Lite build.
-
-<img src="assets/screens/tools/ai-settings-local-catalog.webp" alt="The on-device model catalog, with tier badges and a size/RAM subtitle per model." width="200">
 
 
 

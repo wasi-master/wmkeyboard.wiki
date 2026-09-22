@@ -32,8 +32,6 @@ Trace a path over the letters and lift your finger. The glide engine runs on the
 same dictionaries as prediction, so it works in every language, Bangla included.
 Cursor swipes, long-press popups and spacebar gestures ride along.
 
-<img src="assets/screens/tools/whisper-catalog.webp" alt="The Whisper model catalog inside WM Keyboard settings" width="200">
-
 
 Dictate with Whisper running entirely on device. Pick from 29 models, tiny ones
 for older phones up to big multilingual ones, and nothing you say leaves the
@@ -44,8 +42,6 @@ This is the Bangla National (Jatiya) layout, rendered live from the same key
 data the app ships. Hover any key to peek at its long-press alternates, or tap
 shift for the second layer. Avro phonetic typing, custom layouts and per-field
 language detection are all part of the same system.
-
-<img src="assets/screens/privacy/on-device-learning-toggles.webp" alt="The on-device learning toggles in settings" width="200">
 
 
 Prediction, autocorrect and learning all happen offline. Every tool that touches

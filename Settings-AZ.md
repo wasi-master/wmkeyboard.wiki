@@ -1,8 +1,6 @@
 
 WM Keyboard's settings app opens on a Home screen: sixteen rows, sorted into six groups. Tap a row to open its screen. Tap the magnifier at the top to search across almost everything in one field.
 
-<img src="assets/screens/reference/settings/home-screen.webp" alt="The Home screen: Typing, Keyboard, Features, Accessibility, Data and About, each its own card." width="200">
-
 
 
 ## Browsing the six groups
@@ -56,8 +54,6 @@ That's 30 screens in total: the 16 Home rows, plus fourteen sub-screens (Diction
 ## Searching instead of browsing
 
 Tap the magnifier on Home. A full-screen search field opens and takes focus, so you can type straight away. There is nothing to read first: under an empty field sit the settings you last opened from search, newest first, and nothing at all until you have opened one. Type a setting's name ("haptic", "number row", "incognito"), or the name of the tool it belongs to.
-
-<img src="assets/screens/reference/settings/search-results.webp" alt="Typing a query in Settings search. Each result carries a breadcrumb to the screen it lives on." width="200">
 
 
 

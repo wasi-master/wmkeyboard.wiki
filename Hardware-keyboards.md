@@ -73,8 +73,6 @@ The default letter for each tool is close to its own initial, wherever that lett
 
 Open **Tool shortcuts list** to change any of it. (The screen is reachable only while Tool shortcuts is on.) Tap the shortcut key row to pick a different double-tapped modifier, Ctrl, Alt or Shift, or to capture an arbitrary chord live from an attached keyboard. Tap any tool's row to type a new single letter or digit for it. **Reset to defaults** puts every letter and the shortcut key itself back the way they started.
 
-<img src="assets/screens/typing/hardware-shortcuts-list.webp" alt="The Tool shortcuts list screen: every tool with the letter that opens it." width="200">
-
 
 
 T and ? are reserved and can never be bound to a tool: they always open the toolbox and the cheat sheet, respectively. The full binding table and cheat sheet also live in [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).

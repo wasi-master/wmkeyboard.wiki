@@ -1,8 +1,6 @@
 
 The keyboard doesn't have to draw its key labels in the system font. Pick from a curated set of Google Fonts (20 for Latin, a handful for each other script), import your own `.ttf`/`.otf` file, or install one from an addon repository, and do it separately for Latin keys, Bengali keys, and each other script your enabled languages use.
 
-<img src="assets/screens/themes/font-picker-english.webp" alt="The Keyboard font screen: curated Google Fonts, each row previewed in its own face." width="200">
-
 
 
 ## Choosing a Google Font
@@ -49,8 +47,6 @@ See [Installing addons](/wasi-master/wmkeyboard/wiki/Installing-addons) for the 
 A font can declare which languages it covers. That claim is what keeps a Latin-only display face out of the Bengali picker's installed list, where selecting it would draw every key as an empty box. A section lists a font when one of its declared languages matches that section's script, or when the font declares no coverage at all. A font you import by hand makes no claim, so every section offers it. An addon font's claim comes from the repository's own manifest, which is how a Devanagari face lands in the Devanagari section and stays out of the others.
 
 The filter only curates which fonts a picker *offers*. It isn't what keeps keys from going blank. Rendering falls back per glyph to the system font automatically, whatever a font claims, so an exotic display face never leaves a key empty.
-
-<img src="assets/screens/themes/font-picker-script.webp" alt="A script-specific picker (Devanagari): the automatic Noto face, a short curated list, and any installed fonts that declare coverage for the script." width="200">
 
 
 

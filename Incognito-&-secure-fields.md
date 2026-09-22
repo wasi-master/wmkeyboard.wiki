@@ -162,8 +162,6 @@ controlled by **Forget after you paste a password**, off by default, under
 beside the sensitive-clip options below rather than with the rest of
 clipboard history.
 
-<img src="assets/screens/privacy/clipboard-settings-passwords.webp" alt="Passwords & codes: sensitive-clip handling and the paste-time purge, both turned on." width="200">
-
 
 
 Neither of these depends on incognito being on. They run any time the

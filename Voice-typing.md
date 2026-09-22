@@ -83,6 +83,8 @@ An **Undo** control appears (bottom-left in the panel, as a small icon on either
 
 With **Keep listening** on (the default), finishing one sentence doesn't stop dictation. The next listening session starts on its own, so you can keep talking sentence after sentence without re-tapping the mic. Turn it off and each session ends after one utterance. Tap the mic again for the next one.
 
+Between sentences the mic is really closed for a moment: the recognizer has stopped hearing and is working out the words. The pulse ring goes away and the line shows "…" for exactly that stretch, so you can see when to wait. It comes back when the next sentence is listening. Pressing the mic while it's working out the words makes that sentence the last one.
+
 Continuous mode is also patient with silence: a pause that would normally time out the recognizer just restarts listening quietly instead of surfacing an error, but only for two silent retries in a row. After that it gives up and goes idle, so an abandoned open mic doesn't sit there listening forever.
 
 Dictation ends completely the moment you type a key, swipe, or tap a suggestion. There's no pausing and picking up where you left off. Partial results build up as one continuous chunk, so typing in the middle of an utterance would corrupt it rather than interrupt it. Whichever view you're in stays open afterward, so you can tap the mic to resume. A tap on the Voice tool is the exception among the ways out: it finishes the phrase first (see [Starting dictation](#starting-dictation)). Dictation also stops when you close the panel, dismiss either bar, or switch to a different tool panel.
@@ -171,6 +173,15 @@ All six sit in a group headed **Dictation**. An **Engine** group above it holds 
 
 > Recognition uses the speech recognizer of your device. On Android 12 and later it runs on your device when the language model is installed. If it is not, the audio goes to the recognizer service while you speak. Press and hold the microphone to speak in walkie-talkie style. It stops when you let go.
 
+### Words to listen for
+
+A recognizer trained on everyone's speech spells a name its own way. The **Words to listen for** group tells it about yours. It shows for the system recognizer and the transcription server. Offline Whisper can't take a hint, so the group isn't there while it's the engine.
+
+- **Listen for my words** (on by default) sends a list of your own words with each phrase: the words you added by hand, the words in Android's personal dictionary (when **Use the Android dictionary** is on), and the words the keyboard learned from your typing that no word list has, such as names, most used first. Common words the recognizer already knows are left out, since they don't help. The system recognizer also gets permission to use what it knows about your phone itself, such as your contacts; the keyboard never reads your contacts for this.
+- **More words to listen for** takes your own list, separated by commas. These go first, ahead of the words from your dictionary.
+
+The system recognizer gets up to 200 words as a biasing list. It reads the list on Android 13 and later, and only if the recognizer on your phone supports biasing: Android leaves that to the recognizer, and one that doesn't simply ignores it. A transcription server gets up to 150 words as part of its prompt; see [Words and the prompt](/wasi-master/wmkeyboard/wiki/Transcription-server#words-and-the-prompt) for why that list is shorter and how it's ordered.
+
 **Tools / Voice typing**
 
 The tool page carries only what belongs to the button:
@@ -187,6 +198,8 @@ On-device recognition (Android 12+, once the language's model is installed) neve
 Want a hard guarantee that audio never leaves the device, whichever model is installed? [Offline voice typing with Whisper](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)) is a second dictation engine that transcribes entirely on-device. It's a bigger download and it doesn't stream words live the way the system recognizer does. In exchange it makes no network calls at all, beyond the one-time model download.
 
 Want the phone to do less work instead? A [transcription server](/wasi-master/wmkeyboard/wiki/Transcription-server) sends each phrase to a server you choose, on your own network or a hosted service, and types what comes back. The audio goes to that address and nowhere else.
+
+With **Listen for my words** on, the list of your own words goes to the same place the audio goes: the system recognizer, or your transcription server. On-device recognition keeps it on the phone too.
 
 ## Details & edge cases
 

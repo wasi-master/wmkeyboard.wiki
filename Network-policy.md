@@ -14,8 +14,6 @@ at a mirror or at a server you run and the keyboard calls that instead; leave a
 field empty and it calls the service's own server. See
 [Servers](/wasi-master/wmkeyboard/wiki/Servers).
 
-<img src="assets/screens/privacy/tools-enabled-switches.webp" alt="The Tools screen: every tool has its own Enabled switch, on by default." width="200">
-
 
 
 ## What each tool sends, and when
@@ -48,7 +46,7 @@ it.
 | QR scan link previews  | whatever URL a scanned code contains | a GET request to that page | off by default; when on, right after a QR code decodes to a URL |
 | Voice typing (system recognizer) | Android's platform speech service (not WM Keyboard's own code) | your speech audio | whenever the on-device model for that language isn't installed: always, below Android 12 |
 | Voice typing (Whisper)  | none | nothing leaves the phone during dictation | never: fully offline once the model is downloaded |
-| Voice typing ([transcription server](/wasi-master/wmkeyboard/wiki/Transcription-server)) | a server address you enter, on your own network or a service such as Groq or OpenAI | the recording of each phrase (16 kHz WAV, up to 30 seconds), the model name you set, and the layout's language unless you turn that off | once per phrase, after you stop speaking, only while you dictate with this engine |
+| Voice typing ([transcription server](/wasi-master/wmkeyboard/wiki/Transcription-server)) | a server address you enter, on your own network or a service such as Groq or OpenAI | the recording of each phrase (16 kHz WAV, up to 30 seconds), the model name you set, the layout's language unless you turn that off, and up to 150 of your own words plus your prompt text when [words to listen for](/wasi-master/wmkeyboard/wiki/Voice-typing#words-to-listen-for) are on | once per phrase, after you stop speaking, only while you dictate with this engine |
 
 The AI panel's **Report** button is the one row that quotes your own text
 without any network of its own. It opens a draft in your mail app holding
@@ -90,8 +88,6 @@ See [Scanner](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)#options)
 confirmations of that.
 
 ## The services behind them
-
-<img src="assets/screens/privacy/ai-ollama-plain-http.webp" alt="AI tool settings: a self-hosted Ollama or LM Studio server address, with the plain-HTTP disclosure below it." width="200">
 
 
 

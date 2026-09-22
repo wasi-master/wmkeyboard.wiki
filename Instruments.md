@@ -1,8 +1,6 @@
 
 "Instruments" is this site's name for five small utility tools that Settings groups together as "Utilities," alongside [Calendar](/wasi-master/wmkeyboard/wiki/Calendar) and [Plugins](/wasi-master/wmkeyboard/wiki/WM-Keyboard-plugins): **Flashlight**, **Compass**, **Bubble level**, **Moon phase** and **Weather**. None of them makes you leave the keyboard to check something. Four open as a panel that replaces the key rows. Flashlight is the odd one out, a single tap with no panel at all.
 
-<img src="assets/screens/tools/instruments-settings-utilities-group.webp" alt="The Utilities group under Settings → Tools: Flashlight, Compass, Bubble level, Calendar, Weather, Moon phase and Plugins." width="200">
-
 
 
 Open any of the five from the toolbar if you've pinned it, or from the toolbox. None ships pinned by default, and none is in the onboarding wizard's Recommended set, so the first time you want one you'll probably find it in the toolbox. Weather is the one the "show me everything" answer does turn on, next to Calendar. The toolbox doesn't label a "Utilities" section the way Settings does, and it doesn't keep the five together either. Flashlight, Compass, Bubble level and Moon phase sit as a block near the end of the default ranking, after the scanners and the camera and just before the one-tap cursor moves. Weather is much earlier, right after Calendar in the everyday run.
@@ -77,8 +75,6 @@ Once a location is set, the panel shows an emoji and short description for the c
 ### Options
 
 **Tools / Weather**
-
-<img src="assets/screens/tools/weather-options-location.webp" alt="Weather's settings: a location search or coordinate entry, and the Fahrenheit toggle." width="200">
 
 
 

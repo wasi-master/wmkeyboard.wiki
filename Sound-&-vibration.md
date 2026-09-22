@@ -1,8 +1,6 @@
 
 Every key press can confirm itself two ways: a short vibration and a click sound. Both are tunable on their own, down to which events buzz and which don't. Haptics are on by default. The sound is off.
 
-<img src="assets/screens/typing/keypress-settings-overview.webp" alt="The Key press screen: haptic style chips above the key press sound group." width="200">
-
 
 
 ## Haptic feedback
@@ -29,8 +27,6 @@ Tap is the default, and on most phones it's the one you want. Vendors usually tu
 Click, Heavy, Sharp and Custom bypass the platform call and drive the motor more directly, which is useful if you want a feel the platform styles don't offer. When a style isn't available on a device, it falls back to a hardware Click and then to Custom, so every style produces some feedback everywhere.
 
 Custom exposes two sliders: **Haptic strength** (5–60&nbsp;ms, vibration length) and **Haptic intensity** (1–255, how hard the motor is driven). Sharp exposes intensity too, to control the punch of its click primitive, but not strength, since the hardware fixes the primitive's length. The system-wide touch-feedback vibration setting still scales the final strength on top of whatever you set here.
-
-<img src="assets/screens/typing/haptic-style-custom-sliders.webp" alt="Haptic style chips, with the strength and intensity sliders shown for Custom." width="200">
 
 
 
@@ -72,8 +68,6 @@ Six more toggles, visible only while Key press haptics is on, let you keep the b
 Click and Standard come from the device's own system sound pack, so they vary phone to phone the way the stock keyboard's clicks do. Pop, Thock and Chime are synthesized in-app and sound the same everywhere.
 
 All seven chips are on the settings screen. On the keyboard's own Sound & haptics panel, Custom and Sound pack appear only once one of them is already selected, since neither names a fixed waveform and there's no file picker on the keyboard. Pick them from the settings screen the first time.
-
-<img src="assets/screens/typing/keysound-style-chips.webp" alt="Sound style chips with the volume slider below." width="200">
 
 
 
