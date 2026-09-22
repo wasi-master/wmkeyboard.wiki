@@ -34,7 +34,7 @@ Tools are grouped by what they do, in this order. Each group starts folded shut,
 
 | Group | Tools |
 |---|---|
-| Panels | Emoji, Clipboard, Snippets, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Dictionary, Vocabulary, Learn from text, Grammar check, App launcher, Media controls |
+| Panels | Emoji, Clipboard, Snippets, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Dictionary, Vocabulary, Learn from text, Grammar check, App launcher, Media controls, KDE Connect |
 | Scanners | Text scan (OCR), QR & barcode scanner, Document scanner |
 | Online tools | Translate, GIFs, Stickers, Web search, Image search, Wikipedia, Currency converter, AI writing tools |
 | Create and convert | Special symbols, Calculator, Unit converter, QR code generator, Password generator, Typing speed test |
@@ -105,6 +105,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 | [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion) | Snippets |
 | [Text editing & cursor tools](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) | Text editing, all fourteen cursor tools, Undo, Redo, Numpad |
 | [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad) | Trackpad |
+| [KDE Connect](/wasi-master/wmkeyboard/wiki/KDE-Connect) | KDE Connect |
 | [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting) | Handwriting |
 | [Camera tool](/wasi-master/wmkeyboard/wiki/Camera-tool) | Camera |
 | [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing) | Voice typing |

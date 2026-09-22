@@ -140,6 +140,7 @@
   * [Instruments](/wasi-master/wmkeyboard/wiki/Instruments)
   * [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad)
   * [Calendar](/wasi-master/wmkeyboard/wiki/Calendar)
+  * [KDE Connect](/wasi-master/wmkeyboard/wiki/KDE-Connect)
   * [App launcher](/wasi-master/wmkeyboard/wiki/App-launcher)
   * [Learn from text](/wasi-master/wmkeyboard/wiki/Learn-from-text)
   * [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary)
