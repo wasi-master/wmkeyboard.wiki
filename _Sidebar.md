@@ -59,6 +59,7 @@
   * [Gesture cheat sheet](/wasi-master/wmkeyboard/wiki/Gesture-cheat-sheet)
   * [Typing](/wasi-master/wmkeyboard/wiki/Typing)
   * [Hardware shortcuts](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts)
+  * [Automation: adb and Tasker](/wasi-master/wmkeyboard/wiki/Automation-adb-and-Tasker)
   * [Deep links & launcher shortcuts](/wasi-master/wmkeyboard/wiki/Deep-links-&-launcher-shortcuts)
   * [Key press](/wasi-master/wmkeyboard/wiki/Key-press)
   * [Link builder](/wasi-master/wmkeyboard/wiki/Link-builder)
