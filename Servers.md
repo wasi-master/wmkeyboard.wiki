@@ -112,6 +112,7 @@ A few of these, in more detail:
 
 Not in the list: Google Drive, Dropbox and OneDrive backups, which the F-Droid
 edition can't use at all. [Backups](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore) to WebDAV,
-S3-compatible storage or a folder already take any address you give them.
+S3-compatible storage, SFTP, SMB, FTP, a Git server, a mail server or a folder
+already take any address you give them.
 
 See [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy) for what each service is sent, and when.

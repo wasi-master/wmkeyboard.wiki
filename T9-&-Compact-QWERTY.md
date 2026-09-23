@@ -3,7 +3,7 @@ Most keyboards give every letter its own key. Twenty-six keys across a phone scr
 
 Two of the shipped layouts don't do that. **T9** puts the alphabet on eight keys, the way phone keypads did. **Compact QWERTY** keeps QWERTY's exact letter order but pairs the keys up, five to a row instead of ten. Both give you keys two to four times the usual size, and both work out what you meant afterwards rather than asking you to be precise.
 
-Neither one starts enabled. Turn them on under **Languages & layouts / English**, where they sit with English's other layouts alongside Dvorak and Colemak.
+Neither one starts enabled. Turn them on under **Languages & layouts / English**, where they sit with English's other layouts alongside Dvorak and Colemak. T9 also comes in 315 more languages, each listed under its own language: see [T9 in other languages](#t9-in-other-languages).
 
 
 
@@ -36,6 +36,60 @@ Space commits whatever is showing. There's no confidence threshold here the way 
 Names, passwords, made-up words. Hold the key and its letters are in the popup, after the digit. Pick one and it goes in as itself: that position stops being a guess, and the rest of the word carries on being decoded normally. So you can spell the tricky part of a word by hand and let the keyboard handle the rest.
 
 Anything you spell out this way gets learned like any other word, so you only have to do it a couple of times.
+
+## T9 in other languages
+
+The same keypad ships for 315 more languages, so switching language on the globe key keeps you on the keypad instead of dropping you back onto a full keyboard. Each one is under its own language in **Languages & layouts**, called **T9** with the language's name after it, and like the English one it starts switched off.
+
+The grid never changes: punctuation on 1, letters on 2 to 9, the same column down the right. Which letters each key carries, and in what order, comes from ETSI ES 202 130, the European standard phone makers followed for the 12-key keypad. It's the layout you'll remember if you texted on a Nokia or a Sony Ericsson in that language:
+
+- **Latin-script languages** keep `abc` on 2 through `wxyz` on 9 and add their own letters to the key of the letter they're built from: German puts `ä` on 2 and `ß` on 7, Polish puts `ł` on 5, Czech puts `ř` and `š` on 7.
+- **Russian** runs `абвг` `деёжз` `ийкл` `мноп` `рсту` `фхцч` `шщъы` `ьэюя`, and Ukrainian, Belarusian and Bulgarian follow the same pattern with their own letters.
+- **Serbian Cyrillic** matches its keys to Serbian Latin, so `ц` and `ч` are on 2 with `а б`, the way `c` and `č` sit with `a b`.
+- **Greek** runs `αβγ` to `χψω`, with the accented vowels and `ς` on their letter's key.
+- **Hebrew** starts `דהו` on 2 and `אבג` on 3, with the final forms beside their letter.
+- **Arabic, Persian and Urdu** each have their own table: Arabic starts `ب ت ة ث` on 2 and puts every form of alef and hamza on 3.
+- **Armenian** fills 2 to 8 and keeps 9 for Armenian punctuation, and **Georgian** runs its alphabet in order across all eight.
+
+Where the standard assigns a language another's table, that's the one you get: Catalan and Galician use the Spanish keypad, Faroese and Greenlandic the Danish one, Rusyn the Ukrainian one, Occitan, Breton and Walloon the French one.
+
+Languages the standard doesn't cover start from the table of the language their phones were sold in (Bavarian and Swiss German from German, Kurmanji Kurdish from Turkish, Talysh from Azerbaijani, Kazakh, Tatar and the other Cyrillic-script languages of Russia and Central Asia from Russian, Pashto and Sorani from Persian, Sindhi and Saraiki from Urdu), or from the plain keypad for languages whose phones were sold with the English one, such as Indonesian, Swahili, Zulu and the romanized Hindi, Bangla and Urdu. Their own letters then go on the key the standard's language-independent table gives them, or on the key of the letter they're read as: Hausa's `ɓ` on 2, Ewe's `ɛ` on 3, Kazakh's `қ` on 4. Tifinagh has no keypad standard, so Tamazight and Tachelhit run the alphabet in order across the keys.
+
+Scripts with no capital letters (Georgian, Hebrew, Tifinagh and the Arabic-script languages) have a comma in the shift key's place in the right-hand column. The Arabic-script keypads use `،` `؟` `؛` on 1, and Urdu, Sindhi, Saraiki and Punjabi add `۔`.
+
+### Hindi, Bangla, Tamil and the other scripts of India
+
+If you typed Hindi or Bangla on a keypad phone sold in India, this is that layout. The standard records it for Hindi, Bangla and Tamil, taken from the phones on the Indian market, and every other Indic keypad here follows the same plan:
+
+| Key | Carries | Hindi |
+|---|---|---|
+| 1 | the signs: candrabindu, anusvara, visarga, virama | `ँ ं ः ्` |
+| 2 | the a, i, u and ri vowels, with their vowel signs | `अ आ इ ई उ ऊ ऋ` and `ा ि ी ु ू ृ` |
+| 3 | the e and o vowels, with their vowel signs | `ए ऐ ओ औ` and `े ै ो ौ` |
+| 4 to 8 | one consonant row each | `क`-row, `च`-row, `ट`-row, `त`-row, `प`-row |
+| 9 | the rest of the consonants | `य र ल व श ष स ह` |
+
+A vowel and its sign share a key, so you press the same key for `आ` at the start of a word and `ा` after a consonant, and the dictionary knows which one the word needs. A conjunct is the virama on 1 between its consonants, as it was on the phone. Nukta letters such as `क़` and `ड़` sit with their consonant and take one press.
+
+Because 1 holds the signs, the sentence's punctuation moves to the key where the shift key would be: `।` on the Devanagari, Bangla, Gurmukhi and Odia keypads, `။` for Burmese, `។` for Khmer and `.` for the others, with the rest behind a hold.
+
+That covers Hindi, Marathi, Nepali, Sanskrit and the other Devanagari languages, Bangla and Assamese, Punjabi, Gujarati, Odia, Tamil, Telugu, Kannada, Malayalam and Sinhala. Santali's Ol Chiki and Sylheti's Syloti Nagri follow the same plan, and so do Burmese and Khmer, with the signs on 1, the vowels on 2 and 3, and the consonant rows after them.
+
+### Thai, Lao and Vietnamese
+
+Thai uses the Thai phone keypad: consonants in alphabet order across 2 to 7, vowels and tone marks written above or below the line on 8, and vowels written before or after it on 9. Lao is laid out the same way.
+
+Vietnamese uses the standard's table (`ă` and `â` on 2 with `a`, `ơ` and `ô` on 6) and puts every toned vowel on its vowel's key. Press the keys for the plain letters and the dictionary supplies the tones, the way predictive Vietnamese worked on a phone.
+
+### Tone marks and other combining marks
+
+Some languages write marks that have no single-character form: Yoruba's `ẹ́`, Guarani's `g̃`, Dinka's `ɛ̈`, Tyap's `a̱`. Each mark is a keypress of its own, after its letter, on a fixed key: acute on 2, grave on 3, hook on 4, tilde on 5, dot below on 6 (Vietnamese's tone keys in Traditional T9), and diaeresis on 8.
+
+Arabic-script keypads put the harakat (tanwin, shadda and the short vowels) on 3 with the alef forms. Yiddish uses the standard's table, where a pointed letter such as `אַ` is one press. Cherokee's syllabary runs across the eight keys a consonant row or two at a time.
+
+Every letter a key carries is in its long-press popup too, so the rule from [Words the dictionary doesn't know](#words-the-dictionary-doesnt-know) still holds: hold the key, pick the letter, and that position is spelled exactly.
+
+The decoding runs on the language's word list, so the keypad needs that list on the device: adding a language offers to download it, and [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries) covers getting it later.
 
 ## Compact QWERTY
 

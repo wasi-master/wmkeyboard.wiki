@@ -25,6 +25,7 @@ it.
 | Tool | Endpoint | Sends | Fires when |
 |---|---|---|---|
 | Translate | `translate.googleapis.com` (no key) or `translation.googleapis.com` (with a key) | the text you typed into the panel, up to 2,500 characters, plus the target language | as you type, about 400ms after you stop, only while the panel is open |
+| Translate and DeepL Write, with your DeepL key | `api-free.deepl.com` (Free keys), `api.deepl.com` (other keys), or the DeepL server you entered | Translate: the same as above. DeepL Write: the text in the field or the selection, up to 2,500 characters. Both send your key in a header | only after you add a DeepL key under Tools / Translate. Translate as you type in its panel; DeepL Write only when you tap it |
 | Translate, on-device models | `dl.google.com` (through Android's download manager), full edition only | nothing you typed: the request names the language model | when you press Download for a language, in the panel or under Tools / Translate |
 | GIF search | `api.klipy.com`, `api.giphy.com` | your search text, or nothing for the trending feed | immediately when you open the panel (trending), then live as you type |
 | Sticker search | same clients as GIF search | same | same |
@@ -160,8 +161,9 @@ what's already in the table above:
   (`www.googleapis.com`), Dropbox (`www.dropbox.com` to sign in, then
   `api.dropbox.com`, `api.dropboxapi.com` and `content.dropboxapi.com`),
   OneDrive (`login.microsoftonline.com` to sign in, then
-  `graph.microsoft.com`), or the S3, WebDAV or FTP server whose address you
-  typed in yourself. Nothing is contacted until you add a location, so none of
+  `graph.microsoft.com`), or the S3, WebDAV, SFTP, SMB, FTP, Git or IMAP
+  server whose address you typed in yourself. A Nextcloud WebDAV location can
+  also sign in through your own server's login page. Nothing is contacted until you add a location, so none of
   these are contacted on a fresh install. What travels is your backup file,
   and your sync file if you turn on sync between devices, and nothing else.
   See [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore).
@@ -185,7 +187,7 @@ without you, and only to the destination you chose yourself.
 **Tools / Translate**
 
 Each tool that needs a key has its own field, all blank by default:
-Translate's Cloud Translation key, GIF search's Klipy and GIPHY keys, Web
+Translate's Cloud Translation and DeepL keys, GIF search's Klipy and GIPHY keys, Web
 and Image search's Brave key, photo backgrounds' Unsplash and Pexels keys,
 and the AI tool's per-provider keys
 (Anthropic, OpenAI, Gemini, Grok, DeepSeek, and whatever key the
@@ -348,8 +350,9 @@ place.
   self-hosted AI server possible at all. It doesn't weaken HTTPS anywhere
   the app picks the address: every tool in the table above is contacted over
   HTTPS, and an addon repository URL on plain `http` is rejected rather than
-  quietly upgraded. The two places a plain address is your own choice are the
-  self-hosted AI server and an S3 backup endpoint you type with `http://`.
+  quietly upgraded. The places a plain address is your own choice are the
+  self-hosted AI server, and an S3 backup endpoint or a Git backup server you
+  type with `http://`.
 
 See [Data collection](/wasi-master/wmkeyboard/wiki/Your-data-on-device) for what the keyboard learns from you
 locally, and [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore) for how API keys and the
