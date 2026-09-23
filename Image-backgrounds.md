@@ -11,6 +11,10 @@ This page covers a picture from your own device. A photo from Unsplash or Pexels
 
 **Appearance / Keyboard themes / (edit a theme) / Board**
 
+<img src="assets/screens/themes/background-crop-dialog.webp" alt="Cropping a background image to the keyboard's 2.4:1 aspect ratio." width="200">
+
+
+
 Open a theme for editing. Scroll to the **Board** section. Tap **Background image** to open the **Select a background** dialog. **Add from this device** opens the system photo picker, which offers image files only. The app copies the picture you choose into its own storage, and it never reads the original file again.
 
 Picking an image changes two things about the theme so the photo is actually visible, both of which stay editable afterward:
@@ -32,10 +36,6 @@ Once an image is set, a **Crop image** row appears. In the crop dialog, pinch to
 - **Free**: keeps the picture's own shape. The other three are all wider-than-tall keyboard shapes, which crop a split or floating keyboard down.
 
 Confirm the crop and the app saves a new file, then discards the original. Cropping is optional, and an uncropped image still renders correctly, scaled to cover the board. Crop when you want to control which part of the photo lines up with the keys.
-
-<img src="assets/screens/themes/background-crop-dialog.webp" alt="Cropping a background image to the keyboard's 2.4:1 aspect ratio." width="200">
-
-
 
 ## Keeping keys readable
 

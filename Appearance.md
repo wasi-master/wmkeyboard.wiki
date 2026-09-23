@@ -44,6 +44,8 @@ Three sliders that apply to every key, whatever layout is active. All three are 
 
 The toolbar is the strip above the keys that carries word suggestions while you type and your pinned tools otherwise.
 
+
+
 | Setting | Type | Default | Notes |
 |---|---|---|---|
 | Show the toolbar | Toggle | On | Turning it off reclaims its height for the keys, but also hides suggestions and every pinned tool. You're asked to confirm before it disables. |
@@ -67,8 +69,6 @@ The toolbar is the strip above the keys that carries word suggestions while you 
 | Tool background shape | Row → picker dialog, the same twelve shapes as Key shape | Rounded | The outline of that background. Only Rounded and Cut read the radius above, and the rest size themselves off the button. Hidden while the radius is 0, since there is no background to shape. Has its own per-theme override in the [theme editor](/wasi-master/wmkeyboard/wiki/Theme-editor#toolbar). |
 | Tool background width | Slider, 38–64 dp | 38 dp | How wide each tool's slot is once the bar stops spreading them, so it decides how many fit before the row scrolls or shrinks. Only shown while the toolbar is on. |
 | Reset toolbar *(shown only once something on this screen has moved)* | Button (confirms first) | n/a | Puts every slider and switch on this screen back to its default. Which tools are pinned is not affected. |
-
-
 
 For the toolbox itself (pinning, reordering, and which tools work before you unlock your phone), see [Tools](/wasi-master/wmkeyboard/wiki/The-toolbar).
 

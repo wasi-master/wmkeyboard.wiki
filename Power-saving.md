@@ -13,6 +13,8 @@ However you flip it, the manual switch is sticky. It survives the keyboard being
 
 **Tools / Power saving**
 
+
+
 Beyond the manual switch, **Turn on by itself** decides whether power saving also arms automatically:
 
 - **Only when I turn it on**, the default. The manual switch is the only way in, so the keyboard never changes how it feels on its own.
@@ -21,8 +23,6 @@ Beyond the manual switch, **Turn on by itself** decides whether power saving als
 - **Battery saver or a low battery.** Either condition arms it.
 
 Two things temper the automatic triggers. **Off while charging** (on by default) suppresses them entirely while the charger is in, since there's nothing to save with power flowing in, and a phone sitting at 100% on the charger counts as charging too. An unread battery level, before the keyboard has taken a reading, is always treated as "not low", so it can never falsely trigger on startup. Neither of these touches the manual switch: turning it on by hand means it, charger or no charger.
-
-
 
 <details>
 <summary><b>Note</b></summary>
@@ -35,9 +35,9 @@ The keyboard watches a handful of coarse system broadcasts (battery low, battery
 
 ## What gets dropped
 
+
+
 Power saving is thirteen independent switches rather than one bundle of "reduce everything", plus a fourteenth drop with no switch of its own. Each switch defaults to whatever gives up the least for the most battery back. Turn any of the thirteen back on individually if that trade-off doesn't suit you.
-
-
 
 | Switch | Default | What it drops |
 |---|---|---|

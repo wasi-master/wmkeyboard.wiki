@@ -15,9 +15,9 @@ Setting **Press and hold, then swipe** to Cursor or Numpad costs one thing: hold
 
 ## Moving the cursor with a spacebar swipe
 
+
+
 Set a slot to **Cursor** and the drag moves the text cursor instead of typing. The caret steps one character for every 16&nbsp;dp of horizontal travel, in whichever direction you drag. That distance is a slider of its own, **Cursor speed**, which sits under the two swipe pickers and runs 8–32&nbsp;dp. Shorter moves the caret faster. Any composing text in progress (a word mid-transliteration, say) commits first, without autocorrect, so the cursor lands where you can see it rather than jumping past a word that was still being corrected.
-
-
 
 **Typing / Gestures / 2-D cursor touchpad**
 
@@ -25,7 +25,7 @@ Set a slot to **Cursor** and the drag moves the text cursor instead of typing. T
 
 **Typing / Gestures / Cursor magnifier**
 
-**Cursor magnifier** (on by default) shows the line of text around the cursor, enlarged, in a bubble over the text while the drag moves the cursor. It comes up once the drag has resolved to Cursor and goes when you lift your finger. The bubble is the keyboard's own drawing of the text the app hands it, not a zoomed picture of the screen, so it uses the keyboard's colours and font. It sits above the cursor, or below it when the cursor is too close to the top of the screen, for apps that tell the keyboard where their cursor is, which most do. For an app that doesn't, it sits just above the keyboard instead. It never takes a touch and it goes the moment you lift your finger. It appears beside Cursor speed, and the [trackpad](/wasi-master/wmkeyboard/wiki/Trackpad) has a separate switch for the same bubble.
+**Cursor magnifier** (on by default) shows the line of text around the cursor, enlarged, in a bubble over the text while the drag moves the cursor. It comes up once the drag has resolved to Cursor and goes when you lift your finger. The bubble is the keyboard's own drawing of the text the app hands it, not a zoomed picture of the screen, so it uses the keyboard's colours and font. It sits above the cursor, or below it when the cursor is too close to the top of the screen, for apps that tell the keyboard where their cursor is, which most do. For an app that doesn't, or when the cursor is scrolled out of sight or hidden behind the keyboard, it sits just above the keyboard instead. In a password field it shows dots, never the password. It never takes a touch and it goes the moment you lift your finger. It appears beside Cursor speed, and the [trackpad](/wasi-master/wmkeyboard/wiki/Trackpad) has a separate switch for the same bubble.
 
 The same drag **selects** text instead of moving through it while selection mode is on, on either axis. Turn the mode on from the toolbar's [Selection mode](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#selection-mode) tool, or hold that tool down and scrub the spacebar with your other thumb. A Shift you pressed yourself does it too, lock included, exactly as [Shift+Arrow](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#hold-shift-to-select) would: lock Shift, then scrub. A Shift the keyboard armed by itself at a sentence start doesn't count, so an ordinary drag never selects behind your back.
 
@@ -53,6 +53,14 @@ Every key with press-and-hold characters shows the first of them in its corner: 
 The swipe has to be all four things at once: **down** (within about 30° of straight down), **short** (between half a key's height and two of them), **straight**, and **quick** (under a quarter of a second from touch to lift). A drag that misses any of those is whatever it always was, so a slow pull down is still a glide and a tap that drifts is still a tap. The keys with a drag of their own keep it: the spacebar's swipes, backspace's delete swipe, the modifier and ?123 drags, and a kana key's four flick arms.
 
 The one real cost is with [glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing). A very fast glide of a short word whose stroke runs straight down between neighbouring rows, "ed" for instance, can read as a flick and type the hint instead. The timing rule is what keeps that rare, since even a short glide usually takes longer than a flick, but it's why the setting ships off.
+
+## Swiping up on a letter for its capital
+
+**Typing / Gestures / Swipe up for a capital**
+
+The same flick the other way. With this on, a short, quick swipe straight up on a letter types its capital, so a single capital in the middle of a word or a name needs no trip to Shift. On a key that has a shifted character of its own, such as a number-row key with a symbol above it, the swipe types that character instead. Keys whose Shift changes nothing (a digit with no shifted twin, a script without capitals) don't take the swipe. It doesn't touch Shift either: a Shift you armed is still armed for the next letter. Off by default.
+
+The rules are the ones the hint flick uses, pointed up: within about 30° of straight up, between half a key's height and two of them, straight, and under a quarter of a second. When [Words on the keys](/wasi-master/wmkeyboard/wiki/smart/words-on-the-keys) shows a word on the key, a swipe up still takes that word, as it always has. The glide cost is the mirror image too: a very fast glide of a short word that runs straight up between neighbouring rows, "de" for instance, can type a capital instead.
 
 ## Swiping to add 's
 
@@ -102,14 +110,14 @@ A layout can carry its own set instead. Open a layout in the [layout editor](/wa
 
 **Key press / Delete keys**
 
+
+
 **Swipe to delete** (on by default) lets a leftward drag on ⌫ take out more than the one character a press does. Backspace treats tap, hold-to-repeat and this swipe as one gesture. A press that stays still starts the normal hold-to-repeat once **Time before a key repeats** has elapsed, exactly as described on [Keys & typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics#multi-touch-and-key-repeat). Moving left past a small slop cancels that repeat and switches to the swipe. Backspace owns the whole stroke: glide typing, handwriting and the floating-word flick never start from it, even though the key sits right beside the bottom letter row, so neither a swipe nor a held, repeating backspace that drifts onto the letters types a word on top of what it deletes. That holds with **Swipe to delete** off too, and the same goes for ⌦.
 
 **Swipe deletes** picks what one step of that swipe takes off:
 
 - **Words** (the default) clears a sentence in one pull.
 - **Characters** walks back a letter at a time, which is the finer tool when the fix is inside a word rather than at the end of it. A whole multi-part emoji, or a whole conjunct in a script that asks for it, still counts as one character, the same as a backspace press does.
-
-
 
 Each step costs a certain amount of leftward travel. In Words mode the cost shrinks as you go, so clearing a whole sentence is one long pull rather than a series of flicks. The first word costs the most: **Word delete distance**, 72&nbsp;dp by default and adjustable 32–120&nbsp;dp in the same Delete keys group. Every word after it costs less, on a fixed curve derived from that one number, down to a floor past which extra words get no cheaper. In Characters mode there is no curve at all: every character costs the same **Character delete distance**, 20&nbsp;dp by default and adjustable 8–48&nbsp;dp, so the count stays easy to follow.
 
@@ -223,6 +231,7 @@ A printable table of every gesture on one page lives at [Gesture cheat sheet](/w
 | Cursor magnifier | On |
 | Swipe down to hide the keyboard | Off |
 | Swipe down to type the hint | Off |
+| Swipe up for a capital | Off |
 | Swipe to add 's | Off |
 | Arrows on the spacebar | On |
 | The spacebar shows | Language |

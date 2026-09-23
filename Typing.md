@@ -96,6 +96,8 @@ Full writeup: [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) covers the
 | Adjust rank changes | Choice | Both | always |
 | Delete edits imported lists | Toggle | On | always |
 
+
+
 **Suggestions** is the master switch for the whole strip: word completions, typo corrections offered as candidates, and next-word prediction. **Punctuation marks** sets which marks the punctuation chips offer, one per character, in the order you want them. Leave it blank and it falls back to the shipped `.,?!'`. **Number of suggestions** splits the strip evenly, so raising it on a narrow screen buys candidates at the cost of reading each one. **Scroll the suggestions** lifts that trade: each word keeps its natural size and the strip scrolls sideways when they overrun it, so five or six candidates read fine on a narrow phone. Short words still fill the strip exactly as before. **Shorten long words** picks where a word that still overruns its slot is cut: in the middle, so both its start and its ending stay readable (`Punct…tion`), or at the end (`Punctuat…`). The color the strip paints a correction in lives with the rest of its looks, under [Look & feel / Toolbar](/wasi-master/wmkeyboard/wiki/Appearance).
 
 **Remember a new word after** is how many times you have to type a word *nothing recognises* before it's saved to your personal dictionary at all. It only counts a use once you've moved on and left the word alone, so a typo you go back and fix never counts. Set it to 1 to save every new word straight away, which is what versions before this did. Words already in a dictionary skip this entirely and are counted the moment you type them.
@@ -113,8 +115,6 @@ All three are covered in full on [Personal dictionary](/wasi-master/wmkeyboard/w
 **Offer corrections it isn't sure about** puts a fix that came close to firing on the strip as a chip rather than dropping it. It never applies anything on its own, and a correction you have already undone once is never offered. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#corrections-it-offers-instead-of-applying).
 
 The three navigation rows at the bottom open their own screens rather than an inline setting. The subtitle on **Suggestion blacklist** starts as "Words to never suggest or autocorrect to" and becomes a running count ("3 words never suggested") once you've added something. All three are documented in full on [Dictionaries & words](/wasi-master/wmkeyboard/wiki/Dictionaries-&-words).
-
-
 
 Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction) for the strip itself, [Contact-aware typing](/wasi-master/wmkeyboard/wiki/Contact‐aware-typing) for the three permission-gated toggles, [Password manager chips & smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies) for the two Android-11 toggles, [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#reducing-typos-before-they-happen) for autopilot, and [Words on the keys](/wasi-master/wmkeyboard/wiki/Words-on-the-keys) for the octopus screen.
 
@@ -255,6 +255,7 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 | Cursor magnifier | Toggle | On | either swipe slot above is Cursor |
 | Swipe down to hide the keyboard | Toggle | Off | always (this is the **spacebar's** swipe, see note below) |
 | Swipe down to type the hint | Toggle | Off | always |
+| Swipe up for a capital | Toggle | Off | always |
 | Swipe to add 's | Choice: Off / Comma / Full stop / Apostrophe key | Off | always |
 | Spacebar long press keys | Text field | Blank (the hold opens the language picker) | always |
 | Arrows on the spacebar | Toggle | On | either swipe slot above is Language |
@@ -270,11 +271,11 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 
 </details>
 
+
+
 **Handwrite with swipes** is a two-option picker rather than a toggle. It decides what a letter-area swipe *means*, and it only appears in the full edition, which is the one that bundles the ML Kit handwriting model. **Extra time for a dot or a cross** is the mirror image of **Delay after typing**. One guards against reading a tap as the start of a glide, the other against reading a tap as a handwriting dot. Only one of the pair is ever on screen, since they hang off opposite `Handwrite with swipes` choices.
 
 **Ask when a glide is unclear** covers the strokes that have no single right answer. Hold your finger still at the end of one and the closest words appear just above your fingertip. Slide onto one and lift to take it. Lift without choosing and you get the best guess, as before. The stroke is finished the moment the words appear, so sliding to one does not redraw it, and sliding down away from the words and lifting types nothing at all. It matters most on a fixed Bangla layout, where ক and খ share a key, so a word and its aspirated twin are drawn identically. The four rows under it set **When to ask** (how close a call a stroke has to be, from Near ties to Every pause), **Time to hold still** (the pause before the words appear), **Hold longer to always ask** (a confident stroke still asks after twice the pause) and **Words to choose from** (two to five). See [When a swipe is a genuine toss-up](/wasi-master/wmkeyboard/wiki/Glide-typing#when-a-swipe-is-a-genuine-toss-up).
-
-
 
 Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) for the spacebar/backspace/volume-key drags, [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) for the glide sub-settings, and [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting#handwriting-without-opening-the-panel) for handwrite mode.
 

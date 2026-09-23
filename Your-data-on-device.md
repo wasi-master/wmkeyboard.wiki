@@ -51,13 +51,13 @@ One consequence is worth spelling out. A phone that's been unlocked once since i
 
 **Privacy / Your data / Learned words**
 
+
+
 Deleting the learned words cannot be undone.
 
 Open **Privacy**. Tap **Delete the learned words**. A dialog lists what goes and asks you to confirm.
 
 Confirming deletes 13 files: your word and word-pair history, the new words still waiting to be counted, and your emoji-usage history. It also takes your autocorrect revert memory and your Chinese/Japanese/Cantonese pick history, plus the language-mix tracker and its per-app twin. Finally, it clears the fixes you've taught autocorrect, both of your finger's key-position models, your swipe-typing outcomes and shapes, and your personal-dictionary word rankings. Your personal dictionary goes with the first of those, because words you add by hand live in the same file, and the dialog says so. Your snippets and your imported word lists stay.
-
-
 
 Beyond that one bulk action, clearing works two ways: per-item where the data lives, and per-category on the storage screen.
 

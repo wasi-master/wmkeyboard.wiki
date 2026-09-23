@@ -5,6 +5,8 @@ Every key does more than the letter printed on it. A tap commits that letter. A 
 
 **Key press / Key popup**
 
+
+
 While you hold a key, its character floats in a bubble above your finger. That bubble is the **key popup**, and it lets you confirm what you hit before you let go. It's on by default, and by default it grows upward out of the pressed key instead of hovering above it with a gap (the **Popup on key** toggle). Even a fast tap leaves it up for at least 140&nbsp;ms after you release, so a quick press still flashes something readable. On number, phone and date/time keypads it stays hidden by default, a numeric PIN field included. Echoing each digit large enough to read over your shoulder is not much of a favor. The **Popup on number pads** toggle brings it back on those keypads if you want it there.
 
 
@@ -21,8 +23,6 @@ Five settings under **Alternate keys** shape that popup. **Alternate key size** 
 
 The popup isn't only for characters. A key in a [custom layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) can carry action alternates too, so a hold on Enter can offer Tab, and a hold on any key can open voice typing or the editing pad. Every key can have alternates except the four that hold for something else already: ⌫, ⌦ and Space hold to repeat, and a braille dot holds as part of its chord.
 
-
-
 A few more long-press behaviors live under the same **Press and hold shortcuts** settings group:
 
 **Key press / Press and hold shortcuts**
@@ -36,11 +36,11 @@ A few more long-press behaviors live under the same **Press and hold shortcuts**
 
 **Key press / Timing**
 
-Shift cycles through three states. From off, one tap arms a one-shot **Shift** that capitalizes only the next letter and then reverts on its own. A second tap inside the **caps-lock double-tap** window (350&nbsp;ms by default, adjustable 150–600&nbsp;ms) locks **Caps Lock** instead. From either state, a single tap that *isn't* a fast double-tap turns it back off. Getting out of caps lock takes one plain tap, not another double-tap.
-
 <img src="assets/screens/typing/shift-states.webp" alt="Shift off, one-shot Shift, and Caps Lock: the three states the key cycles through." width="200">
 
 
+
+Shift cycles through three states. From off, one tap arms a one-shot **Shift** that capitalizes only the next letter and then reverts on its own. A second tap inside the **caps-lock double-tap** window (350&nbsp;ms by default, adjustable 150–600&nbsp;ms) locks **Caps Lock** instead. From either state, a single tap that *isn't* a fast double-tap turns it back off. Getting out of caps lock takes one plain tap, not another double-tap.
 
 Auto-capitalization arms Shift for you at the start of a sentence, but only when three things line up: **Automatic capital letters** is on (the default), the field is a plain text field rather than a structured keypad, and the active language's script has letter case at all. Bangla, for instance, doesn't, so auto-capitalize never fires while you type it. It re-checks after every sentence-ending mark (`.`, `!`, `?`, `।`) and whenever you move the cursor or switch fields. Caps Lock is off limits to it, so an all-caps line you locked in stays locked in.
 
@@ -55,6 +55,8 @@ That toggle lives on the Typing screen rather than here. See [Autocorrect](/wasi
 **Key press / Press and hold shortcuts**
 
 Six letters carry an editing command in their press-and-hold popup: A selects all, C copies, X cuts, V pastes, Z undoes, Y redoes. All six are **on by default**. They sit at the end of the popup, after the accents the key already has, so a hold on `C` offers `'çć` and then copy, and you slide onto the copy icon to run it. Copy and cut select everything first if nothing is already selected, so one hold in an untouched field copies the whole field.
+
+The same six also run from a slide off the 🌐 key, if you turn on **Slide from 🌐 for shortcuts**: press 🌐, slide onto C, lift, and the text is copied. See [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages#sliding-from--onto-a-shortcut).
 
 Those six keys are `a c v x z y` only because that is the QWERTY answer. The **Shortcut keys** row in the same group is where you move them onto keys your own layout actually draws. A Bengali or Russian grid has no `a` to hold, so without that row the switches would do nothing at all.
 
@@ -73,11 +75,11 @@ This is a different mechanism from Ctrl+letter on a physical keyboard, which has
 
 **Typing / Enter key**
 
+
+
 The key's icon and behavior follow whatever the focused field asks for: Search, Send, Go, Next, Previous or Done, each with its own icon, or a plain newline when the field doesn't specify. When an app supplies its own label instead of a standard action ("Reply", "Post"), the key draws that text directly rather than an icon.
 
 A message box that asks for a line break gets one, even when the app also watches for the Enter key press itself. Discord's is the example: it declares Done and then asks the keyboard not to use it, so the key draws the newline symbol — and now types the break straight into the box rather than pressing a key the app would have read as Send.
-
-
 
 **Shift and Enter type a new line** (on by default) lets you press Shift then Enter, or hold Shift on a physical keyboard, to force a line break in a field that would otherwise send or search. The key itself changes to the newline symbol while Shift is armed, so it never promises a Send it isn't about to do. Only a Shift you pressed yourself counts. The one-shot Shift that auto-capitalize arms at the start of a message is ignored, so the first line of a chat still sends normally, and Caps Lock is ignored too.
 
@@ -89,9 +91,9 @@ There's a second way in that doesn't need the setting at all: in any field where
 
 **Layout & size / Number row**
 
+
+
 **Number row** (on by default) gives the digits 1–0 a dedicated row above the letters, so they don't need a long-press. While it's there, the digit that would otherwise be the top row's first long-press alternate is dropped, since the row makes it redundant. A few sub-settings sit under it. **Number row height** runs 32–100&nbsp;dp. **Symbols on shift** (off by default) swaps the row to `= \ < > [ ] { } | ~` while Shift is held, instead of digits. **Number row in symbols** (on by default) keeps the digit row up on the ?123 layer too. The symbols layer's own second page carries its arrow and comparison symbols either way. You can change the keys of the number row on each layer, and the row that takes the place of the digits on the symbols layer, in the [layout editor](/wasi-master/wmkeyboard/wiki/Key-layouts#the-number-row-and-the-row-in-place-of-the-digits).
-
-
 
 **Layout & size / Numerals**
 

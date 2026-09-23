@@ -455,6 +455,8 @@ tapping a theme in a file manager shouldn't drop you into full settings. It
 always shows exactly one confirmation dialog before doing anything, and the
 dialog tells you what happens next.
 
+
+
 Most formats are also previewed above that wording. Themes and layouts are
 drawn as a miniature keyboard, sticker packs show their images, sound packs
 give a play button per recording, and snippet and vocabulary packs list their
@@ -502,8 +504,6 @@ permissions listed below are the whole question for those two.
   rules install with it when the package has any. A package with no
   on-screen keyboard has nothing to add.
 - **Plugin** (`.wmplugin`). This one has an extra gate. See below.
-
-
 
 A `.wmtheme.json` file has no internal tag: any JSON object decodes
 successfully to an all-defaults theme, so the file's name is the only signal

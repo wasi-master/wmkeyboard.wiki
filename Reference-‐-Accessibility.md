@@ -59,6 +59,8 @@ It affects this settings app only. The keyboard and its toolbar keep their icons
 
 **Accessibility / Screen reader**
 
+
+
 | Setting | Control | Options / range | Default |
 |---|---|---|---|
 | TalkBack support | Choice | Off / Labels / Explore / Gestures | **Explore** |
@@ -79,8 +81,6 @@ Setting TalkBack support to **Gestures** reveals the **Keyboard gestures service
 | Granted | "Keyboard gestures service" | "On. The keys get your touches. TalkBack keeps the rest of the screen" |
 
 Tap the row and a disclosure appears first, explaining what the service reads (nothing) and what it does. Continue from there and the app opens Android's Accessibility settings. Without the service granted, Gestures mode falls back to behaving like Explore.
-
-
 
 ### Touch
 

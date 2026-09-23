@@ -18,9 +18,9 @@ Each issue also lints against a specific English dialect: **American** (the defa
 
 ## Using the panel
 
+
+
 Open **Grammar check** from the toolbox to check whatever's in the field you're writing in. It isn't pinned to the toolbar by default, but two built-in [keyboard modes](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) (**Chat** and **Writing**) promote it to the front of the toolbox, since it's one of the first things worth reaching for in either.
-
-
 
 The panel sits in a fixed strip above the key rows rather than covering them, so you can fix an issue by editing the text directly just as easily as by tapping a fix chip. Open the panel and it checks the field's current text immediately, with no wait. After that, edits re-check after a short pause (see [Fully offline](#fully-offline-in-process) below).
 

@@ -19,13 +19,13 @@ Music notation is uncased, so there's no shift key, and it doesn't compose. Ever
 
 ## Chorded braille
 
+
+
 **⠃⠗⠇ · Braille** works nothing like the other three: instead of one key per character, it's a six-key chord, the same layout a Perkins brailler uses. Two columns of three keys represent the six dots of a braille cell, and you press some combination of them together and lift together to spell one character:
 
 
 
 Press a dot key and it fires immediately. Braille dots have no long-press timer, unlike every other key in the app: the press itself is gathered into the chord, with no wait to see whether it turns into a hold. As you hold more dots down, they accumulate into a pending cell. The cell commits the instant your last finger lifts, however many dots you pressed and in whatever order.
-
-
 
 Decoding follows uncontracted Grade-1 English braille: the standard a–z cells, a punctuation set (comma, semicolon, colon, period, exclamation and question marks, apostrophe, hyphen), dot 6 alone as a capitalize-next-letter indicator, and dots 3-4-5-6 together as a number-mode indicator that turns the following cells into digits until a non-digit cell ends it. A cell that doesn't match any of those falls back to committing the raw Unicode braille pattern itself, so no chord you type is ever silently dropped. It's also a way to enter Braille Patterns block characters that Grade-1 doesn't otherwise cover.
 
@@ -35,13 +35,13 @@ If you switch fields, switch layouts, or open a panel mid-chord, the half-finish
 
 ## Morse code
 
+
+
 **· − · Morse code** reduces the keyboard to two enormous keys (dot and dash) plus the usual bottom row:
 
 
 
 Tap dots and dashes to build up a sequence. Stop for a moment and it decodes and commits on its own. Tables cover the letters, digits, and common punctuation from the ITU-R M.1677-1 international Morse standard.
-
-
 
 While a sequence is pending, it takes over the suggestion strip: a centered readout of the sequence in ·/− glyphs, with the letter it currently decodes to spelled out alongside it whenever the sequence so far is itself a valid code (for example `··   i`, one dot short of `s`). It's the same idea as the accent hint that appears above a dead-key in progress on other layouts, just for Morse. Pressing any key other than dot, dash, backspace, or shift flushes whatever's pending first, so the timer never races your next keystroke.
 

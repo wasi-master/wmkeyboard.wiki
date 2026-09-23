@@ -41,6 +41,8 @@ Every override here defaults to **Inherit** (unset, so the mode falls through to
 | Custom toolbox order | Off, or a toolbox order of its own |
 | Custom symbol sets | Off, or a symbol-set list of its own |
 
+
+
 **Autocorrect**, **Automatic capitals**, **Suggestions** and **Automatic spaces** are the four typing overrides, and they're why a Coding mode is worth having: a mode that only redressed the keyboard would still correct your identifiers into English words.
 
 **Automatic spaces** is one switch over every space the keyboard puts in that you didn't press for: the space [after punctuation](/wasi-master/wmkeyboard/wiki/Typing), the one [after a suggestion](/wasi-master/wmkeyboard/wiki/Typing) you pick from the strip, and the ones before and [after a glided word](/wasi-master/wmkeyboard/wiki/Glide-typing) (the one in front has no switch of its own; only a mode turns it off). Off means every space in the field is one you typed, which is what you want when you're renaming a file extension, typing a command, or filling a structured field. On turns all three on, including the space after punctuation, which is off by default everywhere else.
@@ -56,8 +58,6 @@ Every override here defaults to **Inherit** (unset, so the mode falls through to
 The symbol row itself can switch **Symbol row** to Off for the mode it's showing in: hold an entry on the row and pick **Hide the row in *name***. See [Holding an entry](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row#holding-an-entry).
 
 **Custom symbol sets** seeds from your current symbol-row sets (or the built-in defaults if none are enabled), offers every set (built-in and custom) as toggle chips, guards against emptying the list to zero, and reorders with **Change the symbol set order**. The first set in that order is what the symbol row opens on while the mode is active.
-
-
 
 ### Activate automatically for
 

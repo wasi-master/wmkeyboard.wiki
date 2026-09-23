@@ -43,6 +43,10 @@ Whisper itself has an "initial prompt" that biases spelling and vocabulary, and 
 
 ### Picking a model per language
 
+<img src="assets/screens/tools/whisper-routing.webp" alt="Model-per-language routing list, with a coverage warning on one row." width="200">
+
+
+
 Rather than one global model for every language, WM Keyboard resolves a model per enabled language and falls back in this order:
 
 1. A model you've explicitly pinned to that language, if it's downloaded and covers it.
@@ -53,21 +57,17 @@ Rather than one global model for every language, WM Keyboard resolves a model pe
 
 That last step is deliberate: it produces wrong words rather than a dead microphone. When a language's assigned model can't cover it, the row is flagged in the error color with a note to download one that does.
 
-<img src="assets/screens/tools/whisper-routing.webp" alt="Model-per-language routing list, with a coverage warning on one row." width="200">
-
-
-
 ## Downloading and managing models
+
+<img src="assets/screens/tools/whisper-download-progress.webp" alt="A model mid-download, with progress and the storage summary below the list." width="200">
+
+
 
 Each catalog row carries its own **Download** button on the right. Tapping the row itself does something else. It expands the row to show what the model is and which languages it covers, so you can read up before spending the bandwidth. Once a model is on disk, that button becomes a delete icon. A failed attempt offers **Retry**, and an interrupted one offers **Resume**.
 
 Each model downloads as two files (the `.tflite` graph and a companion vocabulary/filterbank file), with the smaller vocabulary file fetched first so a broken connection fails fast. Downloads are resumable: if you lose connection or leave the app, the next attempt picks up where it left off instead of restarting.
 
 Only one model downloads at a time. Before it starts, WM Keyboard checks that you have enough free space: the remaining bytes plus a safety margin. If you don't, the download stops with a message telling you roughly how much to free up. On a metered connection, any model at or above roughly 150 MB asks you to confirm before it uses mobile data.
-
-<img src="assets/screens/tools/whisper-download-progress.webp" alt="A model mid-download, with progress and the storage summary below the list." width="200">
-
-
 
 Downloaded models live in the app's private storage, not shared storage: the screen shows total space used and lets you delete a model to reclaim it. Deleting a model also clears any per-language pin that pointed at it, and clears the app's own fallback if that was the deleted model. If an app update ever drops a model from the catalog, leftover files show up as reclaimable space with a one-tap "Free up" button.
 

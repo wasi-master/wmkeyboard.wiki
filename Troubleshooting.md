@@ -9,11 +9,11 @@ If WM Keyboard *was* selected and something knocked you back to a different keyb
 
 ## A language's suggestions look empty
 
+
+
 This is almost always dictionary state. A language hasn't gone missing, because WM Keyboard can't drop your last enabled layout entirely from the [language settings](/wasi-master/wmkeyboard/wiki/Languages-overview). If suggestions vanish, look at the dictionary first.
 
 Only English and Bangla ship a built-in dictionary. Every other language starts with nothing but what you've typed yourself, until you download a wordlist or import your own. See [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries) for the four states a language's Dictionary section can be in, the three size tiers, and why a failed download shows **Retry** instead of leaving you guessing.
-
-
 
 One setting can also hide suggestions everywhere at once, which is worth ruling out before you suspect a single language:
 

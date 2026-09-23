@@ -33,6 +33,8 @@ Tapping **Add language** opens a full-screen search:
 
 ## Reordering, per-app memory, and the system switcher
 
+
+
 A pencil icon on the **Your languages** card appears only once more than one layout is enabled, which is true on most fresh installs, since the starting set is seeded from your phone's language list plus English, but *not* on a phone set to English only, which starts with QWERTY alone and no Switch order row at all. Tapping it turns the list into one you drag by the handles; it reorders every enabled *layout*, not language, so two English layouts keep independent slots in the ring even though they're both "English." A dialog row reads "*language* (*layout*)", or just the language where the layout is named after it, because a layout name alone can't tell two languages on one grid apart. Each row also carries a bin, which takes the layout it sits on: a language with two layouts loses one and stays enabled, and losing its last one removes the language, though the list itself always keeps at least one row. This is the same list the 🌐 key and spacebar swipe cycle through; full behavior is on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages#reordering-and-trimming-the-ring).
 
 The toggles for your own custom key layouts, and the **Key layouts** and **Download more** rows that used to sit here, now live at the top of **Layout & size**. See [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-size#your-layouts) for that group in full.
@@ -43,8 +45,6 @@ Two more groups sit below Language data:
 - **System language switcher**, whose first toggle is **List languages in the Android switcher** (**Languages & layouts / System language switcher / List languages in the Android switcher**, default **off**). On, it registers every enabled layout as an Android input-method subtype, so the system's "Choose input method" sheet lists and can switch each one. It ships off because that sheet draws a subtype's label exactly where it draws the name of a keyboard with no subtypes, so one language name in that row just reads as the keyboard's name. Turn it on and two more rows appear: **Show app name first** (default **off**), which puts "WM Keyboard" ahead of the language in the switcher's label instead of after it, and **Select languages in the system settings**, which opens Android's own tick-list of this keyboard's languages. On Android 14 and newer the keyboard enables every registered subtype itself and that row is only a way to check Android's view of things; on Android 13 and older there is no API for it, so ticking them there by hand is the only way the switcher lists more than one.
 
 Conjunct-aware backspace used to sit here too, as a single **Complex scripts** switch across every cluster-forming script at once. It is per language now, on each language's own screen (below). An install that had the old switch on keeps cluster deletion in whichever cluster-forming languages it had enabled at the time.
-
-
 
 ## Each language's own screen
 

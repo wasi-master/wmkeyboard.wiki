@@ -14,6 +14,8 @@ Don't confuse this with [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-si
 
 **Layout & size / Key layouts**
 
+
+
 Reach it from Settings home's Keyboard group, from the **Key layouts** row in **Layout & size / Your layouts**, or by searching "Key layouts" in settings search. The screen opens with a one-line caption: a layout types the language it's based on, so a rearranged Bangla grid still uses the Bangla dictionary. Below that sit two named groups, with a pair of import rows between them:
 
 - **Your layouts**: leads with a **Start a new layout** row ("Begin from an empty grid with the usual rows"), which makes a layout called "My layout" from the default letters grid with every character key blanked out, then opens it. Enter, shift, space and delete are left in place, since re-adding them is nobody's idea of a start. Below that row sits every layout you've made or edited yourself, on or off. Addon-installed layouts stay out of this group even when enabled. They're grids you installed rather than grids you built here, so they live under [Languages](/wasi-master/wmkeyboard/wiki/Switching-languages) instead. With nothing of your own yet, one row reads "No layouts of your own yet," with "Copy a layout below to start from a grid that already works" underneath.
@@ -42,8 +44,6 @@ Tapping the row itself (not a button) opens the visual editor.
 
 - On a layout under **Your layouts**, the button is always Delete: `Delete <name>?`, which reads "The app deletes this layout. If the layout is on under Languages, the app turns it off and the keyboard goes back to QWERTY."
 - On a **Built in** row, editing a shipped layout doesn't fork a new one, since your changes are stored as an override under that same built-in id. So the button only appears once there's an override to drop, and it reads Reset instead of Delete: `Reset <name>?`, which reads "The app discards your changes to this built-in layout. The original grid comes back. Nothing else changes." An untouched built-in row has no button here at all.
-
-
 
 WM Keyboard ships **1,597 layouts** in total: 21 compiled built-ins and 1,576 JSON asset layouts, 862 of which are [converted Keyman keyboards](/wasi-master/wmkeyboard/wiki/Keyman-layouts) covering the long tail of languages and scripts. The built-ins are QWERTY plus its English alternates like Dvorak and Colemak, Avro/Probhat/Jatiya for Bangla, and one-off grids for languages like French, Korean, Russian, Arabic, Greek, Hebrew and Hindi. Only a handful show up here at once, so see [Options](#options) for which ones a fresh install enables.
 

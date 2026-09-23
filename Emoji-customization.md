@@ -45,9 +45,9 @@ This toggle (off by default) checks both your chosen font and the phone's own sy
 
 **Emoji / Emoji panel / Emoji keywords**
 
+
+
 Emoji search ships with English and Bangla keywords built in, so it works out of the box in both languages. For anything else, download a keyword pack. WM Keyboard's data repository carries packs for 126 languages, each a small gzipped file of `{emoji, name, keywords, category}` entries sourced from Unicode CLDR.
-
-
 
 Packs stack on top of the bundled English and Bangla keywords rather than replacing them, so downloading, say, Spanish adds Spanish search terms without losing the two you already had.
 
@@ -65,6 +65,8 @@ You can also import a pack by hand. Two formats work: a plain tab-separated file
 
 **Emoji / Suggestions / Emoji suggestions**
 
+
+
 Turn this on (it's on by default) and matching emoji append to the end of the suggestion strip as you finish typing a whole word. "Birthday" offers 🎂🎉🥳🎁, and it works the same way for Bangla words. It also fires on an empty buffer from words you've just typed, learned over time, so a word like "you" can suggest ❤️ without you typing anything new.
 
 The chip doesn't vanish at the space, which is exactly when you'd reach for it. Type "happy birthday" and 🎂 is still there after the space, until the next word replaces it. Four sources feed the match, stacked so a hit from any one of them counts:
@@ -73,8 +75,6 @@ The chip doesn't vanish at the space, which is exactly when you'd reach for it. 
 - GitHub's own word-to-emoji data, which covers far more English than a hand-written table can: "hooray", "espresso", "workout";
 - the `:shortcode:` names, which mostly earn their place on two-word matches nothing else can reach. "Alarm clock" offers ⏰, "crossed fingers" offers 🤞. Two-letter codes are left out on purpose, because `:it:` and `:us:` are flags, and firing them at anyone typing "it" or "us" is the wrong-emoji case this whole feature avoids;
 - exact keyword hits from the emoji catalog, in whatever languages you have keyword packs for.
-
-
 
 **Press an emoji suggestion**, the row under the switch, decides what happens when you tap one:
 
@@ -103,11 +103,11 @@ The same toggle also covers exact shortcode names. If you type the *closing* col
 
 A row of your own emoji, similar to Gboard's, that sits between the toolbar and the keys.
 
+
+
 - **Off** (default): no emoji row.
 - **Button**: adds a toggle to the toolbar strip that swaps it for the emoji row on tap.
 - **Own row**: keeps the emoji row permanently visible above the keys.
-
-
 
 Once the row is showing (anything other than Off), three more settings appear:
 

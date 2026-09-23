@@ -13,9 +13,9 @@ Slots are equal width, so a long word gets no more room than a short one. Rather
 
 If you'd rather the strip never shrank anything, turn on **Scroll the suggestions**. Every word is then drawn at its natural size and the row scrolls sideways when the words overrun the strip. A slot still gets at least its equal share of the width, so a set of short words looks exactly as it does with the setting off. It's the setting for a narrow phone that wants five or six candidates: at fixed widths those slots are too tight to read. A new set of candidates always starts back at the left edge.
 
+
+
 Up to four predicted emoji can ride after the word chips (see [Emoji in the strip](#emoji-in-the-strip)), and a row of punctuation marks can ride after that (see [Punctuation chips](#punctuation-chips)), but never both at once. The emoji tail always wins the shared space. Punctuation only appears when no emoji prediction is offered.
-
-
 
 When one of the keyboard's own text boxes has the keys — a panel's search bar, the AI prompt, Find and replace, a plugin's field — the strip moves to the row directly above the keys, since the panel has taken the toolbar's row. It shows the same words for the box's text that it would for your field, and tapping one replaces the word at the box's caret. The exception is the emoji panel's search box, which is querying the emoji catalogue rather than writing prose: its strip offers [emoji search terms](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search#searching-for-an-emoji) instead of dictionary words. See [Panels and captured keys](/wasi-master/wmkeyboard/wiki/The-toolbar#panels-and-captured-keys).
 
@@ -99,6 +99,8 @@ The same two lists are editable from settings, if you would rather not chase the
 
 **Typing / Suggestions**
 
+
+
 | Setting | Default |
 | --- | --- |
 | Suggestions | On |
@@ -130,8 +132,6 @@ Four of the rows above aren't in the Suggestions group at all. They live under *
 - **Adapt to app tone** (on, and visible whatever autocorrect is set to) tilts ranking by where you're typing. Chat-speak like "lol" and "gonna" ranks a little higher in messaging apps and a little lower in email apps and email fields. It's ranking only: no word is ever hidden or blocked, and autocorrect doesn't change.
 
 A physical keyboard can also pick a strip candidate by number without touching the screen (see [Hardware keyboard](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for how that's bound).
-
-
 
 ## Details & edge cases
 

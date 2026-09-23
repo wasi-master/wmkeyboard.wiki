@@ -58,6 +58,8 @@ installed theme is in Themes, an installed icon pack is in Icon packs. See
 
 ## Importing a file
 
+
+
 Tap **Import a file**. A file picker opens, and the app reads your chosen
 file before it touches anything. A confirmation dialog lists exactly what's
 inside, for example "Themes: 3 custom themes". If the file isn't a WM
@@ -65,8 +67,6 @@ Keyboard backup, the app refuses it outright.
 
 Opening a `.wmconfig.json` file from a file manager works the same way. It
 launches the same confirmation dialog rather than importing silently.
-
-
 
 Each section behaves differently once you confirm, and the difference matters
 more than the in-app dialog's one-line summary suggests:
