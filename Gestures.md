@@ -23,6 +23,10 @@ Set a slot to **Cursor** and the drag moves the text cursor instead of typing. T
 
 **2-D cursor touchpad** (off by default) turns the same drag into a touchpad. A vertical component now steps the cursor up and down through the text too, on the same Cursor speed distance. Both axes send real arrow-key events rather than computing a raw text offset, so vertical movement follows whatever line-wrapping the app is doing instead of guessing at it. The toggle only appears once one of the two swipe slots above is set to Cursor, and Cursor speed appears beside it.
 
+**Typing / Gestures / Cursor magnifier**
+
+**Cursor magnifier** (on by default) shows the line of text around the cursor, enlarged, in a bubble over the text while the drag moves the cursor. It comes up once the drag has resolved to Cursor and goes when you lift your finger. The bubble is the keyboard's own drawing of the text the app hands it, not a zoomed picture of the screen, so it uses the keyboard's colours and font. It sits above the cursor, or below it when the cursor is too close to the top of the screen, for apps that tell the keyboard where their cursor is, which most do. For an app that doesn't, it sits just above the keyboard instead. It never takes a touch and it goes the moment you lift your finger. It appears beside Cursor speed, and the [trackpad](/wasi-master/wmkeyboard/wiki/Trackpad) has a separate switch for the same bubble.
+
 The same drag **selects** text instead of moving through it while selection mode is on, on either axis. Turn the mode on from the toolbar's [Selection mode](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#selection-mode) tool, or hold that tool down and scrub the spacebar with your other thumb. A Shift you pressed yourself does it too, lock included, exactly as [Shift+Arrow](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#hold-shift-to-select) would: lock Shift, then scrub. A Shift the keyboard armed by itself at a sentence start doesn't count, so an ordinary drag never selects behind your back.
 
 ## Swiping down to hide the keyboard
@@ -216,6 +220,7 @@ A printable table of every gesture on one page lives at [Gesture cheat sheet](/w
 | Press and hold, then swipe | Cursor |
 | 2-D cursor touchpad | Off |
 | Cursor speed | 16&nbsp;dp (8–32&nbsp;dp) |
+| Cursor magnifier | On |
 | Swipe down to hide the keyboard | Off |
 | Swipe down to type the hint | Off |
 | Swipe to add 's | Off |
@@ -233,7 +238,7 @@ A printable table of every gesture on one page lives at [Gesture cheat sheet](/w
 | Volume keys move the cursor | Off |
 | Release the keys while audio plays | On |
 
-Open the **Typing** tile in settings, or search "Gestures", "Delete keys" or "Volume keys". The last two rows live under Typing / Key press rather than Delete keys, and Word delete interval only appears while Holding delete clears words is on. Cursor speed only appears while a swipe slot is set to Cursor. Swipe deletes, Show what you will delete and the two step distances only appear while Swipe to delete is on, and the two distances are one setting each: Words mode shows Word delete distance, Characters mode shows Character delete distance. The Gestures group's language-switching settings (Arrows on the spacebar, The spacebar shows, Spacebar text) are covered on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages#swiping-the-spacebar) instead of here. For the field-by-field breakdown see [Typing settings](/wasi-master/wmkeyboard/wiki/Typing).
+Open the **Typing** tile in settings, or search "Gestures", "Delete keys" or "Volume keys". The last two rows live under Typing / Key press rather than Delete keys, and Word delete interval only appears while Holding delete clears words is on. Cursor speed and Cursor magnifier only appear while a swipe slot is set to Cursor. Swipe deletes, Show what you will delete and the two step distances only appear while Swipe to delete is on, and the two distances are one setting each: Words mode shows Word delete distance, Characters mode shows Character delete distance. The Gestures group's language-switching settings (Arrows on the spacebar, The spacebar shows, Spacebar text) are covered on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages#swiping-the-spacebar) instead of here. For the field-by-field breakdown see [Typing settings](/wasi-master/wmkeyboard/wiki/Typing).
 
 ## Details & edge cases
 
@@ -248,6 +253,7 @@ Open the **Typing** tile in settings, or search "Gestures", "Delete keys" or "Vo
 - **Volume-key cursor control re-checks "is audio playing" on every key press**, not once at the start of the drag, so control passes back and forth live as playback starts and stops.
 - **A drag off ?123 or ABC is never read as a word either**, for the same reason as a modifier drag: ?123 sits against the bottom row beside the spacebar, and a touch that starts there belongs to the layer drag.
 - **A drag off a modifier or Shift key is never read as a word.** Glide typing and handwriting both measure where your finger landed, and a touch that started on one of those keys belongs to the chord drag. Shift is the one you may notice: it sits against the bottom letter row, so a glide that used to be startable from its inner edge now capitalizes instead. Start the word one key further in.
+- **A stroke from the spacebar is never read as a word either.** Glide typing, handwriting and the floating-word flick all leave it alone, so a language or cursor swipe is always that swipe. Glide typing used to decide by distance to the nearest letter, measured in key widths, and on a phone turned sideways the keys are twice as wide as a row is tall, so the whole spacebar counted as "near a letter" and a language swipe glided a word instead.
 - **Caps lock is not a drag source.** It's a state you leave switched on, so holding it for one key means nothing, and Shift is one key away for anyone who wants that.
 - **Ctrl to A, C, V or X goes through the same route as the toolbar's copy and paste.** Those four reach text fields that a raw key event doesn't, such as web views and Compose fields. **Ctrl shortcuts as raw key events**, under Typing / Key press, opts back out of that for terminal apps.
 - **Word deletion falls back to character-by-character inside overlay search boxes** (emoji, clipboard or dictionary search, a plugin text field, the typing-test box, or an in-progress handwriting stroke), since word-deleting the real field hidden behind the overlay would be invisible and wrong.
