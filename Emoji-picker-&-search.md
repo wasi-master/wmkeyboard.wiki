@@ -17,6 +17,8 @@ Two more toggles replace a bottom-row key outright with an emoji key, so opening
 
 **Comma key opens emoji**, under the same group, is off by default. Turn it on and the bottom-row comma key becomes an emoji key too, with comma itself demoted to a long-press alternate. Its own info text warns that turning this on also removes the emoji tool from the toolbar, since the key is meant to replace it. Drag the tool back into the toolbar if you want both.
 
+**Press and hold enter for emoji**, also in that group, is off by default and leaves every key where it is. Turn it on and holding Enter opens the emoji panel when you lift, for a bottom row that has no emoji key. A tap on Enter is unchanged. More on [Key press settings](/wasi-master/wmkeyboard/wiki/Key-press#press-and-hold-shortcuts).
+
 <details>
 <summary><b>Note</b></summary>
 
