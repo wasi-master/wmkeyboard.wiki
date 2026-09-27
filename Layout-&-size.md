@@ -9,7 +9,7 @@ You can reach this screen from the home screen's **Layout & size** tile, from Ac
 
 **Layout & size**
 
-A small keyboard preview stays pinned under the title while you scroll. Size and position (with the per-screen overrides) and One-handed, split and floating are pages of their own; Your layouts, Number row, Symbols layer, Numerals and Bottom-row keys stay on the hub.
+A small keyboard preview stays pinned under the title while you scroll. Size and position (with the per-screen overrides) and One-handed, split and floating are pages of their own; Your layouts, Number row, Arrow keys row, Symbols layer, Numerals and Bottom-row keys stay on the hub.
 
 ### Your layouts
 
@@ -42,6 +42,17 @@ The Key layouts screen has its own, differently scoped **Your layouts** section:
 The tablet heights in the table are what you get until you touch the slider. Set it yourself and your value applies on every device. See [On a tablet](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#on-a-tablet). If you want the digit row on some screen shapes but not others (landscape is the usual one), Per-screen sizing below has its own **Number row** toggle per shape.
 
 See [Number row and numerals](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics#number-row-and-numerals) for the full walkthrough.
+
+### Arrow keys row
+
+**Layout & size / Arrow keys row**
+
+| Setting | Control | Range | Default |
+|---|---|---|---|
+| Arrow keys row | Toggle | On / Off | Off |
+| Arrow order | Drag list | Left, Up, Down, Right in any order | Left, Up, Down, Right |
+
+**Arrow keys row** adds a row of four arrow keys under the spacebar, so you can move the cursor without a toolbar tool or a drag on the spacebar. Each key sends a real arrow key press, and holding one keeps moving the cursor. The row shows on every layer except a secondary layout, which stays exactly as its author built it. It takes the height of the number row (the **Number row height** slider above, or a screen shape's own override), so the resize handle and one-handed mode scale it with the rest of the keyboard, and the keyboard grows by that much. **Arrow order** appears once the row is on: drag the handles to put the four keys in the order you want, left to right.
 
 ### Symbols layer
 

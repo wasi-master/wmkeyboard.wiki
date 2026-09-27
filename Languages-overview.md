@@ -35,7 +35,7 @@ Language names in the list are shown as `endonym · English`, for example "ব�
 <details>
 <summary><b>Typing a language in Latin letters</b></summary>
 
-Fifteen languages (including Bangla, Hindi, Arabic, and Russian) have a separate Romanized entry in the catalogue: Banglish, Hinglish, Arabizi, Translit, and so on. These type on a plain Latin QWERTY layout and draw suggestions from a transliterated word list. Romi Konkani is one of them but its list is not transliterated: Romi is the Latin spelling Konkani has been written in since the 16th century, so its words come from text people wrote that way. Each one is its own selectable language rather than a mode switch on the native-script one. Phonetic typing is different again: Bangla's Avro and Hindi phonetic take Latin letters and commit native script. They're covered on [Bangla](/wasi-master/wmkeyboard/wiki/Bangla) and [Hindi](/wasi-master/wmkeyboard/wiki/Hindi).
+Fifteen languages (including Bangla, Hindi, Arabic, and Russian) have a separate Romanized entry in the catalogue: Banglish, Hinglish, Arabizi, Translit, and so on. These type on a plain Latin QWERTY layout and draw suggestions from a transliterated word list. Romi Konkani is one of them but its list is not transliterated: Romi is the Latin spelling Konkani has been written in since the 16th century, so its words come from text people wrote that way. Each one is its own selectable language rather than a mode switch on the native-script one. Phonetic typing is different again: Bangla's Avro and Hindi phonetic take Latin letters and commit native script, and so does Bangla's Khipro, which composes the script from lowercase keys by fixed rules instead of by sound. They're covered on [Bangla](/wasi-master/wmkeyboard/wiki/Bangla) and [Hindi](/wasi-master/wmkeyboard/wiki/Hindi).
 
 </details>
 
@@ -125,13 +125,22 @@ A language on a script that forms conjunct clusters (Bengali, Devanagari, Tamil,
 
 Persian writes می‌رود and کتاب‌ها with a zero-width non-joiner between the parts: the letters stay unjoined but no space is typed. The Persian board has a key for it next to the space bar, drawn as ◌│◌. Its grid follows the standard Iranian arrangement, so چ sits at the end of the third row and ژ is the long-press on ز.
 
+You don't have to press it for a word the Persian word list knows. Type or glide میکنم or سگها and the suggestion is می‌کنم or سگ‌ها, and autocorrect puts the half-space in when you press space, the same way it puts back a missing accent in Polish. If yours still suggests میکنم, it was downloaded before the half-spaces were added to the list: download it again from the language's Dictionary screen.
+
+</details>
+
+<details>
+<summary><b>Vowel marks in Arabic and Persian</b></summary>
+
+Neither script has capitals, so Shift opens a second set of keys instead. On both boards its top row holds the vowel marks: fatha, damma, kasra, the three tanwin, sukun and shadda, then the superscript alef. Persian adds the hamza above and the madda at the end of that row and follows the Iranian standard layout (ISIRI 9147) for the rest of the shifted set, so ؤ ئ أ إ آ ة sit on the home row and « » are on ن and م.
+
 </details>
 
 ## What ships
 
-WM Keyboard ships 1,597 layouts in total, in three groups. On a television every one of them is drawn as an even grid for the remote — see [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV).
+WM Keyboard ships 1,598 layouts in total, in three groups. On a television every one of them is drawn as an even grid for the remote — see [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV).
 
-21 are built into the app: QWERTY, AZERTY, Dvorak, Colemak, Workman, Halmak, Avro, Probhat, Jatiya, dedicated layouts for French, German, Spanish, Korean, Russian, Arabic, Greek, Hebrew, and Hindi, and Hindi phonetic. Two more boards put more than one letter on a key: T9 and Compact QWERTY. See [Ambiguous layouts](/wasi-master/wmkeyboard/wiki/T9-&-Compact-QWERTY) for how those two work. T9 also ships as a layout file for 315 more languages.
+22 are built into the app: QWERTY, AZERTY, Dvorak, Colemak, Workman, Halmak, Avro, Khipro, Probhat, Jatiya, dedicated layouts for French, German, Spanish, Korean, Russian, Arabic, Greek, Hebrew, and Hindi, and Hindi phonetic. Two more boards put more than one letter on a key: T9 and Compact QWERTY. See [Ambiguous layouts](/wasi-master/wmkeyboard/wiki/T9-&-Compact-QWERTY) for how those two work. T9 also ships as a layout file for 315 more languages.
 
 714 more are bundled as individual layout files, one per language or variant that isn't among those 21.
 
