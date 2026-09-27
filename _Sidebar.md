@@ -49,6 +49,7 @@
   * [Network activity](/wasi-master/wmkeyboard/wiki/Network-activity)
   * [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy)
   * [Privacy - Data saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver)
+  * [Using it without internet](/wasi-master/wmkeyboard/wiki/Using-it-without-internet)
   * [Privacy - Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore)
   * [Privacy - Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions)
   * [Deleting your data](/wasi-master/wmkeyboard/wiki/Deleting-your-data)
