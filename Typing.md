@@ -259,6 +259,7 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 | Swipe to add 's | Choice: Off / Comma / Full stop / Apostrophe key | Off | always |
 | Spacebar long press keys | Text field | Blank (the hold opens the language picker) | always |
 | Arrows on the spacebar | Toggle | On | either swipe slot above is Language |
+| Keep the new language on screen | Slider, Off–1000 ms, steps of 50 | 500 ms | either swipe slot above is Language |
 | The spacebar shows | Choice: Language / Layout / Both | Language | always |
 | Language picker shape | Choice: List / Carousel | List | always |
 | Picker for more than four layouts | Toggle | On | always |

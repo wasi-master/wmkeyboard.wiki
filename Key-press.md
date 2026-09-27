@@ -169,6 +169,7 @@ The repeat interval is two sliders, because delete and space are held for opposi
 |---|---|---|---|
 | Press and hold hints | Toggle | On / Off | On |
 | All accents on press and hold | Toggle | On / Off | Off |
+| Your language's letters first | Toggle | On / Off | On |
 | Shifted letter on press and hold | Toggle | On / Off | Off |
 | Press and hold ?123 for the number pad | Toggle | On / Off | On |
 | Press and hold enter for emoji | Toggle | On / Off | Off |
@@ -184,6 +185,8 @@ The repeat interval is two sliders, because delete and space are held for opposi
 **Press and hold hints** puts a small corner label on each key, previewing its first press-and-hold character.
 
 **All accents on press and hold** adds the complete accent set to every Latin letter's popup, on top of whatever the layout already lists. Letters only.
+
+**Your language's letters first** is on out of the box. Most letter keys open their popup with a number or symbol (7 on u, @ on a), and this moves the letters of the language you're typing in front of it. On German, a hold on u types ü, o gives ö, a gives ä and s gives ß, and those are the corner hints too. The number stays in the popup, right behind them. Which letters count comes from each language's standard alphabet, so an accent your language doesn't use stays where it was, and English, which has no accented letters, doesn't change at all. It follows the active language, and works with **All accents on press and hold** too. Turn it off to get the number first again.
 
 **Shifted letter on press and hold** adds the character each key types under Shift, which is the capital in Latin scripts, to the end of its popup. A key that already lists it keeps the one the layout wrote. It pairs with the [drag off ?123 or ABC](/wasi-master/wmkeyboard/wiki/Gestures#dragging-from-123-or-abc), where the Shift key is on the layer your finger has left.
 
