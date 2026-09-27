@@ -112,6 +112,7 @@ A grab-bag of drags that live on their own feature pages, linked below each row.
 | Drag a row in that list | The reorder list | Moves the favourite, saved on confirm | None |
 | Long-press a Klipy/GIPHY result | [Stickers panel](/wasi-master/wmkeyboard/wiki/Stickers) | Opens an action sheet: save to each of your packs (or "Save to a new pack" if you have none), Copy, Report | None |
 | Long-press a GIF result | [GIF panel](/wasi-master/wmkeyboard/wiki/GIFs) | Opens the same sheet with Copy and Report. Saving to a pack is sticker-only | None |
+| Hold a sticker in the sticker tray, then slide | [Stickers as you type](/wasi-master/wmkeyboard/wiki/Stickers#stickers-as-you-type) | Shows the sticker large above the keyboard, and each one you slide over in turn. Lifting closes it and sends nothing | Hold to see them bigger (On) |
 | Swipe a card left or right | [Clipboard panel](/wasi-master/wmkeyboard/wiki/Clipboard-manager) | Deletes it once the drag passes 40% of the card's width. No confirmation, but an Undo bar offers it back for five seconds | Swipe to delete (On) |
 | Swipe the Undo bar left or right | Clipboard panel | Puts the bar away at once, and the delete is final | None |
 | Hold and drag a tool | [Toolbar / toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar) | Pins, unpins, or reorders it | None |
