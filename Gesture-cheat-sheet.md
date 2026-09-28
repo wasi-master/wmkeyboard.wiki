@@ -115,6 +115,7 @@ A grab-bag of drags that live on their own feature pages, linked below each row.
 | Hold a sticker in the sticker tray, then slide | [Stickers as you type](/wasi-master/wmkeyboard/wiki/Stickers#stickers-as-you-type) | Shows the sticker large above the keyboard, and each one you slide over in turn. Lifting closes it and sends nothing | Hold to see them bigger (On) |
 | Swipe a card left or right | [Clipboard panel](/wasi-master/wmkeyboard/wiki/Clipboard-manager) | Deletes it once the drag passes 40% of the card's width. No confirmation, but an Undo bar offers it back for five seconds | Swipe to delete (On) |
 | Swipe the Undo bar left or right | Clipboard panel | Puts the bar away at once, and the delete is final | None |
+| Drag the bar on top of the panel up or down | [Clipboard panel](/wasi-master/wmkeyboard/wiki/Clipboard-manager#making-the-panel-taller) | Makes the panel taller or shorter, and it opens at that height from then on | Panel height (Same as keyboard) |
 | Hold and drag a tool | [Toolbar / toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar) | Pins, unpins, or reorders it | None |
 | Swipe down on the toolbar strip | Toolbar | Dismisses the keyboard | Swipe down to hide, toolbar (Off) |
 | Drag the seek bar | [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls) | Scrubs playback to that point | None |
