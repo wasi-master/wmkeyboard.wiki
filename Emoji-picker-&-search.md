@@ -19,6 +19,14 @@ Two more toggles replace a bottom-row key outright with an emoji key, so opening
 
 **Press and hold enter for emoji**, also in that group, is off by default and leaves every key where it is. Turn it on and holding Enter opens the emoji panel when you lift, for a bottom row that has no emoji key. A tap on Enter is unchanged. More on [Key press settings](/wasi-master/wmkeyboard/wiki/Key-press#press-and-hold-shortcuts).
 
+### Switching to GIFs and stickers
+
+**Emoji / Emoji panel / Switch to GIFs and stickers**
+
+The bottom row of the panel carries a switch with three buttons: emoji, [GIFs](/wasi-master/wmkeyboard/wiki/GIFs) and [stickers](/wasi-master/wmkeyboard/wiki/Stickers). Tap GIF or sticker and that panel takes the emoji panel's place, with the same bottom row and the same switch under its results, so you can go back and forth without the toolbar. The setting above moves the switch to the top row, next to the category tabs, or turns it off. A button shows only while its tool is on.
+
+With **Emoji / Emoji panel / Open the last used panel** on, the emoji key reopens whichever of the three you left open, the way most keyboards treat emoji, GIFs and stickers as one panel.
+
 <details>
 <summary><b>Note</b></summary>
 
@@ -154,7 +162,7 @@ The animations are **Noto Animated Emoji** by Google, licensed [CC BY 4.0](https
 - **Full-screen panel is the default, not an opt-in.** **Emoji / Access / Full-screen emoji panel** is on out of the box: the toolbar, emoji row, and symbol row all step aside, a slim back header takes their row, and the panel's layout fills the rest. Turn it off to keep the toolbar within reach while picking emoji.
 - **Search and the panel grid both respect "Hide emoji that your device cannot show."** An emoji neither your chosen font nor the phone's system font can draw is filtered out everywhere: panel, search, and suggestions alike. See [Fixing emoji that won't display](/wasi-master/wmkeyboard/wiki/Emoji-customization#fixing-emoji-that-wont-display).
 - **Kaomoji and emoticons are a separate, unsearched system.** If you've turned on their two extra tabs, they sit after the last Unicode category, but the panel's search field never indexes them, since it only searches the Unicode emoji catalog. See [Kaomoji & text art](/wasi-master/wmkeyboard/wiki/Kaomoji-&-text-art).
-- **The panel is a layout.** Its category tabs, search box and grid are cells of a [panel layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#panel-layouts), with an abc, space and hold-to-repeat backspace row along the bottom so you can type a word, drop in an emoji, and keep typing without leaving the panel. Open **Emoji / Access / Panel layout** to move the tabs, drop the search box, give the grid the whole height, or add keys of your own.
+- **The panel is a layout.** Its category tabs, search box and grid are cells of a [panel layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#panel-layouts), with an abc, [GIF and sticker switch](#switching-to-gifs-and-stickers), space and hold-to-repeat backspace row along the bottom so you can type a word, drop in an emoji, and keep typing without leaving the panel. Open **Emoji / Access / Panel layout** to move the tabs, drop the search box, give the grid the whole height, or add keys of your own.
 - **Both editions.** Search, skin tones, and favourites aren't gated to one edition: the same emoji panel ships in both.
 
 ### Coverage

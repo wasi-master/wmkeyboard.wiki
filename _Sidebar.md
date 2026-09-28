@@ -11,6 +11,7 @@
   * [Sound packs](/wasi-master/wmkeyboard/wiki/Sound-packs)
   * [Testing](/wasi-master/wmkeyboard/wiki/Testing)
   * [Dictionary pipeline](/wasi-master/wmkeyboard/wiki/Dictionary-pipeline)
+  * [Performance tooling](/wasi-master/wmkeyboard/wiki/Performance-tooling)
   * [Contributing](/wasi-master/wmkeyboard/wiki/Contributing)
   * [Releasing](/wasi-master/wmkeyboard/wiki/Releasing)
   * [Addon repositories: client handling design](/wasi-master/wmkeyboard/wiki/Addon-repositories-client-handling-design)

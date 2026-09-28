@@ -9,6 +9,8 @@ The sticker tool searches Klipy and GIPHY. Where the app on the other end suppor
 
 Open the tool from the toolbox, or from the toolbar once you've pinned it there. Type to search Klipy and GIPHY, or switch to **My stickers** for packs you've built yourself. Tap a result to download and insert it. While it downloads, the tile dims and shows a spinner over the preview.
 
+The emoji and GIF panels are one tap away. The bottom row under the results holds ABC, a switch to emoji, GIFs and stickers, space and backspace, the same row as the [emoji panel](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search#switching-to-gifs-and-stickers). That setting can put the switch next to the search box instead, or turn it off.
+
 With the search box empty, a scrollable row of category chips (Trending, Love, Happy, Sad, Cute…) sits above the grid. Tap one to run it as a search, and tap the active chip to go back to trending. It works the same as the [GIF panel's row](/wasi-master/wmkeyboard/wiki/GIFs#searching-for-a-gif), and like that one it steps aside as soon as you type. **My stickers** doesn't get the row, because its pack chips already fill that job.
 
 Android has no dedicated "this is a sticker" flag. The only signal a receiving app gets is the file's MIME type, and WhatsApp in particular only recognizes its own private `image/webp.wasticker` type, not plain `image/webp`. So with **Send stickers as** set to Sticker, the keyboard offers that WhatsApp type first and falls back to a normal image if the field doesn't advertise it. A source that isn't WebP, an animated GIF result say, can never go out with the sticker MIME, because the keyboard sends a GIF as the GIF it is rather than re-encoding it. Those always send as a plain image whatever that setting says.

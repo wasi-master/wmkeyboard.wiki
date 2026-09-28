@@ -129,6 +129,17 @@ On the default layout, ⌫ and Space are the two keys that auto-repeat on a hold
 
 Both delete keys also have a drag-to-delete-whole-words gesture, on by default, separate from this hold-and-repeat: leftward on ⌫, rightward on ⌦. [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) covers them.
 
+### What one press deletes
+
+A press of ⌫ takes one character as it appears on screen, which is not always one thing in the text underneath:
+
+- **A multi-part emoji goes whole.** A family, a flag, a thumbs-up with a skin tone or a keycap like 1️⃣ is several code points, and one press removes all of them.
+- **Invisible parts go with what they belong to.** A variation selector (which picks the text or emoji style of a symbol, or a variant form of a CJK character), the second half of a Windows line break, and a Korean syllable spelled out as separate jamo would each leave a press that changed nothing on screen, so they are taken together with the character before them.
+- **A mark you type with its own key comes off on its own.** An Arabic harakah, a Hebrew vowel point, a combining accent or a Persian zero-width non-joiner is deleted alone and leaves its letter in place, so fixing a wrong mark costs one press rather than a retyped letter.
+- **Indic conjuncts** follow a per-language setting: whole, or one part at a time. [Bengali](/wasi-master/wmkeyboard/wiki/Bangla#editing-conjuncts-and-clusters) describes it.
+
+⌦ has nothing typed ahead of the cursor to peel back, so it always takes the whole character after it, marks and all. What counts as one character comes from Android's own Unicode rules, with the keyboard's emoji rules on top for older Android versions that split emoji apart. On Android 15 and later those rules also treat a whole Indic conjunct as one character, so ⌦ takes क्ष in one press there.
+
 ## Options
 
 **Key press**
