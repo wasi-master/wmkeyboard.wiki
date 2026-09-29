@@ -1,5 +1,5 @@
 
-WM Keyboard's language catalogue holds 845 entries. Alongside the languages you'd expect are InScript variants, minority Cyrillic alphabets, and a dozen constructed languages. Every one you enable becomes a full input mode with its own layout, dictionary, and settings, and you move between them without leaving the keyboard.
+WM Keyboard's language catalogue holds 867 entries. Alongside the languages you'd expect are InScript variants, minority Cyrillic alphabets, and a dozen constructed languages. Every one you enable becomes a full input mode with its own layout, dictionary, and settings, and you move between them without leaving the keyboard.
 
 
 
@@ -138,11 +138,21 @@ Neither script has capitals, so Shift opens a second set of keys instead. On bot
 
 ## What ships
 
-WM Keyboard ships 1,600 layouts in total, in three groups. On a television every one of them is drawn as an even grid for the remote — see [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV).
+WM Keyboard ships 1,708 layouts in total, in three groups. On a television every one of them is drawn as an even grid for the remote — see [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV).
 
 22 are built into the app: QWERTY, AZERTY, Dvorak, Colemak, Workman, Halmak, Avro, Khipro, Probhat, Jatiya, dedicated layouts for French, German, Spanish, Korean, Russian, Arabic, Greek, Hebrew, and Hindi, and Hindi phonetic. Two more boards put more than one letter on a key: T9 and Compact QWERTY. See [Ambiguous layouts](/wasi-master/wmkeyboard/wiki/T9-&-Compact-QWERTY) for how those two work. T9 also ships as a layout file for 315 more languages.
 
-715 more are bundled as individual layout files, one per language or variant that isn't among those 21. English has QWERTZ among them, the German grid with Y and Z swapped, for anyone whose hands learned German keyboards but who types in English.
+824 more are bundled as individual layout files, one per language or variant that isn't among those 21. English has QWERTZ among them, the German grid with Y and Z swapped, for anyone whose hands learned German keyboards but who types in English.
+
+Those files include every layout HeliBoard, FlorisBoard and FUTO Keyboard ship that had no match here, so moving over from one of them doesn't mean learning a new grid. Some highlights:
+
+- **Hebrew SI-1452**, the 2018 Israeli standard. ץ and ן move to the top left, ת takes ן's old place, and the bottom row ends at צ. The niqqud are on long-press of the keys the standard puts them on.
+- **Russian Student, ЯЖЕРТЫ and ЯВЕРТЫ**, the phonetic grids, plus Bulgarian Dvorak.
+- **German, Spanish and Swedish Dvorak**, Bone, Colemak-DH (ANSI), ClearFlow and KASROZ. The last two use tall shift, delete and space keys that cover two rows.
+- **Korean phonetic and Danmoeum**, Lulua for Arabic, Akkhor and Unijoy for Bangla, and alphabet-order boards for Kannada, Marathi, Gurmukhi, Gujarati, Malayalam and Tamil.
+- **"Letters row" and "letters on keys" versions** for languages whose usual grid here keeps some letters behind a long-press: Bashkir, Kazakh, Tatar, Chuvash, Yakut, Tajik, Northern and Inari Sami, Esperanto, Ewe, Hausa, Hungarian, Lithuanian, Croatian, Romanian and more. The original layout is still there. The new one sits next to it.
+
+22 languages came with them, mostly minority languages of Russia and the Nordic countries that these keyboards type and WM Keyboard didn't: Kaitag, Abaza, Aghul, Rutul, Tabasaran, Tsakhur, Forest and Tundra Enets, Nganasan, Nenets, Ingrian, Karelian, Ludian, Votic, Lakota, Pite, Ume, Southern and Lule Sami, and Latin-script Kazakh, Kashmiri and Tamazight.
 
 The remaining 862 are key grids converted from the [Keyman keyboards repository](https://github.com/keymanapp/keyboards), which is where most of the long tail comes from. They're what takes the language count past 800. See [Keyman layouts](/wasi-master/wmkeyboard/wiki/Keyman-layouts) for what they are and what they can and can't do yet.
 
@@ -192,6 +202,6 @@ All 352 registered languages. Filter by name, id or script;
 click a heading to sort.
 
  [l.id, l.name, l.english, l.script])}
-	placeholder="Filter 845 languages…"
+	placeholder="Filter 867 languages…"
 	caption="Generated from the app's language registry."
 />
