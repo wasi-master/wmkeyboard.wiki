@@ -46,7 +46,7 @@ The blacklist never touches the word itself as text. Typing it, editing it, and 
 <details>
 <summary><b>Note</b></summary>
 
-"Block offensive words," a separate toggle under **Typing / Automatic corrections / Block offensive words**, uses this exact same filtering mechanism. It runs against a bundled list of profanity and slurs instead of words you typed in yourself. It's on by default, but it only shows up in the Typing screen while autocorrect is turned on, even though (like the blacklist) it also affects plain suggestions. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) for the rest of the automatic-corrections settings.
+"Block offensive words," a separate toggle under **Typing / Automatic corrections / Block offensive words**, uses this exact same filtering mechanism. It runs against a bundled list of profanity and slurs instead of words you typed in yourself. Each of your languages has its own list, and one language's list doesn't hide a plain word of another: English's list flags `wel`, `nog` and `ging`, which are everyday Dutch, so they stay on the strip when Dutch is in your mix. A word flagged by a language whose list the keyboard can't check against, or one no language of your mix knows, stays hidden. A word you added to your personal dictionary by hand is never hidden by this filter. It's on by default, but it only shows up in the Typing screen while autocorrect is turned on, even though (like the blacklist) it also affects plain suggestions. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) for the rest of the automatic-corrections settings.
 
 </details>
 
