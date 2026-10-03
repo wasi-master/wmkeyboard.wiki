@@ -84,7 +84,9 @@ unless you allow it, and when High contrast keys is on. See
 [Online photos and rotation](/wasi-master/wmkeyboard/wiki/Online-photos-and-rotation).
 
 Everything else in the toolbox is offline by design: OCR (apart from the
-one-time download of a language's Tesseract data, below), QR/barcode
+one-time download of a language's Tesseract data, below, and the **Online
+model** engine, which sends each scanned photo to the OpenAI-compatible
+service you name and is off unless you choose it), QR/barcode
 scanning, document scanning, the calculator, unit converter, symbols picker,
 password generator, QR code generation, grammar and spell-check, the camera
 tool (apart from searching with a photo on the Web setting, above), and every calendar/alt-calendar/qibla/moon-phase/solar-time feature.
