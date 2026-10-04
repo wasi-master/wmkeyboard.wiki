@@ -41,7 +41,7 @@ Below that, the rest of the screen is the 107 replaceable slots, in four groups,
 | Section | Covers | Slots |
 |---|---|---|
 | Tools | Every toolbar tool's own icon | 72 |
-| Keys | Shift, Shift (on), Caps lock, backspace, forward delete, switch language, switch keyboard, emoji key, the plain Enter, and Enter in each of its six action wordings (search, send, go, next, previous, done) | 15 |
+| Keys | Shift, Shift (on), Caps lock, backspace, forward delete, switch language, switch keyboard, emoji key, the four keys of the [arrow keys row](/wasi-master/wmkeyboard/wiki/Layout-&-size#arrow-keys-row), the plain Enter, and Enter in each of its six action wordings (search, send, go, next, previous, done) | 19 |
 | Toolbar | Toolbox, back-to-keys, show-tools, emoji shortcut, close search, incognito badge, power saving badge | 7 |
 | Emoji tabs | Search, recent, most used, and one per emoji category | 13 |
 
