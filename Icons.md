@@ -36,7 +36,7 @@ Unlike deleting a pack, Reset all icons runs immediately with no confirmation di
 
 ### The slot list
 
-Below that, the rest of the screen is the 107 replaceable slots, in four groups, each its own section:
+Below that, the rest of the screen is the 111 replaceable slots, in four groups. Each group is a fold like the ones on the Tools screen: closed until you press its heading, naming what it holds while closed, and the screen remembers which ones you opened.
 
 | Section | Covers | Slots |
 |---|---|---|

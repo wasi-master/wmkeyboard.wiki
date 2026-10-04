@@ -5,7 +5,7 @@ Every glyph the keyboard draws around your keys (toolbar tools, the Shift and En
 
 ## What you can replace
 
-There are 107 replaceable slots, split into four groups:
+There are 111 replaceable slots, split into four groups:
 
 | Group | Covers | Count |
 |---|---|---|
