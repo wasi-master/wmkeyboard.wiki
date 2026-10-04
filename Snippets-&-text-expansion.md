@@ -11,7 +11,9 @@ Each snippet shows as a card in a two-column grid: its label in bold on top, the
 
 If you've made any [folders](#folders), the panel opens on them instead: folder tiles first, then whatever you've filed in no folder at all, in the same grid. Tap a folder to go inside it, and the header takes the folder's name while you're there. Back (the header arrow, the system Back gesture, or Esc on a hardware keyboard) climbs out of the folder before it closes the panel. Press and hold a folder tile to switch its automatic expansion on or off without leaving the app. With no folders anywhere the panel is exactly the flat grid it always was.
 
-The panel re-reads the snippet file every time you open it. Settings and the keyboard share that file, so an edit you make in Settings shows up the next time you switch to this panel, not while it's already open. Unlike [Clipboard](/wasi-master/wmkeyboard/wiki/Clipboard-manager), there's no search inside the panel, so keep labels short and distinct if your list grows.
+The panel re-reads the snippet file every time you open it. Settings and the keyboard share that file, so an edit you make in Settings shows up the next time you switch to this panel, not while it's already open.
+
+The magnifier in the panel's header opens a **search**. The keys come back under the collapsed panel, and as you type the grid narrows to the snippets whose label, text or trigger contains what you typed, from every folder at once. The × in the search, or Back, closes it and brings the full list and the folders back. **Panel columns** under [Options](#options) sets how many tiles sit side by side, two unless you change it.
 
 ## Auto-expanding as you type
 
@@ -25,7 +27,7 @@ The punctuation form is the convention almost every [Espanso](/wasi-master/wmkey
 
 Both work the same way under the hood, and it's worth knowing because it explains the one rule below. The keyboard's word buffer only ever holds letters, digits and apostrophes, so by the time you finish typing `:shrug` the colon has already gone into the field, and by the time you finish `gr db` so has "gr ". Only the last word is in the buffer. So the keyboard looks that word up, and only when it could finish some trigger does it read the short run of characters in front of it to check the rest. A snippet list with no trigger of this kind in it costs nothing at all.
 
-The rule that follows: **a trigger has to end in a word.** One made entirely of punctuation (`->`) can't be watched for, and neither can one ending in it (`x:` or `gr db:`), because there'd be nothing to look up. Punctuation in the middle is fine, so `a-b` and `:a.b` both work.
+A trigger can also **end in a symbol**: `js:`, `->`, `gr db:`. Those fire the moment the symbol is typed, with no space or Enter after it, because the symbol itself is the cue: the keyboard checks whether a trigger ends in that symbol at all, and only then reads the short run in front of it off the field to confirm the rest. `js:` typed as `JS:` still matches, and a trigger that starts with a letter needs a word boundary in front of it, as every trigger does, so `xjs:` leaves `js:` alone. Punctuation in the middle is fine too, so `a-b` and `:a.b` both work. The one shape that can't be watched for is a trigger ending in a space.
 
 Two smaller ones:
 
@@ -110,6 +112,8 @@ What happens when the trigger fires is up to you, in **Settings → Text expansi
 - **Insert first** puts the default in straight away, the way a one-expansion snippet always has, and offers the rest as chips. Pressing one swaps what was just inserted for it, and you can keep swapping. Backspace still takes the whole thing back to the trigger you typed.
 
 Any one snippet can overrule that. Once it has more than one expansion, its editor grows a row of its own with the same two choices plus **App setting**, which is what it starts on.
+
+Each expansion is a row of its own in the editor, under **Expansions**. Press the row, or its pencil, to open the text for editing; the arrows move it up and down the list, where the top one is the default, and the bin removes it (a snippet keeps at least one). **Add expansion** opens a fresh row.
 
 The bar scrolls sideways when there are more chips than fit. Nothing is hidden behind a "more" button, because reaching for one would mean leaving the bar and losing the text you were in the middle of.
 
@@ -221,6 +225,8 @@ The tool page carries only what belongs to the button:
 - **Icon colour**: only shown if [colorful tool icons](/wasi-master/wmkeyboard/wiki/The-toolbar) is turned on globally. Overrides just this tool's icon color.
 - **Keyword shortcut**: the words that make the [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips) suggestion offer to open this panel. "Snippet" and "snippets" out of the box, editable or clearable here. This only controls opening the panel, and it's unrelated to a snippet's own trigger word (above).
 
+Back on the Text expansion screen, under **Behaviour**, **Panel columns** (1 to 4, default 2) sets how many snippet tiles the keyboard's panel draws side by side. Folders use the same grid.
+
 Beyond that, there's nothing global to configure about expansion. There's no on/off switch separate from the tool. How matching works is set per snippet instead, on the editor screen: word or pattern, how far back a pattern may reach, and whether it expands on its own or asks first. The nearest thing to a group switch is a [folder](#folders), which arms and disarms everything filed in it together. Having no pattern snippets at all is what keeps the matching machinery out of the typing path entirely.
 
 ## Snippet packs and backups
@@ -243,6 +249,6 @@ That's a different mechanism from the whole-app [config backup](/wasi-master/wmk
 - Every expansion of a pattern snippet sees the same captures, so `$1` means the same thing in the second one as in the first.
 - Tapping a **pattern** snippet in the panel inserts its text with the captures left blank and puts the cursor in the first gap, since a tap has no words to capture. `Hello, $1! Nice to meet you.` goes in as "Hello, ! Nice to meet you." with the cursor after "Hello, ". A plain snippet is unaffected: a `$1` in its text is a dollar sign and a one.
 - Capture text is spliced in exactly as you typed it. A template variable that lands inside a capture stays literal rather than expanding. Type "note remember `{clip}`" into a `^note (.+)$` pattern and the token goes in as written, so text in the field you're typing into can never pull your clipboard in behind you.
-- Put `{cursor}` in a snippet's text where you want to keep typing after it goes in. `Dear {cursor},` with the trigger `dear` inserts "Dear ," and leaves the cursor before the comma, ready for the name. The space you pressed to expand the trigger is used up by the expansion rather than typed, so it doesn't land in front of the name. With `{cursor}` at the very end, or with no `{cursor}` at all, the cursor ends up after the snippet and the space goes in as usual.
+- Put `{cursor}` in a snippet's text where you want to keep typing after it goes in. `Dear {cursor},` with the trigger `dear` inserts "Dear ," and leaves the cursor before the comma, ready for the name. The space you pressed to expand the trigger is used up by the expansion rather than typed, so it doesn't land in front of the name. With `{cursor}` at the very end, or with no `{cursor}` at all, the cursor ends up after the snippet and the space goes in as usual. Some editors, mostly code editors and a few note apps, ignore where the keyboard asks the cursor to go and leave it at the end of the inserted text; the keyboard checks for that and moves the cursor back to the marker itself.
 - Word triggers work in every field except password fields, including a browser's address bar, which asks the keyboard for no suggestions. There the trigger is read back from the box when you press space or Enter, and it replaces the browser's own inline completion. Patterns are stricter: they stay out of fields that ask for no suggestions, and out of every field when you've turned suggestions off entirely.
 - Swiping a word with gesture typing, or tapping one from the suggestion strip, doesn't fire a pattern. The next word you type by hand does.
