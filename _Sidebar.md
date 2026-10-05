@@ -30,6 +30,7 @@
   * [Bangla](/wasi-master/wmkeyboard/wiki/Bangla)
   * [Hindi](/wasi-master/wmkeyboard/wiki/Hindi)
   * [Urdu](/wasi-master/wmkeyboard/wiki/Urdu)
+  * [Vietnamese](/wasi-master/wmkeyboard/wiki/Vietnamese)
   * [Chinese, Japanese & Korean](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean)
   * [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries)
   * [Music, braille & Morse](/wasi-master/wmkeyboard/wiki/Music,-braille-&-Morse)
