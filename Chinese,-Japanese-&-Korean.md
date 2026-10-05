@@ -50,10 +50,22 @@ Three conventions borrowed from Sogou and Google Pinyin:
 - **The vowels `a`, `e` and `o` are both a syllable and an abbreviation.** `aq` finds 安全. Typed on their own, the exact reading leads: `a` offers 啊 before 爱 and 安.
 - **A phrase beats a stitch.** Where the dictionary has the word (我们, 中国), it comes first; single characters strung together to cover the same letters rank below it. So the strip leads with what the abbreviation was for, and the ranking the issue asks for falls out of that: an exact reading first, then a partly spelled one, then pure initials.
 
+### Everyday pairings
+
+A lot of Chinese isn't dictionary words. 我的 and 我不 are two single characters that happen to turn up together constantly, and no Chinese-English dictionary lists either as an entry — so for a while `wdmm` answered 味道妈妈 and the 我的妈妈 you meant appeared nowhere at all.
+
+From three abbreviated letters up, and only where no single entry already covers everything you typed, the strip now carries a few **stitched readings** behind the dictionary's own answer: whole-buffer ways of reading what you typed as a sequence of separate words. `wdmm` offers 我的妈妈, `wbxhni` offers 我不喜欢你, `wsyg` offers 我是一个. They sit behind the phrase, not in front of it, because the keyboard has no corpus to tell it which of the two you meant — and one tap settles that for good: a picked reading is learned whole, and leads next time.
+
+Learning now steers the search as well as the finished list. The characters you keep choosing for a reading are the ones paths get built out of, so the longer you type the more the stitched readings come out in your own words rather than the dictionary's. Short abbreviations are deliberately left alone: `bj` means 北京 and `zg` means 中国, and filling those strips with 不就 and 在个 would cost more than it gives.
+
+One honest limit. Between two characters the shipped CC-CEDICT pack rates almost identically — 和 at 970 against 好 at 941 — the keyboard has nothing to go on, so `hd` leads with 回答 and a two-letter abbreviation can't reach 好的 the way a desktop IME with a corpus bigram model does. Fixing that is a data problem, not a ranking one: the decoder already takes a word n-gram model, and the day a pack ships one these orderings come right.
+
 Two things follow from abbreviations being real units:
 
 - **Candidates appear from the first key.** `n` alone offers 你, 那, 能 and so on, and `nih` already leads with 你好, so a whole word is often on the strip before its second syllable is finished.
 - **A half-typed trailing syllable is guessed, not ignored.** With `nihaoz` on the strip, the top candidate covers all six letters (你好在, say), where before it would have covered 你好 and left the `z`. Keep typing and the guess resolves; tap 你好 and only those five letters commit, the `z` stays.
+
+### The rest of it
 
 Jianpin is a matching rule, not a second dictionary. Its index is the ~410-syllable inventory grouped by first letter, so a run of initials costs a handful of binary searches per syllable rather than a scan. It has no effect under a Double Pinyin scheme, where a syllable is always exactly two keys, and it's independent of Fuzzy Pinyin: a syllable typed in full can still be matched fuzzily, an abbreviated one is expanded, and the two combine. Picks are learned under the reading the abbreviation resolved to, so choosing 我们 for `wm` also promotes it for `women`.
 
@@ -84,7 +96,7 @@ Japanese ships three layouts, all feeding the same composer:
 
 
 
-The Flick pad is an ordinary layout, so you can change it in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor). Each key's sheet has a field for every flick direction, and the editor's preview draws a key's flicks around its edges, so you can see and move every kana on the pad. Any key of a Japanese layout can also be told to **become 小゛゜ after a kana**: while the last kana you typed has a small, ゛ or ゜ form, that key shows 小゛゜ and changes it, and once the word is done it goes back to its own job. Give that job to the globe or emoji key and the separate 小゛゜ key can go, which is how phone kana pads save the space.
+The Flick pad is an ordinary layout, so you can change it in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor). Each key's sheet has a field for every flick direction, and the editor's preview draws a key's flicks around its edges, so you can see and move every kana on the pad. Any key of a Japanese layout can also be told to **become 小゛゜ after a kana**: while the last kana you typed has a small, ゛ or ゜ form, that key shows 小゛゜ and changes it, and once the word is done it goes back to its own job. Give that job to the globe or emoji key and the separate 小゛゜ key can go, which is how phone kana pads save the space. Either key cycles katakana as readily as hiragana, so a pad built on アイウエオ keys reaches ェ from エ and バ or パ from ハ.
 
 All three read the same kana or romaji into `JapaneseComposer`, which converts kana readings to kanji/word candidates using a Mozc-derived dictionary. If nothing in the dictionary matches (or before you've downloaded the pack at all), the reading still commits as plain hiragana, katakana, or half-width katakana, so every Japanese layout works as a bare kana keyboard with zero setup.
 
@@ -109,6 +121,12 @@ Whenever a conversion composer has a non-empty buffer, the usual word-suggestion
 Tapping a candidate (in the strip or the grid) resolves by its position in the ranked list, not by its text, because the same word can legitimately appear twice at different reading lengths (a Japanese reading might list 行 for both い and いき). Only the part of your typed buffer that the candidate covers gets deleted. The rest re-converts. Space is the fast path: it commits the top-ranked candidate for the leading syllables and moves on, so repeated space presses walk a whole sentence through without ever opening the strip. No path here adds a trailing space, since Chinese and Japanese don't put spaces between words. Enter converts nothing: it confirms the reading exactly as typed and does nothing else, so no line break and no send. In Japanese that is the hiragana you see, which is how you keep a word in kana; in Chinese it is the letters you pressed, so with Double Pinyin on, `nihc` goes in as `nihc` and not as the `nihao` the composing line spells out. That makes Enter the quick way to drop a Latin word into a sentence without switching keyboards. Any other commit (punctuation, moving the cursor, switching layout, or leaving the field) instead flushes the whole buffer by repeatedly taking the top candidate until nothing's left, so you're never stuck holding an unconverted reading.
 
 If a reading has no dictionary match at all, it always falls back to committing what you typed as-is (raw pinyin letters, kana, or a stroke code) rather than trapping you in an empty buffer.
+
+### The keyboard's own boxes
+
+The same thing happens in the keyboard's own text fields — the dictionary tool's search, the clipboard and emoji filters, the AI prompt, Find and replace, a plugin's box. They compose and convert exactly as the app's field does: romaji turns into kana as you type it, the 小゛゜ key cycles the last kana, the candidates appear in the strip above the keys, and a tap commits the part of the reading it covers and leaves the rest composing. Nothing reaches the app behind the panel, and a pick there is learned the same way a pick anywhere else is.
+
+These boxes used to take the keys straight: `ka` stayed `ka`, there was no way to add a dakuten, and no kanji was ever offered — so a Japanese user could not search the dictionary tool for anything.
 
 The candidate bar is not the ordinary suggestion strip wearing a different coat, and it isn't switched off by the things that switch that strip off. Turning **Suggestions** off, or typing into a field that asks for a silent strip (search and filter boxes, address bars, email fields, password boxes), leaves the candidates exactly where they are. For a conversion method the candidate list *is* the input method, so hiding it wouldn't quiet a guess, it would stop you typing the language at all. Password boxes convert too, and what they don't do is remember the pick afterwards, which is the same rule the rest of the keyboard's learning follows.
 

@@ -27,9 +27,10 @@ lands somewhere. A red one is a link the app refuses or opens nothing
 for. For a settings link, the next line says which version of the app it
 needs, or that no release has it yet.
 
-4. Press **Copy**, or open **Other spellings** for the `intent://`, `adb`,
-Markdown and HTML forms. On an Android phone with WM Keyboard installed,
-**Open in app** follows the link right away.
+4. Press **Copy**. The **Web address (https)** spelling sits right under the
+link, for the many places that refuse a custom scheme; **Other spellings**
+opens the `intent://`, `adb`, Markdown and HTML forms. On an Android phone
+with WM Keyboard installed, **Open in app** follows the link right away.
 
 The builder checks a link against the same rules the app applies. The screen
 list is the app's own route allowlist, the setting search runs over the same
