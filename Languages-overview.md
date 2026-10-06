@@ -1,5 +1,5 @@
 
-WM Keyboard's language catalogue holds 867 entries. Alongside the languages you'd expect are InScript variants, minority Cyrillic alphabets, and a dozen constructed languages. Every one you enable becomes a full input mode with its own layout, dictionary, and settings, and you move between them without leaving the keyboard.
+WM Keyboard's language catalogue holds 826 entries. Alongside the languages you'd expect are InScript variants, minority Cyrillic alphabets, and a dozen constructed languages. Every one you enable becomes a full input mode with its own layout, dictionary, and settings, and you move between them without leaving the keyboard.
 
 
 
@@ -203,6 +203,6 @@ All 352 registered languages. Filter by name, id or script;
 click a heading to sort.
 
  [l.id, l.name, l.english, l.script])}
-	placeholder="Filter 867 languages…"
+	placeholder="Filter 826 languages…"
 	caption="Generated from the app's language registry."
 />
