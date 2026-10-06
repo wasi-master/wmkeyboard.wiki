@@ -153,6 +153,10 @@ In **Alt + number** mode the strip is the one surface that wears its badges all 
 
 The numbers count **slots, left to right**, not the engine's ranking. That matters if you use **Typing / Suggestions / Best suggestion in the middle**, which draws the runner-up first: the strip still reads 1, 2, 3 across, and Alt+1 commits the leftmost word you can see rather than the one the engine ranked first.
 
+### Chinese and Japanese candidates
+
+Typing Chinese or Japanese, the candidate strip comes up on its own while a reading is waiting to convert, with the on-screen keys still hidden, and the keys work it the way a desktop input method does. The arrow keys move a highlight along the candidates, Space or Enter types the highlighted one, and once one is highlighted 1 to 9 pick by position and Esc goes back to the reading. To have the space bar step through the candidates rather than type the first one, turn on **Space steps through candidates** for that language. See [picking with space, the arrows and Enter](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean#picking-with-space-the-arrows-and-enter).
+
 ## Options
 
 **Typing / Physical keyboard**
