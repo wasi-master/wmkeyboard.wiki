@@ -90,6 +90,12 @@ When you open a setting, its icon and name move up into the heading of the scree
 
 It's on by default, and a phone that runs the settings smoothly has no reason to turn it off. **Reduce motion** already turns these transitions off, so with that on this switch changes nothing. The keyboard itself isn't affected either way.
 
+## Keyboard test button
+
+**Accessibility / Settings app / Keyboard test button**
+
+Every settings screen has a small keyboard button in its bottom corner, above the screen's own button if it has one. It opens a text field with the real keyboard under it, so you can try a change without leaving the screen. If the button gets in your way, turn off **Keyboard test button** and it's gone from every screen. See [Trying a change](/wasi-master/wmkeyboard/wiki/Settings-AZ#trying-a-change) for how the field behaves.
+
 ## Touch accommodations
 
 **Accessibility / Touch**

@@ -90,9 +90,10 @@ On either tablet size the letter rows gain a column on each side. That fills the
 - Tab and \\ flank the top letter row;
 - Caps and Enter flank the home row, so Enter is under your right little finger rather than at the bottom corner;
 - the number row gains a ` and takes over Backspace, which frees the shift row's right end for a second Shift;
-- the comma moves up beside the letters, and a real emoji key appears next to ?123.
+- the comma moves up beside the letters, and a real emoji key appears next to ?123;
+- ← and → join the bottom row.
 
-A large tablet gets three more. ← and → sit next to the spacebar, a second ?123 lands at the right end so you don't have to reach back across ten inches for it, and the period joins the comma up on the letter rows. A small tablet keeps the period on the bottom row, because a 7-inch tablet is still held and still thumb-typed.
+A large tablet goes further. The arrows sit right next to the spacebar, a second ?123 lands at the right end so you don't have to reach back across ten inches for it, and the period joins the comma up on the letter rows. A small tablet keeps the period on the bottom row beside the spacebar, with the arrows after it, because a 7-inch tablet is still held and still thumb-typed.
 
 Two settings also start from different defaults on a tablet, and only until you touch them:
 

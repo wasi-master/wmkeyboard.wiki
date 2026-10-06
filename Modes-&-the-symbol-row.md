@@ -12,11 +12,13 @@ Tapping ?123 steps through the symbol pages. ABC always jumps straight back to l
 - **Symbols 2 → Symbols.** The same corner now reads ?123 again and goes back one page. There's no page 3, so it just bounces between the two.
 - **Letters key wins from anywhere**, including from the Fn layer. Pressing ABC while Fn is active leaves Fn entirely and drops any Fn lock, rather than returning to whatever Fn was layered over.
 
-Pressing ?123 to leave letters also drops any in-progress handwriting ink on the writing surface, since letters is the only layer that hosts it. The keyboard's height doesn't jump when you cycle: its row count is fixed to the tallest reachable grid (letters, symbols, symbols-2, Fn and the field's own keypad), so shorter pages pad rather than resize.
+Pressing ?123 to leave letters also drops any in-progress handwriting ink on the writing surface, since letters is the only layer that hosts it. The keyboard's height doesn't jump when you cycle: its row count is fixed to the tallest reachable grid (letters, symbols, symbols-2, Fn and the field's own keypad), so a shorter page grows its keys to fill the same height rather than resizing the keyboard. The bottom row (space, enter) keeps its height on every page, so it stays under your thumb; the rows above it share the extra room, the way Gboard's symbol pages do. A layout that sets its own row heights keeps them and pads at the top instead.
 
 **Key press / Press and hold shortcuts / Press and hold ?123 for the number pad**
 
-**Press and hold ?123 for the number pad** turns a long press on ?123 into a shortcut straight to the number pad panel, skipping the symbol pages. It's on by default. A quick tap always cycles the layers as described above, whatever this setting says; only the long press changes.
+**Press and hold ?123 for the number pad** turns a long press on ?123 into a shortcut straight to the number pad panel, skipping the symbol pages. It's on by default. A quick tap always cycles the layers as described above, whatever this setting says; only the long press changes. If your layout gives ?123 press-and-hold characters of its own, an imported one for example, the hold opens those instead, and the number pad is an entry in that popup.
+
+For a key you can see, turn on **1234 key on the symbol pages** under **Layout & size / Bottom row keys**. It puts a 1234 key after ABC on both symbol pages that opens the same number pad. It's off by default.
 
 ### Coming back automatically
 
