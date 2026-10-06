@@ -45,7 +45,7 @@ Tapping the row itself (not a button) opens the visual editor.
 - On a layout under **Your layouts**, the button is always Delete: `Delete <name>?`, which reads "The app deletes this layout. If the layout is on under Languages, the app turns it off and the keyboard goes back to QWERTY."
 - On a **Built in** row, editing a shipped layout doesn't fork a new one, since your changes are stored as an override under that same built-in id. So the button only appears once there's an override to drop, and it reads Reset instead of Delete: `Reset <name>?`, which reads "The app discards your changes to this built-in layout. The original grid comes back. Nothing else changes." An untouched built-in row has no button here at all.
 
-WM Keyboard ships **1,710 layouts** in total: 22 compiled built-ins and 1,688 JSON asset layouts, 862 of which are [converted Keyman keyboards](/wasi-master/wmkeyboard/wiki/Keyman-layouts) covering the long tail of languages and scripts. The built-ins are QWERTY plus its English alternates like Dvorak and Colemak, Avro/Khipro/Probhat/Jatiya for Bangla, and one-off grids for languages like French, Korean, Russian, Arabic, Greek, Hebrew and Hindi. Only a handful show up here at once, so see [Options](#options) for which ones a fresh install enables.
+WM Keyboard ships **1,714 layouts** in total: 22 compiled built-ins and 1,692 JSON asset layouts, 862 of which are [converted Keyman keyboards](/wasi-master/wmkeyboard/wiki/Keyman-layouts) covering the long tail of languages and scripts. The built-ins are QWERTY plus its English alternates like Dvorak and Colemak, Avro/Khipro/Probhat/Jatiya for Bangla, and one-off grids for languages like French, Korean, Russian, Arabic, Greek, Hebrew and Hindi. Only a handful show up here at once, so see [Options](#options) for which ones a fresh install enables.
 
 ## Editing a layout
 
@@ -101,7 +101,7 @@ A closing caption sits under the whole screen, and which one you get depends on 
 
 Tapping a key opens a bottom sheet headed "Row *N*, key *M*", with, in order:
 
-- **Label**: what's drawn on the key. On shift and caps lock keys a label other than `⇧` or `⇪` is drawn in place of the arrow, tinted while shift is on; blank keeps the arrow.
+- **Label**: what's drawn on the key. On shift and caps lock keys a label other than `⇧` or `⇪` is drawn in place of the arrow, tinted while shift is on; blank keeps the arrow. On an action key a blank label draws the action's icon: Tab and the arrow keys their own glyphs, an "Open a layout" key a keyboard with a switch arrow, a layer key a stack of layers, a broadcast key a bolt, and any other key press a row of keys. Escape keeps the word `esc`.
 - **Output**: blank by default, meaning the key types its label.
 - **Shift label**: blank by default, meaning shift types the label's uppercase.
 - For keys whose action is "Types text": **Flick directions**. A key with none shows an **Add flick directions** row; once opened, or on a key that already has flicks, four fields follow, **Flick left**, **Flick up**, **Flick right** and **Flick down**, each **default blank** (no flick that way). A blank field removes that direction from the key. The grid preview draws every flick's character at the matching edge of its key. Stored as `flick`.

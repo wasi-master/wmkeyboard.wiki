@@ -1,5 +1,5 @@
 
-A layout is the key grid itself: which key sits where, what it types, what its long-press alternates are. WM Keyboard ships 1,710 of them, and every one is editable: rearrange a few keys, add a Ctrl key for a terminal app, or build a language layout from scratch, then share the result as a file.
+A layout is the key grid itself: which key sits where, what it types, what its long-press alternates are. WM Keyboard ships 1,714 of them, and every one is editable: rearrange a few keys, add a Ctrl key for a terminal app, or build a language layout from scratch, then share the result as a file.
 
 
 
@@ -25,7 +25,7 @@ Tap any key to open its edit sheet:
 
 
 
-- **Label**: what's drawn on the key. On Shift and caps lock, a label replaces the arrow: write `A`, `ABC` or a word and the key shows that instead, lit in the accent colour while shift is on. Leave it blank, or write `⇧` or `⇪`, and the key keeps the arrow your icon pack draws.
+- **Label**: what's drawn on the key. On Shift and caps lock, a label replaces the arrow: write `A`, `ABC` or a word and the key shows that instead, lit in the accent colour while shift is on. Leave it blank, or write `⇧` or `⇪`, and the key keeps the arrow your icon pack draws. Any other action key left blank draws its action's icon, the same one the grid preview and the press and hold popup show.
 - **Output**: what it actually types; leave it blank and it types the label.
 - **Shift label**: leave it blank and Shift just uppercases the label.
 - **Flick directions**: what a short flick left, up, right or down types instead of the tap, the way the [Japanese Flick](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean#japanese-input) pad reaches い, う, え and お from あ. A key with no flicks shows an "Add flick directions" row; tap it, or open a key that already has some, and four fields appear, one per direction. Leave a field blank for no flick that way. The grid preview draws each flick's character at the edge of the key it is flicked towards, so you can see the whole pad at a glance. Under each direction that types something is a **with Shift** field: what that flick types while Shift is on, the way the shift label works for the tap. Leave it blank and Shift makes the flick a capital letter, as it does for the label. A kana pad with a Shift key can so put katakana on its hiragana keys: あ with Shift types ア, and its left flick い types イ. The flick cross shows the shifted kana while Shift is on.
@@ -246,7 +246,7 @@ Addon-installed layouts don't show up in the "Your layouts" group on the Key lay
 
 **Layout & size / Key layouts**
 
-This screen has two sections plus two import rows between them. **Your layouts** starts with **Start a new layout** and then lists every layout you've made or edited yourself, on or off. Both Duplicate and Import leave their result switched off, and hiding it would mean the thing you just made disappearing. **Built in** lists the shipped layouts you've enabled (1,710 ship in total: 22 compiled built-ins, including QWERTY's English alternates like Dvorak and Colemak, plus 1,688 JSON assets covering the long tail of languages and scripts, including regional Latin standards like BÉPO and 862 converted Keyman keyboards). That's the one filtered group, so enable a layout for a language first under [Languages → Switching](/wasi-master/wmkeyboard/wiki/Switching-languages) and it shows up here to edit.
+This screen has two sections plus two import rows between them. **Your layouts** starts with **Start a new layout** and then lists every layout you've made or edited yourself, on or off. Both Duplicate and Import leave their result switched off, and hiding it would mean the thing you just made disappearing. **Built in** lists the shipped layouts you've enabled (1,714 ship in total: 22 compiled built-ins, including QWERTY's English alternates like Dvorak and Colemak, plus 1,692 JSON assets covering the long tail of languages and scripts, including regional Latin standards like BÉPO and 862 converted Keyman keyboards). That's the one filtered group, so enable a layout for a language first under [Languages → Switching](/wasi-master/wmkeyboard/wiki/Switching-languages) and it shows up here to edit.
 
 There's no default value to quote for "which layouts exist": a fresh install starts with no custom layouts of your own. The active layout defaults to QWERTY, and the initial enabled set is seeded from your phone's own language list plus QWERTY. See [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview#what-ships) for how that seeding works.
 
