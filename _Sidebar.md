@@ -149,6 +149,7 @@
   * [Calendar](/wasi-master/wmkeyboard/wiki/Calendar)
   * [KDE Connect](/wasi-master/wmkeyboard/wiki/KDE-Connect)
   * [App launcher](/wasi-master/wmkeyboard/wiki/App-launcher)
+  * [Find & replace](/wasi-master/wmkeyboard/wiki/Find-&-replace)
   * [Learn from text](/wasi-master/wmkeyboard/wiki/Learn-from-text)
   * [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary)
   * [Resize the keyboard](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)
