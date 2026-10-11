@@ -160,7 +160,7 @@ A separate, unrelated toggle, **Remember language per app** (under Per-app langu
 
 ## Switching mid-word onto a phonetic layout
 
-**Languages / Switching language / Carry the word over**
+**Languages & layouts / Switching language / Carry the word over**
 
 Phonetic layouts spell their script with roman letters: Avro and Khipro write Bengali, Hindi phonetic writes Devanagari, and Urdu phonetic and the [other phonetic layouts](/wasi-master/wmkeyboard/wiki/Phonetic-typing-in-more-languages) write theirs. Which means the letters you type on your Latin keyboard are the very letters those layouts take, and noticing halfway through a word that you never switched no longer costs you the word. **Carry the word over** is on by default. Type `tu`, switch to Avro, and what you already typed becomes তু; the `mi` after it finishes তুমি. Without it the `tu` commits as Latin and only the `mi` is Bengali, so the whole word has to be typed again.
 

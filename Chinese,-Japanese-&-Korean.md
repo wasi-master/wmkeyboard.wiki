@@ -32,6 +32,8 @@ Pinyin, T9 Pinyin, and Zhuyin are all **prefix-commit**: type `nihao` and the st
 
 Zhuyin and T9 Pinyin don't need their own dictionary. They reuse the Pinyin pack and translate each segmented syllable to its pinyin spelling. Cangjie and Cangjie Quick share one radical-code table. Stroke and Jyutping (below) each have their own pack.
 
+**Picking syllables on T9 Pinyin.** Each key on the T9 pad stands for three or four letters, so the keys you press could spell several syllables, and the keyboard guesses which. The column down the left of the pad shows what the next syllable could be while you type. WXYZ GHI ABC MNO lists xiao, xian, zhao and zhan, then xia and zha, then xi, yi and zi: longest first, with the keyboard's own guess at the top. Tap one and that syllable is settled. The strip then offers only characters read that way, and the column moves on to the next syllable, so a phrase the strip keeps getting wrong (优点真遗恨 for 有点小遗憾) can be pinned down one syllable at a time. The text you are typing shows a `'` between syllables, so you can see how your keys were split. Delete takes back the last key you pressed, and once only settled syllables are left it unsettles the last one, back to its keys. While you aren't typing a reading, the column lists punctuation (，。？！、：； and more) to tap instead. The column is in the [layout editor's](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) action picker too, as "Pinyin syllable list", for a pad of your own.
+
 ### Cantonese: Jyutping
 
 Cantonese is a separate language entry (not a Chinese sub-option) with one layout: standard QWERTY plus a permanent digit row, so the tone numbers 1 to 6 are one tap away. It's a prefix-commit conversion scheme like Pinyin, with its own 163k-entry Jyutping→Hanzi dictionary.
@@ -114,7 +116,9 @@ Fuzzy Pinyin is off by default and lazy pronunciation is on, and they change ran
 
 ## Traditional characters and regional wording
 
-A single toggle switches candidate output from Simplified to Traditional Han, applied as each composer builds its candidate list (not as a find-and-replace afterward, which would break prefix-commit matching). Many Simplified characters have more than one Traditional form, and only the word tells which: 发 is 發 in 發展 but 髮 in 頭髮, 后 is 後 in 後來 but stays 后 in 皇后, 干 is 幹 in 幹部 but 乾 in 乾淨. The keyboard converts word by word with the [OpenCC](https://github.com/BYVoid/OpenCC) phrase and character tables (release 1.4.2, bundled, so it works offline), using OpenCC's own matching: the candidate is split into the longest phrases it contains, each phrase converts as a unit, and only a character that is in no phrase falls back to its most common form. A candidate the keyboard stitched from several words is split the same way, so 头发干净 comes out as 頭髮乾淨. The tables load the first time you turn the toggle on, so for a moment after that the candidates can still show in Simplified.
+A single toggle switches candidate output from Simplified to Traditional Han, applied as each composer builds its candidate list (not as a find-and-replace afterward, which would break prefix-commit matching). Many Simplified characters have more than one Traditional form, and only the word tells which: 发 is 發 in 發展 but 髮 in 頭髮, 后 is 後 in 後來 but stays 后 in 皇后, 干 is 幹 in 幹部 but 乾 in 乾淨. The keyboard converts word by word with the [OpenCC](https://github.com/BYVoid/OpenCC) phrase and character tables (release 1.4.2), using OpenCC's own matching: the candidate is split into the longest phrases it contains, each phrase converts as a unit, and only a character that is in no phrase falls back to its most common form. A candidate the keyboard stitched from several words is split the same way, so 头发干净 comes out as 頭髮乾淨.
+
+The character tables ship with the app. The phrase table is the **Traditional characters phrase table** pack, about 1 MB, which you download from the Chinese or Cantonese options page like the other tables below. It is one download: the row on either page is the same file. Without it, Traditional output still works, but one character at a time: each character takes its most common form, so 头发 comes out as 頭發. Conversion itself never goes online. The tables load the first time you turn the toggle on, so for a moment after that the candidates can still show in Simplified.
 
 With Traditional on, a second control appears: a region picker (Standard / Taiwan / Hong Kong). **Taiwan** follows OpenCC's `s2twp`: it swaps regional vocabulary, Taiwan's 計程車 instead of the mainland's 出租車 for "taxi," for instance, and then applies Taiwan's character preferences (為, 裡, 著). Vocabulary is matched inside a candidate too, so 出租车光盘 becomes 計程車光碟. **Hong Kong** follows OpenCC's `s2hk`: the standard wording with Hong Kong's character preferences (説, 衞, 温). The Hong Kong choices come straight from OpenCC's tables and have not been reviewed by a Hong Kong writer yet; a wrong one is worth reporting.
 
@@ -171,6 +175,12 @@ Whenever a conversion composer has a non-empty buffer, the usual word-suggestion
 Tapping a candidate (in the strip or the grid) resolves by its position in the ranked list, not by its text, because the same word can legitimately appear twice at different reading lengths (a Japanese reading might list 行 for both い and いき). Only the part of your typed buffer that the candidate covers gets deleted. The rest re-converts. Space is the fast path: it commits the top-ranked candidate for the leading syllables and moves on, so repeated space presses walk a whole sentence through without ever opening the strip. No path here adds a trailing space, since Chinese and Japanese don't put spaces between words. Enter converts nothing: it confirms the reading exactly as typed and does nothing else, so no line break and no send. In Japanese that is the hiragana you see, which is how you keep a word in kana; in Chinese it is the letters you pressed, so with Double Pinyin on, `nihc` goes in as `nihc` and not as the `nihao` the composing line spells out. That makes Enter the quick way to drop a Latin word into a sentence without switching keyboards. Any other commit (punctuation, moving the cursor, switching layout, or leaving the field) instead flushes the whole buffer by repeatedly taking the top candidate until nothing's left, so you're never stuck holding an unconverted reading.
 
 If a reading has no dictionary match at all, it always falls back to committing what you typed as-is (raw pinyin letters, kana, or a stroke code) rather than trapping you in an empty buffer.
+
+### English words and emoji
+
+Pinyin, romaji and Jyutping are typed on the same letters as English, so with **English** turned on under the language's [Also suggest from](/wasi-master/wmkeyboard/wiki/Languages-overview#each-language-has-its-own-screen), the strip offers English words for those letters too. Type `hello` and *hello* sits right behind 和. When the top candidate already covers everything you typed, as 很 does for `hen`, the English waits behind the first three candidates instead. Space still commits the top candidate, never the English. Tapping an English word puts it in exactly as shown, in place of the whole reading, with no space after it. Only words that start with what you typed are offered, never corrections, since the letters are a reading first. T9, Zhuyin, Cangjie and Stroke layouts don't offer English, because their keys aren't the alphabet.
+
+Emoji come up the way they do on any other layout: the top candidate is looked up in the language's emoji keywords, so `xiao` showing 笑 brings 😄 alongside, and an English word brings its own. They need the language's emoji keyword pack, and they follow [Emoji suggestions](/wasi-master/wmkeyboard/wiki/Emoji-customization#emoji-suggestions-while-typing) and the strip's own switches, since these are suggestions rather than the input method. Tapping one with **Keep word** as the insert mode commits the candidates first and the emoji right after (笑😄); **Replace word** puts the emoji in place of the reading. A long press does the other one, as it does everywhere.
 
 ### Picking with space, the arrows and Enter
 
@@ -229,21 +239,39 @@ CJK picks live in a file of their own, but the **Delete the learned words** butt
 
 ### Conversion dictionaries are downloads, not bundled data
 
-None of the conversion dictionaries ship in the app. Until you download the matching pack, a Chinese or Cantonese layout still composes and shows the buffer, but the candidate list stays empty. Japanese is the exception: its plain hiragana, katakana and half-width katakana forms are appended to every ranking, so they're on offer with no pack at all.
+None of the conversion dictionaries ship in the app. Until you download the matching pack, or [import a list of your own](#your-own-word-lists), a Chinese or Cantonese layout still composes and shows the buffer, but the candidate list stays empty. Japanese is the exception: its plain hiragana, katakana and half-width katakana forms are appended to every ranking, so they're on offer with no pack at all.
 
 You don't have to know that in advance. The first time you type a reading on a keyboard whose pack isn't on the device, a chip appears on the strip naming the pack you need — "Download the Chinese Pinyin dictionary to type characters" — and tapping it opens that language's page, where the pack's row is. The chip asks once per pack, and the ✕ dismisses it. It never appears in a password field.
 
 | Language | Pack | Approx. size | Coverage |
 |---|---|---|---|
-| Chinese | Pinyin (also covers Zhuyin & T9 Pinyin) | ~2.5 MB | ~120k entries, CC-CEDICT-derived |
+| Chinese | Pinyin (also covers Zhuyin & T9 Pinyin) | ~2.6 MB | ~121k entries, CC-CEDICT-derived |
 | Chinese | Stroke | ~450 KB | Stroke-order table |
 | Chinese | Cangjie (also covers Cangjie Quick) | ~350 KB | ~29k characters |
+| Chinese, Cantonese | Traditional characters phrase table (optional, for [Traditional output](#traditional-characters-and-regional-wording)) | ~1 MB | ~50k phrases, OpenCC |
 | Cantonese | Jyutping | ~3.4 MB | ~163k entries |
 | Japanese | Kana → kanji | ~42 MB | ~1.08M entries, Mozc-derived |
 
 The two shape-based tables have a second source. **Import from FlorisBoard**, in the same group, reads a FlorisBoard language pack (`.flex`) and fills the Cangjie or Stroke pack from the SQLite table inside it, with no download at all. Only those two land, since Wubi, Zhengma and the rest have no composer here; the app names whatever else it found back to you. See [Importing other keyboards](/wasi-master/wmkeyboard/wiki/Importing-from-other-keyboards).
 
 Each download is checksum-verified before it's used and, once on disk, needs no further network access. See [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy) for what the keyboard contacts and when, and [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries) for how the separate word-list system (which does have entries for plain Japanese and Korean word suggestions, just not for the conversion dictionaries here) works.
+
+### Your own word lists
+
+**Languages & layouts / (a CJK language) / Dictionaries / Custom dictionaries**
+
+A list you import for Chinese, Cantonese or Japanese goes into the candidates, next to the pack. It only needs a reading on each line, and the formats people already have all carry one:
+
+- **CC-CEDICT** and **CC-Canto** (`關係 关系 [guan1 xi4] /relation/`). Chinese takes the Simplified form, the one the Pinyin pack lists, and **Traditional characters** turns it into the other; Cantonese takes the Traditional form and the Jyutping in braces.
+- **Rime** dictionaries (`.dict.yaml`), such as Luna Pinyin: `word`, the spaced reading, then a count or a percentage. The YAML header is skipped.
+- **Mozc and Google Japanese Input** user dictionaries: `reading`, `word`, part of speech. A katakana reading is read as hiragana.
+- The packs' own format, `reading`, `word`, `frequency`, one tab between each.
+
+Tone numbers and tone marks are dropped and ü is spelt `v`, the same as in the packs. A line with no reading, such as a plain column of characters, is skipped, and the count on the Custom dictionaries screen is the number of lines that do have one.
+
+A word your list adds appears under its reading. A word the pack already has keeps its place in the pack's ranking, unless your list gives counts of its own (Rime's do), in which case it can move up but never down. Your [picks](#learning-from-your-picks) reorder both the same way. A list works on its own too: with no pack downloaded, the candidates come from your lists, and the missing-pack chip stops asking. **Use only my word lists** leaves the pack out once you have imported a list with something in it; with nothing imported it has no effect here, so it can't leave the language unable to type a character.
+
+A list goes live the next time you open a text field, and only the table for its own language is reloaded.
 
 ## Details & edge cases
 

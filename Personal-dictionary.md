@@ -165,6 +165,8 @@ An entry with spaces in it is read as its separate words everywhere, but its cap
 
 Words match whatever their capitals, so "Boston" and "boston" count as one word and are never offered twice. Android only lets the keyboard currently in use touch its dictionary, so both rows need WM Keyboard to be your current keyboard. Otherwise they say so and do nothing. Neither runs by itself: to copy each new word as the keyboard learns it, turn on **Add words to the system dictionary** under Privacy.
 
+A third row, **Import a Gboard dictionary**, takes the `PersonalDictionary.zip` from Gboard's own Export (in Gboard: Settings, Dictionary, Personal dictionary, then Export in the menu). A dialog counts what is in it first. Its words come into this list as words you added by hand, capitals kept, and its shortcuts become [snippets](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion) in a folder called **Gboard** that show their word as a suggestion, as Gboard does. See [Gboard's personal dictionary](/wasi-master/wmkeyboard/wiki/Importing-from-other-keyboards#gboards-personal-dictionary).
+
 ## Clearing everything at once
 
 **Privacy / Your data / Learned words**
