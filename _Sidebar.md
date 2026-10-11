@@ -151,6 +151,7 @@
   * [App launcher](/wasi-master/wmkeyboard/wiki/App-launcher)
   * [Find & replace](/wasi-master/wmkeyboard/wiki/Find-&-replace)
   * [Learn from text](/wasi-master/wmkeyboard/wiki/Learn-from-text)
+  * [Notes](/wasi-master/wmkeyboard/wiki/Notes)
   * [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary)
   * [Resize the keyboard](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)
   * [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar)
