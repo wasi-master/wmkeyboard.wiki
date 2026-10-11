@@ -5,7 +5,7 @@ Handwriting turns a full-width canvas into a keyboard. Write a letter or a word 
 
 ## Opening the panel
 
-Open **Handwriting** from the toolbar (or the toolbox if you haven't pinned it) to swap the keyboard for a full-width writing canvas. A fixed action rail sits on the right with four keys: Delete, Space, Enter, and a keyboard icon that closes the panel and returns you to normal typing.
+Open **Handwriting** from the toolbar (or the toolbox if you haven't pinned it) to swap the keyboard for a full-width writing canvas. Under it is a row of four keys: abc, which closes the panel and returns you to normal typing, Space, Delete and Enter. They are ordinary keys, so the space bar's swipes and the delete key's repeat work as they do on the letters. You can move them, or add others, in the [panel's layout](#the-panel-is-a-layout).
 
 Write anywhere on the canvas. Strokes render live as you draw, and dim to partial opacity while recognition is running. A single tap still counts as a stroke (enough to register a period or the dot on an "i"), so short marks aren't lost.
 
@@ -16,7 +16,15 @@ If two or more of your enabled languages have a handwriting model, a small chip 
 Two different controls undo ink, and they don't do the same thing:
 
 - **Undo last stroke**, an icon that appears in the bottom-left corner once you've drawn something, removes only the most recent stroke and re-runs recognition on whatever ink remains.
-- The rail's Delete key is different: while ink is still waiting to be recognized, pressing it throws away **all** pending strokes at once rather than deleting already-committed text. It's the natural "no, not that" reaction mid-word. Once the strokes have already turned into text, Delete goes back to deleting committed characters normally, and it auto-repeats on a hold like it does on the main keyboard.
+- The panel's Delete key is different: while ink is still waiting to be recognized, pressing it throws away **all** pending strokes at once rather than deleting already-committed text. It's the natural "no, not that" reaction mid-word. Once the strokes have already turned into text, Delete goes back to deleting committed characters normally, and it auto-repeats on a hold like it does on the main keyboard.
+
+## The panel is a layout
+
+**Tools / Handwriting / Panel layout**
+
+The handwriting panel is a [panel layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#panel-layouts) like the emoji, clipboard, text editing and trackpad panels. Out of the box it is the writing area over an abc, Space, Delete and Enter row. Open the layout editor from **Panel layout** on the tool's page (or from **Panel layouts** in the layouts gallery) to rearrange that row, add keys beside or above the canvas, or give the canvas more or less height. The writing area is a component, and the one the layout cannot lose: a layout without it gets one added back. The language chip, the undo button and the full-screen button stay on the writing area wherever you put it. Each key layout also has a Handwriting tab of its own, so one language can carry a different handwriting panel from the rest.
+
+Before this panel became a layout, its four keys sat in a column down the right side of the canvas. The shipped layout puts them in a bottom row instead, so the canvas gets the full width.
 
 ## Writing over the whole screen
 
@@ -76,6 +84,7 @@ If an enabled language has no ink model, it's called out separately underneath t
 
 - **Stylus only**: off by default. With it on, only a stylus (S Pen or similar) draws on the canvas, and finger touches are ignored completely. Even with it off, a finger touch is briefly ignored right after a stylus stroke, so a palm resting on the screen while you write doesn't add stray ink.
 - **Automatic space**: on by default. Inserts a space between words you write one after another, but never before punctuation, and never next to Chinese, Japanese, Thai or another script written without spaces.
+- **Panel layout**: opens the layout editor described in [The panel is a layout](#the-panel-is-a-layout).
 - **Recognition pause**: default **700 ms**, adjustable from 300–2000 ms. How long the canvas waits after your last stroke before it sends the word off for recognition. Shorter feels snappier. It can also cut a multi-stroke letter or a Bengali conjunct in half if you pause mid-letter, where a longer wait gives you room to breathe between strokes.
 
 <details>
