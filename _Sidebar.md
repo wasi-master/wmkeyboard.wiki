@@ -121,6 +121,7 @@
   * [FAQ](/wasi-master/wmkeyboard/wiki/FAQ)
 * **Themes**
   * [Theme editor](/wasi-master/wmkeyboard/wiki/Theme-editor)
+  * [Frosted glass](/wasi-master/wmkeyboard/wiki/Frosted-glass)
   * [Image backgrounds](/wasi-master/wmkeyboard/wiki/Image-backgrounds)
   * [Online photos and rotation](/wasi-master/wmkeyboard/wiki/Online-photos-and-rotation)
   * [Icon packs](/wasi-master/wmkeyboard/wiki/Icon-packs)
