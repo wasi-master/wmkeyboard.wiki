@@ -182,6 +182,12 @@ The keys that the text field knows already keep working: `Ctrl+A`, the arrow key
 
 When WM Keyboard is your keyboard, it takes `Ctrl+Space` to change the language before the editor gets the key (see [Switching language](/wasi-master/wmkeyboard/wiki/Hardware-keyboards#switching-language)). Use `Ctrl+I` for suggestions, or turn that setting off.
 
+#### Every property and value
+
+Each section below opens to the full list for one part of the format: every property an object takes, with its type, its default and what it does, every action type with its fields, and every value a fixed list allows. The lists are read from the app's own code when these pages are built, so they match the version they describe. The editor's suggestions offer the same values as you type.
+
+
+
 ## Secondary layouts
 
 A secondary layout is a grid of your own that isn't a language: a symbols page arranged your way, a macro pad of Ctrl shortcuts, a strip of arrows and function keys. You reach it from a key or from the toolbar rather than from the 🌐 key, and it shows *over* the letters of whatever layout you're typing with, so the dictionary and autocorrect stay that layout's. It never appears under Languages, is never a stop in the language cycle, and has no on/off switch: it's live as soon as something opens it.
