@@ -6,6 +6,11 @@ will do with it, and hands you the same link in every spelling you might
 need: the plain link, Chrome's `intent://` form with a fallback page, an
 `adb` command, Markdown, HTML and a QR code.
 
+To link one setting from your phone without this page, turn on
+**About › Documentation › Setting links** in the app and copy the link from
+the setting itself. See
+[Copying a link to a setting](/wasi-master/wmkeyboard/wiki/About-&-diagnostics#copying-a-link-to-a-setting).
+
 
 
 ## Using it
