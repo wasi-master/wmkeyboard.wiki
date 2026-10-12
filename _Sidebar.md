@@ -134,6 +134,7 @@
   * [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing)
   * [Transcription server](/wasi-master/wmkeyboard/wiki/Transcription-server)
   * [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper))
+  * [Offline voice (Whistle)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whistle))
   * [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting)
   * [Scanner (OCR, QR, documents)](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents))
   * [Camera tool](/wasi-master/wmkeyboard/wiki/Camera-tool)

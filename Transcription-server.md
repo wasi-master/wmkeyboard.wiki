@@ -1,5 +1,5 @@
 
-The transcription server is a third dictation engine, next to the system recognizer and [offline Whisper](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)). The keyboard records what you say and sends the recording to a server you choose. The server sends back the text. The heavy work runs on a computer on your desk or in your rack, not on your phone's battery, and you choose the model.
+The transcription server is another dictation engine, next to the system recognizer, [offline Whisper](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)) and [offline Whistle](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whistle)). The keyboard records what you say and sends the recording to a server you choose. The server sends back the text. The heavy work runs on a computer on your desk or in your rack, not on your phone's battery, and you choose the model.
 
 It works in every edition, Lite included. There is nothing to download on the phone.
 

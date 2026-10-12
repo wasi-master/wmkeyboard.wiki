@@ -1,6 +1,8 @@
 
 Offline Whisper is a second dictation engine that runs entirely on your phone. Instead of streaming audio to a speech-recognition service, it records what you say and transcribes it locally with an OpenAI Whisper model, so nothing ever leaves the device.
 
+For English, German, French, Spanish, Italian, Dutch and Polish there is also [offline Whistle](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whistle)): one 17 MB model that answers faster, where Whisper offers a catalog that covers far more languages.
+
 
 
 ## Why offline dictation
