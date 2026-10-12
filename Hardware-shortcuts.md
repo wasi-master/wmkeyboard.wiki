@@ -36,6 +36,8 @@ The default letter is the tool's own initial, wherever that letter was still fre
 
 T and ? are reserved and can never be bound to a tool.
 
+Space after the shortcut key shows or hides the on-screen keys while only the toolbar is showing (see [Show the keys again](/wasi-master/wmkeyboard/wiki/Hardware-keyboards#show-the-keys-again)). Anywhere else it does nothing and the keyboard vibrates.
+
 The remaining 48 tools ship with no default letter at all: KDE Connect, flashlight, compass, bubble level, redo, moon phase, weather, calendar, incognito, themes, autocorrect, sound & haptics, handwriting, camera, vocabulary, text scan (OCR), QR & barcode scanner, document scanner, grammar check, Wikipedia, currency converter, keyboard modes, typing speed test, plugins, one-handed mode, split and floating keyboard, resize, trackpad, secondary layout, keep the keyboard on screen, selection actions, every cursor-move tool, select word, select line, selection mode, and copy, cut and paste. There aren't 47 letters left to give them, so they get a Shift+key instead, assigned automatically in toolbox order and shown as a badge under each one while the toolbox is open. Handwriting, the three scanners and grammar checking only appear in the list at all .
 
 ## Toolbar buttons
