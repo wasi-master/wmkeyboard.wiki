@@ -11,7 +11,7 @@ This page covers a picture from your own device. A photo from Unsplash or Pexels
 
 **Appearance / Keyboard themes / (edit a theme) / Board**
 
-<img src="assets/screens/themes/background-crop-dialog.webp" alt="Cropping a background image to the keyboard's 2.4:1 aspect ratio." width="200">
+<img src="assets/screens/themes/background-crop-dialog.webp" alt="Cropping a background image to the keyboard's own shape." width="200">
 
 
 
@@ -30,12 +30,14 @@ The photo also joins your [photo collection](/wasi-master/wmkeyboard/wiki/Online
 
 Once an image is set, a **Crop image** row appears. In the crop dialog, pinch to zoom and drag to reposition. The image always scales to cover the frame, so there's never a gap at the edges. Four crop ratios are available:
 
-- **Keyboard** (2.4:1): matches the keyboard's own proportions, and is selected by default
+- **Keyboard**: the shape your keyboard actually has on screen, in portrait for the portrait image and in landscape for the landscape one, so the frame shows exactly what ends up behind the keys. The keyboard measures itself each time it opens, so this follows your key height, number row, toolbar and width settings. Selected by default. Until the keyboard has been opened once in that orientation, it uses 2.4:1.
 - **Wide** (1.7:1)
 - **Square** (1:1)
 - **Free**: keeps the picture's own shape. The other three are all wider-than-tall keyboard shapes, which crop a split or floating keyboard down.
 
-Confirm the crop and the app saves a new file, then discards the original. Cropping is optional, and an uncropped image still renders correctly, scaled to cover the board. Crop when you want to control which part of the photo lines up with the keys.
+Confirm the crop and the app saves the cropped picture, and keeps the uncropped one beside it. Opening **Crop image** again starts from the whole picture, with the frame where you left it, so you can move to a part an earlier crop cut away, or zoom back out. Cropping is optional, and an uncropped image still renders correctly, scaled to cover the board. Crop when you want to control which part of the photo lines up with the keys.
+
+The photo grid in [Online photos](/wasi-master/wmkeyboard/wiki/Online-photos-and-rotation) dims the parts of each photo outside the keyboard's shape, using the same measured portrait shape.
 
 ## Keeping keys readable
 
