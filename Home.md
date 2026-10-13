@@ -73,7 +73,8 @@ Pick a door
 Free and open source
 
 ## Get WM Keyboard
-No ads, no tracking, MIT licensed. Grab the APK and make it yours.
+No ads, no tracking, MIT licensed. Get it from Google Play, F-Droid or GitHub and make it yours.
 
 [**Install guide**](/wasi-master/wmkeyboard/wiki/Installation)
+[**Google Play**](https://play.google.com/store/apps/details?id=com.wasimaster.wmkeyboard)
 [**Latest release**](https://github.com/wasi-master/wmkeyboard/releases)
