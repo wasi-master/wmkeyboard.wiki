@@ -17,6 +17,7 @@ The Typing screen is a hub. Six of its groups are pages of their own (Automatic 
 | Undo a correction from the strip | Toggle | On | Autocorrect on |
 | How often to offer the undo | Slider, 0%–100% | 50% | Autocorrect on and Undo a correction from the strip on |
 | Remember my undos | Choice: Off / Light / Normal / Strict | Normal | Autocorrect on |
+| Stop after I refuse a fix | Slider, Never / 1–5 | 2 | Autocorrect on |
 | Learn from my fixes | Toggle | On | Autocorrect on |
 | Learned corrections | Screen | | Autocorrect on |
 | Learn where my taps land | Toggle, with a Forget button | On | Autocorrect on |
@@ -46,11 +47,13 @@ The Typing screen is a hub. Six of its groups are pages of their own (Automatic 
 | Close brackets for me | Toggle | Off | always |
 | Shift changes the case of the selection | Toggle | On | always |
 
-**Autocorrect** is this group's master switch, and fourteen rows hang off it: the confidence slider, the two rows that tune how hard it tries (Adaptive confidence, Typing rhythm), and everything down to Fix number row slips. Three of those fourteen carry a second condition. How often to offer the undo needs Undo a correction from the strip on. Detection strength needs Detect the language you type on. Fix number row slips shows up only while the [number row](/wasi-master/wmkeyboard/wiki/Layout-&-size) is actually on screen, since it corrects a digit to the letter below it. From **Adapt to app tone** downwards the rows stay put whether autocorrect is on or off.
+**Autocorrect** is this group's master switch, and fifteen rows hang off it: the confidence slider, the two rows that tune how hard it tries (Adaptive confidence, Typing rhythm), and everything down to Fix number row slips. Three of those fourteen carry a second condition. How often to offer the undo needs Undo a correction from the strip on. Detection strength needs Detect the language you type on. Fix number row slips shows up only while the [number row](/wasi-master/wmkeyboard/wiki/Layout-&-size) is actually on screen, since it corrects a digit to the letter below it. From **Adapt to app tone** downwards the rows stay put whether autocorrect is on or off.
 
 **Undo a correction from the strip** puts the word you typed on a chip so you can take a correction back after backspace can no longer reach it, and **How often to offer the undo** is the bar a correction has to fall under to earn that chip. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#taking-a-correction-back-later).
 
 **Remember my undos** is one choice of four, and it governs how long the keyboard holds on to a correction you undid, not whether undoing works. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#how-long-an-undo-lasts).
+
+**Stop after I refuse a fix** ends the loop where a correction is deleted, the word retyped, and the correction made again. Once you have undone or deleted a correction at the same place that many times (2 by default), the word you type there is left alone. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#when-you-keep-deleting-the-same-fix).
 
 **Learn from my fixes** remembers the typos you repair by hand, and the slips behind them, and **Learn where my taps land** learns where your finger lands on each key from the words you keep. **Learned corrections** opens the list of both. See [Learning from your own fixes](/wasi-master/wmkeyboard/wiki/Autocorrect#learning-from-your-own-fixes).
 
@@ -72,6 +75,9 @@ Full writeup: [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) covers the
 | Punctuation suggestions | Toggle | Off | Suggestions on |
 | Punctuation marks | Text field | `.,?!'` | Punctuation suggestions on |
 | Number of suggestions | Slider, 2–6 | 3 | always |
+| Swipe down for more suggestions | Toggle | Off | always |
+| Swipe up for more suggestions | Toggle | Off | always |
+| More suggestions in a grid | Toggle | Off | either swipe on |
 | Emoji takes a slot | Toggle | Off | always |
 | Suggested emoji | Slider, 1–4 | 4 | always |
 | Keep suggestions in place | Toggle | Off | always |
@@ -106,7 +112,7 @@ Full writeup: [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) covers the
 
 
 
-**Suggestions** is the master switch for the whole strip: word completions, typo corrections offered as candidates, and next-word prediction. **Punctuation marks** sets which marks the punctuation chips offer, one per character, in the order you want them. Leave it blank and it falls back to the shipped `.,?!'`. **Number of suggestions** splits the strip evenly, so raising it on a narrow screen buys candidates at the cost of reading each one. **Scroll the suggestions** lifts that trade: each word keeps its natural size and the strip scrolls sideways when they overrun it, so five or six candidates read fine on a narrow phone. Short words still fill the strip exactly as before. **Shorten long words** picks where a word that still overruns its slot is cut: in the middle, so both its start and its ending stay readable (`Punct…tion`), or at the end (`Punctuat…`). The color the strip paints a correction in lives with the rest of its looks, under [Look & feel / Toolbar](/wasi-master/wmkeyboard/wiki/Appearance).
+**Suggestions** is the master switch for the whole strip: word completions, typo corrections offered as candidates, and next-word prediction. **Punctuation marks** sets which marks the punctuation chips offer, one per character, in the order you want them. Leave it blank and it falls back to the shipped `.,?!'`. **Number of suggestions** splits the strip evenly, so raising it on a narrow screen buys candidates at the cost of reading each one. **Swipe down for more suggestions** opens a grid of up to 24 words over the keys; **Swipe up for more suggestions** opens up to 12 just above the strip, where you keep your finger down, slide onto a word and lift to use it. **More suggestions in a grid** lines either set up in one column per suggestion slot. See [Suggestions](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction). **Scroll the suggestions** lifts that trade: each word keeps its natural size and the strip scrolls sideways when they overrun it, so five or six candidates read fine on a narrow phone. Short words still fill the strip exactly as before. **Shorten long words** picks where a word that still overruns its slot is cut: in the middle, so both its start and its ending stay readable (`Punct…tion`), or at the end (`Punctuat…`). The color the strip paints a correction in lives with the rest of its looks, under [Look & feel / Toolbar](/wasi-master/wmkeyboard/wiki/Appearance).
 
 **Remember a new word after** is how many times you have to type a word *nothing recognises* before it's saved to your personal dictionary at all. It only counts a use once you've moved on and left the word alone, so a typo you go back and fix never counts. Set it to 1 to save every new word straight away, which is what versions before this did. Words already in a dictionary skip this entirely and are counted the moment you type them.
 
