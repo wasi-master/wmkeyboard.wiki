@@ -1,5 +1,5 @@
 
-WM Keyboard ships 80 tools (panels, sensors, generators, and one-tap actions), but only a handful sit on the toolbar at once. The rest wait one tap away in the toolbox, and you decide which is which by dragging tools between the two.
+WM Keyboard ships 82 tools (panels, sensors, generators, and one-tap actions), but only a handful sit on the toolbar at once. The rest wait one tap away in the toolbox, and you decide which is which by dragging tools between the two.
 
 
 
@@ -50,6 +50,10 @@ The third gesture is optional too. **Rearrange by dragging**, under **Appearance
 - Binding a tool to itself is refused, since that is a slow tap.
 - Nothing is shown while you hold. The buzz says the hold registered; the tool washes out and the drag notice appears only once your finger moves.
 
+## What does this button do?
+
+Inside a tool's panel, most buttons are bare icons: the clipboard's filter and list switch, a refresh arrow, a swap, the speaker in the dictionary. Press and hold any of them and its name pops up above it for a moment. A hold that shows the name doesn't press the button, so it's safe to ask before you tap. Buttons that already have a hold of their own keep it, and a button with its name written on it doesn't need one.
+
 ## Two ways to draw the toolbox
 
 **Appearance / Toolbar**
@@ -75,7 +79,7 @@ Pick a page size that's a multiple of your row size and every page comes out wit
 
 **Tools**
 
-All 80 tools have a settings screen under `Settings → Tools`, each with its own **Enabled** switch plus whatever options it carries.
+All 82 tools have a settings screen under `Settings → Tools`, each with its own **Enabled** switch plus whatever options it carries.
 
 **Colorful tool icons** sits at the top of that screen and is on by default. It tints each tool's icon with the tool's own accent color, in the toolbox grid and down this settings list. The pinned row on the keyboard itself is the exception: those icons always take the theme's toolbar-icon color, so the bar stays one color whatever this is set to. Turn the setting off and the toolbox falls back to that same plain foreground color.
 
@@ -85,7 +89,7 @@ A row's switch enables or disables the tool everywhere at once: toolbar, toolbox
 
 To keep a tool working but out of the toolbox grid, open its page and turn off **Show in toolbox**. It still runs from the toolbar if pinned, from its keyword, from [selection actions](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions) and from the hardware leader key; the grid just loses one cell. Each tool has its own switch. A small tune icon marks the tools with settings beyond the switch. Most have them. Four don't, because their real options live on other screens: Settings, Sound & haptics, One-handed, and [Resize](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard).
 
-Related pages cover most of these tools in depth: [Clipboard manager](/wasi-master/wmkeyboard/wiki/Clipboard-manager), [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion), [Notes](/wasi-master/wmkeyboard/wiki/Notes), [Text editing & cursor tools](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools), [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad), [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting), [Camera tool](/wasi-master/wmkeyboard/wiki/Camera-tool), [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing), [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)), [Scanner (OCR, QR, documents)](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)), [Translate](/wasi-master/wmkeyboard/wiki/Translate), [Search & Wikipedia](/wasi-master/wmkeyboard/wiki/Search,-Wikipedia-&-dictionary), [AI tools](/wasi-master/wmkeyboard/wiki/AI-tools), [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools), [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls), [Calendar](/wasi-master/wmkeyboard/wiki/Calendar), [App launcher](/wasi-master/wmkeyboard/wiki/App-launcher), [Resize](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard), and [Instruments](/wasi-master/wmkeyboard/wiki/Instruments) (flashlight, compass, level, moon phase, weather). The master tool list is being built out on [Reference → Tools](/wasi-master/wmkeyboard/wiki/Tools).
+Related pages cover most of these tools in depth: [Clipboard manager](/wasi-master/wmkeyboard/wiki/Clipboard-manager), [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion), [Notes](/wasi-master/wmkeyboard/wiki/Notes), [Text editing & cursor tools](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools), [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad), [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting), [Camera tool](/wasi-master/wmkeyboard/wiki/Camera-tool), [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing), [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)), [Scanner (OCR, QR, documents)](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)), [Translate](/wasi-master/wmkeyboard/wiki/Translate), [Search & Wikipedia](/wasi-master/wmkeyboard/wiki/Search,-Wikipedia-&-dictionary), [AI tools](/wasi-master/wmkeyboard/wiki/AI-tools), [AI reply](/wasi-master/wmkeyboard/wiki/AI-reply), [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools), [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls), [Calendar](/wasi-master/wmkeyboard/wiki/Calendar), [App launcher](/wasi-master/wmkeyboard/wiki/App-launcher), [Resize](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard), and [Instruments](/wasi-master/wmkeyboard/wiki/Instruments) (flashlight, compass, level, moon phase, weather). The master tool list is being built out on [Reference → Tools](/wasi-master/wmkeyboard/wiki/Tools).
 
 ## Panels and captured keys
 
@@ -123,7 +127,7 @@ To back out of any open panel:
 
 **Direct boot** is the window right after a restart, before you've entered your PIN or pattern for the first time. The keyboard can't reach its stored data yet. Some tools work anyway.
 
-WM Keyboard exposes 48 of its 80 tools during that window: everything that's pure arithmetic, a sensor reading, or a control over the keyboard's own on-screen state. That's Emoji, Text editing, Trackpad, Numpad, Symbols, One-handed, Split, Floating, Keep on screen, Resize, Hide keyboard, Appearance, Autocorrect, Sound & haptics, Incognito, Selection actions, English words, Find & replace, Modes, Fancy text, Secondary layout, Undo, Redo, Power saving, Calculator, Unit converter, Password generator, QR generator, Flashlight, Compass, Level, Moon phase, Copy, Cut, and all fourteen cursor tools. Paste is the one clipboard button left out: the clipboard itself is credential-encrypted, so before the first unlock the button would be there and do nothing.
+WM Keyboard exposes 48 of its 82 tools during that window: everything that's pure arithmetic, a sensor reading, or a control over the keyboard's own on-screen state. That's Emoji, Text editing, Trackpad, Numpad, Symbols, One-handed, Split, Floating, Keep on screen, Resize, Hide keyboard, Appearance, Autocorrect, Sound & haptics, Incognito, Selection actions, English words, Find & replace, Modes, Fancy text, Secondary layout, Undo, Redo, Power saving, Calculator, Unit converter, Password generator, QR generator, Flashlight, Compass, Level, Moon phase, Copy, Cut, and all fourteen cursor tools. Paste is the one clipboard button left out: the clipboard itself is credential-encrypted, so before the first unlock the button would be there and do nothing.
 
 The other 31 sit it out until you unlock. That covers anything backed by a file on disk (Clipboard, Snippets, Notes, Camera, downloaded speech or AI models), anything that needs a credential (Translate, the online searches, AI, the paired computers of KDE Connect), anything that reads a content provider behind the lock screen (Calendar), and anything that has to launch a separate activity (Settings, Statistics, the document scanner). None of it is a toggle. The split is automatic, and it only applies before that first unlock.
 
@@ -164,7 +168,7 @@ The leader is one switch in a broader hardware-keyboard group. Arrow-key navigat
 ## Details & edge cases
 
 - A tool that's disabled under **Tools** disappears from the toolbar, the toolbox, *and* its hardware leader-key letter all at once, since there's a single switch, not three.
-- Five tools ship native libraries the Lite build leaves out, so they are : Handwriting, QR scan, and Document scanner need ML Kit, OCR needs ML Kit and Tesseract, and Grammar needs Harper's. Lite ships 67 tools instead of 72. A build-gated tool gets no settings row at all, so you never meet a switch that won't turn on.
+- Five tools ship native libraries the Lite build leaves out, so they are : Handwriting, QR scan, and Document scanner need ML Kit, OCR needs ML Kit and Tesseract, and Grammar needs Harper's. Lite ships 76 tools instead of 81. A build-gated tool gets no settings row at all, so you never meet a switch that won't turn on.
 - **Document scanner** has a second gate on top of that one: it's an activity inside Google Play services, not this app's own code, so it's hidden on any device without Play services even on . OCR and QR scan stay put there, since their models ship in the APK and run with no Play services at all.
 - **Reset toolbox order** puts the grid back in the order it shipped in, after a confirmation. It sits under **Appearance / Toolbar** right below Reset pinned tools, and only appears once you have actually dragged something. It leaves the pinned row and which tools are enabled alone. **Reset pinned tools** is the mirror of it.
 - Toolbar reordering is per-installation, not per-language. Pinning a tool applies everywhere, not only while a particular language is active. A keyboard mode's own toolbar override is the one exception. See [above](#pinning-and-reordering).

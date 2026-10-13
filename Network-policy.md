@@ -41,6 +41,7 @@ it.
 | Currency converter | `open.er-api.com`, falling back to `api.frankfurter.dev`. The F-Droid edition starts from `cdn.jsdelivr.net` (currency-api, which uses `latest.currency-api.pages.dev` when jsDelivr fails) and falls back to `api.frankfurter.dev`. The source is yours to pick from those and `api.coinbase.com` | nothing identifying: it fetches the whole rate table, converted locally | on panel open, or the first time a smart chip sees an amount. In the F-Droid edition that chip waits for your tap unless **Fetch rates as you type** is on. Cached for hours, not fetched per conversion |
 | Cryptocurrency prices | `api.coinbase.com`, falling back to `cdn.jsdelivr.net`; the F-Droid edition uses `cdn.jsdelivr.net` alone. `api.coingecko.com` is the other choice | nothing identifying: it fetches prices for the coins you have turned on, converted locally | only when you type a coin amount or select a coin on the panel, never on a plain panel open. In the F-Droid edition a typed amount waits for a tap on its chip. Cached for a few minutes |
 | Weather | `api.open-meteo.com`, `geocoding-api.open-meteo.com` | the location you typed or searched, or nothing beyond a saved lat/long | on panel open, cached for a while, or when a weather chip needs a forecast (in the F-Droid edition that chip waits for your tap unless **Fetch the forecast as you type** is on); geocoding only fires while you're editing the location |
+| [Location](/wasi-master/wmkeyboard/wiki/Location) | `nominatim.openstreetmap.org`, or the Nominatim server you set in the F-Droid edition | the shared point at the precision you chose, and the keyboard's language for the answer; a city-level share asks only for a city. Never the raw reading when a coarser precision is set | once per reading and precision, when the panel has a position: after **Locate me**, or on panel open if Android already allows location and **Locate when the tool opens** is on. Also once for **Use my location** on the weather and compass tools, to name the city. Turn **Look up the address** off and the tool sends nothing at all. Map tiles go only to a tile server you name yourself, none by default |
 | AI (cloud provider) | the provider you picked, on its own API: Anthropic, OpenAI, Gemini, Grok (xAI), DeepSeek, or Brave (`api.search.brave.com`, which runs a web search with your text before it answers) | the text you ran the action on, plus a system prompt | only when you tap an action, never in the background |
 | AI (any other OpenAI-compatible service) | whatever address you type in, for instance OpenRouter, Groq, Together or Mistral | same | same |
 | AI (self-hosted Ollama or LM Studio) | a server address you enter on your own network | same | same, over plain HTTP |
@@ -49,8 +50,10 @@ it.
 | Clipboard link previews | whatever URL you copied | a GET request to that page | off by default; when on, right after you copy a new link |
 | QR scan link previews  | whatever URL a scanned code contains | a GET request to that page | off by default; when on, right after a QR code decodes to a URL |
 | Voice typing (system recognizer) | Android's platform speech service (not WM Keyboard's own code) | your speech audio | whenever the on-device model for that language isn't installed: always, below Android 12 |
-| Voice typing (Whisper)  | none | nothing leaves the phone during dictation | never: fully offline once the model is downloaded |
+| Voice typing (Whisper) | none | nothing leaves the phone during dictation | never: fully offline once the model is downloaded |
 | Voice typing (Whistle)  | none | nothing leaves the phone during dictation | never: fully offline once the model is downloaded |
+| Voice typing (Asr4All) | none | nothing leaves the phone during dictation | never: fully offline once a model is downloaded |
+| Voice typing (Parakeet, Moonshine) | none | nothing leaves the phone during dictation | never: fully offline once the model is downloaded |
 | Voice typing ([transcription server](/wasi-master/wmkeyboard/wiki/Transcription-server)) | a server address you enter, on your own network or a service such as Groq or OpenAI | the recording of each phrase (16 kHz WAV, up to 30 seconds), the model name you set, the layout's language unless you turn that off, and up to 150 of your own words plus your prompt text when [words to listen for](/wasi-master/wmkeyboard/wiki/Voice-typing#words-to-listen-for) are on | once per phrase, after you stop speaking, only while you dictate with this engine |
 
 The AI panel's **Report** button is the one row that quotes your own text
@@ -60,11 +63,12 @@ See [Reporting a result](/wasi-master/wmkeyboard/wiki/AI-tools#reporting-a-resul
 
 A few of these are worth calling out. GIF and sticker search fetch a
 trending feed the instant you open the panel, before you've typed anything.
-See [GIFs](/wasi-master/wmkeyboard/wiki/GIFs) for that behavior in full. Currency and weather are
-the two tools that touch the network without you typing a query first.
-Neither sends anything you typed. Currency pulls a public rate table and
-converts locally, and weather sends only the location you already saved or
-searched. Voice typing's network path isn't literally WM Keyboard's own HTTP
+See [GIFs](/wasi-master/wmkeyboard/wiki/GIFs) for that behavior in full. Currency, weather and
+location are the tools that touch the network without you typing a query first.
+None sends anything you typed. Currency pulls a public rate table and
+converts locally, weather sends only the location you already saved or
+searched, and location asks for the address of the point it is about to
+share, at that share's precision. Voice typing's network path isn't literally WM Keyboard's own HTTP
 code, since it's Android's `SpeechRecognizer` used as a silent fallback, but
 audio still leaves the device that way. See [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing)
 for the full breakdown, or [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)) for
@@ -152,7 +156,7 @@ what's already in the table above:
   The [text scanner](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)#which-languages-it-reads) fetches one
   file per language, 0.4 MB to 12 MB, only when you press **Download** for
   it. The request names the language and nothing else.
-- **`huggingface.co`** is the source for offline Whisper and Whistle speech models and
+- **`huggingface.co`** is the source for offline Whisper, Whistle, Asr4All, Parakeet and Moonshine speech models and
   on-device AI models. Most are public. A couple of gated on-device models
   need your own Hugging Face account token.
 - **`fonts.gstatic.com`** serves Google's Noto animated emoji. Long-press an
@@ -245,8 +249,10 @@ some are.
 | Emoji keyword packs | same data repository | none beyond decode success | Same button, same setting |
 | CJK conversion tables (pinyin, kana, stroke, cangjie, jyutping, and the Traditional phrase table) | same data repository | **SHA-256 verified** before the file is used | No |
 | [Keyman typing rules](/wasi-master/wmkeyboard/wiki/Keyman-layouts#typing-rules) | `downloads.keyman.com`, or the same data repository's copy when keyman.com can't serve them | the file must parse as a keyboard before it's kept, and the data repository's copy is also **SHA-256 verified** against the checksum listed beside it | No |
-| Offline Whisper speech models | Hugging Face | no checksum, a file-size floor only | Yes, around 150 MB. See [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)#downloading-and-managing-models) |
+| Offline Whisper speech models | Hugging Face | SHA-256 for whisper.cpp models, from a fixed revision; a file-size floor only for LiteRT models | Yes, around 150 MB. See [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)#downloading-and-managing-models) |
 | Offline Whistle speech model  | Hugging Face, pinned to one revision | **SHA-256 verified** before the file is used | Only while [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver)'s **Downloads** row asks. See [Offline voice (Whistle)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whistle)#setting-it-up) |
+| Offline Asr4All speech models | Hugging Face, pinned to one revision per size | **SHA-256 verified** for both files before the model is used | Only while [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver)'s **Downloads** row asks. See [Offline voice (Asr4All)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Asr4All)#setting-it-up) |
+| Offline Parakeet and Moonshine speech models | Hugging Face, pinned to one revision each | **SHA-256 verified** for every file before the model is used | Only while [Data saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver)'s **Downloads** row asks, and Parakeet's 719 MB also asks on mobile data. See [Parakeet](/wasi-master/wmkeyboard/wiki/Offline-voice-(Parakeet)#setting-it-up) and [Moonshine](/wasi-master/wmkeyboard/wiki/Offline-voice-(Moonshine)#setting-it-up) |
 | Text scanner languages (Tesseract)  | the Tesseract project's `tessdata_fast` 4.1.0 on GitHub | none beyond the file arriving at the length the server announced; a file Tesseract can't load is not read | Yes, from the scanner's button and from the settings page. See [Scanner](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)#which-languages-it-reads) |
 | On-device AI models | Hugging Face, per model | no checksum, a file-size floor only | Yes, at 500 MB. See [AI tools](/wasi-master/wmkeyboard/wiki/AI-tools#local-models) |
 | Addons (themes, icon packs, plugins, sounds, layouts, sticker packs) | whichever repository you added | **SHA-256 verified when the manifest supplies one**, and mandatory for plugins specifically, since they run code | No |

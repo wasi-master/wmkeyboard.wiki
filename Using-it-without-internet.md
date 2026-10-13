@@ -31,9 +31,11 @@ Some folders serve two languages. The Bangla pack also carries Banglish, and imp
 
 ## Voice models
 
-A Whisper model is two files: the graph and a vocabulary file that several models share. Import both together, or in either order. A vocabulary imported first waits for its model; a model imported without its vocabulary is placed and reported as still needing it, and becomes ready the moment the vocabulary arrives. Graphs are matched on their exact size as well as their name, because two different files have been published as `whisper-tiny.en.tflite` and only one of them works.
+A whisper.cpp Whisper model is one `.bin` file, and it is only installed if it matches the SHA-256 the catalog has for it. A LiteRT Whisper model is two files: the graph and a vocabulary file that several models share. Import both together, or in either order. A vocabulary imported first waits for its model; a model imported without its vocabulary is placed and reported as still needing it, and becomes ready the moment the vocabulary arrives. Graphs are matched on their exact size as well as their name, because two different files have been published as `whisper-tiny.en.tflite` and only one of them works.
 
 The [Whistle](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whistle)) model is one file, `whistle.cact`. Only the exact file the app downloads is accepted: its SHA-256 is checked before it is put in place.
+
+The [Asr4All](/wasi-master/wmkeyboard/wiki/Offline-voice-(Asr4All)) models can't be imported yet; they download from the Voice typing screen.
 
 ## GIF packs
 

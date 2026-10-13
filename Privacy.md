@@ -29,17 +29,17 @@ An unnamed group holding three navigation rows, sitting above everything else on
 
 The second row opens the log of every request the keyboard makes: which feature, which server, how much data, and whether it happened by itself. It keeps addresses and sizes only, never what you typed. The whole screen, and exactly what it does and doesn't record, is on [Network activity](/wasi-master/wmkeyboard/wiki/Network-activity).
 
-### Fingerprint lock
+### App lock
 
-**Privacy / Fingerprint lock**
+**Privacy / App lock**
 
 | Setting | Control | Default |
 |---|---|---|
-| Fingerprint lock | Opens a sub-screen | Off |
+| App lock | Opens a sub-screen | Off |
 
-The second row in the same group: "Ask for your fingerprint before the screens and the delete buttons that you pick". The right-hand side reads **On**, **Off**, or **Not available** when this phone has no fingerprint and no screen lock to check against.
+The second row in the same group: "Ask for your fingerprint, a PIN, a password or a pattern before the screens and the delete buttons that you pick". The right-hand side reads **On**, **Off**, or **Not available** when the lock uses the fingerprint and this phone has no fingerprint and no screen lock to check against.
 
-It opens a screen of its own, where you turn the lock on and choose what it covers. Turning it on and turning it off both ask for a check. See [Fingerprint lock](/wasi-master/wmkeyboard/wiki/Fingerprint-lock) for the full field list.
+It opens a screen of its own, where you turn the lock on, choose what it covers, and choose whether a fingerprint or a PIN, password or pattern answers it. Turning it on and turning it off both ask for a check. See [App lock](/wasi-master/wmkeyboard/wiki/App-lock) for the full field list.
 
 Worth knowing before you turn it on: the lock hides screens inside the settings app, and it does not encrypt anything. An export file, the Android backup, USB debugging and a rooted phone all still reach the same data.
 
@@ -119,7 +119,7 @@ This is the only bulk clear on this screen. Personal dictionary entries, clipboa
 
 - [Privacy at a glance](/wasi-master/wmkeyboard/wiki/Privacy-at-a-glance): what leaves the device and what never does, with the receipts.
 - [Permissions](/wasi-master/wmkeyboard/wiki/Reference-‐-Permissions): the field list for the sub-screen the top row on this page opens.
-- [Fingerprint lock](/wasi-master/wmkeyboard/wiki/Fingerprint-lock): the field list for the third sub-screen, including everything the lock does not protect.
+- [App lock](/wasi-master/wmkeyboard/wiki/App-lock): the field list for the third sub-screen, including everything the lock does not protect.
 - [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device): everything stored locally, where it sits, and every way to clear it. Not just the one button on this screen.
 - [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields): incognito mode, private-browsing detection, and password/secure-field handling in full.
 - [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy): the complete tool-by-tool table of what reaches the network and why.

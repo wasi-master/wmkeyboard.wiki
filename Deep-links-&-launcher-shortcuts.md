@@ -339,7 +339,7 @@ your bot token as it opens, and is kept behind the same kind of link.
 | `privacy` | Privacy. |
 | `permissions` | Permissions. |
 | `network_activity` | Network activity: every request the keyboard makes, and where it went. |
-| `applock` | Fingerprint lock. |
+| `applock` | App lock. |
 | `automation` | Allowed actions: which commands other apps may send the keyboard. See [Automation](/wasi-master/wmkeyboard/wiki/Automation-adb-and-Tasker). |
 | `accessibility` | Accessibility. |
 | `backup` | Backup and restore. |
@@ -385,7 +385,7 @@ rather than throwing.
 Following a settings link cannot flip a switch, press a button, or change a
 value. `?setting=` scrolls a row into view and flashes it, and you are the one
 who then touches it. The screens that show what the keyboard has learned stay
-behind the [fingerprint lock](/wasi-master/wmkeyboard/wiki/Fingerprint-lock) if you have turned
+behind the [app lock](/wasi-master/wmkeyboard/wiki/App-lock) if you have turned
 it on. The lock gates by screen, so it treats a link exactly as it treats a tap.
 
 </details>
