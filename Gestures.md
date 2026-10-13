@@ -233,6 +233,25 @@ A few rules keep the drag from firing when you didn't mean it:
 - An ABC key on the letters layer has no other layer to show, so a drag off it does nothing at all.
 - If you held the key long enough to open its own popup first (a ?123 key with alternates of its own), that popup keeps your finger and the layer stays where it is.
 
+## Swiping with several fingers
+
+**Typing / Gestures / Multi-finger swipes**
+
+Put two, three or four fingers on the keys and swipe them the same way together, and the keyboard runs an action instead of typing. Each finger count has its own four directions, so there are twelve swipes to bind. Out of the box only two-finger swipes do something:
+
+| Swipe | Does |
+| --- | --- |
+| Two fingers up | Selects all the text |
+| Two fingers left | Undo |
+| Two fingers right | Redo |
+| Two fingers down | Paste |
+
+Tap any of the twelve rows to change it. The list is the same one the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#editing-a-key) offers for a key, so a swipe can do anything a key can: type a piece of text, open a tool or a panel, run a text-editing step, switch to a layer or another keyboard app, send Tab or an arrow, or fire a broadcast for an automation app. **No action** empties a slot, default or not, and **Reset swipe actions** at the end of the list puts all twelve back.
+
+A line follows each finger while the swipe is on, in the [glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) trail's colour, width and length, and fades once you lift.
+
+Fast typing is never mistaken for a swipe. Nothing is decided until every finger on the keys has travelled about 28&nbsp;dp, all of them the same way. A typist rolling from one key to the next lifts long before that, and the keys type as they always did. Lifting any finger before the swipe is recognised hands the whole touch back to the keys.
+
 ## Volume keys as a cursor control
 
 **Typing / Volume keys**
@@ -290,13 +309,16 @@ A printable table of every gesture on one page lives at [Gesture cheat sheet](/w
 | Word delete interval | 140&nbsp;ms (60–500&nbsp;ms) |
 | Volume keys move the cursor | Off |
 | Release the keys while audio plays | On |
+| Multi-finger swipes | On |
+| Two fingers up / left / right / down | Select all / Undo / Redo / Paste |
+| Three and four fingers, any direction | Nothing |
 
 Open the **Typing** tile in settings, or search "Gestures", "Delete keys" or "Volume keys". The last two rows live under Typing / Key press rather than Delete keys, and Word delete interval only appears while Holding delete clears words is on. Cursor speed and Cursor magnifier only appear while a swipe slot is set to Cursor. Swipe deletes, Show what you will delete and the two step distances only appear while Swipe to delete is on, and the two distances are one setting each: Words mode shows Word delete distance, Characters mode shows Character delete distance. The Gestures group's language-switching settings (Arrows on the spacebar, The spacebar shows, Spacebar text) are covered on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages#swiping-the-spacebar) instead of here. For the field-by-field breakdown see [Typing settings](/wasi-master/wmkeyboard/wiki/Typing).
 
 ## Details & edge cases
 
 - **Numpad is a discrete action, not a distance-based one.** Cursor keeps stepping for as long as you keep dragging. A swipe assigned to Numpad only needs to clear the initial slop once: the panel opens immediately and the rest of the drag does nothing.
-- **A flick key owns its whole stroke from the moment you touch it.** Glide typing, handwriting, the floating-word flick and the hint and capital flicks all leave a key with flick arms alone, whichever way the finger goes, so a swipe off one is only ever a flick. On the English 3×3 board that means glide typing never starts at all, which is by design: the letters are on the arms, not under a glide path.
+- **A flick key owns its stroke for as long as your finger stays on it.** Handwriting, the floating-word flick and the hint and capital flicks leave a key with flick arms alone, whichever way the finger goes. Glide typing waits too, and only takes the stroke once your finger leaves the key's own cell, so a letter key with corner swipes still starts a glided word: a short swipe inside the key types the arm, a swipe on to the next letter is a glide. A key whose arm moves the cursor or deletes keeps the whole stroke, since a held arm has already done its work by the time the finger wanders off. On the English 3×3 board glide typing never starts at all, which is by design: the letters are on the arms, not under a glide path.
 - **A hint flick is judged when the finger lifts, never while it's moving.** Nothing is claimed early, so a downward stroke that turns out to be longer, slower or bendier than a flick is decoded as the glide or read as the tap it always was. The one stroke it does take from glide typing is a fast, straight, short one, and the duration cap is what stops most short glided words from qualifying.
 - **The 's swipe is judged at the lift too, and never claims a stroke a glide could want.** Glide typing doesn't start strokes on punctuation keys, so a stroke off the comma or full stop is never a word in the first place, whether glide typing is on or off. Only a swipe that actually changed the field keeps the lift; one with nothing behind the cursor to extend lands as the key's own tap.
 - **Two settings hide the keyboard on a downward swipe, two words apart.** "Swipe down to hide the keyboard" lives here under Typing → Gestures and applies to the spacebar. "Swipe down to hide" under Appearance → Toolbar applies to the toolbar strip. They don't affect each other, and both are off out of the box.
@@ -304,6 +326,9 @@ Open the **Typing** tile in settings, or search "Gestures", "Delete keys" or "Vo
 - **A held delete key and a swiped one can disagree about the unit, and that's on purpose.** Holding delete clears words is a Key press setting about the repeat; Swipe deletes is a Delete keys setting about the drag. One can be Words while the other is Characters.
 - **Swiping the wrong way on a delete key cancels the repeat and does nothing else.** Either key claims a drag past the slop in either direction, so the hold stops as soon as your finger travels. Only travel in the key's own direction takes text: leftward on ⌫, rightward on ⌦.
 - **Backspace's word-delete acceleration resets on a reversal, not on release.** Dragging right mid-swipe doesn't bring back a deleted word. It only means the *next* leftward word costs full travel again instead of the shrunk amount.
+- **A multi-finger swipe takes the whole touch once it is recognised.** A word you had started gliding with the first finger is dropped, a key press under any of the fingers types nothing, and a chord or layer drag fires nothing at the lift. The swipe is counted by the most fingers that were down at once, so a third finger that lands a moment late still makes it a three-finger swipe.
+- **Two-finger swipes stand aside while [two-thumb typing](/wasi-master/wmkeyboard/wiki/Glide-typing) is on.** There two thumbs moving together are two halves of a word, so only three and four finger swipes run. The two-finger rows say so.
+- **A swipe that leans more than about 35° off straight up, down, left or right is no swipe at all**, and neither is one where the fingers head different ways, such as a pinch. Those fall through to the keys.
 - **Volume-key cursor control re-checks "is audio playing" on every key press**, not once at the start of the drag, so control passes back and forth live as playback starts and stops.
 - **A drag off ?123 or ABC is never read as a word either**, for the same reason as a modifier drag: ?123 sits against the bottom row beside the spacebar, and a touch that starts there belongs to the layer drag.
 - **A drag off a modifier or Shift key is never read as a word.** Glide typing and handwriting both measure where your finger landed, and a touch that started on one of those keys belongs to the chord drag. Shift is the one you may notice: it sits against the bottom letter row, so a glide that used to be startable from its inner edge now capitalizes instead. Start the word one key further in.
