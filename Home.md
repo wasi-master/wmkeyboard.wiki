@@ -78,3 +78,5 @@ No ads, no tracking, MIT licensed. Get it from Google Play, F-Droid or GitHub an
 [**Install guide**](/wasi-master/wmkeyboard/wiki/Installation)
 [**Google Play**](https://play.google.com/store/apps/details?id=com.wasimaster.wmkeyboard)
 [**Latest release**](https://github.com/wasi-master/wmkeyboard/releases)
+Writing about WM Keyboard? Logos, screenshots and copy are in the <a href="/wasi-master/wmkeyboard/wiki/Media-kit">media kit</a>.
+

@@ -174,3 +174,4 @@
   * [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards)
   * [Power saving](/wasi-master/wmkeyboard/wiki/Power-saving)
   * [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV)
+* [Media kit](/wasi-master/wmkeyboard/wiki/Media-kit)
