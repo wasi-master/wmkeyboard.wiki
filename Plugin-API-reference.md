@@ -20,7 +20,7 @@ Everything a plugin can use. If it is not here, it does not exist.
 <details>
 <summary><b>Refused, not repaired</b></summary>
 
-A manifest this build does not fully understand is **refused**. That includes any
+A manifest this build does not fully understand is refused. That includes any
 permission string it does not recognize. Half-understood code does not get to
 run.
 

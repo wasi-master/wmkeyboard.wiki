@@ -157,7 +157,7 @@ About screen:
 | The link says your version already has it | An update does not help: the link has a mistake in it, or the setting moved or was removed. |
 | No update source, as in a debug build | The version to look for, and a **Releases** button for GitHub's list. |
 
-A link without `since=` gets the same dialog. It just cannot say which version
+A link without `since=` gets the same dialog. It cannot say which version
 to wait for, so it says the link may be for an unreleased version or may be
 mistyped. An F-Droid build asks before it checks, because it never checks for
 updates on its own. On the other builds, opening the dialog is the check.
@@ -289,6 +289,7 @@ your bot token as it opens, and is kept behind the same kind of link.
 | `vocab/review` | Review. |
 | `vocab/browse` | Browse words. |
 | `vocab/word/{packId}/{word}` | One word's page in the vocabulary browser. |
+| `clock` | Clock. |
 | `notes` | Notes. |
 | `notes/edit/{noteId}` | One note, open in the editor. `notes/edit/0` opens an empty new one. |
 | `notes/tags` | Note tags. |
@@ -303,6 +304,7 @@ your bot token as it opens, and is kept behind the same kind of link.
 | `kdeconnect/devices` | KDE Connect: paired computers and the ones nearby. |
 | `ai_actions` | AI actions. |
 | `ai_action_edit/{actionId}` | One AI action. |
+| `ai_reply_tones` | AI reply tones. |
 | `ai_history` | AI history. |
 | `ai_mcp` | MCP servers for AI chat. |
 | `ai_mcp_edit/{serverId}` | One MCP server. |
@@ -560,7 +562,7 @@ it's gated twice:
 
 
 
-1. If the Plugins subsystem is off, the dialog just says plugins are turned
+1. If the Plugins subsystem is off, the dialog says plugins are turned
    off and how to enable them. It doesn't show the plugin's name or
    anything else about it, and nothing installs.
 2. If it's on, the dialog reads the plugin's manifest. It shows the name,
@@ -607,7 +609,7 @@ addon repository.
 - **A repeated link is harmless.** Because the app launches in single-top
   mode, tapping the same addon link twice, or tapping one while the app is
   already open, delivers it to the running instance rather than opening a
-  second copy. Pasting a repository you've already added just reopens it.
+  second copy. Pasting a repository you've already added reopens it.
 - **A backup that isn't one fails safely.** If a `.wmconfig.json` or
   `.wmsettings.json` file's content doesn't actually decode as a backup, or a
   settings backup can't be applied, the dialog says so and nothing changes on

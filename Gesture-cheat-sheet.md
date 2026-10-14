@@ -190,12 +190,12 @@ Every default on this page, gathered in one place. "Where" is the settings scree
 | Caps lock double press | Key press → Timing | 350 ms (150–600 ms) |
 | Press and hold hints | Key press → Press and hold shortcuts | On |
 | All accents on press and hold | Key press → Press and hold shortcuts | Off |
-| Your language's letters first | Key press → Press and hold shortcuts | **On** |
+| Your language's letters first | Key press → Press and hold shortcuts | On |
 | Shifted letter on press and hold | Key press → Press and hold shortcuts | Off |
-| Press and hold ?123 for the number pad | Key press → Press and hold shortcuts | **On** |
+| Press and hold ?123 for the number pad | Key press → Press and hold shortcuts | On |
 | Press and hold enter for emoji | Key press → Press and hold shortcuts | Off |
-| Press and hold A/C/X/V/Z/Y to … | Key press → Press and hold shortcuts | **On** (each) |
-| Choose without lifting | Key press → Alternate keys | **On** |
+| Press and hold A/C/X/V/Z/Y to … | Key press → Press and hold shortcuts | On (each) |
+| Choose without lifting | Key press → Alternate keys | On |
 | Emoji descriptions | Emoji → Emoji panel | On |
 | Swipe down to hide (toolbar) | Appearance → Toolbar | Off |
 | Floating keyboard width | Layout & size → One-handed, split & floating | 320 dp (240–500 dp) |

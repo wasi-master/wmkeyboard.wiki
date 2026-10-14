@@ -151,7 +151,7 @@ In practice the strip is what sets the ceiling, not the digits. It draws between
 
 In **Alt + number** mode the strip is the one surface that wears its badges all the time: a small `Alt+1`, `Alt+2`, `Alt+3` under the words, for as long as a physical keyboard is attached. That's on by default, and you can turn it off if you'd rather have the clean strip. **After the shortcut key** has no equivalent, because a bare 1 does nothing until the leader is pressed, so its numbers only appear once it is.
 
-The numbers count **slots, left to right**, not the engine's ranking. That matters if you use **Typing / Suggestions / Best suggestion in the middle**, which draws the runner-up first: the strip still reads 1, 2, 3 across, and Alt+1 commits the leftmost word you can see rather than the one the engine ranked first.
+The numbers count slots, left to right, not the engine's ranking. That matters if you use **Typing / Suggestions / Best suggestion in the middle**, which draws the runner-up first: the strip still reads 1, 2, 3 across, and Alt+1 commits the leftmost word you can see rather than the one the engine ranked first.
 
 ### Chinese and Japanese candidates
 

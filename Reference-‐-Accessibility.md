@@ -86,13 +86,13 @@ It affects this settings app only. The keyboard and its toolbar keep their icons
 
 | Setting | Control | Options / range | Default |
 |---|---|---|---|
-| TalkBack support | Choice | Off / Labels / Explore / Gestures | **Explore** |
+| TalkBack support | Choice | Off / Labels / Explore / Gestures | Explore |
 | Keyboard gestures service *(shown only when TalkBack support is Gestures)* | Opens system Accessibility settings | n/a | n/a |
 
 <details>
 <summary><b>Not off by default</b></summary>
 
-**TalkBack support** defaults to **Explore**, not Off. A fresh install already behaves the way a screen-reader user expects an IME to behave: drag to hear a key, lift to type it, with every key's name including punctuation. None of it changes anything until a screen reader is actually running.
+**TalkBack support** defaults to **Explore**, not Off. A fresh install already behaves the way a screen-reader user expects an IME to behave: drag to hear a key, lift to type it, with every key's name including punctuation. None of it changes anything until a screen reader is running.
 
 </details>
 
@@ -138,6 +138,6 @@ Tap the row and a disclosure appears first, explaining what the service reads (n
 
 - [Accessibility overview](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility): the why behind every option here, plus one-handed and floating-keyboard accommodations that live on the [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-size) screen instead.
 - [Fonts](/wasi-master/wmkeyboard/wiki/Keyboard-fonts): the full font browser the **Keyboard font** row opens into. **Readable font** is a toggle, not a navigation row, and it writes the same setting without opening anything.
-- [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use): for making the keys themselves bigger, not just their labels.
+- [Size, position & one-handed use](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use): for making the keys themselves bigger, not only their labels.
 - [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration): the destination of the **Haptics & sound** row.
 - [Power saving mode](/wasi-master/wmkeyboard/wiki/Power-saving): another path to reduced motion, independent of the toggle on this screen.

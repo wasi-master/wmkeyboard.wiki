@@ -59,7 +59,7 @@ no API at all:
 <summary><b>Unknown permissions refuse the install</b></summary>
 
 Adding `"permissions": ["network"]` to your manifest enables nothing. It makes
-the app **refuse to install your plugin**, because the app will not install
+the app refuse to install your plugin, because the app will not install
 something whose capabilities it cannot explain to the user. That refusal is
 deliberate: it is also how an old app version safely declines a plugin built for
 a newer one.

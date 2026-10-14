@@ -80,7 +80,7 @@ Settings search does the same. Its index is built the first time you open the se
 
 ### On a tablet
 
-On a screen wider than about 840 dp — a tablet either way up, a foldable opened out, or a large free-form window — the settings app splits in two. The home list stays down the left side and the section you open fills the rest of the window, so you can move between sections without going back first. The row you opened is marked in the list, and Back closes the section and leaves the list where it is. Until you open something, the right side shows the app icon and a line telling you to pick a section.
+On a screen wider than about 840 dp (a tablet either way up, a foldable opened out, or a large free-form window), the settings app splits in two. The home list stays down the left side and the section you open fills the rest of the window, so you can move between sections without going back first. The row you opened is marked in the list, and Back closes the section and leaves the list where it is. Until you open something, the right side shows the app icon and a line telling you to pick a section.
 
 Below that width the app stays one screen at a time, and on a screen wider than two phones the content stops stretching and sits in a column in the middle. A settings row is a name on one side and a switch on the other, and a very wide row puts too much space between the two.
 

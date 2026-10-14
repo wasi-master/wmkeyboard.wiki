@@ -24,7 +24,7 @@ There are fourteen addon types, and every one of them maps onto something the ap
 | Plugin | 1 MB | Yes |
 | Vocabulary pack | 8 MB | Yes |
 
-Some types you judge by wearing rather than by looking at in isolation. A theme or a font only makes sense on the keyboard itself, so its detail page has no content preview to offer, just whatever screenshots the publisher chose to include. Dictionaries, emoji keyword packs, sticker packs, snippet packs, Espanso packs, key sounds, sound packs, vocabulary packs and plugins preview their actual content, because the content is the thing you're deciding on.
+Some types you judge by wearing rather than by looking at in isolation. A theme or a font only makes sense on the keyboard itself, so its detail page has no content preview to offer, only whatever screenshots the publisher chose to include. Dictionaries, emoji keyword packs, sticker packs, snippet packs, Espanso packs, key sounds, sound packs, vocabulary packs and plugins preview their actual content, because the content is the thing you're deciding on.
 
 For the type-by-type walkthrough of what each one looks like once installed, see [Installing addons](/wasi-master/wmkeyboard/wiki/Installing-addons) and [Managing addons](/wasi-master/wmkeyboard/wiki/Updates-&-management).
 
