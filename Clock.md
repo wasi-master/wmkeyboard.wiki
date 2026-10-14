@@ -38,7 +38,7 @@ The **Alarms** tab says when the next alarm rings ("Rings in 7 hr, 12 min"). Und
 
 Each alarm is a card with its time, its label, the days it repeats, and a switch. An alarm with no days rings once, then turns itself off, like on any phone's clock. Tap a card to change it. Hold it for **Skip next**, which skips only the next ring of a repeating alarm, and **Delete**, which has an **Undo**.
 
-The editor puts the time on drums that you spin with a finger, with a small tick at each step. Next to them are the seven days, shortcuts for **Weekdays**, **Weekends** and **Every day**, a label, a vibration switch and the snooze length for this alarm. The line at the bottom says when the alarm will ring as you change it.
+The editor puts the time on drums across the top that you spin with a finger, with a small tick at each step. Under them, a line says when the alarm will ring as you change it, then come the seven days, and one row with shortcuts for **Weekdays**, **Weekends** and **Every day**, a label, a vibration switch and the snooze length for this alarm. **Delete**, **Cancel** and **Save** stay at the bottom.
 
 ### When an alarm rings
 
@@ -51,7 +51,7 @@ The sound starts quietly and gets louder over 20 seconds, then plays until you a
 Android asks for three permissions before an app can ring an alarm the way a clock app does. The Alarms tab shows a line for any of them that is missing, and the tool's settings page lists them under **For alarms you can rely on**:
 
 - **Alarms and reminders** (Android 12 and later). With it, alarms ring at the exact minute. Without it they still ring, but Android may hold one back by some minutes while the phone sleeps.
-- **Full-screen notifications** (Android 14 and later). With it, the ring screen takes over a locked phone. Without it, a ringing alarm shows as a notification instead.
+- **Full-screen notifications** (Android 14 and later, not in the Play Store build). With it, the ring screen takes over a locked phone. Without it, a ringing alarm shows as a notification instead.
 - **Notifications** (Android 13 and later). For the Snooze and Dismiss buttons in the shade, and for running timers.
 
 Each one opens with the keyboard's own explanation first, then Android's settings page for it. See [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions).
@@ -60,7 +60,9 @@ While something rings, the keyboard runs a short foreground service that plays t
 
 ### In the Play Store build
 
-Google Play allows that kind of service only for apps whose main job is an alarm clock, so the Play Store build doesn't have it. There, an alarm or a timer rings through Android's own alarm notification instead. The ring screen, Snooze, Dismiss and the history work the same, and the ring still stops by itself after **Stop ringing after**. What changes:
+Google Play allows that kind of service, and the ring screen's full-screen permission, only for apps whose main job is an alarm clock, so the Play Store build has neither. There, an alarm or a timer rings through Android's own alarm notification instead. Snooze, Dismiss and the history work the same, and the ring still stops by itself after **Stop ringing after**. What changes:
+
+- The ring shows as a notification at the top of the screen, not as the ring screen. Tap it to open the ring screen.
 
 - The sound and the vibration are the ones set for the **Alarms ringing (backup)** notification in Android's settings. **Sound and vibration** in the tool's settings opens that page. There is no sound or vibration per alarm.
 - There is no fade-in: the alarm starts at the volume Android gives alarm notifications.
