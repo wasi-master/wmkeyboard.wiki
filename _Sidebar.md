@@ -150,6 +150,7 @@
   * [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools)
   * [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion)
   * [Text editing & cursor tools](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools)
+  * [Clock](/wasi-master/wmkeyboard/wiki/Clock)
   * [Instruments](/wasi-master/wmkeyboard/wiki/Instruments)
   * [Location](/wasi-master/wmkeyboard/wiki/Location)
   * [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad)
