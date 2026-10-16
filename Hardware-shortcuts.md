@@ -105,6 +105,20 @@ The two modes reach different depths. **Alt + number** stops at nine, so a tenth
 
 The numbers count slots from the left, not the engine's ranking, so with **Typing / Best suggestion in the middle** on the strip still reads 1 2 3 across and 1 commits the leftmost word.
 
+### Pick mode
+
+**Typing / Physical keyboard / Pick mode key**
+
+| Keys, while pick mode is on | Does |
+| --- | --- |
+| The pick mode key | Turns pick mode on or off |
+| 1–9, 0 | Picks the suggestion in that slot, or types the number if the slot is empty |
+| Shift+number | Types the number |
+| Shift+Alt+number | Types the symbol on that key |
+| F1–F10 | Opens all tools, then the toolbar buttons from the left, while **F-keys press the toolbar** is on **In pick mode** (the default) or **Always** |
+
+There's no pick mode key until you set one. It can be a chord, a double-tapped modifier, or F1–F12 or Insert alone, but not the shortcut key that opens the tools.
+
 ## Driving an open panel
 
 **Typing / Physical keyboard / Arrow keys move a highlight**
@@ -163,6 +177,8 @@ The physical-key behavior WM Keyboard adds on top is all on this page: the leade
 | Esc closes the tool | On |
 | Number keys select suggestions | Alt + number |
 | Show the suggestion numbers | On |
+| Pick mode key | Off |
+| F-keys press the toolbar | In pick mode |
 | macOS shortcuts | Off |
 | Ctrl+Space changes the language | On |
 | Show the keyboard for shortcuts | On |

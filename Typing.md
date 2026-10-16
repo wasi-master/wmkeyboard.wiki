@@ -377,6 +377,8 @@ Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#volume-keys-as-a-
 | Esc closes the tool | Toggle | On | always |
 | Number keys select suggestions | Choice: Off / After the shortcut key / Alt + number | Alt + number | always |
 | Show the suggestion numbers | Toggle | On | Number keys select suggestions is Alt + number |
+| Pick mode key | Nav row | Off | always |
+| F-keys press the toolbar | Choice: Off / In pick mode / Always | In pick mode | always |
 | macOS shortcuts | Toggle | Off | always |
 | Ctrl+Space changes the language | Toggle | On | always |
 | Show the keyboard for shortcuts | Toggle | On | always |
@@ -388,6 +390,8 @@ Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#volume-keys-as-a-
 Three rows decide how much the keyboard takes from your apps. Check them first if a shortcut you rely on stops working. **Ctrl + number opens a toolbar tool** claims Ctrl+1 to Ctrl+0 while a text field has focus, which is what browsers and editors use to switch tabs. **Ctrl+Space changes the language** claims the chord code editors use for completions. **macOS shortcuts** is off by default and only makes sense on a Mac keyboard, because on a PC one the Meta key is the Search/Windows key and belongs to the system.
 
 **Number keys select suggestions** ships on **Alt + number**, so a digit picks a strip candidate with no shortcut key first. **Show the suggestion numbers** only appears in that mode. It puts the key under each suggestion for as long as a physical keyboard is attached, and on "After the shortcut key" the numbers already show at the moment they work. **Time to press a key** is how long the badges stay up after the shortcut key. Nothing else happens until they clear or you press one.
+
+**Pick mode key** has no key until you choose one. Its press turns pick mode on, where the bare number keys pick suggestions and Shift with a number types the number; press it again to turn it off. **F-keys press the toolbar** decides when F1 to F10 work like Ctrl+1 to Ctrl+0. See [Pick mode](/wasi-master/wmkeyboard/wiki/Hardware-keyboards#pick-mode).
 
 
 
