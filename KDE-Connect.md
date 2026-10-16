@@ -123,6 +123,8 @@ Big **previous** and **next** buttons for a presentation, **Start** (F5) and **E
 
 **Report battery level** and **Offer this phone's media**: both default on. Media needs the same notification access as the [media controls](/wasi-master/wmkeyboard/wiki/Media-controls) tool, and does nothing without it.
 
+**Send one-time codes**: default off. A verification code that arrives in a notification goes to the paired computer, the code alone and never the message around it. WM Keyboard for the desktop offers it above the cursor; a KDE Connect desktop shows it as a notification. It needs **Codes from notifications** on under **Typing**, which is what reads them.
+
 Notifications for a pair request, a file or a ping that arrives while the keyboard is hidden have their own switch under **Notifications**.
 
 ## Details and edge cases
