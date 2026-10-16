@@ -32,7 +32,7 @@ Tools are grouped by what they do, in this order. Each group starts folded shut,
 
 | Group | Tools |
 |---|---|
-| Panels | Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect |
+| Panels | Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect |
 | Scanners | Text scan (OCR), QR & barcode scanner, Document scanner |
 | Online tools | Translate, GIFs, Stickers, Web search, Image search, Wikipedia, Currency converter, AI writing tools |
 | Create and convert | Special symbols, Calculator, Unit converter, QR code generator, Password generator, Typing speed test |
@@ -73,6 +73,7 @@ A handful of tools carry something bigger than a row of toggles: a model downloa
 | Snippets | Full add/edit/delete list, plus import and export | Stored as a JSON file the tool manages itself. See [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion). |
 | Weather | A location picker with Use my location, a Fahrenheit toggle (off by default), and Fetch the forecast as you type (on by default, off in the F-Droid edition) | See [Instruments](/wasi-master/wmkeyboard/wiki/Instruments). |
 | Clock | An **Open the clock** row for the Clock screen, the grants an alarm still needs, the hour format, seconds, the default format, the alarm and timer sounds, vibration, snooze, fade in, when a ring stops, volume keys, the Pomodoro lengths, the planner's working hours and how long history is kept | See [Clock](/wasi-master/wmkeyboard/wiki/Clock). |
+| Gallery | Photo access, what a tap does, columns, the camera tile, videos, fast scroll, the starting height, the last album, haptics, the picture size, how many can be picked, the caption, where a refused send goes, closing after a send, keeping edited photos, and the privacy switches (location, camera details, random names, the sent list) | The Play Store build has no grid, so it shows only the size, the limit, the fallback and the privacy rows. See [Gallery](/wasi-master/wmkeyboard/wiki/Gallery). |
 | Location | The default format, the map a link opens, the precision, the address lookup, locate on open, a custom template with a live example, the saved places, and the permission | See [Location](/wasi-master/wmkeyboard/wiki/Location). |
 | Typing speed test | The default test's mode and length, its Punctuation and Numbers switches, a Typing aids group (Glide typing, Suggestions), a Records group (tests completed, recent average, best score per test length and language, and a "Clear records" row once there's something to clear), then an Achievements group | See [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools). |
 | Plugins | A "Manage plugins" row | **This one opens a separate screen.** **Tools / Plugins** is an entry point into [Plugins overview](/wasi-master/wmkeyboard/wiki/WM-Keyboard-plugins), not an inline manager. |
@@ -121,6 +122,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 | [Instruments](/wasi-master/wmkeyboard/wiki/Instruments) | Flashlight, Compass, Bubble level, Moon phase, Weather |
 | [Location](/wasi-master/wmkeyboard/wiki/Location) | Location |
 | [Clock](/wasi-master/wmkeyboard/wiki/Clock) | Clock |
+| [Gallery](/wasi-master/wmkeyboard/wiki/Gallery) | Gallery |
 | [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls) | Media controls |
 | [Calendar](/wasi-master/wmkeyboard/wiki/Calendar) | Calendar |
 | [Emoji picker](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search) | Emoji |

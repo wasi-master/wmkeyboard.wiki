@@ -368,6 +368,8 @@ The panel's actions all do the same shape of thing: take the text in a field, ha
 
 The same chats open full-screen in the settings app, at the path above or from a launcher shortcut of their own. Both places share one list of saved conversations. See [AI chat](/wasi-master/wmkeyboard/wiki/AI-chat).
 
+Two more ways in work from any app. The [floating AI button](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#floating-ai-button) opens a chat as a sheet over the screen you're on, with that screen's text attached when screen reading is on. **Ask AI** in the text selection menu opens the same sheet with the selected text.
+
 ## History
 
 **Tools / AI writing tools / History**
@@ -390,8 +392,6 @@ API keys are never part of a record. It carries the model's name and nothing abo
 ## Options
 
 **Tools / AI writing tools**
-
-Two more ways in work from any app. The [floating AI button](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#floating-ai-button) opens a chat as a sheet over the screen you're on, with that screen's text attached when screen reading is on. **Ask AI** in the text selection menu opens the same sheet with the selected text.
 
 Like every tool, AI has an **Enabled** toggle (on by default) and, if [colorful tool icons](/wasi-master/wmkeyboard/wiki/Tools) are on, a per-tool icon color override. Below that:
 

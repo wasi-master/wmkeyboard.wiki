@@ -153,6 +153,11 @@ A grab-bag of drags that live on their own feature pages, linked below each row.
 | Scroll the results down, then up | [GIF and sticker panels](/wasi-master/wmkeyboard/wiki/GIFs#hiding-the-search-while-you-scroll) | Folds the search box and the chip rows away, then brings them back | Hide the search when you scroll (Off) |
 | Swipe sideways across the panel, more across than up or down, past 56&nbsp;dp or as a flick | [Clock](/wasi-master/wmkeyboard/wiki/Clock), [Clipboard](/wasi-master/wmkeyboard/wiki/Clipboard-manager#pinned-and-unpinned-tabs), [Location](/wasi-master/wmkeyboard/wiki/Location), [KDE Connect](/wasi-master/wmkeyboard/wiki/KDE-Connect#the-tabs), Vocabulary, Wikipedia and Themes panels | Moves to the next tab (leftward) or the previous one (rightward); the ends don't wrap. A list, chip row, card or touchpad that takes the drag itself keeps it | None |
 | Same, across the results | [GIF and sticker panels](/wasi-master/wmkeyboard/wiki/GIFs) | Moves along the emoji / GIF / sticker switch | None |
+| Hold a photo, then slide across the grid | [Gallery](/wasi-master/wmkeyboard/wiki/Gallery#picking) | Picks every photo the finger passes (or unpicks, when it began on a picked one), scrolling near the edges. A hold without a slide shows the photo big until you lift | None |
+| Pinch the photo grid | [Gallery](/wasi-master/wmkeyboard/wiki/Gallery#the-grid) | Fewer or more columns, two to six | Columns (4) |
+| Hold a pick in the send bar and drag it sideways | [Gallery](/wasi-master/wmkeyboard/wiki/Gallery#the-send-bar) | Moves it in the send order | None |
+| Drag down in the photo viewer | [Gallery](/wasi-master/wmkeyboard/wiki/Gallery#the-viewer) | Closes the viewer; sideways turns the page, a pinch or double tap zooms | None |
+| Drag, pinch or twist a text or sticker on a photo | [Gallery editor](/wasi-master/wmkeyboard/wiki/Gallery#the-editor) | Moves, resizes or turns it; dropped on the bin, deletes it | None |
 | Hold and drag a tool | [Toolbar / toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar) | Pins, unpins, or reorders it | None |
 | Swipe down on the toolbar strip | Toolbar | Dismisses the keyboard | Swipe down to hide, toolbar (Off) |
 | Drag the seek bar | [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls) | Scrubs playback to that point | None |

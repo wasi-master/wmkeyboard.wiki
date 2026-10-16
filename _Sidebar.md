@@ -141,6 +141,7 @@
   * [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting)
   * [Scanner (OCR, QR, documents)](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents))
   * [Camera tool](/wasi-master/wmkeyboard/wiki/Camera-tool)
+  * [Gallery](/wasi-master/wmkeyboard/wiki/Gallery)
   * [Translate](/wasi-master/wmkeyboard/wiki/Translate)
   * [Search, Wikipedia & dictionary](/wasi-master/wmkeyboard/wiki/Search,-Wikipedia-&-dictionary)
   * [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls)
