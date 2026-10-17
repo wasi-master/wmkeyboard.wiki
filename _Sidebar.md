@@ -119,6 +119,7 @@
   * [Full vs Lite](/wasi-master/wmkeyboard/wiki/Full-vs-Lite)
   * [Migrating from another keyboard](/wasi-master/wmkeyboard/wiki/Migrating-from-another-keyboard)
   * [FAQ](/wasi-master/wmkeyboard/wiki/FAQ)
+  * [Supporters](/wasi-master/wmkeyboard/wiki/Supporters)
 * **Themes**
   * [Theme editor](/wasi-master/wmkeyboard/wiki/Theme-editor)
   * [Frosted glass](/wasi-master/wmkeyboard/wiki/Frosted-glass)
