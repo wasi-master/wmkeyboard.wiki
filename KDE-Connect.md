@@ -3,6 +3,8 @@
 
 You do not need the KDE Connect app on the phone. The keyboard shows up on the computer as a device of its own, named after the phone's model followed by **WM Keyboard**, for example *Pixel 8 - WM Keyboard*. If you do have the app, both keep working side by side, as two devices, and the name tells you which is which.
 
+To move a file to another phone, or to anyone as a link, see the [Send files](/wasi-master/wmkeyboard/wiki/Send-files) tool: its Nearby mode runs on this same engine, and its direct link joins two phones with no Wi-Fi between them.
+
 
 
 ## Turning it on

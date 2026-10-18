@@ -160,6 +160,7 @@
   * [Calendar](/wasi-master/wmkeyboard/wiki/Calendar)
   * [Home Assistant](/wasi-master/wmkeyboard/wiki/Home-Assistant)
   * [KDE Connect](/wasi-master/wmkeyboard/wiki/KDE-Connect)
+  * [Send files](/wasi-master/wmkeyboard/wiki/Send-files)
   * [App launcher](/wasi-master/wmkeyboard/wiki/App-launcher)
   * [Find & replace](/wasi-master/wmkeyboard/wiki/Find-&-replace)
   * [Learn from text](/wasi-master/wmkeyboard/wiki/Learn-from-text)

@@ -32,7 +32,7 @@ Tools are grouped by what they do, in this order. Each group starts folded shut,
 
 | Group | Tools |
 |---|---|
-| Panels | Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect, Home Assistant |
+| Panels | Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect, Home Assistant, Send files |
 | Scanners | Text scan (OCR), QR & barcode scanner, Document scanner |
 | Online tools | Translate, GIFs, Stickers, Web search, Image search, Wikipedia, Currency converter, AI writing tools |
 | Create and convert | Special symbols, Calculator, Unit converter, QR code generator, Password generator, Text repeat, Typing speed test |
@@ -75,6 +75,7 @@ A handful of tools carry something bigger than a row of toggles: a model downloa
 | Clock | An **Open the clock** row for the Clock screen, the grants an alarm still needs, the hour format, seconds, the default format, the alarm and timer sounds, vibration, snooze, fade in, when a ring stops, volume keys, the Pomodoro lengths, the planner's working hours and how long history is kept | See [Clock](/wasi-master/wmkeyboard/wiki/Clock). |
 | Gallery | Photo access, what a tap does, columns, the camera tile, videos, fast scroll, the starting height, the last album, haptics, the picture size, how many can be picked, the caption, where a refused send goes, closing after a send, keeping edited photos, and the privacy switches (location, camera details, random names, the sent list) | The Play Store build has no grid, so it shows only the size, the limit, the fallback and the privacy rows. See [Gallery](/wasi-master/wmkeyboard/wiki/Gallery). |
 | Location | The default format, the map a link opens, the precision, the address lookup, locate on open, a custom template with a live example, the saved places, and the permission | See [Location](/wasi-master/wmkeyboard/wiki/Location). |
+| Send files | The Send instance (a list of public ones and your own), the default expiry, download count and password of a new link, what happens to the link once it is ready, the chip that offers to receive a pasted or copied link, opening a received file, Nearby and the direct link between two phones, the share sheet entry, and the history | See [Send files](/wasi-master/wmkeyboard/wiki/Send-files). |
 | Typing speed test | The default test's mode and length, its Punctuation and Numbers switches, a Typing aids group (Glide typing, Suggestions), a Records group (tests completed, recent average, best score per test length and language, and a "Clear records" row once there's something to clear), then an Achievements group | See [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools). |
 | Plugins | A "Manage plugins" row | **This one opens a separate screen.** **Tools / Plugins** is an entry point into [Plugins overview](/wasi-master/wmkeyboard/wiki/WM-Keyboard-plugins), not an inline manager. |
 | Stickers | A "Sticker packs" row alongside the tool's own settings, and a **Suggest while typing** group: **Offer your stickers as you type** (on by default), **Where they show** (Tray, On the strip or One chip, default **Tray**; the tray's place is set under Rows & bars) and **After you send one** (Remove the typed text or Keep the typed text, default **Remove**) and **Hold to see them bigger** (on by default: hold a sticker in the tray to see it large, slide to see the others) | **Also a separate screen.** See [Stickers](/wasi-master/wmkeyboard/wiki/Stickers) and [Stickers as you type](/wasi-master/wmkeyboard/wiki/Stickers#stickers-as-you-type). |
@@ -108,6 +109,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 | [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad) | Trackpad |
 | [KDE Connect](/wasi-master/wmkeyboard/wiki/KDE-Connect) | KDE Connect |
 | [Home Assistant](/wasi-master/wmkeyboard/wiki/Home-Assistant) | Home Assistant |
+| [Send files](/wasi-master/wmkeyboard/wiki/Send-files) | Send files |
 | [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting) | Handwriting |
 | [Camera tool](/wasi-master/wmkeyboard/wiki/Camera-tool) | Camera |
 | [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing) | Voice typing |
