@@ -7,7 +7,7 @@ This page covers four separate tools, each with its own panel and its own settin
 
 Open **Web search** or **Image search** from the toolbar, or from the toolbox if you haven't pinned them. Neither is pinned by default. On a hardware keyboard, double-tap Ctrl for the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts), then press W for web search or I for image search.
 
-Both tools run on the Brave Search API by default. Paste a [Tavily](#searching-with-tavily) key and they use Tavily instead, and on the F-Droid build a SearXNG instance you name comes before either. Typing routes into the panel's own header search bar rather than your field, the same key-rerouting trick the GIF, sticker, and Wikipedia panels use. Unlike GIFs and stickers, neither search runs live as you type. Both wait for you to press the search action before firing a request.
+Both tools ask the providers in their **Providers** list, in order: the Brave Search API by default, [Tavily](#searching-with-tavily) with a key of your own, or a SearXNG instance you name, on any build. If the first one fails, the next one that is on answers. Typing routes into the panel's own header search bar rather than your field, the same key-rerouting trick the GIF, sticker, and Wikipedia panels use. Unlike GIFs and stickers, neither search runs live as you type. Both wait for you to press the search action before firing a request.
 
 
 
@@ -21,7 +21,7 @@ Results stay put after you leave. Open one link in your browser, come back, and 
 
 
 
-Without something to search with, neither tool appears on the keyboard at all. There's no button that opens a panel with nothing behind it. Until then the two tools are off the toolbar, out of the toolbox, and out of the smart chips, and a hardware shortcut bound to either one does nothing. On the **Tools** screen they're still listed, with their switch greyed out and a reason in place of the usual description. Everywhere except the F-Droid build, that reads "Needs an API key. Press this row to add one." The F-Droid build reads "Needs a SearXNG instance" instead, since it offers a self-hosted server as another way in. Fill in whichever the screen is asking for and both tools come straight back.
+Without something to search with, neither tool appears on the keyboard at all. There's no button that opens a panel with nothing behind it. Until then the two tools are off the toolbar, out of the toolbox, and out of the smart chips, and a hardware shortcut bound to either one does nothing. On the **Tools** screen they're still listed, with their switch greyed out and a reason in place of the usual description. Everywhere except the F-Droid build, that reads "Needs an API key. Press this row to add one." The F-Droid build reads "Needs a SearXNG instance" instead, since it offers a self-hosted server as another way in. Add a provider to the list and both tools come straight back.
 
 ### Options
 
@@ -31,14 +31,15 @@ Web search and image search are two separate tool screens, reached from **Tools 
 
 - **Turn on**: already on, like every tool. Switching it off removes that tool from both the toolbar and the toolbox. The switch can't be pressed while there's nothing to search with, since there's nothing to turn on.
 - **Icon colour**: only shown if [colorful tool icons](/wasi-master/wmkeyboard/wiki/Tools) are turned on globally.
-- **SearXNG instance**: F-Droid build only, blank by default. Paste the address of a SearXNG server, your own or one you trust, and both tools search it instead of Brave, even if a Brave key is also set. See [Servers](/wasi-master/wmkeyboard/wiki/Servers) for the same field shared across tools. The instance has to allow its JSON API (`json` under `search.formats` in its `settings.yml`), which most public instances don't, and public instances also rate-limit anything that isn't a browser. The keyboard sends the headers a browser would, so SearXNG's own bot check doesn't refuse it outright, but a busy public instance can still answer "too many requests" (HTTP 429). Some public instances also sit behind a challenge page (Anubis or similar) that only a real browser can pass; the panel then says the instance answered with a web page, and the fix is another instance. One you run yourself, with its limiter off, never refuses.
-- **Brave API key**: blank by default. Paste a key from `api-dashboard.search.brave.com` to use your own quota. Leave it blank and the app falls back to a key baked into the build, if this build ships one. The field saves as you type, with no separate save button. Under it you'll read "The app uses your key", "This field is blank. The app uses the key that is built into the app.", or "From api-dashboard.search.brave.com, with a free monthly credit", depending on which applies.
-- **Tavily API key**: blank by default, in its own **Tavily** group under the Brave one. No build ships a Tavily key, so this is the only way to use it. Paste one and both tools search Tavily instead of Brave. Under it you'll read "The app uses your key" or "From app.tavily.com, with 1,000 free credits a month". On the F-Droid build a SearXNG instance still comes first.
+- **Providers**: who answers, in order. It is a [provider list](/wasi-master/wmkeyboard/wiki/Providers), shared by both tools: drag to reorder, switch a row off, or add **SearXNG**, **Tavily** or **Brave Search**. A fresh install starts with Brave when the build has a Brave key, and empty otherwise. Updating keeps the order your earlier settings gave: a SearXNG instance first, then Tavily, then Brave.
+- **SearXNG**: the address of a SearXNG server, your own or one you trust, on any build. Add more than one, and the next is asked when one refuses. The instance has to allow its JSON API (`json` under `search.formats` in its `settings.yml`), which most public instances don't, and public instances also rate-limit anything that isn't a browser. The keyboard sends the headers a browser would, so SearXNG's own bot check doesn't refuse it outright, but a busy public instance can still answer "too many requests" (HTTP 429). Some public instances also sit behind a challenge page (Anubis or similar) that only a real browser can pass; the panel then says the instance answered with a web page, and the fix is another instance. One you run yourself, with its limiter off, never refuses.
+- **Brave Search**: its setup takes a key from `api-dashboard.search.brave.com` to use your own quota. Leave it blank and the app uses a key baked into the build, if this build ships one; the row then says "Uses the key in this build".
+- **Tavily**: its setup takes your key from `app.tavily.com`. No build ships a Tavily key.
 - **SafeSearch**: on by default. It filters explicit results. Web search maps it to Brave's "moderate" filter. Image search only offers strict or off, so the same toggle maps to "strict" there. Tavily has one level, on or off.
 - **Results for each search**: a slider from 1 to 20, defaulting to **8**. ("Each search uses one API request either way," the app notes.) 20 is the most the Brave and Tavily APIs give for one request.
 - **Show the answer from the search engine**: web search only, on by default. Shows the box described above when the engine sends an answer. On Tavily the answer costs no extra credits.
 - **Open results in the browser**: web search only, off by default. A tap on a result opens it in your browser, and the button beside it inserts the link.
-- **Advanced search**: in the **Tavily** group, off by default. Tavily's deeper search, which picks the parts of each page that match your query more closely, for 2 credits a search instead of 1.
+- **Advanced search**: in the **Tavily** group, shown once Tavily is in the list, off by default. Tavily's deeper search, which picks the parts of each page that match your query more closely, for 2 credits a search instead of 1.
 - **Results per row**: image search only, and 3 by default. How many image results sit side by side, from 2 to 5. Fewer columns means bigger previews, which is easier to judge before you send one.
 
 The settings page's own caption: "Web and image search share everything here. They search the whole web. The Brave plan includes a free monthly credit of about a thousand searches. Brave asks for attribution, so the panel shows 'via Brave'." That attribution is a small **"via Brave"** label inside the search bar, at its right end (just before the **✕** when there's a search to clear). It reads **"via Tavily"** while Tavily answers, and a SearXNG instance, being your own server, gets no label.
@@ -49,7 +50,7 @@ The settings page's own caption: "Web and image search share everything here. Th
 
 - **Web search** looks the same as with Brave: a title, the site, and a snippet. The snippet is the passages Tavily picked from the page, joined with "…".
 - **Image search** has no image index of its own behind it. Tavily sends back the pictures it found on the pages of its results, so a search usually finds fewer pictures than Brave, with no title under them. Tapping and long-pressing work as they do with Brave.
-- With both a Brave key and a Tavily key set, Tavily answers. Clear the Tavily field to go back to Brave.
+- With both Brave and Tavily in the list, the one higher up answers, and the other one only when it fails. Drag them to change which comes first.
 - When your credits run out, or the key is wrong, the panel shows Tavily's own message for it.
 
 ## Reading Wikipedia
@@ -103,7 +104,7 @@ The dictionary looks up English words in a chain of sources you put in order (se
 - A line under the last entry names the source that answered, for example "From Wiktionary".
 - A **Copy** chip beside the search bar copies everything the look-up found as text. With the [AI tool](/wasi-master/wmkeyboard/wiki/AI-tools) on, an **Ask AI** chip beside it opens a [chat](/wasi-master/wmkeyboard/wiki/AI-chat) about the same text, and a long press on a definition or an example selects it, with **Ask AI**, **Copy** and **Insert** on a bar over it. See [Asking the AI about an article](#asking-the-ai-about-an-article), which works the same way.
 - "The app cannot reach the dictionary" means no source could be reached: you're offline, or every online source you left on is down. A word that every reachable source answered for, without an entry, shows "No entry for" instead.
-- When only the **Vocabulary packs** source answered and no online source could be reached, the panel says the word is not in your vocabulary packs, rather than "No entry for". The packs hold only the words of their own study lists, a few thousand at most, so offline the tool knows those words and no others.
+- When only the sources on the device answered and no online source could be reached, the panel says the word is not in the dictionaries on this device, rather than "No entry for". The vocabulary packs hold only the words of their own study lists, a few thousand at most. To define ordinary words with no connection, download one of the [offline dictionaries](#offline-dictionaries).
 
 ### Dictionary sources
 
@@ -112,9 +113,30 @@ The tool asks the first source that is on. When that source doesn't know the wor
 1. **Vocabulary packs**: the [vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary) packs you downloaded, read on the device. Only knows the packs' words, but sends nothing and works offline. The **Vocabulary packs** row under the list opens the screen where you get them.
 2. **Wiktionary**: Wiktionary's full entry through kaikki.org, with definitions, examples, IPA and recordings.
 3. **Wiktionary definitions**: Wiktionary's own definition endpoint on wiktionary.org. Definitions and examples only, but small and fast.
-4. **Free Dictionary API**: dictionaryapi.dev. Last because it's often down for days at a time; while it's down, every look-up waits about 8 seconds on it before giving up.
+4. **Free Dictionary API**: dictionaryapi.dev. Last of the online sources because it's often down for days at a time; while it's down, every look-up waits about 8 seconds on it before giving up.
+5. **Wiktionary, offline**: the [offline dictionary](#offline-dictionaries) made from Wiktionary, once downloaded.
+6. **Open English WordNet**: the [offline dictionary](#offline-dictionaries) made from WordNet, once downloaded.
+
+The two offline dictionaries come after the online sources, so with a connection you get Wiktionary's fuller entries and recordings, and without one the tool still answers from the phone. Drag either one higher to have it answer first and send nothing. An update that adds a source puts it at the end of your list, switched on.
 
 Drag a source to change the order, and switch one off to never ask it. With every source off, the panel says so rather than looking anything up. Before version 0.5.12 the Free Dictionary API was the only source, so an outage there broke the tool on every device.
+
+### Offline dictionaries
+
+**Tools / Dictionary / Offline dictionaries**
+
+Two whole English dictionaries you can keep on the phone, so the tool defines ordinary words like "house" with no connection at all, and in the [build with no internet permission](/wasi-master/wmkeyboard/wiki/Building-from-source#a-build-with-no-internet-permission). Each row has a download button; once the dictionary is in, the row shows its size on the phone and a delete button.
+
+| Dictionary | What it holds | Download | License |
+|---|---|---|---|
+| **Wiktionary (offline)** | about 65,000 common English words from Wiktionary, slang like "selfie" and "lol" included: three senses per part of speech and six in all, a short example, synonyms, antonyms and IPA; no proper nouns | 5.1 MB | CC BY-SA 4.0 and GFDL |
+| **Open English WordNet** | every single English word in Open English WordNet 2024 (about 79,000), every sense, one example, synonyms, antonyms and, where it has one, IPA | 5.0 MB | CC BY 4.0 |
+
+Both hold single words only. Phrases such as "ice cream" or "look after" are not in them, and neither are hyphenated compounds. A word form finds its headword: "mice" opens *mouse*, "houses" *house*, "running" *run*. Neither has recordings, so their entries have no play button.
+
+Each takes about 14 MB on the phone once installed. A look-up reads a few kilobytes of that file; it does not load the dictionary into memory. Neither file is read before the phone is unlocked for the first time after a restart.
+
+The **Import a dictionary** row under them takes a `.wmdict.gz` file fetched elsewhere: **Get the files** lists both download links, to open in a browser on any device, and **Import** installs the file. See [Using it without internet](/wasi-master/wmkeyboard/wiki/Using-it-without-internet).
 
 ### Options
 
@@ -123,18 +145,19 @@ Drag a source to change the order, and switch one off to never ask it. With ever
 - **Turn on**: already on.
 - **Icon colour**: only shown if colorful tool icons are on globally.
 - **Look up the word at the cursor**: on by default. Its description on the settings screen reads "The tool searches the selected word or the current word when it opens". Turn it off and Dictionary always opens on its own empty search field.
-- **Dictionary sources**: a drag list with a switch per source. See [Dictionary sources](#dictionary-sources) above.
+- **Dictionary sources**: a [provider list](/wasi-master/wmkeyboard/wiki/Providers): drag to reorder, switch a source off, remove one, or add it back with **Add a provider**. See [Dictionary sources](#dictionary-sources) above.
+- **Offline dictionaries**: download, delete or import the two offline dictionaries. See [Offline dictionaries](#offline-dictionaries) above.
 - **Servers** (F-Droid build only): the addresses of kaikki.org, Wiktionary and the Free Dictionary API, for a mirror or a copy you host yourself.
 
 The settings page's caption: "Definitions come from the sources below, in their order. The keyboard sends the word that you look up to an online source only when you use the tool." [Power saving](/wasi-master/wmkeyboard/wiki/Power-saving)'s "Background network" toggle overrides this row. While that toggle is on, auto-lookup is forced off whatever you've set here. A look-up nobody explicitly asked for is exactly what it exists to stop.
 
 ## Details & edge cases
 
-- **Only two of the four need to be unlocked.** Web search and image search need a Brave key, yours or the one baked into this build, or a Tavily key of your own. On the F-Droid build, a SearXNG instance address unlocks them too. Wikipedia and Dictionary work out of the box against free, keyless public APIs.
+- **Only two of the four need to be unlocked.** Web search and image search need one usable provider: a Brave key, yours or the one baked into this build, a Tavily key of your own, or a SearXNG instance. Wikipedia and Dictionary work out of the box against free, keyless public APIs.
 - **Default hardware letters:** W for web search, I for image search, D for dictionary. Wikipedia has no letter of its own out of the box, so reach it through the toolbox (T), or [rebind a letter to it yourself](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).
 - **Discoverable by typing.** Typing "search", "images", "wiki"/"wikipedia", or "define"/"dict" as the last word before your cursor offers a [smart chip](/wasi-master/wmkeyboard/wiki/Smart-chips) that opens the matching tool. The keyword list is editable per tool, and only shows while that tool is enabled.
 - **None of these four are edition-gated.** Full and lite behave identically across all four tools here.
-- **Attribution.** Brave Search and Tavily results, Wikipedia's article text, Wiktionary's entries, and the Free Dictionary API's definitions are all credited under "Online services" on the app's About → Open-source licences screen, alongside the terms each service is used under. Wikipedia's and Wiktionary's text is CC BY-SA, which keeps its own license independent of the app's.
+- **Attribution.** Brave Search and Tavily results, Wikipedia's article text, Wiktionary's entries, and the Free Dictionary API's definitions are all credited under "Online services" on the app's About → Open-source licences screen, alongside the terms each service is used under. Wikipedia's and Wiktionary's text is CC BY-SA, which keeps its own license independent of the app's. The offline dictionaries carry their sources' licenses with them: Wiktionary's CC BY-SA 4.0 and GFDL, and Open English WordNet's CC BY 4.0.
 
 The [AI tool](/wasi-master/wmkeyboard/wiki/AI-tools#letting-the-model-look-things-up) can run searches of its own through this same backend, when you let it: it writes the query, reads the results and answers from them, and each one counts against your quota like a search you ran yourself.
 

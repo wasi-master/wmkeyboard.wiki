@@ -36,7 +36,7 @@ Every build can add every kind it can run, your own servers included. What chang
 | F-Droid | Free software and open data, such as Wikimedia Commons | Services that need no proprietary key |
 | No internet | Only what runs on the phone | Only what runs on the phone |
 
-Updating the app does not change your lists. Until you edit a list, it is worked out from your earlier settings, so the same providers are asked in the same order with the same keys.
+Updating the app does not change your lists. Until you edit a list, it is worked out from your earlier settings, so the same providers are asked in the same order with the same keys. When an update adds a word source that needs no setup (a new dictionary, say), it joins the end of the dictionary, synonym or vocabulary list, switched on. One you removed stays removed.
 
 ## Tools with a provider list
 
@@ -44,3 +44,10 @@ Updating the app does not change your lists. Until you edit a list, it is worked
 |---|---|---|
 | [GIFs](/wasi-master/wmkeyboard/wiki/GIFs) | KLIPY, GIPHY, Wikimedia Commons or another MediaWiki, GifCities, offline GIF packs | **Tools / GIFs / Providers** |
 | [Stickers](/wasi-master/wmkeyboard/wiki/Stickers) | KLIPY, GIPHY, your sticker packs | **Tools / Stickers / Providers** |
+| [Translate](/wasi-master/wmkeyboard/wiki/Translate#providers) | On device (Full edition), Google Translate, DeepL, LibreTranslate, your own translation server | **Tools / Translate / Providers** |
+| [Dictionary](/wasi-master/wmkeyboard/wiki/Search,-Wikipedia-&-dictionary#dictionary-sources) | Vocabulary packs, Wiktionary, Wiktionary definitions, Free Dictionary API, the offline dictionaries | **Tools / Dictionary / Dictionary sources** |
+| [Synonyms](/wasi-master/wmkeyboard/wiki/Personal-dictionary#from-the-suggestion-strip) | Vocabulary packs, Datamuse, Wiktionary, Free Dictionary API, Similar words | **Typing / Suggestions / Synonym sources** |
+| [Web and image search](/wasi-master/wmkeyboard/wiki/Search,-Wikipedia-&-dictionary) | SearXNG, Tavily, Brave Search | **Tools / Web search / Providers** |
+| [Background photos](/wasi-master/wmkeyboard/wiki/Online-photos-and-rotation) | Unsplash, Pexels, Wikimedia Commons or another MediaWiki | **Themes / Photo services** |
+| [Currency converter](/wasi-master/wmkeyboard/wiki/Utility-tools) | ExchangeRate-API, Frankfurter, Coinbase, currency-api; for coins Coinbase, currency-api, CoinGecko | **Tools / Currency converter / Currency rates from** |
+| [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary) | Wiktionary, Wiktionary definitions, Free Dictionary API, for words no pack knows | **Tools / Vocabulary / Providers** |

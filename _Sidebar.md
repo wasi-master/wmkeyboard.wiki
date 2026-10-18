@@ -91,6 +91,7 @@
   * [Reference - Accessibility](/wasi-master/wmkeyboard/wiki/Reference-‐-Accessibility)
   * [App lock](/wasi-master/wmkeyboard/wiki/App-lock)
   * [Reference - Data saver](/wasi-master/wmkeyboard/wiki/Reference-‐-Data-saver)
+  * [Floating button](/wasi-master/wmkeyboard/wiki/Floating-button)
   * [Reference - Permissions](/wasi-master/wmkeyboard/wiki/Reference-‐-Permissions)
   * [Privacy](/wasi-master/wmkeyboard/wiki/Privacy)
   * [Reference - Selection actions](/wasi-master/wmkeyboard/wiki/Reference-‐-Selection-actions)

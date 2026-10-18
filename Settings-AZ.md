@@ -44,6 +44,7 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
   - [Servers](/wasi-master/wmkeyboard/wiki/Servers): F-Droid edition only. Where each online service and each download repository is called
   - Notifications: what the keyboard may post, toggled by kind: downloads, app updates, backup problems, and a persistent Keyboard controls entry for bringing it back
   - [Selection actions](/wasi-master/wmkeyboard/wiki/Reference-‐-Selection-actions): the bar of actions the keyboard offers for the text you select, with its Actions list, AI buttons and Time zones screens
+  - [Floating button](/wasi-master/wmkeyboard/wiki/Floating-button): the button over other apps whose tap, double tap and press and hold open the keyboard, voice typing, the AI or any tool, with its quick menu
 
 **About**
 - [About & diagnostics](/wasi-master/wmkeyboard/wiki/About-&-diagnostics): version, licence, open-source notices, updates, storage, diagnostics
