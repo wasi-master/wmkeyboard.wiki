@@ -284,6 +284,8 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 | Show flick arms on keys | Toggle | On | always |
 | Flick popup | Toggle | On | always |
 | Flick distance | Slider, 8–48 dp | 22 dp | always |
+| Flick reach | Slider, 80–200% of the key's diagonal | 141% | always (read only while glide typing is on) |
+| A flick onto a letter glides a word | Toggle | Off | always (read only while glide typing is on) |
 | Swipe to add 's | Choice: Off / Comma / Full stop / Apostrophe key | Off | always |
 | Spacebar long press keys | Text field | Blank (the hold opens the language picker) | always |
 | Arrows on the spacebar | Toggle | On | either swipe slot above is Language |
