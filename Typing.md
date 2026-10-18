@@ -290,6 +290,7 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 | Language picker shape | Choice: List / Carousel | List | always |
 | Picker for more than four layouts | Toggle | On | always |
 | Spacebar text | Text field | Blank (falls back to the live spacebar label) | always |
+| Typing speed on the spacebar | Toggle | Off | always |
 | Multi-finger swipes | Toggle | On | always |
 | 2, 3 and 4 fingers up / down / left / right | Action picker (any key action) | Two fingers: Select all / Paste / Undo / Redo; the rest Nothing | Multi-finger swipes on |
 | Reset swipe actions | Action | | Multi-finger swipes on and a swipe has been changed |
