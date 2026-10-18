@@ -269,6 +269,8 @@ Each tool has its own **Run**, **Ask** or **Off**, the same three choices an [MC
 | **Open an app** | Opens an installed app by its name, from the [app launcher's](/wasi-master/wmkeyboard/wiki/App-launcher) list. | Ask |
 | **Control media** | Plays, pauses or skips what is playing, or says what it is. Needs the [media tool's](/wasi-master/wmkeyboard/wiki/Media-controls) notification access. | Ask |
 | **Send to your computer** | Sends text or a link to a computer paired through [KDE Connect](/wasi-master/wmkeyboard/wiki/KDE-Connect). Only listed while KDE Connect is on. | Ask |
+| **Read your home** | Lists what is on or open in your [Home Assistant](/wasi-master/wmkeyboard/wiki/Home-Assistant), or whatever matches a room, device or sensor name. Only listed while the tool is signed in. | Ask |
+| **Control your home** | Sends one plain sentence to Home Assistant's Assist: lights, temperature, scenes, locks. Only listed while the tool is signed in. | Ask |
 | **Read text in a picture** | For a model that can't see pictures: reads the text in one you [sent in the chat](/wasi-master/wmkeyboard/wiki/AI-chat#sending-pictures), with ML Kit on your device , or the [scan text tool's](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)) online engine if you picked that. | Run |
 | **Search by picture** | Uploads a picture you sent to the [camera tool's](/wasi-master/wmkeyboard/wiki/Camera-tool) search site (Google Lens unless you changed it) and gives you the link to the results. The model can't read that page itself. | Off |
 

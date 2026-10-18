@@ -32,10 +32,10 @@ Tools are grouped by what they do, in this order. Each group starts folded shut,
 
 | Group | Tools |
 |---|---|
-| Panels | Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect |
+| Panels | Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect, Home Assistant |
 | Scanners | Text scan (OCR), QR & barcode scanner, Document scanner |
 | Online tools | Translate, GIFs, Stickers, Web search, Image search, Wikipedia, Currency converter, AI writing tools |
-| Create and convert | Special symbols, Calculator, Unit converter, QR code generator, Password generator, Typing speed test |
+| Create and convert | Special symbols, Calculator, Unit converter, QR code generator, Password generator, Text repeat, Typing speed test |
 | Keyboard modes | Keyboard modes, One-handed mode, Split keyboard, Floating keyboard, Keep on screen, Resize |
 | Cursor | The twelve one-tap cursor moves, Selection mode, plus Hide keyboard |
 | Quick actions | Undo, Redo, Copy, Cut, Paste, Autocorrect, Selection actions, English words, Switch language, Fancy text, Secondary layout, Incognito, Sound & haptics, Themes, Power saving, Settings shortcut, Statistics |
@@ -90,7 +90,7 @@ A handful of tools carry something bigger than a row of toggles: a model downloa
 - Document scanner
 - Grammar check
 
-Two more flags narrow what's *inside* a tool without removing the tool itself. The **On your device** AI provider chip and the whole **Offline Whisper** engine option are both full-only. AI writing tools and Voice typing still exist on lite, and still have a settings row, with fewer choices on it. Lite ships 78 of the 83 tools.
+Two more flags narrow what's *inside* a tool without removing the tool itself. The **On your device** AI provider chip and the whole **Offline Whisper** engine option are both full-only. AI writing tools and Voice typing still exist on lite, and still have a settings row, with fewer choices on it. Lite ships 80 of the 85 tools.
 
 One tool is gated by the device rather than the build. **Document scanner** is a Google Play services activity, so it's hidden on any phone without Play services, even on . Text scan and QR scan stay, since their models are in the APK.
 
@@ -100,13 +100,14 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 
 | Guide page | Tools covered |
 |---|---|
-| [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) | Pinning, toolbox groups, direct boot, hardware leader key (mechanics for all 83) |
+| [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) | Pinning, toolbox groups, direct boot, hardware leader key (mechanics for all 85) |
 | [Custom layouts & the layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) | Secondary layout |
 | [Clipboard manager](/wasi-master/wmkeyboard/wiki/Clipboard-manager) | Clipboard |
 | [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion) | Snippets |
 | [Text editing & cursor tools](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) | Text editing, all fourteen cursor tools, Undo, Redo, Numpad |
 | [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad) | Trackpad |
 | [KDE Connect](/wasi-master/wmkeyboard/wiki/KDE-Connect) | KDE Connect |
+| [Home Assistant](/wasi-master/wmkeyboard/wiki/Home-Assistant) | Home Assistant |
 | [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting) | Handwriting |
 | [Camera tool](/wasi-master/wmkeyboard/wiki/Camera-tool) | Camera |
 | [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing) | Voice typing |
@@ -118,7 +119,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 | [Notes](/wasi-master/wmkeyboard/wiki/Notes) | Notes |
 | [AI tools](/wasi-master/wmkeyboard/wiki/AI-tools) | AI writing tools |
 | [AI reply](/wasi-master/wmkeyboard/wiki/AI-reply) | AI reply |
-| [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools) | Calculator, Unit converter, Currency converter, Special symbols, QR code generator, Password generator, Typing speed test |
+| [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools) | Calculator, Unit converter, Currency converter, Special symbols, QR code generator, Password generator, Text repeat, Typing speed test |
 | [Instruments](/wasi-master/wmkeyboard/wiki/Instruments) | Flashlight, Compass, Bubble level, Moon phase, Weather |
 | [Location](/wasi-master/wmkeyboard/wiki/Location) | Location |
 | [Clock](/wasi-master/wmkeyboard/wiki/Clock) | Clock |
@@ -147,7 +148,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 
 ## Details & edge cases
 
-- **Setup decides what starts enabled, not the shipped default.** The shipped default is all 83 tools on, but you only ever see it after a settings reset. The [setup wizard](/wasi-master/wmkeyboard/wiki/Enable-the-keyboard) overwrites it the moment you answer its "how much keyboard do you want" question: 8 tools for "keep it simple", 22 for the middle answer, 41 for "show me everything", or all 83 if you tap **Everything** on its Tools page. Answering "extra strict" on privacy adds Incognito. A set that loses tools this build or device can't run (grammar, handwriting, the scanners) gets Wikipedia and Power saving in their place, so the exact count moves a little. The wizard only writes over an untouched default, so a reinstall with your settings intact keeps your selection.
+- **Setup decides what starts enabled, not the shipped default.** The shipped default is all 85 tools on, but you only ever see it after a settings reset. The [setup wizard](/wasi-master/wmkeyboard/wiki/Enable-the-keyboard) overwrites it the moment you answer its "how much keyboard do you want" question: 8 tools for "keep it simple", 22 for the middle answer, 43 for "show me everything", or all 85 if you tap **Everything** on its Tools page. Answering "extra strict" on privacy adds Incognito. A set that loses tools this build or device can't run (grammar, handwriting, the scanners) gets Wikipedia and Power saving in their place, so the exact count moves a little. The wizard only writes over an untouched default, so a reinstall with your settings intact keeps your selection.
 - **Disabling a tool is one switch, not three.** The tool disappears from the toolbar, the toolbox, and its hardware leader-key letter at the same moment. The one piece you can drop on its own is the toolbox: **Show in toolbox** on the tool's own screen takes it out of the grid and leaves it working everywhere else.
 - **Folders and the toolbox search live on the keyboard.** Neither has a switch here. You make a folder by dropping one tool on the middle of another in the toolbox, and the magnifier at the top of the toolbox searches it by name. See [Folders](/wasi-master/wmkeyboard/wiki/The-toolbar#folders) and [Searching the toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar#searching-the-toolbox). Folders are part of a settings backup.
 - **A tool hidden from the toolbox can still be pinned.** If it is already on the toolbar it stays there. Drag it off the bar and it unpins without landing in the grid, since the grid no longer takes it; turn **Show in toolbox** back on to see it there again.
