@@ -56,6 +56,8 @@ The big area is a **touchpad** for the computer.
 | Hold still, then drag | Drag with the button held. Lift to drop |
 | Tap, then drag straight away | The same drag, without the wait |
 
+Slow, careful movement moves the pointer by single pixels rather than not at all, and a steady drag keeps a steady pointer speed, so the pointer glides rather than stepping.
+
 The L M R buttons beside it are the mouse buttons, for when a tap is not precise enough.
 
 Press **Type on computer** and the keys come back under a smaller panel. Now everything you type goes to the computer instead of the app: letters, glide typing, suggestions you pick, autocorrections, emoji, and any language the keyboard has. A strip of keys a phone layout does not have sits on top: Esc, Tab, the arrows, Del, Home, End, page keys and F1 to F12. Ctrl, Alt, Super and Shift stay lit until the next key, so Ctrl then c copies on the computer.

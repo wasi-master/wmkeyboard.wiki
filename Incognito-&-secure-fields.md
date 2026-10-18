@@ -6,6 +6,8 @@ so it's worth keeping them apart.
 
 
 
+The badge sits at the right end of the toolbar whenever incognito is on, from either source. Tap it to see why: a toast names the app when its field asked for incognito, which some apps do outside any private tab, or says the Incognito switch is on.
+
 ## Turning incognito on
 
 Incognito is one boolean, flipped from either of two places:

@@ -164,6 +164,7 @@
   * [Notes](/wasi-master/wmkeyboard/wiki/Notes)
   * [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary)
   * [Resize the keyboard](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)
+  * [Providers](/wasi-master/wmkeyboard/wiki/Providers)
   * [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar)
 * **Typing**
   * [Keys & typing basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics)
