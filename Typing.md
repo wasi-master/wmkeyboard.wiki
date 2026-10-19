@@ -20,8 +20,6 @@ The Typing screen is a hub. Six of its groups are pages of their own (Automatic 
 | Stop after I refuse a fix | Slider, Never / 1–5 | 2 | Autocorrect on |
 | Learn from my fixes | Toggle | On | Autocorrect on |
 | Learned corrections | Screen | | Autocorrect on |
-| Learn where my taps land | Toggle, with a Forget button | On | Autocorrect on |
-| Mistype tolerance | Slider, 50&ndash;200% | 100% | |
 | Skip words in capital letters | Toggle | On | Autocorrect on |
 | Correct the word before Enter | Toggle | On | Autocorrect on |
 | Correct the word before punctuation | Toggle | Off | Autocorrect on |
@@ -33,6 +31,8 @@ The Typing screen is a hub. Six of its groups are pages of their own (Automatic 
 | Detection strength | Choice: Gentle / Balanced / Aggressive | Balanced | Autocorrect on and Detect the language you type on |
 | Remember each app's language | Toggle | On | Autocorrect on and Detect the language you type on |
 | Fix number row slips | Toggle | On | Autocorrect on and the number row is shown |
+| Learn where my taps land | Toggle, with a Forget button | On | always |
+| Mistype tolerance | Slider, 50&ndash;200% | 100% | always |
 | Adapt to app tone | Toggle | On | always |
 | Fix missing apostrophes | Toggle | On | always |
 | Automatic capital letters | Toggle | On | always |
@@ -240,6 +240,14 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 | Glide typing | Toggle | On | always |
 | What a swipe does | Choice: Type words / Handwrite / Slide to a key | Type words | Glide typing on (Handwrite only in ) |
 | Glide across the spacebar | Toggle | On | Glide typing on and swipe mode is Type words |
+| Two-thumb typing | Toggle | Off | Glide typing on and swipe mode is Type words |
+| Finish a two-thumb word | Choice: Space / All thumbs up | Space | Two-thumb typing on |
+| Pause after a swiped word | Slider, 100–1500 ms | 350 ms | Two-thumb typing on and All thumbs up |
+| Pause after a tapped word | Slider, 100–1500 ms | Same as the swiped-word pause | Two-thumb typing on and All thumbs up |
+| Pause after a one-letter word | Slider, 100–1500 ms | Same as the swiped-word pause | Two-thumb typing on and All thumbs up |
+| Take the space back | Slider, 0–3000 ms ("Off" at 0) | Twice the swiped-word pause (700 ms) | Two-thumb typing on and All thumbs up |
+| Show the pause on the strip | Toggle | On | Two-thumb typing on and All thumbs up |
+| Swipe finishes typed letters | Toggle | Off | Glide typing on, swipe mode is Type words, and Two-thumb typing off |
 | Glide over Shift to capitalize | Toggle | On | Glide typing on and swipe mode is Type words |
 | What a pass over Shift capitalizes | Choice: Whole word / One letter | Whole word | Glide over Shift to capitalize on |
 | Ask when a glide is unclear | Toggle | On | Glide typing on and swipe mode is Type words |
@@ -299,6 +307,10 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 | Multi-finger swipes | Toggle | On | always |
 | 2, 3 and 4 fingers up / down / left / right | Action picker (any key action) | Two fingers: Select all / Paste / Undo / Redo; the rest Nothing | Multi-finger swipes on |
 | Reset swipe actions | Action | | Multi-finger swipes on and a swipe has been changed |
+| Chords with ?123 | Toggle | On | always |
+| ?123 + a key | Action picker (any key action) | ?123 + L: Next language | Chords with ?123 on |
+| Add a chord | Action: a key, then an action | | Chords with ?123 on |
+| Reset chords | Action | | Chords with ?123 on and a chord has been changed |
 
 <details>
 <summary><b>Note</b></summary>
@@ -306,6 +318,8 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 **Two settings are named almost the same thing.** This one, "Swipe down to hide the keyboard" under Typing → Gestures, dismisses the keyboard on a downward swipe of the spacebar. A separate, independent toggle under **Appearance / Toolbar / Swipe down to hide** does the same for a downward flick on the toolbar strip instead. Search results for "swipe down" bring back both. See [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#swiping-down-to-hide-the-keyboard) for the full disambiguation.
 
 </details>
+
+While **Two-thumb typing** is on, Glide across the spacebar, Glide over Shift to capitalize, What a pass over Shift capitalizes, Ask when a glide is unclear and its four sub-settings say "Off while two-thumb typing is on" in place of their usual line. Each of them reads one swipe as a whole word, which two-thumb typing does not do. They stay editable, and the values you set take effect again once two-thumb typing is off. The hint and capital flicks work with both thumbs, so their rows carry no such note.
 
 
 

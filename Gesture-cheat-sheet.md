@@ -109,6 +109,7 @@ The layer shows for as long as you hold, and the keyboard is back on the layer y
 | Drag onto a layer, mode or tool key and lift | Any of them | Nothing is typed, and the layer goes back | None |
 | Drag off the key grid and lift | Anywhere outside | Cancels, and nothing is typed | None |
 | Tap without moving | ?123 or ABC | Switches layer and stays there, as always | None |
+| Hold still, tap a key with another finger | ?123 | Runs that key's chord instead of typing it; L switches language out of the box | Chords with ?123 (On); each chord bindable. See [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#chords-with-123) |
 
 ## Using the volume keys as a cursor
 
@@ -193,6 +194,7 @@ Every default on this page, gathered in one place. "Where" is the settings scree
 | Volume keys move the cursor | Typing → Volume keys | Off |
 | Release the keys while audio plays | Typing → Volume keys | On |
 | Multi-finger swipes | Typing → Gestures | On |
+| Chords with ?123 | Typing → Gestures | On |
 | Press and hold delay | Key press → Timing | 300 ms (100–800 ms) |
 | Time before a key repeats | Key press → Timing | 300 ms (150–800 ms) |
 | Delete repeat interval | Key press → Timing | 50 ms (20–200 ms) |

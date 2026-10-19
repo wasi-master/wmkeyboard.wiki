@@ -260,6 +260,26 @@ The swipes also work on the keys under a tool that types into a box of its own, 
 
 Fast typing is never mistaken for a swipe. Nothing is decided until every finger on the keys has travelled about 28&nbsp;dp, all of them the same way. A typist rolling from one key to the next lifts long before that, and the keys type as they always did. Lifting any finger before the swipe is recognised hands the whole touch back to the keys.
 
+## Chords with ?123
+
+**Typing / Gestures / Chords with ?123**
+
+Hold ?123 still with one finger and tap a key with another, and the keyboard runs the action you gave that key instead of typing it. Let go of ?123 afterwards and you're still on the letters. Out of the box there's one chord: ?123 and L switches to your next language.
+
+Hold ?123 a moment and every key with a chord shows it in a small label at the top of its face, so you can see what's bound before you tap.
+
+**Add a chord** asks for the key, as the one character it types, then offers the same list of actions as a [multi-finger swipe](#swiping-with-several-fingers): a piece of text, a tool or panel, a text-editing step, a layer, another keyboard app, Tab or an arrow, or a broadcast for an automation app. Tap a chord's row to change it, or pick **No action** to remove it. **Reset chords** puts the list back to the default.
+
+A few things keep chords out of your way:
+
+- A key with no chord types as it always did, even with ?123 held.
+- The chord needs ?123 to be down first and held for a moment. Tapping ?123 and rolling straight onto the next key is too quick to count, so the layer switch works as before.
+- [Dragging off ?123](#dragging-from-123-or-abc) still shows the symbols. Only a still ?123 is a chord.
+- Once a second finger lands, ?123's own press and hold (its popup, or the number pad) stays shut for that press. Held on its own, it opens exactly as before. A ?123 with nothing to open on a hold now switches layer when you let go, rather than partway through the hold.
+- Chords are off during a [typing test](/wasi-master/wmkeyboard/wiki/Utility-tools#testing-your-typing-speed).
+
+Chords suit [two-thumb typing](/wasi-master/wmkeyboard/wiki/Glide-typing#typing-with-both-thumbs) in particular. There, flick characters on a letter stop a swipe starting on it, and a hold on a letter fires when a thumb rests there while the other types. A key held still is never part of a swipe, so one thumb on ?123 and a tap from the other is a shortcut that never collides with typing.
+
 ## Volume keys as a cursor control
 
 **Typing / Volume keys**
@@ -324,6 +344,8 @@ A printable table of every gesture on one page lives at [Gesture cheat sheet](/w
 | Multi-finger swipes | On |
 | Two fingers up / left / right / down | Select all / Undo / Redo / Paste |
 | Three and four fingers, any direction | Nothing |
+| Chords with ?123 | On |
+| ?123 + L | Next language |
 
 Open the **Typing** tile in settings, or search "Gestures", "Delete keys" or "Volume keys". The last two rows live under Typing / Key press rather than Delete keys, and Word delete interval only appears while Holding delete clears words is on. Cursor speed and Cursor magnifier only appear while a swipe slot is set to Cursor. Swipe deletes, Show what you will delete and the two step distances only appear while Swipe to delete is on, and the two distances are one setting each: Words mode shows Word delete distance, Characters mode shows Character delete distance. The Gestures group's language-switching settings (Arrows on the spacebar, The spacebar shows, Spacebar text, Typing speed on the spacebar) are covered on [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages#swiping-the-spacebar) instead of here. For the field-by-field breakdown see [Typing settings](/wasi-master/wmkeyboard/wiki/Typing).
 
