@@ -1,5 +1,5 @@
 
-WM Keyboard's settings app opens on a Home screen: sixteen rows, sorted into six groups. Tap a row to open its screen. Tap the magnifier at the top to search across almost everything in one field.
+WM Keyboard's settings app opens on a Home screen: seventeen rows, sorted into six groups. Tap a row to open its screen. Tap the magnifier at the top to search across almost everything in one field.
 
 
 
@@ -27,6 +27,7 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
 - [Clipboard](/wasi-master/wmkeyboard/wiki/Clipboard-manager#options): history, the paste chip, screenshots, sensitive clips. A Home row whose settings are documented on the Clipboard guide page, since they describe the panel they drive
 - [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing#options): the recognition engine, the microphone view, spoken punctuation, and the offline models. Documented on the Voice typing guide page for the same reason
 - [Text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion#options): your snippets, their triggers and patterns, and the template variables. Documented on the Snippets guide page for the same reason
+- AI: the two AI tools with their switches, the chat, the settings assistant and the history, all in one place. Each row opens the same screen it opens from Tools, so the [AI tools](/wasi-master/wmkeyboard/wiki/AI-tools) and [AI chat](/wasi-master/wmkeyboard/wiki/AI-chat) guide pages document them. The provider, key and model stay on the AI writing tools screen, because AI reply, the chat and the settings assistant use the same ones
 - [Tools](/wasi-master/wmkeyboard/wiki/Tools): the master tool list. Each tool's own screen is documented on its guide page, not here
   - [Phone number formats](/wasi-master/wmkeyboard/wiki/Phone-number-formats): the clipboard's phone-number masks, reached from the Clipboard screen. It's the one per-tool sub-screen with a page here, because the mask syntax needs the room
 
@@ -50,7 +51,7 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
 - [About & diagnostics](/wasi-master/wmkeyboard/wiki/About-&-diagnostics): version, licence, open-source notices, updates, storage, diagnostics
   - [Statistics](/wasi-master/wmkeyboard/wiki/Statistics): how much you type, and the switch that stops the counting
 
-That's 30 screens in total: the 16 Home rows, plus fourteen sub-screens (Dictionaries, Themes, Fonts, Icons, Key layouts, Phone number formats, Permissions, Keyboard modes, Addons, Data saver, Servers, Notifications, Selection actions, Statistics). Every one of them has its own page in this section except Notifications, which is covered above instead.
+That's 31 screens in total: the 17 Home rows, plus fourteen sub-screens (Dictionaries, Themes, Fonts, Icons, Key layouts, Phone number formats, Permissions, Keyboard modes, Addons, Data saver, Servers, Notifications, Selection actions, Statistics). Every one of them has its own page in this section except Notifications, which is covered above instead.
 
 ## Searching instead of browsing
 
