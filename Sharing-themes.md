@@ -34,7 +34,7 @@ Tapping a `.wmtheme.json` file in a file manager, or choosing "open with" on one
 <details>
 <summary><b>Caution</b></summary>
 
-This file association is matched by filename, since a theme file carries no internal tag to identify it: a `.wmtheme.json` extension is the only signal. WM Keyboard is still offered for a file renamed to plain `.json`, because it accepts JSON files by type as well as by name, but it will no longer recognize the contents as a theme, and will offer to open the file in its editor instead. The in-app Import button above isn't affected, since it doesn't check the filename.
+A theme file carries no format tag, so the app recognizes one in two ways: by its `.wmtheme.json` name, or by the color fields every export writes. The second is what catches a theme whose name got lost on the way, as happens with files opened from Telegram and other chat apps or downloaded in a browser. A hand-written JSON file that leaves those fields out and isn't named `.wmtheme.json` won't be read as a theme; WM Keyboard offers to open it in its editor instead. The in-app Import button above isn't affected, since it doesn't check either.
 
 </details>
 
