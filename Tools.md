@@ -112,7 +112,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 | [Text editing & cursor tools](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) | Text editing, all fourteen cursor tools, Undo, Redo, Numpad |
 | [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad) | Trackpad |
 | [KDE Connect](/wasi-master/wmkeyboard/wiki/KDE-Connect) | KDE Connect |
-| [Smart home](/wasi-master/wmkeyboard/wiki/Smart-home) | Home Assistant, Google Home, SmartThings, Hue, openHAB |
+| [Smart home](/wasi-master/wmkeyboard/wiki/Smart-home) | Home Assistant, Google Home, SmartThings, Hue, openHAB, Smart Life (Tuya), SwitchBot |
 | [Send files](/wasi-master/wmkeyboard/wiki/Send-files) | Send files |
 | [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting) | Handwriting |
 | [Camera tool](/wasi-master/wmkeyboard/wiki/Camera-tool) | Camera |

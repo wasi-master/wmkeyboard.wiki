@@ -68,4 +68,4 @@ Updating the app does not change your lists. Until you edit a list, it is worked
 | [Text scan, online](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)#reading-text-online) | Your vision model, Rens | **Tools / Text scan (OCR) / Online text reader** |
 | [Camera, Translate](/wasi-master/wmkeyboard/wiki/Camera-tool#translating-a-photo) | Rens | **Tools / Camera / Translate photos** |
 | [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary) | Wiktionary, Wiktionary definitions, Free Dictionary API, for words no pack knows | **Tools / Vocabulary / Providers** |
-| [Smart home](/wasi-master/wmkeyboard/wiki/Smart-home) | Home Assistant, Google Home, SmartThings, a Philips Hue bridge, openHAB; every home on the list is connected at once, and its sign-in or pairing lives in the row's setup | **Tools / Smart home / Homes** |
+| [Smart home](/wasi-master/wmkeyboard/wiki/Smart-home) | Home Assistant, Google Home, SmartThings, a Philips Hue bridge, openHAB, Smart Life (Tuya), SwitchBot; every home on the list is connected at once, and its sign-in or pairing lives in the row's setup | **Tools / Smart home / Homes** |
