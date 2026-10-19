@@ -106,7 +106,7 @@ With glide typing on, a letter with flick arms shares each swipe with the glide.
 
 Flicks belong to keys, not to the edges of the keyboard. A swipe down off the bottom row, up off the top row or outward off the first or last key in a row is that key's arm in that direction, so it does something only where you have given the key an arm in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#editing-a-key). Nothing is reserved for an edge on its own.
 
-The special keys take arms too: Enter, Shift, ?123, ABC, the globe, the emoji key and the rest, everything but the space bar, the delete keys and a key set to repeat. An arm on one of them types text or runs an action, and the tap is still the key's own. Enter with `?` on its flick up types one `?`, without sending and without a new line. Delete keeps its swipe and its repeat and takes no arms.
+The special keys take arms too: Enter, Shift, ?123, ABC, the globe, the emoji key and the rest, everything but the space bar and a key set to repeat. An arm on one of them types text or runs an action, and the tap is still the key's own. Enter with `?` on its flick up types one `?`, without sending and without a new line. ⌫ takes arms and keeps its swipe and its repeat: forward delete on its flick up is the usual one, and it repeats while your finger stays out on the arm. A direction with an arm belongs to the arm, the delete swipe keeps the others, and a press held still until the repeat starts is a hold, not a flick.
 
 Where two gestures could claim the same swipe, the rule is fixed rather than guessed:
 
