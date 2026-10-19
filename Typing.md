@@ -101,6 +101,7 @@ Full writeup: [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) covers the
 | Password manager suggestions | Toggle | On | Android 11+ only |
 | Smart replies | Toggle | On | Android 11+ only |
 | Only offer new words | Toggle | Off | always |
+| Recent words | Toggle | Off | always |
 | Numbers from the letter keys | Toggle | Off | always |
 | Autopilot | Nav row | n/a | always (opens the Autopilot screen below) |
 | Words on the keys | Nav row | n/a | always (opens the Words on the keys screen below) |

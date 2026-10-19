@@ -261,6 +261,7 @@ Each tool has its own **Run**, **Ask** or **Off**, the same three choices an [MC
 | **Currency converter** | Converts money at live rates from the [currency tool's](/wasi-master/wmkeyboard/wiki/Utility-tools#converting-units-and-currencies) sources, coins included. | Run |
 | **Unit converter** | Converts lengths, weights, temperatures and other measurements. | Run |
 | **Calculator** | Works an expression out exactly, on your phone, with the [calculator's](/wasi-master/wmkeyboard/wiki/Utility-tools#doing-the-math) degree and precision settings. | Run |
+| **WM Keyboard docs** | Searches this documentation for questions about the keyboard itself ("how do I import a Chinese dictionary?") and reads the best-matching sections, with their links. Sends only the search words, to this site. See [Using the docs with AI](/wasi-master/wmkeyboard/wiki/Using-the-docs-with-AI). | Run |
 | **Read your calendar** | Lists your events for the days the model asks about, up to a month at a time. Needs the [calendar tool's](/wasi-master/wmkeyboard/wiki/Calendar) access. | Ask |
 | **Read your notes** | Searches your [notes](/wasi-master/wmkeyboard/wiki/Notes) and reads up to five that match. A locked note's text stays hidden. | Ask |
 | **Your location** | Reads where your phone is, rounded to the precision the [location tool](/wasi-master/wmkeyboard/wiki/Location) shares at, with the address if you have that on. | Ask |

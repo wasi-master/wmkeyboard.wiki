@@ -164,6 +164,7 @@ A grab-bag of drags that live on their own feature pages, linked below each row.
 | Drag, pinch or twist a text or sticker on a photo | [Gallery editor](/wasi-master/wmkeyboard/wiki/Gallery#the-editor) | Moves, resizes or turns it; dropped on the bin, deletes it | None |
 | Hold and drag a tool | [Toolbar / toolbox](/wasi-master/wmkeyboard/wiki/The-toolbar) | Pins, unpins, or reorders it | None |
 | Swipe down on the toolbar strip | Toolbar | Dismisses the keyboard | Swipe down to hide, toolbar (Off) |
+| Hold a word on the suggestion strip, then slide up or down | [Suggestion strip](/wasi-master/wmkeyboard/wiki/Personal-dictionary#sliding-a-held-word) | Raises or lowers the word's rank; six steps down never suggests it | None |
 | Drag the seek bar | [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls) | Scrubs playback to that point | None |
 | Swipe across the letters | Letter keys | Glides a word, or draws [handwriting](/wasi-master/wmkeyboard/wiki/Handwriting#handwriting-without-opening-the-panel) instead if reassigned  | Glide typing (On) |
 | Drag the floating panel's handle bar | [Floating keyboard](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#floating-the-keyboard) | Moves the panel | Floating keyboard (Off) |

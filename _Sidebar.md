@@ -77,6 +77,7 @@
   * [Keyboard themes](/wasi-master/wmkeyboard/wiki/Keyboard-themes)
   * [Keyboard font](/wasi-master/wmkeyboard/wiki/Keyboard-font)
   * [Troubleshooting](/wasi-master/wmkeyboard/wiki/Troubleshooting)
+  * [Using the docs with AI](/wasi-master/wmkeyboard/wiki/Using-the-docs-with-AI)
   * [Glossary](/wasi-master/wmkeyboard/wiki/Glossary)
   * [Icons](/wasi-master/wmkeyboard/wiki/Icons)
   * [Easter eggs](/wasi-master/wmkeyboard/wiki/Easter-eggs)

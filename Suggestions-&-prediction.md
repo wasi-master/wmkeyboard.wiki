@@ -72,6 +72,22 @@ That chip is there for the hold, not the tap. Tapping it would replace the word 
 
 A word a swipe wrote gets one thing more: the strip leads with that stroke's other readings instead of respellings of the letters standing in the field. See [Going back to a misread swipe](/wasi-master/wmkeyboard/wiki/Glide-typing#going-back-to-a-misread-swipe).
 
+## Retyping the last word
+
+**Retype word** is a text editing action for the moment a word went in wrong and you would rather type it again than fix it letter by letter. Nothing runs it until you put it somewhere: on a key or a flick in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor), on a long-press alternate, a key of the [text editing panel](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools), a [multi-finger swipe](/wasi-master/wmkeyboard/wiki/Gestures) or a `?123` chord.
+
+It takes the word right behind the cursor back out of the field, with the one space after it if there is one, and leaves the cursor where the word began. The strip then shows that word first, so one tap puts it back exactly as it was. If you swiped the word, the other words that swipe could have been follow it, and taking one of them teaches the keyboard the same thing picking it right after the swipe would. A word you tapped out has no such list, so the strip offers only the word itself. Type anything and the strip goes back to ordinary suggestions.
+
+It only ever takes the word at the cursor, never another copy of it further back. Behind the cursor there has to be a word, or a word and one space; after a full stop, a line break or two spaces it does nothing. It also does nothing while text is selected, in a field that won't say what is behind its cursor, or when the field has changed since the keyboard last looked. A word still being typed is taken back whole, and the strip keeps what it was offering for it.
+
+## Fixing a word you've typed past
+
+Turn on **Recent words** (**Typing / Suggestions**, off) and the two words you wrote last sit at the left of the suggestion strip as small chips, the newest on the right, with a divider between them and the live suggestions. It is for the word you notice is wrong only after you have typed on.
+
+Tap a chip and a short list opens of what else that word could have been: the spelling the bar replaced there, if you have already changed it once, then the other readings of its swipe if you swiped it, then the dictionary's corrections. Pick one and only that word changes, where it stands. The word you are still typing stays as it is, the cursor stays where it was, and the text after the word moves by the change in length. Your old spelling goes to the top of that word's list, so the same chip changes it back.
+
+A chip is a place in the text as well as a spelling, so if "form" appears twice, the chip changes the copy it shows and not the other. If the text has changed since the chip was drawn, such as an app rewriting it or you editing it by hand, the chip does nothing and the bar is read again. The bar starts empty in every new field, is never shown in password fields or while incognito is on, and is kept only while you type, never saved. While it has words to show it takes some width from the suggestions.
+
 ## Punctuation chips
 
 Turn on **Punctuation suggestions** (off by default) and a short row of marks (. , ? ! ') rides after the word candidates, set off by a thin divider. Tap one and it commits exactly as typing that key would, so a full stop or comma is one tap away without switching to the symbols layout. Those five marks are only the default. A **Punctuation marks** text field appears under the toggle and takes up to twelve characters, one chip per character, so a Bengali danda or the Spanish inverted marks can sit here instead. Clearing the field puts the five back.
