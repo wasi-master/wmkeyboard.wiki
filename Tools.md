@@ -32,7 +32,7 @@ Tools are grouped by what they do, in this order. Each group starts folded shut,
 
 | Group | Tools |
 |---|---|
-| Panels | Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect, Home Assistant, Send files |
+| Panels | Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect, Smart home, Send files |
 | Scanners | Text scan (OCR), QR & barcode scanner, Document scanner |
 | Online tools | Translate, GIFs, Stickers, Web search, Image search, Wikipedia, Currency converter, AI writing tools |
 | Create and convert | Special symbols, Calculator, Unit converter, QR code generator, Password generator, Text repeat, Typing speed test |
@@ -108,7 +108,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 | [Text editing & cursor tools](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) | Text editing, all fourteen cursor tools, Undo, Redo, Numpad |
 | [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad) | Trackpad |
 | [KDE Connect](/wasi-master/wmkeyboard/wiki/KDE-Connect) | KDE Connect |
-| [Home Assistant](/wasi-master/wmkeyboard/wiki/Home-Assistant) | Home Assistant |
+| [Smart home](/wasi-master/wmkeyboard/wiki/Smart-home) | Home Assistant, Google Home, SmartThings, Hue, openHAB |
 | [Send files](/wasi-master/wmkeyboard/wiki/Send-files) | Send files |
 | [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting) | Handwriting |
 | [Camera tool](/wasi-master/wmkeyboard/wiki/Camera-tool) | Camera |

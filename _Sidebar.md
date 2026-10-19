@@ -158,7 +158,7 @@
   * [Location](/wasi-master/wmkeyboard/wiki/Location)
   * [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad)
   * [Calendar](/wasi-master/wmkeyboard/wiki/Calendar)
-  * [Home Assistant](/wasi-master/wmkeyboard/wiki/Home-Assistant)
+  * [Smart home](/wasi-master/wmkeyboard/wiki/Smart-home)
   * [KDE Connect](/wasi-master/wmkeyboard/wiki/KDE-Connect)
   * [Send files](/wasi-master/wmkeyboard/wiki/Send-files)
   * [App launcher](/wasi-master/wmkeyboard/wiki/App-launcher)
