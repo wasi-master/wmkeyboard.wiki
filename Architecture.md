@@ -32,9 +32,10 @@ do not. See [testing](/wasi-master/wmkeyboard/wiki/Testing) for what that means 
 
 Notable seams:
 
-- **`:core:config`** generates the library-side `BuildConfig` (full/lite
-  flags, API keys); every module carries the `capabilities` flavor dimension
-  so full/lite propagates end-to-end.
+- **`:core:config`** generates the library-side `BuildConfig` (channel and
+  feature flags, API keys). No library module has a product flavor; the one
+  build switch that changes code, `wmkb.enableFdroid`, is read by each module
+  that has ML Kit code and picks its `src/google` or `src/nogoogle` sources.
 - **Split packages are deliberate.** `core.settings.ToolbarTool` lives in
   `:core:common` so icon packs and tool engines can name tools without
   depending on the settings module; the network clients in `:feature:tools`
@@ -108,6 +109,75 @@ Both languages plug in through one seam. A composer names its language in
 `Composer.phoneticLanguage`; `PhoneticSchemes` maps that to the rules, the
 index builder and the spelling assets; the engine resolves a `PhoneticBackend`
 from it. Nothing in the engine or the service names Hindi.
+
+### Native conversion engines
+
+The CJK composers are Kotlin, and a native engine (RIME for Chinese, Mozc for
+Japanese) stands in for one of them rather than beside it.
+`LayoutSpec.resolvedComposer()` builds the layout's built-in composer, then
+asks `ConversionEngines` (`core/input/.../composer/ConversionEngines.kt`)
+whether a registered `ConversionEngine` replaces it for the layout's
+`ComposerType` and language. An engine answers from fields alone, because
+the service resolves a composer on every layout bind and settings emission;
+anything slower happens in the background, and the engine calls
+`ConversionEngines.changed()` when its answer moves. The service collects
+that signal and resolves its composer again between words.
+
+The replacement keeps the built-in composer as its `base` and delegates
+every question about *keys* to it: which characters the buffer takes,
+whether digits start it, what the composing region shows, what Enter and
+backspace do. The layout is unchanged, so its keys must behave exactly as
+before. Only conversion moves: `candidates`, `consumedForIndex` and
+`learnChoice`. When the engine cannot answer (still compiling, library
+dropped) the replacement converts with `base` instead, so typing never stops.
+
+RIME's half (`core/input/.../rime/`):
+
+- `RimeEngine` is the `ConversionEngine`. The service pushes the user's
+  choices into it from the settings collector, the way it fills `CjkConfig`.
+- `RimeRuntime` owns librime's one instance: readiness (storage unlocked,
+  library loaded, a compile that matches what is installed), compiling with
+  progress, and the single session. Composers reach the session through
+  `tryLock`, so a compile on a background thread never blocks a keystroke.
+- `RimeComposer` gives the session the whole reading, the shape the
+  `Composer` contract already has, and keeps it while the service picks its
+  way through it: a prefix pick leaves librime one segment further on, which
+  is how its user dictionary learns the whole phrase at the last pick. Spans
+  are librime's own `Candidate::end()`, mapped back to buffer characters
+  through `RimeKeys`, and looked up by index, so prefix commit stays exact.
+  Simplified and Traditional are librime filter switches, applied inside its
+  menu before any span is measured, never to a finished list.
+- `RimeStore` keeps the unpacked packs, imports and compiled tables under
+  `filesDir/rime`, in credential-protected storage beside the other learned
+  words. `restrictedToDirectBoot()` empties `rimeLanguages`, so a locked
+  phone types on the built-in composers.
+- Schema packs are ordinary `CjkDictPack`s (`RimeSchemaCatalog`), so download,
+  checksum and offline import are the CJK pack path unchanged.
+
+Mozc's half (`core/input/.../mozc/`):
+
+- `MozcEngine` replaces the composer for `ComposerType.ROMAJI` in Japanese,
+  which every Japanese layout (romaji, flick, JIS kana) types through.
+- `MozcRuntime` opens Mozc once both the library (`mozc` gate) and the
+  dictionary (`MozcData`, a `CjkDictPack` holding Mozc's own `mozc.data`)
+  are on the device and storage is unlocked, on a background thread, and
+  guards every call with `tryLock` like RIME's runtime. What Mozc learns
+  lives in `filesDir/mozc/user` and is written out a few seconds after a pick.
+- `MozcComposer` hands Mozc hiragana, never keys: `Kana.transduce` composes
+  the buffer as the built-in composer does, and the spans it keeps map a
+  length Mozc reports in kana back to buffer characters. The bridge
+  (`native/mozc-jni/mozc_bridge.cc`) sits on Mozc's `ConverterInterface`
+  rather than its session, because only the converter's `Segments` say how
+  much of the reading a partial suggestion covers
+  (`Candidate::consumed_key_size`). Each call starts from the whole reading;
+  only Mozc's history segments carry over, which is its context and what
+  its learning reads.
+- Segments are a second list. `Composer.segmentsReading`,
+  `resizeSegment`, `moveSegment`, `focusedSegment` and `committedText` let
+  the service's arrow keys split and resize a reading and mark the focused
+  segment in the composing region; the composer replays the operations from
+  Mozc's own split on each call, and a pick commits the segments up to the
+  focused one. `remainderAfterCommit` keeps the rest split.
 
 ### Prediction
 

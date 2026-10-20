@@ -61,7 +61,7 @@ Updating the app does not change your lists. Until you edit a list, it is worked
 |---|---|---|
 | [GIFs](/wasi-master/wmkeyboard/wiki/GIFs) | KLIPY, GIPHY, Wikimedia Commons or another MediaWiki, GifCities, offline GIF packs | **Tools / GIFs / Providers** |
 | [Stickers](/wasi-master/wmkeyboard/wiki/Stickers) | KLIPY, GIPHY, your sticker packs | **Tools / Stickers / Providers** |
-| [Translate](/wasi-master/wmkeyboard/wiki/Translate#providers) | On device (Full edition), Google Translate, DeepL, LibreTranslate, Mozhi, SimplyTranslate, Lingva, Translite, your own translation server | **Tools / Translate / Providers** |
+| [Translate](/wasi-master/wmkeyboard/wiki/Translate#providers) | On device (ML Kit not on F-Droid), Google Translate, DeepL, LibreTranslate, Mozhi, SimplyTranslate, Lingva, Translite, your own translation server | **Tools / Translate / Providers** |
 | [Dictionary](/wasi-master/wmkeyboard/wiki/Search,-Wikipedia-&-dictionary#dictionary-sources) | Vocabulary packs, Wiktionary, Wiktionary definitions, Free Dictionary API, the offline dictionaries, imported dictionaries | **Tools / Dictionary / Dictionary sources** |
 | [Synonyms](/wasi-master/wmkeyboard/wiki/Personal-dictionary#from-the-suggestion-strip) | Vocabulary packs, Datamuse, Wiktionary, Free Dictionary API, Similar words | **Typing / Suggestions / Synonym sources** |
 | [Web and image search](/wasi-master/wmkeyboard/wiki/Search,-Wikipedia-&-dictionary) | SearXNG, Tavily, Brave Search | **Tools / Web search / Providers** |
@@ -70,6 +70,6 @@ Updating the app does not change your lists. Until you edit a list, it is worked
 | [Text scan, online](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)#reading-text-online) | Your vision model, Rens | **Tools / Text scan (OCR) / Online text reader** |
 | [Camera, Translate](/wasi-master/wmkeyboard/wiki/Camera-tool#translating-a-photo) | Rens | **Tools / Camera / Translate photos** |
 | [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary) | Wiktionary, Wiktionary definitions, Free Dictionary API, for words no pack knows | **Tools / Vocabulary / Providers** |
-| [AI](/wasi-master/wmkeyboard/wiki/AI-tools#choosing-where-it-runs) | Anthropic (Claude), OpenAI, Google Gemini, xAI (Grok), DeepSeek, Brave Answers, Ollama, LM Studio, an OpenAI-compatible service, On your device (Full edition) | **Tools / AI writing tools / AI providers** |
-| [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing#options) | Phone's recognizer, Whistle, Whisper, Asr4All, Parakeet, Moonshine, transcription servers | **Voice typing / Recognition engine** |
+| [AI](/wasi-master/wmkeyboard/wiki/AI-tools#choosing-where-it-runs) | Anthropic (Claude), OpenAI, Google Gemini, xAI (Grok), DeepSeek, Brave Answers, Ollama, LM Studio, an OpenAI-compatible service, On your device (not on F-Droid) | **Tools / AI writing tools / AI providers** |
+| [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing#options) | Phone's recognizer, Whistle, Whisper, Asr4All, Parakeet, Moonshine, Sherpa, transcription servers | **Voice typing / Recognition engine** |
 | [Smart home](/wasi-master/wmkeyboard/wiki/Smart-home) | Home Assistant, Google Home, SmartThings, a Philips Hue bridge, openHAB, Smart Life (Tuya), SwitchBot; every home on the list is connected at once, and its sign-in or pairing lives in the row's setup | **Tools / Smart home / Homes** |

@@ -19,6 +19,6 @@ For English, [Asr4All](/wasi-master/wmkeyboard/wiki/Offline-voice-(Asr4All)) sho
 
 **No words to listen for.** Moonshine has no way to take a list of names or terms, so **Words to listen for** does not show while it is the engine.
 
-**Both editions.** The runtime, [ExecuTorch](https://github.com/pytorch/executorch) built for the keyboard's models alone, is in full and lite alike. A build made without it, as F-Droid's is, does not offer the engine.
+**Every build.** The runtime, [ExecuTorch](https://github.com/pytorch/executorch) built for the keyboard's models alone, is in every build; F-Droid compiles it from source. A build made without it does not offer the engine.
 
 **The licence.** Moonshine is Useful Sensors' model, under the MIT licence; it is credited in the app's About screen.

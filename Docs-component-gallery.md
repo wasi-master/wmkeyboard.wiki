@@ -7,7 +7,7 @@ homepage furniture, not building blocks for a page.) The conventions live in
 ## Inline
 
 Keys: press Shift then ?123, or hold
-Space. Editions: 
+Space. Builds: 
  . Versions: .
 
 Settings location chip:

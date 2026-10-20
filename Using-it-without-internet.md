@@ -16,9 +16,11 @@ Each screen that downloads something has an import row with two buttons:
 | Chinese, Japanese and Cantonese conversion tables | The same Language pack row | Inside the language pack, or the loose `.tsv` |
 | Offline voice models  | **Voice typing**, below the model catalog | The model's `.tflite` and its `filters_vocab_*.bin` |
 | Handwriting models  | **Tools / Handwriting / Recognition models**, below the models | The model's two or three `.zip` files from `dl.google.com` |
+| zinnia's Chinese and Japanese handwriting models | The same row | The one `.model` file, such as `handwriting-ja-0.3.model` |
 | Text recognition data  | **Tools / Text scan (OCR) / Language data**, below the languages | `<language>.traineddata`, or PaddleOCR's `ocr_det_fp16.tflite`, `ocr_rec_fp16.tflite` and `keys_v5.txt` for Chinese and Japanese |
 | GIF packs | **Tools / GIFs / Offline GIF packs** | A CleverKeys GIF pack zip |
 | Offline dictionaries for the Dictionary tool | **Tools / Dictionary / Offline dictionaries** | `wiktionary.wmdict.gz` or `oewn.wmdict.gz` |
+| Google's gesture library, which you bring yourself (not in the Google Play version) | **Typing / Gestures / Gesture library** | `libjni_latinime.so` or `libjni_latinimegoogle.so`, only the [pinned builds](/wasi-master/wmkeyboard/wiki/Glide-typing#googles-gesture-library), told by name or by checksum |
 | Anything above, plus AI models and the background remover | **About / Storage / Import downloaded files** | Any of these |
 
 The Storage row takes every kind of file, so it is the one to use for a folder of mixed downloads. It is also the only way in for an on-device AI model other than the AI model screen's own import, and for the sticker editor's background remover (`u2netp.tflite`).
@@ -49,7 +51,7 @@ Only the **Discord community** packs carry animated GIFs. The **thumbnail** pack
 
 ## What cannot work offline
 
-One thing on the full edition has no file to import:
+One thing outside the F-Droid build has no file to import:
 
 - **On-device translation.** Google's ML Kit downloads and keeps its language models itself, and offers no way to install one from a file.
 

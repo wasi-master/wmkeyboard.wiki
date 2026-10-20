@@ -94,7 +94,7 @@ None of the four gets a **Numerals** group. That group only appears for a langua
 
 Once enabled, a notation layout takes a slot in the normal switch ring exactly like any language: cycle to it with the 🌐 key or a spacebar swipe. See [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) for how the cycle itself works. Nothing about it changes for a notation layout. For the language catalogue in general (search, numerals, "also suggest from," and everything else every language screen shares), see [Languages overview](/wasi-master/wmkeyboard/wiki/Languages-overview).
 
-There's no edition restriction on any of the four: all ship as ordinary bundled layout assets available in both Full and Lite.
+There's no build restriction on any of the four: all ship as ordinary bundled layout assets in every build.
 
 ## Details & edge cases
 

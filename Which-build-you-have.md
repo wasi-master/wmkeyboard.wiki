@@ -1,0 +1,65 @@
+
+WM Keyboard is one app built from one source tree. Up to 0.6.2 it came in two editions, Full and Lite. From 0.6.3 there is no Lite: every build has the same features, and what differs is where the larger parts come from.
+
+- **Standard**, from GitHub and Google Play. Feature libraries such as the handwriting recogniser or the offline voice engines are not in the APK. Each one downloads the first time its feature is used, from Play on a Play install and from the project's own data repository otherwise.
+- **Offline**, from GitHub. The same app with no internet permission at all. Every feature library and every interface language is built in, because it could never fetch them.
+- **F-Droid.** The standard build without Google's SDKs (ML Kit, LiteRT and LiteRT-LM), which F-Droid does not accept. Its feature libraries download only after you agree to it under Privacy, since that skips F-Droid's own checks.
+
+
+
+## What the F-Droid build leaves out
+
+The F-Droid build is compiled with one switch on, `wmkb.enableFdroid`, which leaves Google's SDKs out and puts small stand-ins where the code called them. That hides two tools from the toolbox:
+
+| Tool | What it does |  |
+|---|---|---|
+| Text scan (OCR) | Point the camera at printed text and type it | Not available |
+| QR & barcode scanner | Scan a QR code or barcode and insert its text | Not available |
+
+There's no toggle to flip. The setting never renders at all. The same check hides these tools everywhere they could otherwise show up: the toolbox panel, the Tools settings screen, [settings search](/wasi-master/wmkeyboard/wiki/Settings-AZ), the hardware-keyboard tool shortcuts, and the onboarding tool picker. Grammar check is in every build, and so is the Harper spell checker under Android's system spell-checker settings, because F-Droid compiles Harper from source.
+
+The document scanner is in every build. Where Google Play services can run Google's scanner it opens that one; on the F-Droid build, and on a phone without Play services, it opens the keyboard's own [built-in scanner](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)#scanning-a-document) instead. Text scan and QR scanning stay on a standard build without Play services, because their models come with the app.
+
+Handwriting is in every build, but the F-Droid one reads only Chinese and Japanese. ML Kit's recogniser, which covers 126 languages, is a Google library; in its place the F-Droid build has zinnia, an open-source recogniser with models for Japanese, Simplified Chinese and Traditional Chinese. For any other language the panel says that this version reads handwriting in those two languages only. The "Handwrite" option under **What a swipe does** follows the same rule.
+
+
+
+See [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting), [Scanner](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)), and [Grammar check](/wasi-master/wmkeyboard/wiki/Grammar-check) for what each tool does in detail.
+
+## Other parts the F-Droid build lacks
+
+A few more features sit inside tools that every build has:
+
+- **Offline voice engines.** Every build offers [offline Whisper](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)) with its whisper.cpp models, [offline Asr4All](/wasi-master/wmkeyboard/wiki/Offline-voice-(Asr4All)), English dictation that writes the words while you speak, [offline Parakeet](/wasi-master/wmkeyboard/wiki/Offline-voice-(Parakeet)) for 25 European languages and [offline Moonshine](/wasi-master/wmkeyboard/wiki/Offline-voice-(Moonshine)), a small quick English model. The F-Droid build lacks Whisper's older LiteRT models and [offline Whistle](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whistle)), whose library F-Droid can't build from source. The system recognizer stays the default everywhere until you switch it.
+- **LiteRT-LM models for on-device AI.** The F-Droid build has the [AI writing tools](/wasi-master/wmkeyboard/wiki/AI-tools) "On your device" provider, but it runs only the [GGUF models](/wasi-master/wmkeyboard/wiki/AI-tools#gguf-models-on-llamacpp) on llama.cpp, which F-Droid builds from source. The LiteRT-LM list (Gemma 4, Gemma 3, Qwen and SmolLM2 as `.litertlm` or `.task` files) is left out, and importing one of those files says it needs the Google Play or GitHub build.
+- **Smaller pieces.** The sticker editor's one-tap background remover, ML Kit's on-device translator (Bergamot, the open-source one, is in every build), Google Home in the smart home tool, the NPU as a compute choice, and search by meaning.
+
+## Why the download is small
+
+None of the builds that can reach the internet carry their feature libraries in the APK. On Play each arrives as an on-demand part the first time its feature is used: the LiteRT-LM runtime, ML Kit's translator, the LiteRT interpreter behind offline Whisper, the sticker editor's own background remover and the scanner's PaddleOCR reader, ML Kit's handwriting recogniser, the whisper.cpp, ExecuTorch and Whistle libraries behind the other offline voice engines, the Tesseract library behind the scanner's offline reader, and the Harper library behind the grammar tool and the spell checker. GitHub's standard build fetches the same libraries itself, checked against a hash the APK carries, and so does the F-Droid build once you allow it.
+
+Most of what that saves is runtime *library code*, not language data. The biggest models these features use (handwriting recognition per language, Whisper's transcription graphs, LLM weights) download on demand into app storage in every build, so none of those sit in the APK either.
+
+The offline build is the exception, and much larger: it can never download anything, so all of it is inside. Figures shift as dependencies update; see [Installation](/wasi-master/wmkeyboard/wiki/Installation#choosing-a-build).
+
+## Privacy doesn't change between builds
+
+The F-Droid build is a build with fewer Google parts, not a more private one. Every feature it lacks already runs on-device and says so in its own settings caption. Handwriting recognition "runs fully on your device, with Google ML Kit or, for Chinese and Japanese, zinnia." Text scan says "no photo and no text leaves your device, and it works offline." Document scanning says "the processing runs on your device." Whisper "runs fully on your device across many languages and sends no audio anywhere." The on-device AI caption says the text you run an action on "stays on your device." The privacy policy the About screen opens does differ, because ML Kit reports usage to Google and the F-Droid build has no ML Kit to do so.
+
+## Telling which build you have
+
+**About / App / Version**
+
+
+
+The Version row shows "Standard build (release) · code …", or "Offline build" for the offline one, with " · F-Droid" or " · Play Store" after the build type when the app came from a store. There's a quicker visual check for F-Droid's, though. Open the toolbox. If Handwriting, Text scan, QR & barcode scanner and Document scanner are all there, you're not on the F-Droid build.
+
+## Switching builds
+
+There's no in-app switch. Which build you have depends on which APK you installed. They share a package name and the release signing key (F-Droid publishes its build with the project's own signature, from 0.5.10 on), so installing another build over your current one is a normal app update. Your settings, themes, learned words and the rest of the app's data stay in place. A GitHub install from 0.6.2 or earlier that was Lite moves onto the standard build at its next update.
+
+## Details & edge cases
+
+- In the F-Droid build, OCR and QR are never "enabled but hidden" in some special sense. Both are still listed among the keyboard's default enabled tools internally. They just never pass the supported-tool check that decides what renders, and that is true in any build.
+- Build release APKs on different machines without sharing a signing keystore and the packages carry different signatures. Installing one over the other then fails the way any mismatched-signature update does (see [Installation → Details & edge cases](/wasi-master/wmkeyboard/wiki/Installation#details--edge-cases)).
+- Exported debug logs stamp which language build (`intl` or `en`) produced them, which the bug-report bot needs to read the crash trace.

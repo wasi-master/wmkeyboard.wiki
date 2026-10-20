@@ -102,13 +102,15 @@ It never takes you anywhere on its own. A setting it names in its answer is a li
 
 For a question a settings row can't answer, such as which dictionary files Chinese can import, it searches [this documentation](/wasi-master/wmkeyboard/wiki/Using-the-docs-with-AI) and answers from the sections it finds, with links to them. It only sends the search words.
 
-For a short list of common settings it can also propose a change: autocorrect, suggestions, automatic capitals, the automatic space after punctuation and after a picked suggestion, glide typing, two-thumb typing, the number row, key vibration, key sound, typing speed on the spacebar and the long-press delay. A proposal is a card in the conversation with the setting's current and proposed value, and nothing changes until you press **Apply**. Apply checks the setting again first, and if it has changed since the proposal was made, it refuses and asks you to ask again. Each proposal applies once. **Undo** on an applied card puts the old value back, unless you have changed the setting by hand in the meantime, in which case it leaves your change alone. Anything else it can only open, for you to change yourself.
+For a short list of common settings it can also propose a change: autocorrect, suggestions, automatic capitals, the automatic space after punctuation and after a picked suggestion, glide typing, two-thumb typing, the number row, key vibration, key sound, typing speed on the spacebar and the long-press delay. A proposal is a card in the conversation with the setting's current and proposed value, and nothing changes until you press **Apply**. Apply checks the saved setting again first, and if it has changed since the proposal was made, it refuses and asks you to ask again. If the setting can't be saved, the card says so and keeps its **Apply**. Each proposal applies once. **Undo** on an applied card puts the old value back, unless you have changed the setting by hand in the meantime, in which case it leaves your change alone. Anything else it can only open, for you to change yourself.
 
 It runs on any model the [AI chat](#picking-the-model) can use: a cloud or self-hosted provider you have set up under AI, or an on-device model you have downloaded. The one answering is shown under the title; tap it to pick another, or to set up a new provider. Like the chat's model chips, that choice is the assistant's alone and leaves the keyboard's own provider as it is, and it lasts until the app is closed. Until you pick, it prefers the keyboard's own provider when that is a cloud or self-hosted one, then the first of those, and only then an on-device model, since a cloud model calls the assistant's tools far more dependably.
 
 On an on-device model the assistant searches the settings for your question itself before the model starts, so the model has the matching rows in front of it even if it never asks for a search, and it skips the documentation search. If its answer still names no setting, the closest match is shown as a card anyway. Answers are slower than on a cloud model, since each one is worked out on the phone, but nothing leaves it.
 
-The conversation is kept only while the app is running and is never saved. What it sends to the provider is your messages, its own answers, the setting titles, places and the few values above, and any documentation it looked up; no key, address or other secret is readable through it, and the app lock covers it like the rest of AI.
+Don't want it? Turn off **AI / Offer the Settings assistant**. The button on the search screen, both of its rows and its search result go, and it sends nothing anywhere; turn it back on from the same row, which search still finds. Your providers and keys stay as they are.
+
+The conversation is kept only while the app is running and is never saved. With a cloud or self-hosted provider, an empty conversation names it and says what goes to it. What it sends to the provider is your messages, its own answers, the setting titles, places and the few values above, and any documentation it looked up; no key, address or other secret is readable through it, and the app lock covers it like the rest of AI.
 
 ## Chatting over another app
 
@@ -131,7 +133,7 @@ Your pick is remembered for next time, and each conversation also remembers the 
 
 Type in the box and hit send. While the answer streams, the send button becomes **Stop**.
 
-- **Stop** keeps what arrived. The partial answer stays in the transcript, labelled "Stopped", rather than vanishing as if you'd never asked. An on-device generation is a native call that can't truly be interrupted. It finishes quietly in the background instead, and the model's own memory of the conversation is kept in step with what you can see.
+- **Stop** keeps what arrived. The partial answer stays in the transcript, labelled "Stopped", rather than vanishing as if you'd never asked. A LiteRT-LM model's generation is a native call that can't truly be interrupted. It finishes quietly in the background instead, and the model's own memory of the conversation is kept in step with what you can see. A [GGUF model](/wasi-master/wmkeyboard/wiki/AI-tools#gguf-models-on-llamacpp) stops at once, and remembers exactly the partial answer.
 - **A failed turn** shows the error in its own bubble with a **Retry** button. Only the newest failed message gets one, because retrying something from the middle of a transcript would answer out of order. Retry re-sends the message the failure was answering, so nothing is duplicated.
 - **Leaving doesn't cancel anything.** Navigate away mid-answer and the generation carries on. Come back and it's either still streaming or already in the transcript.
 
@@ -143,13 +145,13 @@ When the model searches the web or reads a page on the way to an answer (see [Le
 
 Reasoning models follow the same **Show model reasoning** setting the keyboard panel uses. With it on, the reasoning shows dimmed as it arrives, and the answer under it is drawn with its formatting as it streams, tables and maths included. With it off, you get a "Reasoning…" line until real answer text starts arriving.
 
-An on-device model gets a live session per conversation, seeded with the saved transcript, so it keeps the context of what you've already said. Switching conversation, model, [compute backend or context size](/wasi-master/wmkeyboard/wiki/AI-tools#local-models) closes that session and opens a fresh one, seeded the same way.
+An on-device model gets a live session per conversation, seeded with the saved transcript, so it keeps the context of what you've already said. A GGUF model is given the whole conversation in its own chat template on every turn, and only the new message costs time, because the turns before it are still in its memory. When a conversation outgrows the context, its oldest exchanges are left out first. Switching conversation, model, [compute backend or context size](/wasi-master/wmkeyboard/wiki/AI-tools#local-models) closes that session and opens a fresh one, seeded the same way.
 
 ## Nothing set up yet
 
 With no downloaded model and no configured provider, the chat screen says **Nothing to chat with yet** and offers one button back to the AI tool settings. That's the same setup you'd do for the keyboard panel: see [Choosing where it runs](/wasi-master/wmkeyboard/wiki/AI-tools#choosing-where-it-runs).
 
-On-device models are , so on a Lite build chat only works once you've configured a cloud or self-hosted provider. See [Full vs Lite](/wasi-master/wmkeyboard/wiki/Full-vs-Lite) if you're not sure which one you have.
+On the F-Droid build the on-device models are the [GGUF ones](/wasi-master/wmkeyboard/wiki/AI-tools#gguf-models-on-llamacpp) only: the LiteRT-LM list needs Google's runtime, which that build leaves out. See [Which build you have](/wasi-master/wmkeyboard/wiki/Which-build-you-have) if you're not sure which one you have.
 
 ## What's kept, and where
 

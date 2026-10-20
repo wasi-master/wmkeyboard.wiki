@@ -35,7 +35,7 @@ Tools are grouped by what they do, in this order. Each group starts folded shut,
 | Panels | Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect, Smart home, Send files |
 | Scanners | Text scan (OCR), QR & barcode scanner, Document scanner |
 | Online tools | Translate, GIFs, Stickers, Web search, Image search, Wikipedia, Currency converter, AI writing tools, AI reply |
-| Create and convert | Special symbols, Calculator, Unit converter, QR code generator, Password generator, Text repeat, Typing speed test |
+| Create and convert | Special symbols, Calculator, Unit converter, QR code generator, Password generator, Text repeat, Read back, Typing speed test |
 | Keyboard modes | Keyboard modes, One-handed mode, Split keyboard, Floating keyboard, Keep on screen, Resize |
 | Cursor | The twelve one-tap cursor moves, Selection mode, plus Hide keyboard |
 | Quick actions | Undo, Redo, Copy, Cut, Paste, Autocorrect, Selection actions, English words, Switch language, Fancy text, Secondary layout, Incognito, Sound & haptics, Themes, Power saving, Settings shortcut, Statistics |
@@ -49,7 +49,7 @@ A tool that a future group forgets to claim still shows. It would fall into a tr
 
 A tune icon marks the tools with settings beyond the switch. Six are toggle-only here, because their real options live somewhere else: **Settings** (shortcut), **[Statistics](/wasi-master/wmkeyboard/wiki/Statistics)** (a shortcut too, whose page only links to the Statistics screen), **Themes**, **Sound & haptics**, **One-handed mode**, and **[Resize](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)**, whose values are all sliders under **Layout & size** anyway.
 
- hides the **Scanners** group entirely. Text scan, QR scan, and Document scanner are all unavailable, so the group has nothing left to show and doesn't render. **Panels** shrinks by two rows when Handwriting and Grammar check drop out, but it keeps its name and the rest of its tools. See [Lite edition](#lite-edition) below for the complete gating rule.
+ shrinks the **Scanners** group to Document scanner alone: Text scan and QR scan are unavailable there, and the document scanner is the built-in one. **Panels** keeps all its rows: Handwriting is there too, reading Chinese and Japanese through zinnia. See [F-Droid build](#f-droid-build) below for the complete gating rule.
 
 ## Opening a tool's own screen
 
@@ -70,10 +70,10 @@ A handful of tools carry something bigger than a row of toggles: a model downloa
 
 | Tool | What's there | Notes |
 |---|---|---|
-| Voice typing | Recognition engine choice, the Whisper model manager, and the transcription server | Default engine is **System recognizer**. **Offline Whisper** is offered only , and switching to it reveals a **Translate to English** toggle (off by default) and the model list. **Transcription server** is offered in every edition, and reveals **Server address**, **Endpoint path** (empty by default), **Model**, **API key**, **Send the keyboard language** (on by default) and a **Test the server** button, plus a **Per language** group once two or more languages are enabled. Full details: [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing), [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)), [Transcription server](/wasi-master/wmkeyboard/wiki/Transcription-server). |
+| Voice typing | Recognition engine choice, the Whisper model manager, and the transcription server | Default engine is **System recognizer**. **Offline Whisper** is offered wherever one of its two engines is in the build, and switching to it reveals a **Translate to English** toggle (off by default) and the model list. **Transcription server** is offered in every build, and reveals **Server address**, **Endpoint path** (empty by default), **Model**, **API key**, **Send the keyboard language** (on by default) and a **Test the server** button, plus a **Per language** group once two or more languages are enabled. Full details: [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing), [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)), [Transcription server](/wasi-master/wmkeyboard/wiki/Transcription-server). |
 | AI writing tools | An AI providers list (Anthropic, OpenAI, Gemini, xAI, DeepSeek, Brave Answers, Ollama, LM Studio, OpenAI-compatible services, On your device), each row with its own key, address and model, an **In use** choice, a local-model manager when On your device is listed, plus the action list, the changes view and the history | On your device is the only kind not offered on . See [AI tools](/wasi-master/wmkeyboard/wiki/AI-tools). |
 | AI reply | Replies per run, length, emoji, what the drafts should know about you, reply language, how much conversation is sent, how screenshots are read, whether the copies it used are cleared afterwards, and whether drafts are kept in the AI history | Borrows the AI tool's provider and key. Reading a screenshot on the device is . See [AI reply](/wasi-master/wmkeyboard/wiki/AI-reply). |
-| Handwriting | A recognition-model manager, one entry per typed language | Each model is an on-demand ML Kit download, roughly 8&nbsp;MB to 26&nbsp;MB depending on the language. See [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting). |
+| Handwriting | A recognition-model manager, one entry per typed language, and, where ML Kit is in the build, **Offline recogniser for Chinese and Japanese** (off by default) | Each model is an on-demand download, roughly 8&nbsp;MB to 26&nbsp;MB from ML Kit, 26&nbsp;MB to 52&nbsp;MB for zinnia's. See [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting). |
 | Snippets | Full add/edit/delete list, plus import and export | Stored as a JSON file the tool manages itself. See [Snippets & text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion). |
 | Weather | A location picker with Use my location, a Fahrenheit toggle (off by default), and Fetch the forecast as you type (on by default, off in the F-Droid edition) | See [Instruments](/wasi-master/wmkeyboard/wiki/Instruments). |
 | Clock | An **Open the clock** row for the Clock screen, the grants an alarm still needs, the hour format, seconds, the default format, the alarm and timer sounds, vibration, snooze, fade in, when a ring stops, volume keys, the Pomodoro lengths, the planner's working hours and how long history is kept | See [Clock](/wasi-master/wmkeyboard/wiki/Clock). |
@@ -85,19 +85,16 @@ A handful of tools carry something bigger than a row of toggles: a model downloa
 | Stickers | A "Sticker packs" row alongside the tool's own settings, and a **Suggest while typing** group: **Offer your stickers as you type** (on by default), **Where they show** (Tray, On the strip or One chip, default **Tray**; the tray's place is set under Rows & bars) and **After you send one** (Remove the typed text or Keep the typed text, default **Remove**) and **Hold to see them bigger** (on by default: hold a sticker in the tray to see it large, slide to see the others) | **Also a separate screen.** See [Stickers](/wasi-master/wmkeyboard/wiki/Stickers) and [Stickers as you type](/wasi-master/wmkeyboard/wiki/Stickers#stickers-as-you-type). |
 | Media controls | A "Music players" row, plus a notification-access row that reports the grant | **Also a separate screen.** The picker lists every installed app, players first. See [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls#which-apps-count-as-music). |
 
-## Lite edition
+## F-Droid build
 
- hides five tools completely. There's no settings row anywhere, not even a switch you can't turn on.
+ hides two tools completely. There's no settings row anywhere, not even a switch you can't turn on.
 
-- Handwriting
 - Text scan (OCR)
 - QR & barcode scanner
-- Document scanner
-- Grammar check
 
-Two more flags narrow what's *inside* a tool without removing the tool itself. The **On your device** AI provider chip and the whole **Offline Whisper** engine option are both full-only. AI writing tools and Voice typing still exist on lite, and still have a settings row, with fewer choices on it. Lite ships 80 of the 85 tools.
+Grammar check stays: F-Droid compiles Harper from source. Handwriting stays too, with zinnia in place of ML Kit, so it reads Chinese and Japanese only. Two more flags narrow what's *inside* a tool without removing the tool itself. Whisper's LiteRT models are left out, and the **On your device** AI provider runs only GGUF models on llama.cpp, since LiteRT and LiteRT-LM are Google's. AI writing tools and Voice typing still exist there, and still have a settings row, with fewer choices on it.
 
-One tool is gated by the device rather than the build. **Document scanner** is a Google Play services activity, so it's hidden on any phone without Play services, even on . Text scan and QR scan stay, since their models are in the APK.
+**Document scanner** is in every build and on every phone: Google's scanner where Google Play services can run it, the keyboard's [built-in scanner](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)#scanning-a-document) everywhere else.
 
 ## Every tool's guide page
 
@@ -125,6 +122,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 | [Notes](/wasi-master/wmkeyboard/wiki/Notes) | Notes |
 | [AI tools](/wasi-master/wmkeyboard/wiki/AI-tools) | AI writing tools |
 | [AI reply](/wasi-master/wmkeyboard/wiki/AI-reply) | AI reply |
+| [Read back and offline voices](/wasi-master/wmkeyboard/wiki/Read-back-and-offline-voices) | Read back |
 | [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools) | Calculator, Unit converter, Currency converter, Special symbols, QR code generator, Password generator, Text repeat, Typing speed test |
 | [Instruments](/wasi-master/wmkeyboard/wiki/Instruments) | Flashlight, Compass, Bubble level, Moon phase, Weather |
 | [Location](/wasi-master/wmkeyboard/wiki/Location) | Location |
@@ -160,7 +158,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 - **A tool hidden from the toolbox can still be pinned.** If it is already on the toolbar it stays there. Drag it off the bar and it unpins without landing in the grid, since the grid no longer takes it; turn **Show in toolbox** back on to see it there again.
 - **The tune icon is a hint, not a guarantee of depth.** Some tools with a tune icon add only one or two settings past the shared Turn on, Icon colour and Keyword shortcut rows. The icon means "there's at least one more setting," not "there's a lot here."
 - **A tool's icon colour override survives disabling and re-enabling it.** Turning a tool off and back on doesn't reset any customisation made on its detail screen.
-- **Build-gated tools leave no trace.** A tool hidden by the lite edition never appears as a disabled row: not in this list, not in settings search, not in the toolbox. The five lite-hidden tools are absent, and so is Document scanner on a device with no Play services.
+- **Build-gated tools leave no trace.** A tool hidden by the F-Droid build never appears as a disabled row: not in this list, not in settings search, not in the toolbox. The three tools it hides are absent, and so is Document scanner on a device with no Play services.
 - **Rows here get the same restore button as everywhere else.** Any switch or colour you've moved off its shipped value grows a small reset icon. See [putting one setting back](/wasi-master/wmkeyboard/wiki/Settings-AZ#putting-one-setting-back) for how it behaves.
 
 ## Related pages
@@ -168,4 +166,4 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 - [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar): pinning, dragging, toolbox groups, direct boot, and the hardware leader key.
 - [Appearance](/wasi-master/wmkeyboard/wiki/Appearance): toolbar display options such as height, labels and grid size, plus where pinning itself is configured.
 - [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips): keyword chips, including the "Tool keywords" toggle that turns this screen's per-tool trigger words on or off globally.
-- [Full vs Lite](/wasi-master/wmkeyboard/wiki/Full-vs-Lite): the complete edition comparison, tools included.
+- [Which build you have](/wasi-master/wmkeyboard/wiki/Which-build-you-have): the complete edition comparison, tools included.

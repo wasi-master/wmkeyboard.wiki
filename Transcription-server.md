@@ -1,7 +1,7 @@
 
 The transcription server is another dictation engine, next to the system recognizer, [offline Whisper](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)), [offline Whistle](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whistle)), [offline Asr4All](/wasi-master/wmkeyboard/wiki/Offline-voice-(Asr4All)), [offline Parakeet](/wasi-master/wmkeyboard/wiki/Offline-voice-(Parakeet)) and [offline Moonshine](/wasi-master/wmkeyboard/wiki/Offline-voice-(Moonshine)). The keyboard records what you say and sends the recording to a server you choose. The server sends back the text. The heavy work runs on a computer on your desk or in your rack, not on your phone's battery, and you choose the model.
 
-It works in every edition, Lite included. There is nothing to download on the phone.
+It works in every build, F-Droid's included. There is nothing to download on the phone.
 
 ## Setting it up
 

@@ -97,4 +97,4 @@ Long-press the WM Keyboard launcher icon on your home screen for shortcuts strai
 
 </details>
 
-Handwriting, OCR, QR/document scanning, and grammar checking need native recognition libraries that only the full build links . Everything else on this tour is available in both editions , including all three default pinned tools, the toolbox, and every settings section. See [Editions](/wasi-master/wmkeyboard/wiki/Full-vs-Lite) for the full comparison.
+OCR and QR/document scanning need recognition libraries the F-Droid build leaves out , and handwriting there reads Chinese and Japanese only. Everything else on this tour is in every build , including all three default pinned tools, the toolbox, and every settings section. See [Which build you have](/wasi-master/wmkeyboard/wiki/Which-build-you-have) for the full comparison.

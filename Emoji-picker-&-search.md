@@ -61,6 +61,8 @@ Search understands more than an exact keyword match, layered in this order, wher
 
 Turn on **Find any character by its Unicode name** under **Emoji / Emoji style** (off by default) and the same search also reaches every character of the Basic Multilingual Plane by the words of its official name: `em dash` finds —, `copyright` finds ©, `lambda` finds λ and Λ, `ogonek` finds ą, ę and the rest. Those come after the emoji results, and a character the catalogue already knows as an emoji is listed once. Tapping one inserts it like an emoji; a hold shows its name.
 
+With [Search by meaning](/wasi-master/wmkeyboard/wiki/Search-by-meaning) on, the emoji whose names mean what you typed come after all of these, in any language: "gato", "猫" and "rocket launch" find 🐈 and 🚀 with no keyword pack for Spanish or Chinese and no keyword that says "launch".
+
 English and Bangla keywords are merged into the same index, so a query never needs to name a language. বিড়াল and "cat" surface the same set of cat emoji, and that holds for every cat-family emoji in the catalog, not only the smiley ones. Typing in a language you haven't installed a keyword pack for still works for anything carrying English or Bangla tags. To download a pack for another language, see [Emoji search in your language](/wasi-master/wmkeyboard/wiki/Emoji-customization#emoji-search-in-your-language).
 
 ### The strip completes your query
@@ -173,7 +175,7 @@ The animations are **Noto Animated Emoji** by Google, licensed [CC BY 4.0](https
 - **Search and the panel grid both respect "Hide emoji that your device cannot show."** An emoji neither your chosen font nor the phone's system font can draw is filtered out everywhere: panel, search, and suggestions alike. See [Fixing emoji that won't display](/wasi-master/wmkeyboard/wiki/Emoji-customization#fixing-emoji-that-wont-display).
 - **Kaomoji are a separate system.** With the Kaomoji tab on, the panel's search lists matching faces under a Kaomoji heading after the emoji, matched by tag or by the face's characters. They never join the emoji history. See [Kaomoji & text art](/wasi-master/wmkeyboard/wiki/Kaomoji-&-text-art).
 - **The panel is a layout.** Its category tabs, search box and grid are cells of a [panel layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#panel-layouts), with an abc, [GIF and sticker switch](#switching-to-gifs-and-stickers), space and hold-to-repeat backspace row along the bottom so you can type a word, drop in an emoji, and keep typing without leaving the panel. Open **Emoji / Access / Panel layout** to move the tabs, drop the search box, give the grid the whole height, or add keys of your own.
-- **Both editions.** Search, skin tones, and favourites aren't gated to one edition: the same emoji panel ships in both.
+- **Every build.** Search, skin tones, and favourites aren't gated by build: the same emoji panel ships everywhere.
 
 ### Coverage
 
