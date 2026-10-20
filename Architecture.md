@@ -274,3 +274,37 @@ announce nor explore.
   the spelling-map assets. The service loads the backend when a layout that
   types through it is enabled. Rebuild the committed `.so` files with
   `native/wm-engine-jni/build.sh`; see [building](/wasi-master/wmkeyboard/wiki/Building-from-source).
+- **On-device AI accelerators.** Compute choices are `LocalLlmBackend`
+  values, and every one goes through the same `LlmRuntime` seam: the bridge
+  (`core/intelligence/src/llmbridge/.../LitertLmRuntime.kt`) picks the
+  litertlm `Backend` and owns the fallback, so callers never change. The NPU
+  is the worked example. To add a chip, list it in `NpuSupport.HTP_ARCH`
+  (`core/intelligence/.../localllm/NpuSupport.kt`) with its Hexagon
+  generation, add that generation's QNN stub and skel to the
+  `wmkeyboard.npu-runtime` convention in `build-logic`, and give the catalog
+  models that have a build for it an `NpuBuild` in `LocalLlmCatalog`. The
+  runtime ships as assets that `NpuRuntime` unpacks, in the base APK outside
+  Play and in the on-demand `:feature:npu` split on Play. A model without a
+  build for the chip needs nothing: `NpuRouting` sends it to its standard
+  file on the GPU or CPU.
+- **Native libraries delivered on demand.** A native library behind an
+  optional feature sits behind a `ModuleGate`
+  (`core/common/.../modules/FeatureModules.kt`), and its facade loads it
+  through `FeatureModules.loadLibrary` or a `GatedLibrary`. Each channel
+  backs the gates differently. On Play they are Play Feature Delivery
+  modules. On GitHub and F-Droid builds, `NativeDelivery` backs them: the
+  build leaves the library out of the APK and writes its size and SHA-256
+  into `assets/native/pins.tsv`, and `DownloadedModuleGate` fetches it the
+  first time its feature asks.
+  - The project's own libraries come from the data repository's `natives`
+    release, named by hash.
+  - Libraries the project may not redistribute (ML Kit, LiteRT, Qualcomm's
+    QNN) are read straight out of the vendor's own Maven artifact with HTTP
+    ranges (`ZipRangeReader`).
+  - A dependency that loads its library itself with `System.loadLibrary` is
+    served by `NativeDelivery.preload`, a plain `dlopen` from the always-shipped
+    `libwm_engine_jni.so` that puts the library in the class loader's
+    namespace under its soname.
+
+  To deliver one more library, give it a gate and a pin, and call `preload`
+  before its dependency's first class loads when the dependency loads it.

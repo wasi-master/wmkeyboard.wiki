@@ -54,8 +54,19 @@ and the source it builds from.
 | **Play Feature Delivery** | downloads the on-device AI runtime as a separate module | nothing: this edition has no on-device AI |
 | **Google Play services auth** | gets an OAuth token for Google Drive | Drive as a backup destination. Local storage, WebDAV, an S3-compatible bucket, an SFTP, SMB or FTP server, a Git repository, a mail account, Dropbox and OneDrive all still work |
 | **LiteRT-LM** | runs a language model on the device | on-device AI models. Cloud AI providers still work if you supply your own key |
+| **Qualcomm QNN runtime** | runs an on-device AI model on a Snapdragon phone's NPU, under Qualcomm's own licence | the **NPU** choice under Compute, which this edition could not use anyway without LiteRT-LM |
 | **Whisper speech models** | offline dictation | offline voice typing. Android's own recognizer still works |
 | **Harper grammar engine** | grammar checking | the grammar tool |
+
+The native libraries for offline voice typing (whisper.cpp and ExecuTorch)
+and for grammar checking (Harper) are built from source with the rest of this
+edition, but they are not in the APK. The keyboard downloads one the first time
+its feature needs it, from the project's data repository on GitHub, and only
+after you turn on **Download feature libraries** under Privacy. F-Droid did not
+build or review those downloaded files, which is why the setting is off until
+you turn it on, and why it asks you to confirm. Before the keyboard uses a
+file, it checks the file's SHA-256 against a value built into the app. Until
+you turn the setting on, those two features say that they need it.
 
 Only one Google code path is left. The
 keyboard can ask Android's downloadable-font provider for a font: some
