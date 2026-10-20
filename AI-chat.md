@@ -69,6 +69,8 @@ A chat started while [incognito](/wasi-master/wmkeyboard/wiki/Incognito-&-secure
 
 It sits in a group headed **Chat** on the AI tool's settings screen, under the reasoning and panel options. There's a faster way in too: long-press the app icon on your launcher and pick **AI chat**, which lands you on the conversation list without going through Home.
 
+The **AI** screen on the settings home list has a round chat button in its bottom corner that opens the same list. If you'd like that button on every settings screen, turn on **AI / Chat button on every screen**. On a screen that already has a button of its own, such as the plus that adds something, the chat button sits above it in a smaller size. It stays off the chat screens and the Settings assistant, which are chats already.
+
 
 
 The list is your saved conversations, most recently updated first. Each row is the chat's title and how long ago you touched it, with a delete button on the right that asks first and names the chat it's about to remove. **New chat** is both a button at the top of the list and a plus in the top bar.
