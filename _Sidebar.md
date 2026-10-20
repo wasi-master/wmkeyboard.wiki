@@ -25,6 +25,7 @@
   * [GIFs](/wasi-master/wmkeyboard/wiki/GIFs)
   * [Stickers](/wasi-master/wmkeyboard/wiki/Stickers)
   * [Kaomoji & text art](/wasi-master/wmkeyboard/wiki/Kaomoji-&-text-art)
+  * [Sticker generator](/wasi-master/wmkeyboard/wiki/Sticker-generator)
 * **Languages**
   * [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages)
   * [Bangla](/wasi-master/wmkeyboard/wiki/Bangla)
@@ -138,6 +139,7 @@
   * [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing)
   * [Offline voice (Asr4All)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Asr4All))
   * [Offline voice (Moonshine)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Moonshine))
+  * [Offline voice (Omnilingual)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Omnilingual))
   * [Offline voice (Parakeet)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Parakeet))
   * [Offline voice (Sherpa)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Sherpa))
   * [Transcription server](/wasi-master/wmkeyboard/wiki/Transcription-server)
@@ -151,6 +153,7 @@
   * [Search, Wikipedia & dictionary](/wasi-master/wmkeyboard/wiki/Search,-Wikipedia-&-dictionary)
   * [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls)
   * [AI chat](/wasi-master/wmkeyboard/wiki/AI-chat)
+  * [AI memory](/wasi-master/wmkeyboard/wiki/AI-memory)
   * [AI tools](/wasi-master/wmkeyboard/wiki/AI-tools)
   * [AI reply](/wasi-master/wmkeyboard/wiki/AI-reply)
   * [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools)

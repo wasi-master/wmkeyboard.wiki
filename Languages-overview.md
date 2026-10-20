@@ -148,7 +148,7 @@ Neither script has capitals, so Shift opens a second set of keys instead. On bot
 
 ## What ships
 
-WM Keyboard ships 1,736 layouts in total, in three groups. On a television every one of them is drawn as an even grid for the remote (see [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV)).
+WM Keyboard ships 1,999 layouts in total, in three groups. On a television every one of them is drawn as an even grid for the remote (see [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV)).
 
 35 are built into the app: QWERTY, AZERTY, Dvorak, Colemak, Workman, Halmak, Avro, Khipro, Khipro Dark, Probhat, Jatiya, dedicated layouts for French, German, Spanish, Korean, Russian, Arabic, Greek, Hebrew, and Hindi, and the phonetic grids for Hindi, Urdu, Marathi, Gujarati, Punjabi, Odia, Assamese, Tamil, Telugu, Kannada, Malayalam, Persian and Arabic. Two more boards put more than one letter on a key: T9 and Compact QWERTY. See [Ambiguous layouts](/wasi-master/wmkeyboard/wiki/T9-&-Compact-QWERTY) for how those two work. T9 also ships as a layout file for 315 more languages.
 

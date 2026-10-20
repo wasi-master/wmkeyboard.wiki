@@ -39,6 +39,7 @@ the app, and each takes effect immediately and permanently.
 | Emoji history and favourites | **Emoji**, the clear-history row | recent emoji, usage counts, favourites and remembered skin tones |
 | AI results history | **Tools / AI writing tools / History**, **Delete all history** | every prompt and answer the AI tools kept |
 | AI chat conversations | **Tools / AI writing tools / History**, **Delete all chats** | every saved conversation |
+| AI memory | **AI / Memory**, **Delete all memories**, or one row at a time | every fact the AI saved about you or you added, and its search-by-meaning index |
 | Personal dictionary entries | **Personal dictionary** | words you added by hand, one at a time or all |
 | Saved API keys | each tool's own settings screen | the keys you pasted for translate, search, GIF and AI providers |
 | Downloaded data | **About / Storage** | dictionaries, emoji keyword packs, speech and AI models. Re-downloadable at any time |

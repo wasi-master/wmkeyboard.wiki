@@ -6,7 +6,7 @@ Offline Sherpa runs [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), k2-fsa
 **Voice typing**
 
 1. Add **Sherpa** to the **Recognition engine** list and move it to the top, or pick it for one language under **Engine for each language**.
-2. The **Sherpa models** group appears further down. The first time, a banner offers ONNX Runtime, the engine Sherpa runs on: a one-time download of about 33 MB (arm64), from Google Play on the Play build and from Maven Central on the GitHub and F-Droid builds; the offline build carries it already. The F-Droid build asks you to turn on **Download feature libraries** first.
+2. Press **Sherpa** on the list to open its screen, which holds the **Sherpa models** group. The first time, a banner offers ONNX Runtime, the engine Sherpa runs on: a one-time download of about 33 MB (arm64), from Google Play on the Play build and from Maven Central on the GitHub and F-Droid builds; the offline build carries it already. The F-Droid build asks you to turn on **Download feature libraries** first.
 3. Download the model for each language you dictate in. Each one comes from Hugging Face at a fixed revision, every file checked against its published SHA-256.
 
 | Model | Languages | Download | Licence |
@@ -39,11 +39,11 @@ While you speak, the words go into the field as underlined composing text, rewri
 
 **Voice typing / Reduce background noise**
 
-Not Sherpa's own, but worth knowing about here: **Reduce background noise** runs [RNNoise](https://github.com/xiph/rnnoise), a tiny noise-removal network, on the microphone's audio before any offline engine hears it, Sherpa included. It helps with steady noise and costs about 10 ms. It comes with the offline voice engines' shared libraries; on a phone that has only Sherpa so far, turning it on fetches those (about 8 MB) at the next phrase. Off by default.
+Not Sherpa's own, but worth knowing about here: **Reduce background noise** cleans the microphone's audio before any offline engine hears it, Sherpa included. **Light** runs [RNNoise](https://github.com/xiph/rnnoise), a tiny network that costs about 10 ms; it comes with the offline voice engines' shared libraries, so on a phone that has only Sherpa so far it fetches those (about 8 MB) at the next phrase. **Strong** runs [DPDFNet](https://github.com/ceva-ip/DPDFNet), a DeepFilterNet model, on the ONNX Runtime Sherpa already has, after a 9 MB model download. Strong is the one that helps recognition: on noisy test recordings Sherpa's English model went from 33% of words wrong to 31% with it, and to 40% with Light. Off by default; see [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing#continuous-mode) for the details.
 
 ## Sherpa, Whisper or the others
 
-For Bangla, Sherpa is the only offline engine that shows the words while you speak; [Whisper](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)) understands more accents and rarer words but types the phrase when you stop. For English, [Asr4All](/wasi-master/wmkeyboard/wiki/Offline-voice-(Asr4All)) streams too and punctuates on its own, [Moonshine](/wasi-master/wmkeyboard/wiki/Offline-voice-(Moonshine)) is the smallest, and Whisper takes your own words as hints. Sherpa is the one to pick for live text in a language the others do not stream in.
+For Bangla, Sherpa is the only offline engine that shows the words while you speak; [Whisper](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)) understands more accents and rarer words but types the phrase when you stop. For English, [Asr4All](/wasi-master/wmkeyboard/wiki/Offline-voice-(Asr4All)) streams too and punctuates on its own, [Moonshine](/wasi-master/wmkeyboard/wiki/Offline-voice-(Moonshine)) is the smallest, and Whisper takes your own words as hints. Sherpa is the one to pick for live text in a language the others do not stream in. For a language none of them knows, [Omnilingual](/wasi-master/wmkeyboard/wiki/Offline-voice-(Omnilingual)) runs on the same runtime and covers about 380 keyboard languages, a phrase at a time.
 
 ## Details & edge cases
 
