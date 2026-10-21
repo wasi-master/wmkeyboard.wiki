@@ -29,6 +29,7 @@
 * **Languages**
   * [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages)
   * [Bangla](/wasi-master/wmkeyboard/wiki/Bangla)
+  * [Burmese](/wasi-master/wmkeyboard/wiki/Burmese)
   * [Hindi](/wasi-master/wmkeyboard/wiki/Hindi)
   * [Phonetic typing in more languages](/wasi-master/wmkeyboard/wiki/Phonetic-typing-in-more-languages)
   * [Urdu](/wasi-master/wmkeyboard/wiki/Urdu)

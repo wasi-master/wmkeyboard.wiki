@@ -17,7 +17,7 @@ Each screen that downloads something has an import row with two buttons:
 | Offline voice models  | **Voice typing / Recognition engine**, on the Whisper screen below the model catalog | The model's `.tflite` and its `filters_vocab_*.bin` |
 | Handwriting models  | **Tools / Handwriting / Recognition models**, below the models | The model's two or three `.zip` files from `dl.google.com` |
 | zinnia's Chinese and Japanese handwriting models | The same row | The one `.model` file, such as `handwriting-ja-0.3.model` |
-| Text recognition data  | **Tools / Text scan (OCR) / Language data**, below the languages | `<language>.traineddata`, or PaddleOCR's `ocr_det_fp16.tflite`, `ocr_rec_fp16.tflite` and `keys_v5.txt` for Chinese and Japanese |
+| Text recognition data | **Tools / Text scan (OCR) / Language data**, below the languages | `<language>.traineddata`, or PaddleOCR's `ocr_det_fp16.tflite`, `ocr_rec_fp16.tflite` and `keys_v5.txt` for Chinese and Japanese. The F-Droid build has no `.traineddata` languages, and its PaddleOCR files are `ppocrv5-det.mnn`, `ppocrv5-rec.mnn` and `keys_v5.txt` |
 | GIF packs | **Tools / GIFs / Providers**, on the Offline GIF packs screen | A CleverKeys GIF pack zip |
 | Offline dictionaries for the Dictionary tool | **Tools / Dictionary / Dictionary sources**, on each offline dictionary's screen | `wiktionary.wmdict.gz` or `oewn.wmdict.gz` |
 | Google's gesture library, which you bring yourself (not in the Google Play version) | **Typing / Gestures / Gesture library** | `libjni_latinime.so` or `libjni_latinimegoogle.so`, only the [pinned builds](/wasi-master/wmkeyboard/wiki/Glide-typing#googles-gesture-library), told by name or by checksum |
