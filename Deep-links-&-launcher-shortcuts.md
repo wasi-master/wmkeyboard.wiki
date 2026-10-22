@@ -419,8 +419,9 @@ goes nowhere rather than opening a broken screen.
 
 
 Where a custom scheme cannot be a link at all, such as most chat apps, put
-`https://wmkeyboard.pages.dev/open/#` in front of any of these addresses. WM
-Keyboard claims that page, so on a phone that has the app installed the link
+`https://wmkeyboard.pages.dev/open/#` in front of any of these addresses
+(`https://wmkeyboard.app/open/#` works the same). WM Keyboard claims that page
+on both hosts, so on a phone that has the app installed the link
 opens the screen directly and the page never draws. Without the app, the page
 loads and offers to install it. The
 [link builder](/wasi-master/wmkeyboard/wiki/Link-builder) writes that form for you, and
