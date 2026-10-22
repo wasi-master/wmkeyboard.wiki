@@ -86,6 +86,7 @@ Full writeup: [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect) covers the
 | Keep suggestions in place | Toggle | Off | always |
 | Coloured suggestions | Toggle | Off | always |
 | Scroll the suggestions | Toggle | Off | always |
+| More suggestions arrow | Toggle | On | Scroll the suggestions on |
 | Learn a word after | Slider, 1–5 ("Once" at 1) | Once | always |
 | Offer corrections it isn't sure about | Toggle | On | Autocorrect on |
 | Ask before saving new words | Toggle | Off | always |
