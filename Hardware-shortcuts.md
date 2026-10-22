@@ -27,7 +27,7 @@ The default letter is the tool's own initial, wherever that letter was still fre
 | F | Fancy text | U | Unit converter |
 | G | GIFs | V | Voice typing |
 | H | Hide keyboard | W | Web search |
-| I | Image search | X | Text editing |
+| I | Image search (web search's Images tab) | X | Text editing |
 | J | App launcher | Y | Special symbols |
 | K | Stickers | Z | Undo |
 | L | Calculator | | |
@@ -132,7 +132,7 @@ Not every panel offers the same sections, and a few offer none at all. "Actions"
 | GIFs, Stickers | Search, chips, categories, results |
 | Emoji, Clipboard, App launcher | Search, chips, results |
 | Translate | Search, chips, results, actions |
-| Dictionary, Web search, Image search, Wikipedia | Search, results |
+| Dictionary, Web search, Wikipedia | Search, results |
 | Special symbols, Grammar check | Chips, results |
 | Themes | Chips, categories, results |
 | AI writing tools | Actions, chips, results |

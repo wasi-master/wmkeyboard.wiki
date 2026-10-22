@@ -66,7 +66,7 @@ The default letter for each tool is close to its own initial, wherever that lett
 | F | Fancy text | U | Unit converter |
 | G | GIFs | V | Voice typing |
 | H | Hide keyboard | W | Web search |
-| I | Image search | X | Text editing |
+| I | Image search (web search's Images tab) | X | Text editing |
 | J | Apps | Y | Special symbols |
 | K | Stickers | Z | Undo |
 | L | Calculator | | |
