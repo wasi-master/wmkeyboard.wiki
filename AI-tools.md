@@ -421,7 +421,7 @@ The panel's actions all do the same shape of thing: take the text in a field, ha
 
 The same chats open full-screen in the settings app, at the path above or from a launcher shortcut of their own. Both places share one list of saved conversations. See [AI chat](/wasi-master/wmkeyboard/wiki/AI-chat).
 
-Two more ways in work from any app. The [floating button](/wasi-master/wmkeyboard/wiki/Floating-button#asking-the-ai-about-the-screen), set to **Ask AI about this screen**, opens a chat as a sheet over the screen you're on, with that screen's text attached when screen reading is on. **Ask AI** in the text selection menu opens the same sheet with the selected text.
+Two more ways in work from any app. The [floating button](/wasi-master/wmkeyboard/wiki/Floating-button#asking-the-ai-about-the-screen), set to **Ask AI about this screen**, opens a chat as a sheet over the screen you're on, with that screen's text attached when screen reading is on. **Ask AI** in the text selection menu opens the same sheet with the selected text; **Ask AI in the selection menu** below takes it out of that menu.
 
 ## Memory
 
@@ -469,6 +469,7 @@ Like every tool, AI has an **Enabled** toggle (on by default) and, if [colorful 
 - **Chat with the model**: opens the conversation screen, see [AI chat](/wasi-master/wmkeyboard/wiki/AI-chat).
 - **Enter sends the message**: off by default. In the chat on the keyboard, Enter starts a new line and the send button sends. Turn this on to send with Enter instead.
 - **Auto-rename chats**: on by default. The model that answered names each chat from your first message and its reply, in your language, and can rename it later when you ask and accept. See [Naming chats](/wasi-master/wmkeyboard/wiki/AI-chat#naming-chats).
+- **Ask AI in the selection menu**: on by default. Puts **Ask AI** in other apps' menu for selected text. Turn it off to remove the entry; turning the AI tool off removes it as well.
 - **Actions on the panel**: the whole action list, see [Your own actions](#your-own-actions).
 - **History**: off by default, see [History](#history).
 
