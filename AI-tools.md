@@ -439,7 +439,7 @@ The panel's actions all do the same shape of thing: take the text in a field, ha
 
 The same chats open full-screen in the settings app, at the path above or from a launcher shortcut of their own. Both places share one list of saved conversations. See [AI chat](/wasi-master/wmkeyboard/wiki/AI-chat).
 
-Two more ways in work from any app. The [floating button](/wasi-master/wmkeyboard/wiki/Floating-button#asking-the-ai-about-the-screen), set to **Ask AI about this screen**, opens a chat as a sheet over the screen you're on, with that screen's text attached when screen reading is on. **Ask AI** in the text selection menu opens the same sheet with the selected text; **Ask AI in the selection menu** below takes it out of that menu.
+Two more ways in work from any app. The [floating button](/wasi-master/wmkeyboard/wiki/Floating-button#asking-the-ai-about-the-screen), set to **Ask AI about this screen**, opens a chat as a sheet over the screen you're on, with that screen's text attached when screen reading is on. **Ask AI** in the text selection menu opens the same sheet with the selected text; **Ask AI in the selection menu** below takes it out of that menu. **WM Keyboard** in the same menu runs your actions on the selected text directly (Explain, Summarize, Shorter and the rest) and can put the answer in place of the selection; see [In any app's selection menu](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions#in-any-apps-selection-menu).
 
 ## Memory
 
