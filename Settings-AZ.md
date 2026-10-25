@@ -121,6 +121,19 @@ Every settings screen has a small keyboard button in its bottom corner. Tap it a
 - On Android 14 and older, hiding the keyboard leaves the field open. Tap the button to close it.
 - Turn the button off at [Accessibility › Settings app › Keyboard test button](/wasi-master/wmkeyboard/wiki/Reference-‐-Accessibility#settings-app).
 
+## Favourite settings
+
+Pin the screens and settings you keep going back to, and they are two taps away from any screen. Tap the star at the top of a screen, and your favourites open in a sheet. Tap one to go there. A setting opens on its screen, scrolled into view and flashed, the way a search result does.
+
+- To add the screen you are on, tap the star and then **Add this screen**. The star is filled on a screen that is already a favourite, and the same place says **Remove this screen**.
+- To add one setting, touch and hold it, or a group's heading, and choose **Add to favourites**. The same menu says **Remove from favourites** once it is in the list.
+- Tap **Edit** in the sheet to put the list in order by dragging the handles, or to remove an entry with its bin. Tap **Done** to go back to opening them.
+- Settings with no fixed name can't be added: one language, one layout, one theme, one installed pack, and anything else you made yourself. Their screens can, with **Add this screen**.
+- A favourite shows the setting's current name, so it follows the app's language. A screen that only you have, such as one language's page, keeps the name it had when you added it.
+- Turn the star off at [Accessibility › Settings app › Favourites button](/wasi-master/wmkeyboard/wiki/Reference-‐-Accessibility#settings-app). The menu entry goes with it, and your favourites are kept for when you turn it back on.
+- Your favourites go into backups, and [sync](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore) carries them to your other devices.
+- If an update moves a favourite setting to another screen, it still opens, on its new screen.
+
 ## Getting there directly
 
 Two related topics live on their own pages rather than here:

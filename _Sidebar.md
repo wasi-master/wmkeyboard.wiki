@@ -26,6 +26,7 @@
   * [Stickers](/wasi-master/wmkeyboard/wiki/Stickers)
   * [Kaomoji & text art](/wasi-master/wmkeyboard/wiki/Kaomoji-&-text-art)
   * [Sticker generator](/wasi-master/wmkeyboard/wiki/Sticker-generator)
+  * [Emoji mixes](/wasi-master/wmkeyboard/wiki/Emoji-mixes)
 * **Languages**
   * [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages)
   * [Bangla](/wasi-master/wmkeyboard/wiki/Bangla)
@@ -174,6 +175,7 @@
   * [Look up](/wasi-master/wmkeyboard/wiki/Look-up)
   * [Notes](/wasi-master/wmkeyboard/wiki/Notes)
   * [Read back and offline voices](/wasi-master/wmkeyboard/wiki/Read-back-and-offline-voices)
+  * [To-do list](/wasi-master/wmkeyboard/wiki/To‐do-list)
   * [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary)
   * [Resize the keyboard](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)
   * [Providers](/wasi-master/wmkeyboard/wiki/Providers)
