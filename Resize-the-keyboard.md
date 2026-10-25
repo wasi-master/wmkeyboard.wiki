@@ -9,6 +9,8 @@
 
 Resize is one of the 72 toolbar tools, filed under **Keyboard modes** on the Tools screen next to Modes, One-handed, Split and Floating. Its row is just a switch: everything it changes already has a slider on the **Layout & size** screen, and the tool is only the in-place way to drag them.
 
+You don't need the tool switched on to use resize mode once: **Resize by dragging** at the top of **Layout & size / Size and position** opens the test field with the keyboard already in resize mode.
+
 Once it's on, it waits in the toolbox like any other tool, and you can drag it up onto the toolbar if you resize often enough to want it one tap away. See [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for how pinning works.
 
 ## Dragging

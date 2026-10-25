@@ -89,6 +89,7 @@ Only single-character keys count, so a `.com` key or an emoticon key never trigg
 
 | Setting | Control | Range | Default |
 |---|---|---|---|
+| Resize by dragging *(hidden while the keyboard test button is off)* | Button | Opens the keyboard in [resize mode](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard) | |
 | Key height | Slider | 32–100 dp | 48 dp (**46** small tablet / **44** large) |
 | Bottom row height | Slider | 0–96 dp | 0 dp ("Follow keys") |
 | Left padding | Slider | 0–30% | 0% |
@@ -156,7 +157,7 @@ Landscape is also the one shape that doesn't fall back to portrait for the three
 | Landscape · side | Choice | Left / Right | Right |
 | Split keyboard | Toggle | On / Off | Off |
 | Split only on wide screens *(shown only when Split keyboard is on)* | Toggle | On / Off | Off |
-| Split gap *(shown only when Split keyboard is on)* | Slider | 5–40% | 12% |
+| Split gap *(shown only when Split keyboard is on)* | Slider | 5–60% | 12% |
 | Split the spacebar *(shown only when Split keyboard is on)* | Toggle | On / Off | On |
 | Floating keyboard | Toggle | On / Off | Off |
 | Floating keyboard width *(shown only when Floating keyboard is on)* | Slider | 240–500 dp | 320 dp |
