@@ -263,6 +263,7 @@ Full writeup: [One-time codes](/wasi-master/wmkeyboard/wiki/One‐time-codes), a
 | Words a glide can produce | Choice: Everything / Large / Medium / Small | Large | Glide typing on and swipe mode is Type words |
 | Whose words a glide can produce | Choice: Every word / Prefer my words / Only my words / Automatic | Every word | Glide typing on and swipe mode is Type words |
 | Offer a full search while proofreading | Toggle | Off | Glide typing on and swipe mode is Type words |
+| Swiped words a full search can reach | Slider, 0–500 | 24 | Glide typing on and swipe mode is Type words |
 | Steadiness of the word while you glide | Choice: Off / Light / Steady / Very steady | Light | Glide typing on and swipe mode is Type words |
 | Finish long words early | Choice: Off / When sure / Eager | Off | Glide typing on and swipe mode is Type words |
 | Glide engine | Choice: Built-in / FUTO Swipe (English, QWERTY) / Google's gesture library (imported) | Built-in | Glide typing on and swipe mode is Type words. The last choice is not in the Google Play version. See [The FUTO Swipe engine](/wasi-master/wmkeyboard/wiki/Glide-typing#the-futo-swipe-engine) and [Google's gesture library](/wasi-master/wmkeyboard/wiki/Glide-typing#googles-gesture-library) |
