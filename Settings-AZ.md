@@ -108,6 +108,16 @@ You type the number the slider shows. A percentage slider takes `35` for 35%, an
 
 A slider whose ends are a word rather than a number (**Off**, **Automatic**, **Never**) still gets there by dragging. The box takes only the numbers in between. Three sliders don't take typing at all, because their unit changes partway along: the automatic backup and sync intervals (hours, then days) and the clipboard chip's lifetime (seconds, then minutes).
 
+## Asking why a setting is greyed out
+
+A greyed-out switch, slider or button is waiting on another setting, or on something the phone doesn't have. Touch and hold it and a small menu says why, such as "Turn on Show the 🌐 key first" or "Set by your theme". When another setting can unblock it, **Open the setting** under the reason takes you to that setting, scrolled into view and flashed. If that setting is on the same screen, the screen scrolls to it instead of opening again.
+
+- A row that the active theme controls opens that theme's editor, at **Layout for this theme**.
+- A tool on the Tools list that can't run yet, such as web search with no search service set up, opens the tool's own page, where the fix is.
+- When nothing in the settings can help, as with a switch that needs a newer Android version, the menu has the reason only.
+- On a row that can also go into your favourites, the same menu offers **Add to favourites** under the reason.
+- The keyboard does the same for its own greyed-out buttons. See [Gesture cheat sheet › Holding a greyed-out button](/wasi-master/wmkeyboard/wiki/Gesture-cheat-sheet#holding-a-greyed-out-button).
+
 ## Trying a change
 
 Every settings screen has a small keyboard button in its bottom corner. Tap it and a text field opens at the bottom of the screen with the real keyboard under it, so you can try a change, such as a new press and hold delay or a taller number row, on the screen where you made it. The keyboard picks up each change as you make it, while the field stays open. Scroll the screen above the field to reach the rest of the settings.
@@ -116,7 +126,7 @@ Every settings screen has a small keyboard button in its bottom corner. Tap it a
 - Tap the button again, or hide the keyboard, to close the field. The text stays until you clear it with the **×** in the field or close the app.
 - If another keyboard is the active one, a keyboard icon beside the field opens the system's keyboard picker, so you can switch to WM Keyboard before you try anything.
 - On a screen that has its own button, such as **Add**, the keyboard button sits above it.
-- The field also opens by itself when the keyboard comes up over the settings with nothing to type into: kept on screen by [Keep the keyboard on screen](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#keeping-the-keyboard-on-screen), or opened by the [floating keyboard button](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#opening-the-keyboard-without-a-text-field) or the shade's **Show**. That way the keys type somewhere and the screen moves up clear of them, rather than hiding its last rows behind the keyboard.
+- The field also opens by itself when the keyboard comes up over the settings with nothing to type into: kept on screen by [Keep the keyboard on screen](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#keeping-the-keyboard-on-screen), or opened by the [floating keyboard button](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#opening-the-keyboard-without-a-text-field), the shade's **Show** or the **Show keyboard** Quick Settings tile. That way the keys type somewhere and the screen moves up clear of them, rather than hiding its last rows behind the keyboard.
 - The theme editor has no keyboard button while its keyboard preview is docked, and neither do the code editors, search, or AI chat, which have their own text fields. Going to one of those closes the field.
 - On Android 14 and older, hiding the keyboard leaves the field open. Tap the button to close it.
 - Turn the button off at [Accessibility › Settings app › Keyboard test button](/wasi-master/wmkeyboard/wiki/Reference-‐-Accessibility#settings-app).

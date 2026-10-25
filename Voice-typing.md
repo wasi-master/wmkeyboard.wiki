@@ -29,7 +29,7 @@ Every word you dictate is learned the same way a typed word is, so frequent dict
 
 - **Password and other secure fields** never get a mic. Tapping the voice tool in one shows a brief "You cannot use voice typing in a password field" toast and opens nothing. If you land in a password field with a view already open, the panel reads "Voice typing does not work in password fields." and the compact bar reads "Not available in password fields".
 - **No microphone permission** shows an explanation and an "Allow microphone" button. Tapping it opens a system permission prompt through a small trampoline screen (IMEs can't show permission dialogs directly), and the keyboard rechecks automatically once you're back. The bars have room for one line, so they say "The app needs microphone permission" with an **Allow** chip.
-- **No speech recognizer on the device** (rare, typically no Google app installed) shows "Speech recognition is not available on your device." in the panel, or "Speech recognition is not available" on either bar.
+- **No speech recognizer on the device** (a phone without Google services, such as a recent Huawei) means the system engine can't run. The panel says so, with a **Choose a voice engine** button that opens Voice typing settings, where an engine that runs on the keyboard itself, such as Whisper, works without any recognizer. Either bar reads "Speech recognition is not available".
 
 ### Opening on voice typing
 
@@ -126,7 +126,7 @@ That stretch has a limit. A recognizer that stops on its own pause is expected t
 
 Continuous mode is also patient with silence: a pause that would normally time out the recognizer restarts listening quietly instead of surfacing an error, but only for two silent retries in a row. After that it gives up and goes idle, so an abandoned open mic doesn't sit there listening forever.
 
-Dictation ends completely the moment you type a key, swipe, or tap a suggestion. There's no pausing and picking up where you left off. Partial results build up as one continuous chunk, so typing in the middle of an utterance would corrupt it rather than interrupt it. Whichever view you're in stays open afterward, so you can tap the mic to resume. The keys on the voice surfaces themselves don't end it (see [Fixing it while you talk](#fixing-it-while-you-talk)). A tap on the Voice tool is the exception among the ways out: it finishes the phrase first (see [Starting dictation](#starting-dictation)). Dictation also stops when you close the panel, dismiss either bar, or switch to a different tool panel.
+Dictation ends completely the moment you type a key, swipe, or tap a suggestion. There's no pausing and picking up where you left off. Partial results build up as one continuous chunk, so typing in the middle of an utterance would corrupt it rather than interrupt it. What was heard before the key stays in the field. With an engine that records a clip, such as Whisper or a transcription server, that means the clip isn't thrown away either: once it has picked up speech, the key finishes it, and its words land when the transcription is done. They go in after whatever you typed in the meantime, since the key can't wait for them. Whichever view you're in stays open afterward, so you can tap the mic to resume. The keys on the voice surfaces themselves don't end it (see [Fixing it while you talk](#fixing-it-while-you-talk)). A tap on the Voice tool is the exception among the ways out: it finishes the phrase first (see [Starting dictation](#starting-dictation)). Dictation also stops when you close the panel, dismiss either bar, or switch to a different tool panel.
 
 That last paragraph describes the default mode. If you want the mic to survive typing, see [Typing while you dictate](#typing-while-you-dictate). Both interactive modes ignore the **Keep listening** setting and always chain.
 
@@ -134,7 +134,7 @@ That last paragraph describes the default mode. If you want the mic to survive t
 
 **Voice typing / Spoken punctuation**
 
-With this on (the default), saying certain words types the punctuation mark instead of the word itself. It only applies to finished phrases, never to the live partial text, and it knows two sets of words: English and Bangla. The sentence marks come first:
+With this on (the default), saying certain words types the punctuation mark instead of the word itself. It only applies to finished phrases, never to the live partial text, and it knows four sets of words: English, Bangla, Portuguese and Spanish. The sentence marks come first:
 
 | Say (English) | Types | Say (Bangla) | Types |
 |---|---|---|---|
@@ -181,7 +181,26 @@ English also knows the marks past the end of a sentence. Each one sits against i
 
 A symbol whose plain name is an everyday word only answers to its longer name, which is why so many of these end in "sign". "Fifty percent is greater than ten plus one" stays a sentence; "fifty percent sign" is `50%`.
 
-A language other than English or Bangla has no table, so its dictation is typed exactly as it was heard.
+Portuguese and Spanish know the names Gboard uses. A bare "ponto" or "punto" is not among them, because both are everyday words; say "ponto final" or "punto final" for the full stop.
+
+| Say (Portuguese) | Say (Spanish) | Types |
+|---|---|---|
+| "novo parágrafo" | "nuevo párrafo" | two line breaks |
+| "nova linha" | "nueva línea" | line break |
+| "ponto de interrogação" / "interrogação" | "signo de interrogación" | `?` |
+| "ponto de exclamação" / "exclamação" | "signo de exclamación" | `!` |
+| "ponto final" | "punto final" | `.` |
+| "vírgula" | "coma" | `,` |
+| "dois pontos" | "dos puntos" | `:` |
+| "ponto e vírgula" | "punto y coma" | `;` |
+| "reticências" | "puntos suspensivos" | `…` |
+| "abre aspas", "fecha aspas" | "abrir comillas", "cerrar comillas" | `"` |
+| "abre parênteses", "fecha parênteses" | "abrir paréntesis", "cerrar paréntesis" | `(` `)` |
+| "hífen" | "guion" | `-` |
+| "travessão" | | `—` |
+| "arroba" | "arroba" | `@` |
+
+Any other language has no table, so its dictation is typed exactly as it was heard.
 
 ## Adding punctuation and capitals
 

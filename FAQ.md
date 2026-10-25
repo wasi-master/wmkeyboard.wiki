@@ -25,6 +25,12 @@ Tapping "Enable keyboard" during setup opens Android's input method settings dir
 
 Because the language has no word list installed. A swipe is decoded against the active language's dictionary, and English and Bangla are the only ones with a list built in. French, German, Spanish and every other language get theirs from a download under **Languages & layouts**, on the language's own page. Until then a swipe has nothing to match and lands as the keys it crossed. With glide typing on, the keyboard tells you: the first time you type in such a language, a chip on the suggestion strip reads "Glide typing needs a French word list", and tapping it opens the download. It asks once per language and then never again, and it only asks where a download would help: English and Bangla never raise it, because their list is in the app. If a swipe does nothing on one of those two, the list is switched off rather than absent: check **Word list** on the language's page. See [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing#turning-it-on) for the other things a swipe needs, and [Dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries) for the lists.
 
+## Why is Ask AI or Look up in Chrome's selection menu but not in other apps'?
+
+Because the app you are in decides who is in that menu, not WM Keyboard. Since Android 11 an app sees only the other apps it has asked to see in its own manifest, and the selection menu is built inside that app. Chrome is allowed to see every app, so **WM Keyboard**, **Ask AI** and **Look up** always show up there. Other apps see the keyboard only if their own list happens to cover it, which differs from app to app, and an app that can't see it leaves its entries out, often along with Google Translate's and ChatGPT's. No setting or reinstall on the keyboard's side changes that. Before deciding they are missing, open the menu's three dots and scroll to the end of that list, where the entries often sit last.
+
+Where the entries are missing, use the keyboard's own [selection bar](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions#turning-it-on): it reads the selection in any box you are typing into and offers Translate, AI and the rest, in every app. See [When the entry is missing](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions#when-the-entry-is-missing) for text you can't type into.
+
 ## Does it use much battery or memory?
 
 Ordinarily very little, and there's a dedicated mode if you want it to use even less.

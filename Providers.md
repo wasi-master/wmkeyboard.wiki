@@ -58,7 +58,7 @@ Server kinds can be added more than once, each with its own address and nickname
 
 A service you set up with a key can also be added a second time, with another key or another account: two KLIPY keys, two DeepL accounts, a Brave key of your own beside the one in the build. Tap the kind again in **Add a provider**. The second one always needs its own key, since the key in the build already belongs to the first. Give each a **Nickname** so the list and the keyboard can tell them apart; a row without one shows the last four characters of its key.
 
-This works on the GIF, sticker, translate, web and image search, online text scanning, photo translation and AI lists. Background photos, currency rates and the word sources ask a service by its name, so they keep one of each.
+This works on the GIF, sticker, translate, web and image search, online text scanning, photo translation, AI and sticker generator lists. Background photos, currency rates and the word sources ask a service by its name, so they keep one of each.
 
 When a list asks **One at a time**, the second one is simply the next provider down. On the GIF and sticker lists in **Tabs** or **Mixed**, and on any list set to **Choose in the panel**, a setting called **Two of the same provider** appears in **List settings** as soon as one kind is on the list twice:
 
@@ -103,6 +103,7 @@ Updating the app does not change your lists. Until you edit a list, it is worked
 | [Camera, Translate](/wasi-master/wmkeyboard/wiki/Camera-tool#translating-a-photo) | Rens | **Tools / Camera / Translate photos** |
 | [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary) | Wiktionary, Wiktionary definitions, Free Dictionary API, for words no pack knows | **Tools / Vocabulary / Providers** |
 | [AI](/wasi-master/wmkeyboard/wiki/AI-tools#choosing-where-it-runs) | Anthropic (Claude), OpenAI, Google Gemini, xAI (Grok), DeepSeek, Brave Answers, Ollama, LM Studio, an OpenAI-compatible service, On your device (not on F-Droid) | **Tools / AI writing tools / AI providers** |
+| [Sticker generator](/wasi-master/wmkeyboard/wiki/Sticker-generator#engines) | On this phone, Pollinations, AI Horde, OpenAI Images, Gemini Images, Grok Imagine, Stability AI, Black Forest Labs (FLUX), Recraft, Replicate, fal.ai, Together AI, Hugging Face, Cloudflare Workers AI, Automatic1111 / Forge / SD.Next, ComfyUI, an OpenAI-compatible image service; Pollinations and AI Horde start switched off | **Tools / Stickers / Sticker packs / Create stickers / Engines** |
 | [Grammar check](/wasi-master/wmkeyboard/wiki/Grammar-check#checkers-harper-and-languagetool) | Harper (on the phone, English), LanguageTool (the public server, a Premium account, or your own server); LanguageTool starts switched off | **Tools / Grammar check / Checkers** |
 | [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing#options) | Phone's recognizer, Whistle, Whisper, Asr4All, Parakeet, Moonshine, Sherpa, Omnilingual, transcription servers | **Voice typing / Recognition engine** |
 | [Smart home](/wasi-master/wmkeyboard/wiki/Smart-home) | Home Assistant, Google Home, SmartThings, a Philips Hue bridge, openHAB, Smart Life (Tuya), SwitchBot; every home on the list is connected at once, and its sign-in or pairing lives in the row's setup | **Tools / Smart home / Homes** |

@@ -70,6 +70,8 @@ This group is a page of its own, opened from the Emoji panel row in the Access g
 |---|---|---|---|
 | Grid size | Slider | 36–64 | 44 |
 | Emoji size | Slider | 20–36 | 28 |
+| Columns | Slider | Auto, 5–14 | Auto |
+| Row height | Slider | Auto, 36–72 | Auto |
 | Recent emoji kept | Slider | 8–96 | 32 |
 | Clear emoji history | Button (confirms first) | n/a | n/a |
 | Return to the keyboard after you insert | Toggle | On / Off | Off |
@@ -92,6 +94,8 @@ This group is a page of its own, opened from the Emoji panel row in the Access g
 **Grid size** is the least each cell of the emoji grid may be. A smaller size fits more columns. When **Emoji size** needs more room than that, the cells grow to fit it.
 
 **Emoji size** is how large each emoji is drawn, on every tab and in search results. The long-press popup keeps its own size regardless.
+
+**Columns** fixes how many emoji go across a row. On **Auto** the grid fits as many as **Grid size** allows, so a wider screen shows more; a number keeps every emoji in the same column on any screen. **Row height** fixes how tall each row is, in dp; on **Auto** a row is as tall as the emoji size needs. With both fixed, a swipe of a given length always scrolls to the same emoji. [Arrange like](#emoji-categories) sets them, with the emoji size, to match the keyboard you copy, and a fixed grid centres each emoji in its cell.
 
 **Recent emoji kept** caps the history tab. 32 is about one row on a small phone and four on a tablet. Lowering it trims the list straight away.
 
@@ -198,10 +202,13 @@ The emoji panel ships its categories in the order Unicode defines them, which is
 
 | Control | What it does |
 |---|---|
+| Arrange like | Unicode (default), Gboard, SwiftKey or HeliBoard: copies that keyboard's tabs and emoji order |
 | Drag handle | Moves a category's tab in the panel's tab strip |
 | Eye | Hides a category's tab, or brings it back |
 | The row itself | Opens that category's emoji, to arrange them |
 | Reset every order | Puts the tabs, the hidden ones and every category's emoji back the way they shipped |
+
+**Arrange like.** Sets every order on this screen at once to match another keyboard, for when your thumb learned emoji there. Where that keyboard groups emoji differently from the catalogue, the emoji move to the tab it keeps them on (on HeliBoard, plants join Animals and the weather joins Travel), and a tab left empty is hidden: Nature on all three, and People on SwiftKey, which keeps faces and people together. It also sets the grid to that keyboard's columns, row height, emoji size and scrolling. Everything stays draggable and resizable afterwards. After a hand change the row shows **Your own**, and picking a preset then asks before it replaces your arrangement. **Unicode** does what **Reset every order** does. See [Arranging the panel like your old keyboard](/wasi-master/wmkeyboard/wiki/Emoji-customization#arranging-the-panel-like-your-old-keyboard) for what each preset moves.
 
 **Reordering a tab.** Drag a row by its handle. The order you leave it in is the order the tabs appear in the panel, left to right.
 
@@ -213,6 +220,25 @@ Three tabs are deliberately not listed here:
 
 - **Recent** (or **Most used**) orders itself by what you use, with your favourites pinned to the front. Reorder those from any favourited emoji's long-press popup.
 - **Kaomoji** (and **Emoticons**, when split off) is switched on and off by the **Kaomoji tab** toggle above and always sits at the end of the strip. Its own tags are sorted on the Kaomoji page.
+
+## Added emoji
+
+**Emoji / Emoji panel / Added emoji**
+
+Emoji from a Unicode release newer than the app's own catalogue (Emoji 17.0), added by hand. Each one shows at the end of its tab in the emoji panel, is found by panel search and inline `:word` search, and can be a favourite or land in Recent. See [Adding emoji the keyboard doesn't have yet](/wasi-master/wmkeyboard/wiki/Emoji-customization#adding-emoji-the-keyboard-doesnt-have-yet) for the reasoning.
+
+| Control | What it does |
+|---|---|
+| Add an emoji | Opens a form: the emoji itself, a name, comma-separated keywords, and the tab it goes in |
+| Import emoji-test.txt | Adds every emoji in Unicode's `emoji-test.txt` that the keyboard doesn't have yet, skin tone versions excepted |
+| A row under Your added emoji | Opens the same form to change or delete that emoji. Swiping the row deletes it |
+| Delete all added emoji | Removes every added emoji, after asking |
+
+The form won't save an emoji the keyboard already has (it names the tab it is in), one you already added, or text with a space in it. When your emoji font can't draw what you pasted, the form says so but still lets you save it: the keyboard types it correctly, and **Hide emoji that your device cannot show** never hides an added emoji.
+
+When an update includes an emoji you added, its row says **The keyboard now includes this emoji**. The built-in entry is used from then on and keeps your keywords, so deleting yours loses nothing.
+
+Added emoji are part of your settings: a backup with Settings ticked carries them, and sync copies them between devices. The list holds up to 500.
 
 ## Emoji keywords
 
@@ -254,6 +280,7 @@ Each enabled language's own settings screen also carries a matching **Emoji** gr
 - **Kaomoji and emoticons insert as plain text.** Tapping one types it directly. It counts for the Kaomoji tab's own Recent tag and never joins your emoji recents or most-used history.
 - **Power Saving mode can drop emoji suggestions independently of the toggle here.** See [Power saving](/wasi-master/wmkeyboard/wiki/Power-saving) for its own emoji-prediction toggle.
 - **The toolbar's Emoji tool has its own mini-settings panel** with a duplicate "Emoji button in toolbar" toggle and an "All emoji settings" shortcut back to this screen. See [Tools](/wasi-master/wmkeyboard/wiki/The-toolbar) for toolbar-tool customization in general.
+- **The Emoji categories screen lists added emoji too.** They sit at the end of their category and can be dragged like the built-in ones.
 - **No build differences.** Every setting on this screen and its keyword sub-screen works the same in every build.
 
 ## Related pages

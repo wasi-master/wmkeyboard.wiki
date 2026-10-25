@@ -12,7 +12,7 @@ The Selection actions screen is the switch and two choices, then four doors: the
 | Show on every selection | Toggle | Off |
 | Show with nothing selected | Toggle | Off |
 | Read what is selected | Toggle | On |
-| Actions | Screen | 33 of 51 on |
+| Actions | Screen | 37 of 56 on |
 | Icon only | Screen | None |
 | AI buttons | Screen | None |
 | Time zones | Screen | UTC and the device's zone |
@@ -31,7 +31,7 @@ The Selection actions screen is the switch and two choices, then four doors: the
 
 **Read what is selected** decides whether a selection is read as a phone number, an address or a link, or only ever as plain text. With it off you keep every action that works on any text and lose Call, Message, WhatsApp, Email, Open, QR and Contact, because none of those mean anything without the reading. Phone shapes come from the formats you saved under [Phone number formats](/wasi-master/wmkeyboard/wiki/Phone-number-formats).
 
-**WM Keyboard in the selection menu** adds **WM Keyboard** to the menu every app shows over selected text. It opens a sheet with Translate, the AI actions and the rewrites and Open in actions from the **Actions** list below, in the order set there; see [In any app's selection menu](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions#in-any-apps-selection-menu). The sheet uses the same list as the bar whether or not the bar is on.
+**WM Keyboard in the selection menu** adds **WM Keyboard** to the menu apps show over selected text, in the apps whose menu lists other apps' entries ([which ones](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions#when-the-entry-is-missing)). It opens a sheet with Translate, the AI actions and the rewrites and Open in actions from the **Actions** list below, in the order set there; see [In any app's selection menu](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions#in-any-apps-selection-menu). The sheet uses the same list as the bar whether or not the bar is on.
 
 **WM Translate in the selection menu** adds a second entry, **WM Translate**, that opens the same sheet with the text already being translated into the Translate tool's target language. It is listed, and the entry is in the menu, only while the Translate tool is switched on.
 
@@ -82,6 +82,7 @@ The list is an allow list, not a guarantee: an action that is on is drawn only w
 | Search | Look up | Off | Plain text, with the Web search tool on |
 | Speak | Look up | Off | Every selection |
 | Zones | Look up | Off | A time |
+| Edit word | Look up | On | One word of plain text, punctuation around it aside |
 | Share | Open in | On | Every selection |
 | Call | Open in | On | Phone numbers |
 | Message | Open in | On | Phone numbers |

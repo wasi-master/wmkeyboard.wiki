@@ -5,7 +5,7 @@ Select `01712345678` and the bar reads **Select all, Call, Message, WhatsApp, Co
 
 This is off by default. It adds a bar that appears out of a gesture you already make for other reasons, so you have to ask for it.
 
-The same actions, with translation and the AI actions beside them, are also in the menu every app shows over selected text, with no keyboard open and nothing to switch on. See [In any app's selection menu](#in-any-apps-selection-menu).
+The same actions, with translation and the AI actions beside them, are also in the menu most apps show over selected text, with no keyboard open and nothing to switch on. See [In any app's selection menu](#in-any-apps-selection-menu).
 
 
 
@@ -19,7 +19,7 @@ To switch it on and off without opening settings, add the **Selection actions** 
 
 ## In any app's selection menu
 
-The bar lives in the keyboard, so it only sees text in a box you are typing into. For text anywhere else (a web page, a message someone sent you, an email), select it and pick **WM Keyboard** from the menu that appears over the selection, the one with Copy and Select all. On some phones it is behind the menu's three dots. You do not have to be typing with this keyboard, and the bar does not have to be on.
+The bar lives in the keyboard, so it only sees text in a box you are typing into. For text anywhere else (a web page, a message someone sent you, an email), select it and pick **WM Keyboard** from the menu that appears over the selection, the one with Copy and Select all. On some phones it is behind the menu's three dots, and some apps leave it out of their menu altogether (see [When the entry is missing](#when-the-entry-is-missing)). You do not have to be typing with this keyboard, and the bar does not have to be on.
 
 A sheet opens over the app with the text at the top and the actions under it, in three groups:
 
@@ -35,7 +35,7 @@ Each action works on the text as the last one left it, so you can translate a pa
 - **Copy** copies the result and closes the sheet. On text you cannot edit, such as a web page, there is no Replace, and Copy is the way to take the result with you.
 - The share button beside Undo hands the result to another app.
 
-Calendar opens your calendar app's editor here rather than the keyboard's own [Calendar tool](/wasi-master/wmkeyboard/wiki/Calendar), since there is no keyboard open to show it in. The sheet leaves out the bar actions that work on the text box itself (Select all, Copy, Cut, Paste, Delete, Find, Replace, Move up, Move down), the ones that need a keyboard panel or the keyboard's loaded dictionaries (Bangla, Banglish, Hindi, Hinglish, Grammar, DeepL Write, Repeat, QR, Search, Speak, Zones, Colour, Save as note), and chat formatting, which depends on the app you are typing in.
+Calendar opens your calendar app's editor here rather than the keyboard's own [Calendar tool](/wasi-master/wmkeyboard/wiki/Calendar), since there is no keyboard open to show it in. The sheet leaves out the bar actions that work on the text box itself (Select all, Copy, Cut, Paste, Delete, Find, Replace, Move up, Move down), the ones that need a keyboard panel or the keyboard's loaded dictionaries (Bangla, Banglish, Hindi, Hinglish, Grammar, DeepL Write, Repeat, QR, Search, Speak, Zones, Colour, Save as note, Edit word), and chat formatting, which depends on the app you are typing in.
 
 Nothing in the sheet is stored. Translate sends the text wherever the Translate tool sends it, which is nowhere when it translates on the phone. The AI actions do the same with the AI tool's provider, and [Data Saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver) holds them back on mobile data as it does in the keyboard: when it is set to ask, the sheet says so, and tapping the action again sends it.
 
@@ -57,6 +57,16 @@ The group **In other apps' selection menus** has a switch for each entry the key
 | Look up | Look up in the selection menu | On |
 
 Ask AI and Look up are the same switches as on the [AI tool](/wasi-master/wmkeyboard/wiki/AI-tools#options) and [Look up](/wasi-master/wmkeyboard/wiki/Look-up#options) pages, repeated here so all four sit in one place. Turning a switch off takes its entry out of every app's menu. Turning off the Translate or AI tool takes their entries out too. These switches do not depend on **Selection actions** at the top of the screen, which is the keyboard's own bar.
+
+### When the entry is missing
+
+Not every app lists WM Keyboard, Ask AI or Look up in its selection menu, even with every switch above on. The menu is put together by the app you are in, and since Android 11 an app can only see the other apps on the phone it has asked to see in its own manifest. Chrome is allowed to see every app on the phone, so the entries are always in its menu. Other apps see WM Keyboard only when something they asked to see happens to cover it, and that varies from app to app: on one test phone Gmail and WhatsApp could see it, while Telegram and Google Keep could not. An app that can't see it builds its menu without the entries, and other apps' entries go missing along with WM Keyboard's: Google Translate, ChatGPT, a dictionary. Some apps also draw a menu of their own that has no place for other apps' entries at all.
+
+Where the entries are there, they can be the last ones in the list behind the three dots, after Ask Gemini, Read aloud and whatever else your apps add. Scroll that list before deciding they are missing.
+
+Nothing on WM Keyboard's side puts the entries back in such an app. Turning the switches off and on, reinstalling, or typing with WM Keyboard in that app leaves its menu as it was. Only that app's developer can add the request.
+
+The keyboard's own bar works in every app, because the keyboard reads the selection itself rather than waiting for the app's menu. Turn on **Selection actions** (see [Turning it on](#turning-it-on)), select text in a box you are typing into, and the bar offers Translate, AI and the rest. For text you cannot type into, the [floating button](/wasi-master/wmkeyboard/wiki/Floating-button#asking-the-ai-about-the-screen) can ask the AI about the screen or look up a tapped word, outside the Play Store build. Copying the text and pasting it into a box, where the bar can reach it, works everywhere.
 
 ## What the keyboard reads
 
@@ -115,6 +125,7 @@ Two things sit outside the order. **Undo** is always first while there is someth
 | JSON | A JSON object or array | Off |
 | Base64, Decode | Base64 text; a percent-encoded link | Off |
 | Speak | Anything | Off |
+| Edit word | One word | On |
 | Zones | A time | Off |
 | Calendar | A date or time | Off |
 | Map | Coordinates or an address | Off |
@@ -209,6 +220,8 @@ Mono on several lines uses the app's fenced block where it has one. These four a
 
 ## Look up
 
+**Edit word** appears when the selection is one word and opens that word's [word card](/wasi-master/wmkeyboard/wiki/Personal-dictionary#from-the-suggestion-strip), the same card that holding a word on the suggestion strip reaches through **Edit**. It shows where the keyboard found the word and how often you typed it, and carries Never suggest or Suggest again, Delete, the rank controls, the spelling and **Keep these capitals**. **Add** is about the selected word: it appears while that word is not in your personal dictionary, and adds it spelled as selected. Punctuation around the word does not count, so `"Hello,"` and `(don't)` are single words; `two words`, `2026` and `e.g.` are not. The card works on your dictionary, not on the text, so the selection stays as it was. It closes when the selection moves to other text or goes away. If you have already picked your own set of actions, switch it on under Actions.
+
 **Search** opens the [web search](/wasi-master/wmkeyboard/wiki/Search,-Wikipedia-&-dictionary) tool with the selection as the query. **Speak** reads the selection aloud with the phone's speech engine, or with a downloaded [offline voice](/wasi-master/wmkeyboard/wiki/Read-back-and-offline-voices#offline-voices) for that language (in Bengali for Bengali text), and turns into Stop while it does. **Zones** appears on a time and shows it in each of the zones you picked under Time zones, UTC and your own to start with; tap one to write it in place of the selection.
 
 ## Open in
@@ -236,7 +249,7 @@ None of these send anything anywhere themselves: each hands the text to an app y
 | Show on every selection | Toggle | Off |
 | Show with nothing selected | Toggle | Off |
 | Read what is selected | Toggle | On |
-| Actions | Screen | 33 of 51 on |
+| Actions | Screen | 37 of 56 on |
 | Icon only | Screen | None |
 | AI buttons | Screen | None |
 | Time zones | Screen | UTC and your own |
@@ -258,7 +271,7 @@ None of these send anything anywhere themselves: each hands the text to an app y
 - **The bar never appears over a password field.** Putting a password in front of a Share chooser is the mistake this feature should not make.
 - **An action is only offered when it can work.** WhatsApp is hidden when WhatsApp is not installed. Search, Translate, QR, Grammar and AI are hidden when their tools are switched off, which includes the tools that [power saving](/wasi-master/wmkeyboard/wiki/Power-saving) and the lock screen have already taken away, and AI is hidden until a provider is set up. Hiding a tool from the toolbox is not switching it off: turn off **Show in toolbox** on the tool's own page to keep, say, the AI chip here while the AI tool stays out of the toolbox grid.
 - **Nothing is stored and nothing is sent by the keyboard.** Every action either edits the field you are already in, or hands the text to an app you picked. Grammar and the Bengali conversions run on the device. The one exception is DeepL Write, which you set up yourself: it sends the selection to DeepL.
-- **Before your first unlock**, only the actions that touch the current field survive: the edits, the rewrites and Find. Paste needs a clipboard that is still locked, Speak needs a speech engine, and everything under Open in would have to start another app.
+- **Before your first unlock**, only the actions that touch the current field survive: the edits, the rewrites and Find. Paste needs a clipboard that is still locked, Speak needs a speech engine, Edit word needs the personal dictionary, which is locked too, and everything under Open in would have to start another app.
 - **A very long selection gets only the actions that need no reading.** Past about 4,000 characters the keyboard stops reading the selection, so the case options, the rewrites and the entity actions all stand down. With **Show on every selection** off, which is how it ships, the bar goes away entirely and the toolbar's own [Copy tool](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) is the answer; with it on, Select all, Copy, Cut, Paste and Delete stay on the bar, because the app does their work and the length costs them nothing.
 - **The bar follows the selection, not the caret.** Extending a selection with [selection mode](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#selection-mode) or a [trackpad](/wasi-master/wmkeyboard/wiki/Trackpad) drag re-reads it as you go, so the actions change under your finger as the selection grows into a whole phone number.
 - **This version resets the list of actions once.** The list grew from thirteen actions to forty-five, and the shipped choices replace whatever you had picked before, so the new actions are there. Anything you switch off after that stays off.

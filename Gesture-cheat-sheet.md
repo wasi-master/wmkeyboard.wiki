@@ -170,6 +170,22 @@ A grab-bag of drags that live on their own feature pages, linked below each row.
 | Drag the floating panel's handle bar | [Floating keyboard](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#floating-the-keyboard) | Moves the panel | Floating keyboard (Off) |
 | Drag the floating panel's resize grip | Floating keyboard | Resizes width and height together (height clamped 60%–160% of normal) | (same) |
 
+## Holding a greyed-out button
+
+A greyed-out button, chip or switch can't be pressed yet, but it can still be held. Hold it for the press and hold delay and it says why, in the same small bubble that names an icon button when you hold it.
+
+| Gesture | Where | What it does | Setting |
+| --- | --- | --- | --- |
+| Hold a greyed-out AI action | [AI panel](/wasi-master/wmkeyboard/wiki/AI-tools) | Says there is no text to act on yet | None |
+| Hold greyed-out **Replace**, **Insert** or swap | [Translate panel](/wasi-master/wmkeyboard/wiki/Translate) | Says nothing is translated yet, or that the text is already in that language | None |
+| Hold greyed-out previous or next | [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls) | Says the app that is playing doesn't allow it | None |
+| Hold greyed-out undo | Voice bar | Says there is no phrase to take back yet | None |
+| Hold the greyed-out check mark | Spelling bar of the [word card](/wasi-master/wmkeyboard/wiki/Personal-dictionary) | Says the spelling has to change first | None |
+| Hold greyed-out **Tidy** or **Combine** | [Clipboard panel](/wasi-master/wmkeyboard/wiki/Clipboard-manager), with clips picked | Says how many text clips it needs | None |
+| Hold a greyed-out setting | Any settings screen | Says why, with **Open the setting** when another setting unblocks it. See [Asking why a setting is greyed out](/wasi-master/wmkeyboard/wiki/Settings-AZ#asking-why-a-setting-is-greyed-out) | None |
+
+The bubble stays up for about four seconds. When the reason names a setting, tap the bubble to open the settings app at that setting. Holding a greyed-out button never presses it.
+
 ## Options
 
 **Typing / Gestures**
