@@ -164,6 +164,7 @@
   * [Clock](/wasi-master/wmkeyboard/wiki/Clock)
   * [Instruments](/wasi-master/wmkeyboard/wiki/Instruments)
   * [Location](/wasi-master/wmkeyboard/wiki/Location)
+  * [Internet speed test](/wasi-master/wmkeyboard/wiki/Internet-speed-test)
   * [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad)
   * [Calendar](/wasi-master/wmkeyboard/wiki/Calendar)
   * [Smart home](/wasi-master/wmkeyboard/wiki/Smart-home)

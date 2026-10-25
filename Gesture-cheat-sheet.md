@@ -67,7 +67,7 @@ The full field-by-field list (haptics, sound, popup timing, and every long-press
 
 **Typing / Gestures**
 
-A key with flick directions (the Japanese flick pad, the English flick (3×3) board, or any key given arms in the layout editor) reads a short swipe off it as a flick. Full mechanics on [Flick keys](/wasi-master/wmkeyboard/wiki/Gestures#flick-keys).
+A key with flick directions (the Japanese flick pad, the English flick (3×3) board, any key given arms in the layout editor, or a key given [swipes on keys](/wasi-master/wmkeyboard/wiki/Gestures#swipes-on-keys) in Settings) reads a short swipe off it as a flick. Full mechanics on [Flick keys](/wasi-master/wmkeyboard/wiki/Gestures#flick-keys).
 
 | Gesture | Where | What it does | Setting |
 | --- | --- | --- | --- |
@@ -212,6 +212,7 @@ Every default on this page, gathered in one place. "Where" is the settings scree
 | Release the keys while audio plays | Typing → Volume keys | On |
 | Multi-finger swipes | Typing → Gestures | On |
 | Chords with ?123 | Typing → Gestures | On |
+| Swipes on keys | Typing → Gestures | On, with no keys set |
 | Press and hold delay | Key press → Timing | 300 ms (100–800 ms) |
 | Time before a key repeats | Key press → Timing | 300 ms (150–800 ms) |
 | Delete repeat interval | Key press → Timing | 50 ms (20–200 ms) |

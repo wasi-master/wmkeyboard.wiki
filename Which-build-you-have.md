@@ -17,7 +17,7 @@ Text scan is in every build too. ML Kit's text recognizer, Tesseract's library a
 
 The QR & barcode scanner is in every build too. ML Kit's barcode reader is a Google library, so the F-Droid build reads codes with [zxing-cpp](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)#which-reader-decodes-codes) instead, an open-source reader that knows the same formats and a few more. So does the Google Play copy on a phone without Play services, where ML Kit's reader has no model. The result card, the Insert, Copy and Open buttons and pairing with WMK Desktop work the same with either reader.
 
-Handwriting is in every build, but the F-Droid one reads only Chinese and Japanese. ML Kit's recogniser, which covers 126 languages, is a Google library; in its place the F-Droid build has zinnia, an open-source recogniser with models for Japanese, Simplified Chinese and Traditional Chinese. For any other language the panel says that this version reads handwriting in those two languages only. The "Handwrite" option under **What a swipe does** follows the same rule.
+Handwriting is in every build, but the F-Droid one reads fewer languages, and less accurately. ML Kit's recogniser, which covers 126 languages, is a Google library; in its place the F-Droid build has zinnia, an open-source recogniser with models for Japanese, Simplified Chinese and Traditional Chinese, and [PaddleOCR's text recognisers](/wasi-master/wmkeyboard/wiki/Handwriting#paddleocr-for-other-scripts) for Latin, Cyrillic, Arabic, Devanagari, Tamil, Telugu, Thai, Greek and Korean writing. For a language in any other script, Bangla among them, the panel says that this version cannot read it. The "Handwrite" option under **What a swipe does** follows the same rule.
 
 
 
