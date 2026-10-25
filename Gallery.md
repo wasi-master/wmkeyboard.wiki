@@ -73,6 +73,8 @@ Some text boxes accept pictures from a keyboard and some do not, and fewer accep
 - **Copy them to the clipboard**, to paste yourself.
 - **Ask each time**, with Share and Copy on a card.
 
+A picture tapped in the [clipboard](/wasi-master/wmkeyboard/wiki/Clipboard-manager) that the box refuses follows the same setting.
+
 ## The viewer
 
 
