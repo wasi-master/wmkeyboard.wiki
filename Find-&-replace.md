@@ -35,3 +35,5 @@ While the Find field is empty, the bottom of the panel offers your last ten sear
 Nothing is remembered in [incognito](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields), in a field that asks not to be learned from, or in a password field. To stop remembering searches altogether, or to clear them from Settings:
 
 **Tools / Find & replace / Remember searches**
+
+Find and replace is the **Find and replace** bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions). Off there, the tool leaves the toolbar, the toolbox and the Tools list until the bundle is switched back on.

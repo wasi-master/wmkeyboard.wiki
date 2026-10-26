@@ -68,3 +68,5 @@ The tool has no settings page of its own beyond its **Enabled** switch and the t
 | Word pairs | On | Panel header |
 
 To move words between your personal dictionary and Android's own in bulk, use **Import from Android's dictionary** and **Export to Android's dictionary** on the [personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary#androids-dictionary) screen.
+
+Learn from text is the **Learn from text** bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions). Off there, the tool leaves the toolbar, the toolbox and the Tools list until the bundle is switched back on; what it taught the dictionary stays.

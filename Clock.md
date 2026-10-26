@@ -119,7 +119,7 @@ Working hours are 9:00 to 17:00 unless you change them in the settings. They app
 
 ## Dates
 
-The **Dates** tab does date maths with steppers, so you never type a date. Each date has buttons for a month back, a day back, a day on and a month on; tap the date itself to go back to today.
+The **Dates** tab does date maths with steppers. Each date has buttons for a month back, a day back, a day on and a month on; tap the date itself to go back to today. For a date far away, such as a birthday years back, press and hold the date and type it in the box that opens, such as `17/5/2004` or `2004-05-17`. The day comes first unless your phone is set to a country that writes the month first, like the US; a date that only makes sense the other way round is read that way, and a two-digit year up to 50 is this century.
 
 - **Between** shows the days between two dates, the same as years, months and days, the weeks, and the working days (Monday to Friday). The arrow swaps the two dates.
 - **Add** moves a date by days, weeks, months, years or working days, and shows the result with its week number and day of the year. A month added to 31 January gives the last day of February.
@@ -157,6 +157,8 @@ A timer stopped within its first five seconds, or a stopwatch reset before five 
 | **Keep history for** | 7, 30, 90 or 365 days, or always | 90 days |
 
 The tool's settings live in the phone's device storage rather than with the keyboard's other settings, because the alarm has to read them before you unlock the phone after a restart. A [backup](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore) carries them in its **Clock** section, together with the alarms, the presets and the countdowns.
+
+The clock and the calendar are the **Calendar and clock** bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions). Off there, both tools and this screen leave the keyboard and the app until the bundle is switched back on; your clocks and countdowns stay.
 
 ## Details & edge cases
 

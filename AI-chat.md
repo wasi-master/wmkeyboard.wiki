@@ -82,8 +82,6 @@ A chat started while [incognito](/wasi-master/wmkeyboard/wiki/Incognito-&-secure
 
 **Tools / AI writing tools / Chat with the model**
 
-The chat, the assistant and the chat button are part of the **AI** bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions). With the bundle off, none of them is anywhere in the app.
-
 It sits in a group headed **Chat** on the AI tool's settings screen, under the reasoning and panel options. There's a faster way in too: long-press the app icon on your launcher and pick **AI chat**, which lands you on the conversation list without going through Home.
 
 The **AI** screen on the settings home list has a round chat button in its bottom corner that opens the same list. If you'd like that button on every settings screen, turn on **AI / Chat button on every screen**. On a screen that already has a button of its own, such as the plus that adds something, the chat button sits above it in a smaller size. It stays off the chat screens and the Settings assistant, which are chats already.

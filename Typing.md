@@ -288,6 +288,7 @@ Gestures is a hub of three pages. Its own list is three rows: **Glide typing**, 
 | Words to choose from | Slider, 2–5 | 3 | Ask when a glide is unclear on |
 | Learn my swipe style | Toggle | On | Glide typing on and swipe mode is Type words |
 | Forget my swipe style | Action, with a confirm | | Glide typing on and swipe mode is Type words |
+| Glide check-up | Screen | | Glide typing on and swipe mode is Type words. The row's line says where the check-up stands |
 | Words a glide can produce | Choice: Everything / Large / Medium / Small | Large | Glide typing on and swipe mode is Type words |
 | Whose words a glide can produce | Choice: Every word / Prefer my words / Only my words / Automatic | Every word | Glide typing on and swipe mode is Type words |
 | Offer a full search while proofreading | Toggle | Off | Glide typing on and swipe mode is Type words |
@@ -350,6 +351,24 @@ The first three decide which words a stroke may be read as at all. The rest deci
 
 Full writeup: [Marking a letter as you glide](/wasi-master/wmkeyboard/wiki/Glide-typing#marking-a-letter-as-you-glide).
 
+#### Glide check-up
+
+**Typing / Gestures / Glide typing / Glide check-up**
+
+| Setting | Type | Default | Shown when |
+| --- | --- | --- | --- |
+| Measure my swipes | Toggle | Off | always |
+| Measured so far | Line | | always |
+| Your swipes | Five lines: corner cutting, where your finger sits, stroke size, touch-down, lift-off | | At least one swipe measured |
+| Suggested change | Card: Apply / Not now, then Undo | | 30 swipes measured and a candidate value reads more of them right |
+| Checking the change | Card: Keep / Undo | | A change was applied and is being confirmed over the next 40 swipes |
+| Frequency weight | Line, with a reset | The language's own | always |
+| Start over | Action, with a confirm | | always |
+
+The check-up fits **Words a glide can produce** and the decoder's frequency weight to your own swipes. The frequency weight has no row of its own anywhere else: it is set per language, the check-up may lay a fitted value over the language's, and this screen is where that value is shown and reset. Measuring keeps only words, never strokes, and stops at 200 records.
+
+Full writeup: [The glide check-up](/wasi-master/wmkeyboard/wiki/Glide-typing#the-glide-check-up).
+
 ### Spacebar
 
 **Typing / Gestures / Spacebar**
@@ -369,9 +388,11 @@ Three groups: Swipes, Press and hold, and What the spacebar shows.
 | Spacebar long press keys | Text field | Blank (the hold opens the language picker) | always |
 | Language picker shape | Choice: List / Carousel | List | always |
 | Picker for more than four layouts | Toggle | On | always |
-| The spacebar shows | Choice: Language / Layout / Both | Language | always |
+| The spacebar shows | Choice: Language / Layout / Both / Nothing | Language | always |
 | Spacebar text | Text field | Blank (falls back to the live spacebar label) | always |
 | Typing speed on the spacebar | Toggle | Off | always |
+
+**Nothing** leaves the spacebar blank: no language name and no swipe arrows. Your own **Spacebar text**, if you set one, still shows, without the language name a `%s` would have brought in. The language picker and the overlay a language switch shows keep their names whatever this says.
 
 <details>
 <summary><b>Note</b></summary>

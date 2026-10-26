@@ -119,3 +119,5 @@ Then the launcher's own group:
 - The app list is read from the system on your device and never leaves it.
 - Recents, pins, hidden apps, folders and split screen pairs are stored as plain package names in the keyboard's own settings, nowhere else. A work app's entry adds the work profile's number to its package name.
 - The tool is unavailable before the first unlock after a reboot, like every tool that starts other apps.
+
+The app launcher is the **App launcher** bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions). Off there, the tool and the split-screen pairs screen leave the keyboard and the app until the bundle is switched back on.

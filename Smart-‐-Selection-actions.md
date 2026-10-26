@@ -242,8 +242,6 @@ None of these send anything anywhere themselves: each hands the text to an app y
 
 **Advanced / Selection actions**
 
-The bar, its actions list, the AI buttons, the time zones and the entries in other apps' selection menus are the **Selection actions** bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions). Off there, all of it is gone, and the bundle's switch moves the bar's own switch with it.
-
 | Setting | Control | Default |
 |---|---|---|
 | Selection actions | Toggle | Off |

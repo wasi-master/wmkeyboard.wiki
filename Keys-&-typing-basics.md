@@ -32,6 +32,7 @@ A few more long-press behaviors live under the same **Press and hold shortcuts**
 - **All accents on press and hold** (off by default) adds each Latin letter's complete accent set to its long-press popup. Nothing is taken away to make room: the digit or symbol stays, with every accent beside it.
 - **No accents on press and hold** (off by default) does the opposite: it takes every accented letter out of the letter popups, the layout's own included, on every layout at once. The digits, symbols and shortcuts stay. It wins when both are on.
 - **Top row press and hold** (Auto by default) decides what the holds on `Q`–`P` type, whatever the number row is doing. **Auto** keeps the digits without the number row and drops them with it. **Digits** keeps them either way. **Symbols** puts `! @ # $ % ^ & * ( )` in their place. **None** drops them.
+- **Your hold symbols** lets you pick the symbol each letter holds, on every layout, without editing one: type a symbol under a letter and a hold on that letter offers it first, in place of the digit or symbol the layout put there, with the corner hint to match. A box left empty keeps the layout's own. **SwiftKey** fills in the set SwiftKey uses (`@` on A, `#` on S, `&` on D, and so on), and **Clear all** goes back to every layout's own.
 - **Your language's letters first** (on by default) puts the letters of the language you're typing ahead of the number or symbol that opens a key's popup. On German, holding u types ü instead of 7. English has no accented letters, so its keys stay as they were. A key whose popup you edited yourself keeps the order you typed.
 - **Shifted letter on press and hold** (off by default) puts each key's shifted character at the end of its popup: the capital in Latin scripts, the key's second letter in Arabic, Devanagari and other scripts without capitals. Handy on its own, and the way to type a capital out of the [drag off ?123 or ABC](/wasi-master/wmkeyboard/wiki/Gestures#dragging-from-123-or-abc), which types on a layer the Shift key isn't on.
 - **Press and hold ?123 for the number pad** (on by default) makes a long press on the symbols key open a full numeric keypad panel over the current field. A quick tap still switches to the symbols layer as usual.
@@ -48,7 +49,7 @@ On the ?123 page of a language with a currency of its own, that key shows the la
 
 
 
-Shift cycles through three states. From off, one tap arms a one-shot **Shift** that capitalizes only the next letter and then reverts on its own. A second tap inside the **caps-lock double-tap** window (350&nbsp;ms by default, adjustable 150–600&nbsp;ms) locks **Caps Lock** instead. From either state, a single tap that *isn't* a fast double-tap turns it back off. Getting out of caps lock takes one plain tap, not another double-tap.
+Shift cycles through three states. From off, one tap arms a one-shot **Shift** that capitalizes only the next letter and then reverts on its own. A second tap inside the **caps-lock double-tap** window (350&nbsp;ms by default, adjustable 150–600&nbsp;ms) locks **Caps Lock** instead. From either state, a single tap that *isn't* a fast double-tap turns it back off. Getting out of caps lock takes one plain tap, not another double-tap. With text selected, Shift changes the selection's case instead, the way SwiftKey's does: each press steps it through lower case, Title Case and UPPER CASE, and the selection stays put so you can keep pressing (see [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools)).
 
 You can also hold Shift and type with another finger, the way a physical Shift works: every letter tapped while it's down comes out a capital, and lifting it puts the keyboard back where it was, without arming Shift for the letter after. Hold it past the long-press time without typing anything and it locks **Caps Lock**, the way a long press of Shift does on most keyboards. That is also the way to caps lock with the cursor on a word while **Shift changes the case of the word at the cursor** is on, where a tap of Shift re-cases the word instead. Under caps lock a held Shift does nothing extra, since the letters are capitals already. Tap Enter while holding Shift and it's Shift+Enter, the same as on Gboard.
 
@@ -180,6 +181,7 @@ A press of ⌫ takes one character as it appears on screen, which is not always 
 | All accents on press and hold | Off |
 | No accents on press and hold | Off |
 | Top row press and hold | Auto |
+| Your hold symbols | None (each layout's own) |
 | Your language's letters first | On |
 | Shifted letter on press and hold | Off |
 | Press and hold ?123 for the number pad | On |

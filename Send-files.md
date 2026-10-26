@@ -45,7 +45,7 @@ If a file is too big for the chosen server, the panel says so and offers the ins
 
 **Tools / Send files**
 
-Send files is part of the **Connect** bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions), with KDE Connect and Smart home. Switch the bundle off and the tool, the link detection and these screens go together.
+Send files is the **Send files** bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions). Switch the bundle off and the tool, the link detection and the history screen leave together; the history stays on the phone.
 
 | Setting | What it does |
 |---|---|

@@ -9,7 +9,7 @@ You can reach this screen from the home screen's **Layout & size** tile, from Ac
 
 **Layout & size**
 
-Size and position (with the per-screen overrides) and One-handed, split and floating are pages of their own; Your layouts, Number row, Arrow keys row, Symbols layer, Numerals and Bottom-row keys stay on the hub.
+Size and position (with the per-screen overrides) and One-handed, split and floating are pages of their own; Your layouts, Number row, Arrow keys row, Symbols layer, Numerals and Bottom-row keys stay on the hub. Key height, key spacing and side padding here apply to every layout. A layout can carry its own, set in its [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor), and those win on that layout.
 
 ### Your layouts
 

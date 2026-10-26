@@ -186,8 +186,6 @@ DeepL is an optional online service that you bring yourself, with your own DeepL
 
 **Tools / Translate**
 
-The tool is also the **Translate** bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions), which takes it off the toolbar, the toolbox, the Tools list and search in one switch, and brings it back with the engines and providers you had set.
-
 - **Turn on**: already on, like every tool. Switching it off removes Translate from both the toolbar and the toolbox.
 - **Icon colour**: only shown if [colorful tool icons](/wasi-master/wmkeyboard/wiki/The-toolbar) are turned on globally. It overrides Translate's icon color.
 - **Keyword shortcut**: a **Trigger words** field pre-filled with "translate", plus a **Match capitals** switch that's off by default. Type the word on its own and the suggestion strip offers to open the tool. See [smart suggestion chips](/wasi-master/wmkeyboard/wiki/Smart-chips).

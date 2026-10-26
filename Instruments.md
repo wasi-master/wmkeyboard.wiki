@@ -89,6 +89,8 @@ Once a location is set, the panel shows an emoji and short description for the c
 
 Those four rows are the whole screen. The settings screen carries its own privacy note underneath: "The weather and the place search both use Open-Meteo, only when you use them. The keyboard makes no other network requests." Weather is the only one of the five instruments that reaches the network at all. The one exception to that note is **Use my location** with the Location tool's address lookup on, which asks the address server for the city's name once. See [network policy](/wasi-master/wmkeyboard/wiki/Network-policy) for what every network-touching feature sends and when.
 
+The flashlight, the compass, the bubble level and the moon phase are the **Instruments** bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions), and weather is part of **Weather and location**. A bundle that is off takes its tools off the toolbar, the toolbox and the Tools list until it is switched back on.
+
 ## Details & edge cases
 
 - **None have a default hardware-keyboard letter.** Tools such as web search (W) and dictionary (D) ship with a leader-key letter, and none of these five do. Reach them through the toolbox shortcut (double-tap Ctrl, then T) or [rebind a letter to one yourself](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts).
