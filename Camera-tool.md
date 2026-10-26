@@ -157,7 +157,7 @@ The tool's own settings, split into three groups:
 
 **Feedback**
 - **Shutter sound**: on by default. Plays the camera click when a photo is taken.
-- **Haptics**: on by default. Vibrates on the shutter, the controls, and the timer countdown. It only gates feedback inside the panel itself. The final vibration when you tap Send is the keyboard's regular key-press haptic, controlled separately under [Typing → Feedback](/wasi-master/wmkeyboard/wiki/Sound-&-vibration).
+- Vibration on the shutter, the controls and the timer countdown follows the keyboard's own haptics setting under [Key press › Haptics and sound](/wasi-master/wmkeyboard/wiki/Sound-&-vibration). There is no separate switch for the panel.
 
 ## Details & edge cases
 

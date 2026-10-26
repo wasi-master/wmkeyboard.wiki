@@ -37,7 +37,7 @@ The keyboard watches a handful of coarse system broadcasts (battery low, battery
 
 
 
-Power saving is fourteen independent switches rather than one bundle of "reduce everything", plus a fourteenth drop with no switch of its own. Each switch defaults to whatever gives up the least for the most battery back. Turn any of the fourteen back on individually if that trade-off doesn't suit you.
+Power saving is twelve independent switches plus one drop with no switch of its own, and a **What to drop** row above them that sets the twelve as a bundle: **Light** (vibration, sounds, animations, the glide trail, glass blur and the background watchers), **Balanced** (Light plus background fetches and the on-device models; the shipped default) or **Aggressive** (Balanced plus glide typing, emoji suggestions and smart chips). Change any switch by hand and the row reads **Custom**. Each switch defaults to whatever gives up the least for the most battery back.
 
 | Switch | Default | What it drops |
 |---|---|---|
@@ -45,7 +45,6 @@ Power saving is fourteen independent switches rather than one bundle of "reduce 
 | Key sounds | On | The key click sound. See [Sound & vibration](/wasi-master/wmkeyboard/wiki/Sound-&-vibration). |
 | Animations | On | Every transition and motion effect (the same flag [Reduce motion](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility#reducing-motion) uses), so it can end up on even if you never touched that toggle. |
 | Glide trail | On | Only the comet trail drawn behind a swipe. The swipe itself keeps decoding: see [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing). |
-| Key popup | Off | The character bubble over a pressed key. Off by default, since it's cheap to draw. |
 | Glass blur | On | A [glass theme](/wasi-master/wmkeyboard/wiki/Frosted-glass)'s blur of the app behind the keyboard and under its popups, which the system redraws every frame. The glass keeps its rim, grain and wallpaper or image backdrop, and the board stands on that backdrop instead. |
 | Glide typing | Off | Swipe-to-type entirely. Left off by default: decoding a swipe is the most expensive thing the keyboard does, but it's also why many people installed it, so only the trail is dropped unless you opt into this too. |
 | Emoji suggestions | Off | Scanning what you type for emoji to suggest. Off by default: it's a dictionary look-up on a word you've already typed, and a strip that stops offering emoji reads as broken rather than as saving power. |
@@ -53,7 +52,6 @@ Power saving is fourteen independent switches rather than one bundle of "reduce 
 | Background network | On | Unrequested fetches only: link previews for copied URLs and scanned QR codes, and the dictionary's look-up-on-selection. Tools you open by hand (translate, search, GIFs) still work. |
 | Screenshot watching | On | Watching the screenshot folder for new images to offer in the clipboard. |
 | On-device models | On | Whisper dictation falls back to the system recognizer, and the letter-swipe action falls back to gesture typing if it was set to handwriting. See [Offline voice](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)) and [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting). |
-| Typing statistics | Off | Counting your keystrokes, words and speed. Off by default: the counters are a few integer bumps per keystroke, so the saving is speculative. Days spent saving power record nothing, and they never drag your speed averages down. |
 | Media tool pin | On | Putting [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls) on the toolbar by itself while music plays. The pin itself costs nothing to draw, but keeping it right means watching the media session for as long as the keyboard is up. The tool stays reachable from the toolbox. |
 
 Power saving also always turns off [Words on the keys](/wasi-master/wmkeyboard/wiki/Words-on-the-keys), the predicted words that float over the keys. Unlike the switches above, this one has no settings row of its own. Whenever power saving is in force, the floating words are off, full stop.
@@ -66,16 +64,17 @@ If what you're protecting is a data allowance rather than a battery, [Data saver
 
 **Tools / Power saving**
 
-The **Power saving** group holds the four controls above:
+The **Power saving** group holds the controls above:
 
 | Setting | Default |
 |---|---|
 | Power saving now | Off |
+| What to drop | Balanced |
 | Turn on by itself | Only when I turn it on |
 | Low battery is | 20% (5%–50% range) |
 | Off while charging | On |
 
-Below it the fourteen switches sit in three cards: **Effects to drop** (Key vibration, Key sounds, Animations, Glide trail, Key popup, Glass blur), **Typing helpers to drop** (Glide typing, Emoji suggestions, Smart chips) and **Background work to drop** (Background network, Screenshot watching, On-device models, Typing statistics, Media tool pin).
+Below it the twelve switches sit in three cards, shown at the Everything settings depth: **Effects to drop** (Key vibration, Key sounds, Animations, Glide trail, Glass blur), **Typing helpers to drop** (Glide typing, Emoji suggestions, Smart chips) and **Background work to drop** (Background network, Screenshot watching, On-device models, Media tool pin). The key popup and the typing statistics are no longer droppable: the popup is cheap to draw and the counters are a few integer bumps per keystroke, so neither saved anything you could measure.
 
 ## Details & edge cases
 
