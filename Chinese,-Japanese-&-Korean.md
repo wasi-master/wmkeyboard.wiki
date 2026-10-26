@@ -147,11 +147,11 @@ Type `v` and then a number, with a decimal point if you like, for the number in 
 
 ### Narrowing the list by strokes
 
-When the character you want is far down a long list, narrow it by how the character is written. Hold '词 for a backtick, then type the first strokes with the letters fcitx and Sogou use: `h` for 横 (一), `s` for 竖 (丨), `p` for 撇 (丿), `d` or `n` for 点 (丶) and `z` for 折 (乙). `yi` then `` `z `` leaves 乙 and the other characters that start with 折; the composing text shows the strokes as you type them. Picking a candidate ends the filter, and only the letters that candidate covers are used up. It needs the Stroke dictionary download, which is where the stroke order comes from. Without it the filter narrows nothing.
+When the character you want is far down a long list, narrow it by how the character is written. Hold '词 and slide to the backtick, then type the first strokes with the letters fcitx and Sogou use: `h` for 横 (一), `s` for 竖 (丨), `p` for 撇 (丿), `d` or `n` for 点 (丶) and `z` for 折 (乙). `yi` then `` `z `` leaves 乙 and the other characters that start with 折; the composing text shows the strokes as you type them. Picking a candidate ends the filter, and only the letters that candidate covers are used up. It needs the Stroke dictionary download, which is where the stroke order comes from. Without it the filter narrows nothing.
 
 ### The word separator key
 
-On the Pinyin layout the key left of z is '词 ('詞 with Traditional characters on), not Shift. It types the apostrophe that marks a syllable boundary, so `xi'an` and `s'h` take one tap each, the way Gboard's Pinyin keyboard has it.
+On the Pinyin layout the key left of z is '词 ('詞 with Traditional characters on), not Shift. It types the apostrophe that marks a syllable boundary, so `xi'an` and `s'h` take one tap each, the way Gboard's Pinyin keyboard has it. Hold it and let go to switch between Simplified and Traditional characters, see [Switching scripts from the keyboard](#switching-scripts-from-the-keyboard); the backtick is the second entry in the same popup.
 
 ### Swiping
 
@@ -177,6 +177,15 @@ A single toggle switches candidate output from Simplified to Traditional Han, ap
 The character tables ship with the app. The phrase table is the **Traditional characters phrase table** pack, about 1 MB, which you download from the Chinese or Cantonese options page like the other tables below. It is one download: the row on either page is the same file. Without it, Traditional output still works, but one character at a time: each character takes its most common form, so 头发 comes out as 頭發. Conversion itself never goes online. The tables load the first time you turn the toggle on, so for a moment after that the candidates can still show in Simplified.
 
 With Traditional on, a second control appears: a region picker (Standard / Taiwan / Taiwan wording / Hong Kong). **Taiwan** follows OpenCC's `s2tw`: Taiwan's character preferences (為, 裡, 著), and the word stays the one you typed, so `chuzuche` gives 出租車 and `jichengche` gives 計程車. **Taiwan wording** follows OpenCC's `s2twp`, which also swaps regional vocabulary: Taiwan's 計程車 instead of the mainland's 出租車 for "taxi," for instance, even though you typed the reading of 出租車. Vocabulary is matched inside a candidate too, so 出租车光盘 becomes 計程車光碟. It is a separate choice because a swap can also change the meaning: 支持 becomes 支援 and 文件 becomes 檔案 in every sense of the word. **Hong Kong** follows OpenCC's `s2hk`: the standard wording with Hong Kong's character preferences (説, 衞, 温). The Hong Kong choices come straight from OpenCC's tables and have not been reviewed by a Hong Kong writer yet; a wrong one is worth reporting.
+
+### Switching scripts from the keyboard
+
+For a message in the other script you don't need the settings app. Two switches flip **Traditional characters** from the keys, and each one changes the same setting as the row on the options page, so it stays the way you left it:
+
+- **Hold '词** on the Pinyin layout and let go. A toast says which script the keyboard now writes.
+- **The 繁 button.** Turn on **繁 button** under **Languages & layouts / Chinese / Chinese options / 繁 button** (also on the Cantonese page; off by default). A 繁 button then sits beside the candidates on every Chinese and Cantonese layout, lit while candidates come out Traditional. Like the other buttons beside the words, it shows while the candidate strip is up, not while the toolbar is.
+
+A reading you are in the middle of typing switches with it: the candidates on the strip are drawn again in the new script, so you can type `toufa`, see 头发, switch and pick 頭髮. Any layout can carry the switch too: in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) it's the **Simplified / Traditional Chinese** action, and in a layout file it's `{"type": "han_script"}`.
 
 Both controls are on the Chinese and Cantonese options pages only, and they are one setting shared by the two languages. Japanese candidates never pass through this conversion, so the Japanese page does not show them.
 
@@ -205,6 +214,14 @@ On Flick and Kana JIS, every small kana, ゛ and ゜ is an extra key. **Match ka
 It only ever adds marks. A が or a っ you typed was asked for by name and is never read back as か or つ. Each guessed mark costs the candidate a little, so between two words of about the same frequency the one spelled exactly as you typed it comes first, while a clearly more common marked word leads: かつこう opens with 学校 ahead of the given name 葛洪, and かき still opens with 書き, 描き and 下記 before 鍵 arrives. Nothing the exact spelling offered is removed, so expect a longer list rather than a different one. What's left in the field while you compose is the kana you typed; the marks arrive with the candidate you pick. Picks are learned against the dictionary's reading, so 学校 moves up whether you next type it with its marks or without.
 
 Romaji is never widened. `ga` costs exactly what `ka` does on a QWERTY layout, so `kaki` means かき and nothing else, which keeps the strip as tight as it was.
+
+### Swiping on Kana JIS
+
+With [glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) on, you can swipe across the Kana JIS layout. A stroke spells a reading, which goes into the text you're composing as if you'd tapped its kana, and the strip converts it the usual way. Nothing commits and no space follows, so a second swipe carries the same sentence on.
+
+You don't have to visit ゛ or ゜ on the way. A stroke through か, つ, こ and う reads as かつこう, and [Match kana without marks](#kana-without-marks) finds 学校 in it. When the word you meant doesn't come up, draw the mark: pass over ゛ straight after か and the stroke reads as がつこう. With Match kana without marks off, that's the only way a swipe gets a mark. Small kana are always drawn on their full-size key (つ for っ, や for ゃ), and the candidates put the small form back.
+
+The readings come from the Japanese dictionary, so swiping waits until it's downloaded, and only readings common enough to be swiped are in the list: a rare name still has to be tapped. Conjugated forms the dictionary doesn't list, such as わかった or いきました, don't come out of a single stroke yet. A layout of your own glides the same way if it has a key for most kana. Romaji and Flick don't glide.
 
 ## Punctuation
 
@@ -306,6 +323,7 @@ Opening a Chinese, Cantonese, or Japanese entry from the Languages screen shows 
 |---|---|---|
 | Conversion dictionary download | Not downloaded | Chinese, Cantonese, Japanese (see below) |
 | Traditional characters | Off | Chinese and Cantonese, shared between them |
+| 繁 button | Off | Same, a switch for the row above beside the candidates |
 | Regional wording (Standard / Taiwan / Taiwan wording / Hong Kong) | Standard | Same, only shown once Traditional is on |
 | Lazy pronunciation (懶音) | On | Cantonese only |
 | Match kana without marks | On | Japanese only, and only kana typed on Flick or Kana JIS |
