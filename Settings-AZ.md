@@ -1,5 +1,5 @@
 
-WM Keyboard's settings app opens on a Home screen: seventeen rows, sorted into six groups. Tap a row to open its screen. Tap the magnifier at the top to search across almost everything in one field.
+WM Keyboard's settings app opens on a Home screen: eighteen rows, sorted into six groups. Tap a row to open its screen. Tap the magnifier at the top to search across almost everything in one field.
 
 
 
@@ -24,12 +24,13 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
 
 **Features**
 - [Emoji](/wasi-master/wmkeyboard/wiki/Emoji): suggestions, emoji row, emoji style, favourites
-- [Clipboard](/wasi-master/wmkeyboard/wiki/Clipboard-manager#options): history, the paste chip, screenshots, sensitive clips. A Home row whose settings are documented on the Clipboard guide page, since they describe the panel they drive
+- [Clipboard](/wasi-master/wmkeyboard/wiki/Clipboard-manager#options): history, the paste chip, screenshots, sensitive clips. A hub of three pages (Clipboard history, Paste chip and codes, Rules and privacy) whose settings are documented on the Clipboard guide page, since they describe the panel they drive
 - [Voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing#options): the recognition engine, the microphone view, spoken punctuation, and the offline models. Documented on the Voice typing guide page for the same reason
 - [Text expansion](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion#options): your snippets, their triggers and patterns, and the template variables. Documented on the Snippets guide page for the same reason
 - AI: the two AI tools with their switches, [Search by meaning](/wasi-master/wmkeyboard/wiki/Search-by-meaning), the chat, the settings assistant, [Memory](/wasi-master/wmkeyboard/wiki/AI-memory) and the history, all in one place. Each row opens the same screen it opens from Tools, so the [AI tools](/wasi-master/wmkeyboard/wiki/AI-tools) and [AI chat](/wasi-master/wmkeyboard/wiki/AI-chat) guide pages document them. The provider, key and model stay on the AI writing tools screen, because AI reply, the chat and the settings assistant use the same ones
 - [Tools](/wasi-master/wmkeyboard/wiki/Tools): the master tool list. Each tool's own screen is documented on its guide page, not here
-  - [Phone number formats](/wasi-master/wmkeyboard/wiki/Phone-number-formats): the clipboard's phone-number masks, reached from the Clipboard screen. It's the one per-tool sub-screen with a page here, because the mask syntax needs the room
+- [Extensions](/wasi-master/wmkeyboard/wiki/Extensions): whole features switched on or off as one thing, from AI to Statistics. A bundle that is off leaves Home, Tools, search, the toolbar and the toolbox together
+  - [Phone number formats](/wasi-master/wmkeyboard/wiki/Phone-number-formats): the clipboard's phone-number masks, reached from the Clipboard screen's Rules and privacy page. It's the one per-tool sub-screen with a page here, because the mask syntax needs the room
 
 **Accessibility**
 - [Accessibility](/wasi-master/wmkeyboard/wiki/Reference-‐-Accessibility): contrast, colour vision, TalkBack, reduced motion
@@ -51,7 +52,7 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
 - [About & diagnostics](/wasi-master/wmkeyboard/wiki/About-&-diagnostics): version, licence, open-source notices, updates, storage, diagnostics
   - [Statistics](/wasi-master/wmkeyboard/wiki/Statistics): how much you type, and the switch that stops the counting
 
-That's 31 screens in total: the 17 Home rows, plus fourteen sub-screens (Dictionaries, Themes, Fonts, Icons, Key layouts, Phone number formats, Permissions, Keyboard modes, Addons, Data saver, Servers, Notifications, Selection actions, Statistics). Every one of them has its own page in this section except Notifications, which is covered above instead.
+That's 32 screens in total: the 18 Home rows, plus fourteen sub-screens (Dictionaries, Themes, Fonts, Icons, Key layouts, Phone number formats, Permissions, Keyboard modes, Addons, Data saver, Servers, Notifications, Selection actions, Statistics). Every one of them has its own page in this section except Notifications, which is covered above instead. Several Home rows are hubs with pages of their own underneath, documented on the hub's page rather than on pages of their own: Typing has nine (Automatic corrections, Capitals, punctuation and spacing, Suggestions, Autopilot, Words on the keys, Smart chips, One-time codes, Gestures, Physical keyboard), Gestures three more (Glide typing, Spacebar, Flicks and swipes), Key press three, Appearance two, Layout & size two, and Clipboard three (Clipboard history, Paste chip and codes, Rules and privacy). Several Home rows are hubs with pages of their own underneath, documented on the hub's page rather than on pages of their own: Typing has nine (Automatic corrections, Capitals, punctuation and spacing, Suggestions, Autopilot, Words on the keys, Smart chips, One-time codes, Gestures, Physical keyboard), Gestures three more (Glide typing, Spacebar, Flicks and swipes), Key press three, Appearance two, Layout & size two, and Clipboard three (Clipboard history, Paste chip and codes, Rules and privacy).
 
 ## Searching instead of browsing
 
@@ -71,6 +72,12 @@ A search can also succeed on a name another keyboard uses for the same feature. 
 The list moves while you type, and the movement is the answer telling you what it did. The first letter puts a list on screen: the rows rise into place one after another from the top, so you can see how far down the list goes before you have read a word of it. Every letter after that edits the list you are already looking at. Rows that no longer match fade out, the rows that survive slide to their new places rather than blinking there, and the rows the new letter brought in fade in once the sliding has finished. A row that was fourth and is now first is visibly the same row that travelled, which is what lets you keep your eye on one result while you narrow the query around it. Deleting a letter runs the same thing backwards. Clearing the field, or typing a query nothing matches, cross-fades the whole page instead, because that is a different answer rather than the same answer rearranged.
 
 None of that runs when [Reduce motion](/wasi-master/wmkeyboard/wiki/Reference-‐-Accessibility) is on. The rows appear in their new order.
+
+## Choosing how many settings you see
+
+The settings app shows one of three depths: **Simple**, **Standard** or **Everything**. Simple is about what other keyboards offer. Standard adds the common extras. Everything is every row on every page. The depth starts from your answer to the setup wizard's "What kind of keyboard do you want?", and you can change it at any time. The first row on Home says which depth is showing and opens the picker. A page that folded something away says so under its last group, with a **Change** button. The same choice sits under [Accessibility › Settings app](/wasi-master/wmkeyboard/wiki/Reference-‐-Accessibility#settings-app).
+
+Nothing is removed at any depth. A setting above the depth moves behind a **more settings** row at the end of its group. Tap it and the rows grow in under it, and the group remembers that you opened it. At Simple, Home's Rows & bars, Text expansion, AI, Backup & restore and Advanced rows sit in a closed **More** group at the end of the list, named on it. At Simple a row is also just its name and its control: the **?** and the link button leave the rows, and touching and holding a row offers **What is this?** at the top of its menu, which opens the same explanation the **?** did. A group heading keeps its **?**. The restore button stays on rows too, since it only appears on one you have changed. A Home row that belongs to a switched-off [extension](/wasi-master/wmkeyboard/wiki/Extensions) is not on the list at all, at any depth. Search finds every row at every depth and opens the fold it lands in, and so does a favourite. The pages in this section describe every setting, whichever depth you are on.
 
 ## Putting one setting back
 
@@ -102,7 +109,7 @@ Every action behind a row is also on the row itself, on its menu, or on the scre
 
 ## Typing an exact value
 
-A slider is quick but it can't be landed on one exact number by thumb. Every slider's number sits in a small pill beside its name. Tap the pill and a box opens with the current number already selected, so you can type over it. The unit the slider uses (ms, %, dp) sits beside the box, and the line under it gives the slider's two ends.
+A slider is quick but it can't be landed on one exact number by thumb. Every slider's number sits in a small pill at the end of its row. A slider with a short name shares the name's line, pill and all, so the row is one line tall; a longer name keeps the slider on a line of its own under it, and which one a row gets is measured against the screen's width, not guessed from the name's length. Tap the pill and a box opens with the current number already selected, so you can type over it. The unit the slider uses (ms, %, dp) sits beside the box, and the line under it gives the slider's two ends.
 
 You type the number the slider shows. A percentage slider takes `35` for 35%, and a slider that reads in seconds takes `1.5`. On a slider that moves in fixed steps, a number between two steps goes to the nearest one. A number past either end turns the box red and **OK** stays off until you fix it. Either a point or a comma works as the decimal mark.
 
@@ -116,6 +123,7 @@ A greyed-out switch, slider or button is waiting on another setting, or on somet
 - A tool on the Tools list that can't run yet, such as web search with no search service set up, opens the tool's own page, where the fix is.
 - When nothing in the settings can help, as with a switch that needs a newer Android version, the menu has the reason only.
 - On a row that can also go into your favourites, the same menu offers **Add to favourites** under the reason.
+- At the Simple [depth](#choosing-how-many-settings-you-see), the same menu starts with **What is this?** on any row that has an explanation, because the **?** is not drawn on the rows there. It opens the explanation the **?** opens at the other depths.
 - The keyboard does the same for its own greyed-out buttons. See [Gesture cheat sheet › Holding a greyed-out button](/wasi-master/wmkeyboard/wiki/Gesture-cheat-sheet#holding-a-greyed-out-button).
 
 ## Trying a change
@@ -157,5 +165,5 @@ Two related topics live on their own pages rather than here:
 - Per-tool settings live on each tool's own guide page under [Tools](/wasi-master/wmkeyboard/wiki/The-toolbar), cross-linked from [the Tools screen page](/wasi-master/wmkeyboard/wiki/Tools). Three screens are exceptions. The sticker-pack manager and plugin manager both open from a tool's detail screen *and* from Addons, since installing a sticker pack or a plugin addon lands you in the same manager, so they're covered under [Addons](/wasi-master/wmkeyboard/wiki/Addons-&-plugins) instead. The clipboard's [Phone number formats](/wasi-master/wmkeyboard/wiki/Phone-number-formats) gets a page of its own because its mask syntax is reference material rather than a guide.
 - **A row that another row reveals grows into place.** Switching on a setting that has more settings under it (**Go back to the letters** on [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-size) and its **Characters that go back** field, say) expands the new row open and pushes the rows below it down, and the group's rounded ends follow it rather than snapping to the new last row. Switching back runs it in reverse. A few rows still appear and disappear in one frame: the ones a screen only draws once it has something to draw there, like a list of installed packs or a border colour that has been set. [Reduce motion](/wasi-master/wmkeyboard/wiki/Reference-‐-Accessibility) turns the whole thing off and the rows are there or not.
 - Screen transitions are a 340&nbsp;ms horizontal push: the arriving screen slides the whole way in from the right while the one behind it drifts a third of the way left. Both surfaces are opaque, so nothing cross-fades. Turn on reduced motion under [Accessibility](/wasi-master/wmkeyboard/wiki/Reference-‐-Accessibility) and that collapses to an instant cut with no animation at all.
-- Every screen but Home draws a tappable path strip below its heading, one pill for each step back. Tap an earlier step to jump straight to it, instead of pressing back repeatedly.
-- Every screen in this section is reachable from Home in three taps at most, and most of them in one or two. [Phone number formats](/wasi-master/wmkeyboard/wiki/Phone-number-formats) is the deepest, at Home → Clipboard → Phone number formats. Nothing here needs a hidden gesture or a developer option.
+- From the third level down, a screen draws a tappable path strip below its heading, one pill for each step back (**Home › Typing ›** over the Autocorrect page, say). Tap an earlier step to jump straight to it, instead of pressing back repeatedly. A page one step below Home has no strip: its heading already says where it is, and the back arrow is the whole way back.
+- Every screen in this section is reachable from Home in four taps at most, and most of them in one or two. [Phone number formats](/wasi-master/wmkeyboard/wiki/Phone-number-formats) is the deepest, at Home → Clipboard → Rules and privacy → Phone number formats; the three pages under Typing → Gestures are one tap shallower. Nothing here needs a hidden gesture or a developer option.

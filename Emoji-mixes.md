@@ -40,6 +40,8 @@ While [data saver](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver) holds me
 
 ## Settings
 
+Emoji mixes are part of the **Stickers, GIFs and emoji mixes** bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions). With the bundle off, this screen and the mixes panel are gone, and the sources you added wait for it to come back.
+
 | Setting | Default | What it does |
 |---|---|---|
 | Sources | none | The sources you added, in the order they answer. |

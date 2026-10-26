@@ -68,6 +68,7 @@ week's rate is worse than the fetch.
 | Cloud AI | Allow / Ask each time / Turn off | **Allow** |
 | Transcription server | Allow / Ask each time / Turn off | **Allow** |
 | Online grammar check | Allow / Turn off | **Allow** |
+| Song recognition online | Allow / Ask each time / Turn off | **Ask each time** |
 | Speed test | Allow / Ask each time / Turn off | **Ask each time** |
 
 At **Ask each time**, the panel says why it's empty and carries a **Use
@@ -87,6 +88,9 @@ holds an on-device model, which costs nothing to reach, and it also covers the
 the second press of **Generate** is the yes. **Transcription
 server** has no panel to put a button on, so at **Ask each time** the voice
 panel says why it stopped and the next press of the microphone is the yes.
+**Song recognition online** holds the clip [Music ID](/wasi-master/wmkeyboard/wiki/Music-ID) would send to
+a recognition service, a few hundred kilobytes per tap on Listen; at **Ask each
+time** the panel says so and offers **Use data**.
 **Online grammar check** holds [LanguageTool](/wasi-master/wmkeyboard/wiki/Grammar-check#checkers-harper-and-languagetool)
 and offers no **Ask each time**, since a check goes out after every pause in
 typing; held, Harper keeps checking English on the phone.

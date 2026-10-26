@@ -32,7 +32,7 @@ Tools are grouped by what they do, in this order. Each group starts folded shut,
 
 | Group | Tools |
 |---|---|
-| Panels | Emoji, Clipboard, Snippets, Notes, To-do list, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect, Smart home, Send files |
+| Panels | Emoji, Clipboard, Snippets, Notes, To-do list, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect, Smart home, Send files, Music ID |
 | Scanners | Text scan (OCR), QR & barcode scanner, Document scanner |
 | Online tools | Translate, GIFs, Stickers, Web search, Image search, Wikipedia, Currency converter, Internet speed test, AI writing tools, AI reply |
 | Create and convert | Special symbols, Calculator, Unit converter, QR code generator, Password generator, Text repeat, Read back, Typing speed test |
@@ -41,9 +41,11 @@ Tools are grouped by what they do, in this order. Each group starts folded shut,
 | Quick actions | Undo, Redo, Copy, Cut, Paste, Autocorrect, Selection actions, English words, Switch language, Fancy text, Secondary layout, Incognito, Sound & haptics, Themes, Power saving, Settings shortcut, Statistics |
 | Utilities | Flashlight, Compass, Bubble level, Calendar, Clock, Weather, Location, Moon phase, Plugins |
 
-Panels is the longest group by far. If twenty rows are too many to scan, turn on **Split the Panels group**, the switch just above the groups. It's off by default. On, Panels gives way to two groups in the same place: **Writing** holds Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Dictionary, Vocabulary, Learn from text, Find & replace and Grammar check, and **Connect and media** holds Camera, Gallery, App launcher, Media controls, KDE Connect and Send files. Each of the two remembers whether you left it open, separately from Panels. The switch only changes this screen: the tool pickers elsewhere in settings, such as the floating button's, keep the one Panels group.
+Panels is the longest group by far. If twenty rows are too many to scan, turn on **Split the Panels group**, the switch just above the groups. It's off by default. On, Panels gives way to two groups in the same place: **Writing** holds Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Dictionary, Vocabulary, Learn from text, Find & replace and Grammar check, and **Connect and media** holds Camera, Gallery, App launcher, Media controls, Music ID, KDE Connect and Send files. Each of the two remembers whether you left it open, separately from Panels. The switch only changes this screen: the tool pickers elsewhere in settings, such as the floating button's, keep the one Panels group.
 
 The two AI tools are also on the Home screen's **AI** row, next to the chat and the history. Their switches there and here are the same switch.
+
+A tool that belongs to a feature bundle switched off on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions) is not on this list at all, nor in any tool picker, until the bundle comes back; its own switch here is kept as it was. The Scanners group, for one, is a bundle in itself.
 
 A tool that a future group forgets to claim still shows. It would fall into a trailing **Other** catch-all, so nothing ever goes missing from the list. Every tool has a named home today, though, so that catch-all currently has nothing in it and doesn't appear.
 
@@ -82,6 +84,7 @@ A handful of tools carry something bigger than a row of toggles: a model downloa
 | Clock | An **Open the clock** row for the Clock screen, the grants an alarm still needs, the hour format, seconds, the default format, the alarm and timer sounds, vibration, snooze, fade in, when a ring stops, volume keys, the Pomodoro lengths, the planner's working hours and how long history is kept | See [Clock](/wasi-master/wmkeyboard/wiki/Clock). |
 | Gallery | Photo access, what a tap does, columns, the camera tile, videos, fast scroll, the starting height, the last album, haptics, the picture size, how many can be picked, the caption, where a refused send goes, closing after a send, keeping edited photos, and the privacy switches (location, camera details, random names, the sent list) | The Play Store build has no grid, so it shows only the size, the limit, the fallback and the privacy rows. See [Gallery](/wasi-master/wmkeyboard/wiki/Gallery). |
 | Location | The default format, the map a link opens, the precision, the address lookup, locate on open, a custom template with a live example, the saved places, and the permission | See [Location](/wasi-master/wmkeyboard/wiki/Location). |
+| Music ID | The **Song recognisers** provider list (AudD, ACRCloud, AudioTag, Shazam via RapidAPI, your own server), what Insert types, the picture style, the store a link opens, how long it listens, the now-playing check, and the history | Every recogniser needs a key of yours; the tool stays off until one is set up. See [Music ID](/wasi-master/wmkeyboard/wiki/Music-ID). |
 | Send files | The Send instance (a list of public ones and your own), the default expiry, download count and password of a new link, what happens to the link once it is ready, the chip that offers to receive a pasted or copied link, opening a received file, Nearby and the direct link between two phones, the share sheet entry, and the history | See [Send files](/wasi-master/wmkeyboard/wiki/Send-files). |
 | Typing speed test | The default test's mode and length, its Punctuation and Numbers switches, a Typing aids group (Glide typing, Suggestions), a Records group (tests completed, recent average, best score per test length and language, and a "Clear records" row once there's something to clear), then an Achievements group | See [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools). |
 | Internet speed test | The run (seconds per direction, connections at once, Measure upload, Unit), the Result card (Style, Size, Layout, how a sticker-sized card is sent, Save sent cards to the gallery, Show my IP address), then the Servers list | See [Internet speed test](/wasi-master/wmkeyboard/wiki/Internet-speed-test). |
@@ -130,6 +133,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 | [Internet speed test](/wasi-master/wmkeyboard/wiki/Internet-speed-test) | Internet speed test |
 | [Location](/wasi-master/wmkeyboard/wiki/Location) | Location |
 | [Clock](/wasi-master/wmkeyboard/wiki/Clock) | Clock |
+| [Music ID](/wasi-master/wmkeyboard/wiki/Music-ID) | Music ID |
 | [Gallery](/wasi-master/wmkeyboard/wiki/Gallery) | Gallery |
 | [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls) | Media controls |
 | [Calendar](/wasi-master/wmkeyboard/wiki/Calendar) | Calendar |

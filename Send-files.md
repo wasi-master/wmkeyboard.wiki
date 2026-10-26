@@ -45,6 +45,8 @@ If a file is too big for the chosen server, the panel says so and offers the ins
 
 **Tools / Send files**
 
+Send files is part of the **Connect** bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions), with KDE Connect and Smart home. Switch the bundle off and the tool, the link detection and these screens go together.
+
 | Setting | What it does |
 |---|---|
 | Instance | The server uploads go to, and the list of your own. |

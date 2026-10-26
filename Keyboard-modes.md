@@ -133,6 +133,8 @@ Tool order can differ per app: whichever mode an app resolves to decides the arr
 
 **Advanced / Keyboard modes**
 
+Keyboard modes are also a bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions), as **Keyboard modes**. Off there, the Modes tool, this screen and the editor leave the app, and the bundle's switch moves **Keyboard modes** with it. Your modes are kept.
+
 | Setting | Default |
 | --- | --- |
 | Use modes | Off |

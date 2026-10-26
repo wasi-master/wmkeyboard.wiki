@@ -98,6 +98,11 @@ uses until it is.
 | Speed test | Cloudflare speed test | `https://speed.cloudflare.com` |
 | Speed test | LibreSpeed server list, for the picker | `https://librespeed.org` |
 | Currency rates | ExchangeRate-API, Coinbase, CoinGecko | their own servers |
+| Song recognition | AudD, for the Music ID tool | `https://api.audd.io` |
+| Song recognition | AudioTag | `https://audiotag.info` |
+| Song recognition | Shazam via RapidAPI | `https://shazam.p.rapidapi.com` |
+| Song recognition | iTunes Search, for a recognised song's cover and store link | `https://itunes.apple.com` |
+| Song recognition | Deezer, the second cover lookup | `https://api.deezer.com` |
 | AI providers | Ollama, LM Studio, another OpenAI-compatible service | none, set them up to use them |
 | AI providers | Anthropic, OpenAI, Google Gemini, xAI, DeepSeek | their own servers |
 | Update check | F-Droid repository | `https://f-droid.org` |

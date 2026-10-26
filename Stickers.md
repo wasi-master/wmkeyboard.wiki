@@ -188,6 +188,8 @@ Sticker packs are an optional section of the app's full settings backup. They're
 
 **Tools / Stickers**
 
+Stickers, GIFs and emoji mixes are one bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions). Off there, the three panels, the pack screens and the generator leave the keyboard and the app together; your packs stay on the phone.
+
 Stickers isn't pinned to the toolbar by default. It lives in the toolbox alongside GIFs until you pin it. Reach the settings below from **Tools** in the app.
 
 - **Sticker packs** jumps to the pack management screen above. Only shown under Stickers, not under GIFs.

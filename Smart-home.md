@@ -136,6 +136,8 @@ Assist speaks the language you are typing in, when **Send the keyboard's languag
 
 **Tools / Smart home**
 
+Smart home is part of the **Connect** bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions), with KDE Connect and Send files. One switch there takes all three off the keyboard and out of the app, and brings them back with their homes, pairings and servers kept.
+
 | Setting | What it does | Default |
 |---|---|---|
 | **Smart home tool** | The switch; adding a home turns it on | Off |

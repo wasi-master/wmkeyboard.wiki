@@ -175,6 +175,8 @@ Typing Chinese or Japanese, the candidate strip comes up on its own while a read
 
 **Typing / Physical keyboard**
 
+The physical keyboard is also a bundle on [Extensions](/wasi-master/wmkeyboard/wiki/Extensions), as **Physical keyboard**. Off there, this screen and the tool shortcuts list leave Typing and search, and the bundle's switch moves **Type through the keyboard engine** with it.
+
 | Setting | Default |
 | --- | --- |
 | Process the physical keys | On |

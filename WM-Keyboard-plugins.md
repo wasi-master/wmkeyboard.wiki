@@ -22,6 +22,8 @@ You can also write one on the phone. **Tools / Plugins / Write a plugin** opens 
 
 ## Start here
 
+Plugins are one of the [Extensions](/wasi-master/wmkeyboard/wiki/Extensions), as **Plugins**: the tool, the list and the editor leave the app together when the bundle is off, and **Allow plugins** moves with it.
+
 - [**Getting started**](/wasi-master/wmkeyboard/wiki/Writing-your-first-plugin)
   Build a working cipher tool from an empty folder. Assumes you have never written Lua.
 - [**API reference**](/wasi-master/wmkeyboard/wiki/Plugin-API-reference)

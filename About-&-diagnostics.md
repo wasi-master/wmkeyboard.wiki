@@ -38,7 +38,7 @@ The **App** group holds twelve rows:
 - **Storage** opens the [storage screen](#seeing-what-the-app-is-using) below, which is where you see what the app keeps on your device and delete any of it.
 - **Statistics** opens [Statistics](/wasi-master/wmkeyboard/wiki/Statistics): your level and achievements, a heatmap of where you tap, how much you type day by day, plus the switch that turns the counting off.
 - **Diagnostics** opens the [diagnostics screen](#diagnosing-a-problem) covered below.
-- **How you set the keyboard up** shows the two answers you gave the setup wizard, as *depth · languages*. "A good middle · Several languages", for instance, or "Not answered" if you skipped it. Depth is one of Keep it simple, A good middle, or Show me everything, and languages is One language or Several languages. These aren't decoration. They still decide how many tools get pinned, how the theme gallery is laid out, and which pages the wizard would show you. Tapping the row opens the wizard at that first question.
+- **How you set the keyboard up** shows the two answers you gave the setup wizard, as *depth · languages*. "A good middle · Several languages", for instance, or "Not answered" if you skipped it. Depth is one of Keep it simple, A good middle, or Show me everything, and languages is One language or Several languages. These aren't decoration. They still decide how many tools get pinned, how the theme gallery is laid out, how much of the settings app shows until you pick a depth yourself, and which pages the wizard would show you. Tapping the row opens the wizard at that first question.
 - **Run setup again** walks you back through the first-run wizard. A replay changes nothing on its own, so your settings stay as they are. See [Running it again](/wasi-master/wmkeyboard/wiki/Enable-the-keyboard#running-it-again).
 
 Underneath the group, a caption spells out what the MIT licence means in practice: you can use, modify, and redistribute the app, provided the copyright notice and licence text travel with it.
@@ -185,7 +185,7 @@ Three more single-purpose groups surround Share at the bottom of the screen:
 
 - **Off** (the default): rows look and behave as they always have.
 - **Hold**: touch and hold a setting, or a group's heading, to copy its link. You feel a short vibration when it is copied. A tap still does what it always did. While the favourites button is on, the hold opens a small menu instead, with **Copy link** beside **Add to favourites** (see [Favourite settings](/wasi-master/wmkeyboard/wiki/Settings-AZ#favourite-settings)).
-- **Button**: a small link button sits next to each setting's reset and **?** buttons, and next to each group heading. Tap it to copy.
+- **Button**: a small link button sits next to each setting's reset and **?** buttons, and next to each group heading. Tap it to copy. At the Simple [depth](/wasi-master/wmkeyboard/wiki/Settings-AZ#choosing-how-many-settings-you-see) the rows carry no button (headings keep theirs), and a touch and hold on a row copies its link, the way Hold does.
 
 What is copied is two lines: the path to the setting, the way the breadcrumb strip at the top of the screen names it (for example `Home › Typing › Autocorrect › Undo on backspace`), and under it the link. The path is for whoever gets it when the link will not open, or when they would rather walk there themselves than tap a link they were sent.
 
