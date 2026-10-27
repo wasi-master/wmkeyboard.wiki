@@ -13,6 +13,8 @@ In the settings app the notebook is one tap from the tool's own page:
 
 **Tools / Notes / Your notes**
 
+**Add to home screen**, under it, puts an icon for the notebook on your home screen, which opens it straight away without going through the settings.
+
 The panel opens on the list by default. **Tools / Notes / The keyboard panel opens on** can make it open on the note you edited last instead, which suits a running diary or a list you add to all day.
 
 ### Quick note

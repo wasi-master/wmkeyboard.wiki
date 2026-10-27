@@ -123,6 +123,7 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 | Password manager suggestions | Toggle | On | Android 11+ only |
 | Smart replies | Toggle | On | Android 11+ only |
 | Only offer new words | Toggle | Off | always |
+| Word as typed first | Toggle | Off | always |
 | Recent words | Toggle | Off | always |
 | Numbers from the letter keys | Toggle | Off | always |
 | Autopilot | Nav row | n/a | always (opens the Autopilot screen below) |
@@ -380,7 +381,7 @@ Three groups: Swipes, Press and hold, and What the spacebar shows.
 | Quick swipe on the spacebar | Choice: Nothing / Language / Cursor / Numpad / Keyboards | Language | always |
 | Press and hold, then swipe | Choice: Nothing / Language / Cursor / Numpad / Keyboards | Cursor | always |
 | 2-D cursor touchpad | Toggle | Off | either swipe slot above is Cursor |
-| Cursor speed | Slider, 8–32 dp | 16 dp | either swipe slot above is Cursor |
+| Cursor speed | Slider, 4–32 dp | 16 dp | either swipe slot above is Cursor |
 | Cursor magnifier | Toggle | On | either swipe slot above is Cursor |
 | Swipe down to hide the keyboard | Toggle | Off | always (this is the spacebar's swipe, see note below) |
 | Arrows on the spacebar | Toggle | On | either swipe slot above is Language |

@@ -41,6 +41,7 @@ An assistant that reads the web finds the docs without any setup, and these file
 |---|---|
 | [`/llms.txt`](/wasi-master/wmkeyboard/wiki/llms.txt) | An index of every page with its one-line summary, in the [llms.txt](https://llmstxt.org) format. |
 | [`/llms-full.txt`](/wasi-master/wmkeyboard/wiki/llms-full.txt) | Every page's text in one file, for a model with a large context. |
+| [`/wm-keyboard-docs.zip`](/wasi-master/wmkeyboard/wiki/wm-keyboard-docs.zip) | Every page as its own Markdown file, in folders by section, to keep or read offline. |
 | `/<page>.md` | Any page as Markdown: add `.md` to its address without the final slash, so `/languages/cjk/` is [`/languages/cjk.md`](/wasi-master/wmkeyboard/wiki/languages/cjk.md). Each page names its copy in a `<link rel="alternate" type="text/markdown">`. |
 | `/api/docs/search?q=…` | The sections that best match a question, as JSON with each section's address and text. Try [`?q=import rime dictionary`](/wasi-master/wmkeyboard/wiki/api/docs/search?q=import+rime+dictionary). |
 | [`/openapi.json`](/wasi-master/wmkeyboard/wiki/openapi.json) | The search API described in OpenAPI 3.1, for a custom GPT action or any other agent builder that takes one. |

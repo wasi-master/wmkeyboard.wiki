@@ -100,7 +100,7 @@ Search is off to start with, because it is a round trip to a network service and
 
 **Advanced / Selection actions / Icon only**
 
-A checkbox per action that is on and has an icon, in the bar's order. A picked action is drawn as its icon alone, with no name beside it, so the ones you know by sight take less of the row; a screen reader still says the name. The case options are not listed: they are written in the case they apply and have no icon to show instead.
+A checkbox per action that is on and has an icon, in the bar's order. A picked action is drawn as its icon alone, with no name beside it, so the ones you know by sight take less of the row; press and hold one to see its name, and a screen reader still says it. The case options are not listed: they are written in the case they apply and have no icon to show instead.
 
 ## AI buttons
 
@@ -112,7 +112,7 @@ A checkbox per AI action, in the AI tool's own order. Each picked action gets a 
 
 **Advanced / Selection actions / Time zones**
 
-The zones the Zones action renders a selected time in, reorderable, with a delete handle each. Below the list, a field searches every zone the device knows by city and by offset; tap a result to add it. With nothing picked the list is UTC and the device's own zone, and deleting everything returns to that.
+The zones the Zones action renders a selected time in, reorderable, with a delete handle each. Below the list, a field searches every zone the device knows by city and by offset; tap a result to add it. With nothing picked the list is UTC and the device's own zone, and deleting everything returns to that. **Sort by time** (off) lists the zones in the Zones action earliest time first instead of in this order.
 
 ## Details
 

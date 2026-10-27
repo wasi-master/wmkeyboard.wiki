@@ -15,9 +15,10 @@ The Emoji screen collects every setting behind emoji access, suggestions, the pa
 |---|---|---|---|
 | Emoji button in toolbar | Toggle | On / Off | On |
 | Buttons beside the suggestions *(shown only while Emoji button in toolbar is on)* | Tool picker + reorderable list | any tools, in any order | Emoji |
+| Toolbox button *(same condition)* | Toggle | On / Off | Off |
 | Buttons on the right *(same condition)* | Toggle | On / Off | Off |
 | Own size for these buttons *(same condition)* | Toggle | On / Off | Off |
-| Button width *(shown only while Own size for these buttons is on)* | Slider | 30–64 dp | 38 dp |
+| Button width *(shown only while Own size for these buttons is on)* | Slider | 20–64 dp | 38 dp |
 | Button icon size *(same condition)* | Slider | 14–30 dp | 22 dp |
 | Full-screen emoji panel | Toggle | On / Off | On |
 | Panel layout | Nav row | n/a | opens the emoji panel's layout editor |
@@ -28,7 +29,9 @@ The Emoji screen collects every setting behind emoji access, suggestions, the pa
 
 **Buttons beside the suggestions** picks which tools stay beside the suggestions, and how many. Emoji is the default. Tap **Add** to add Clipboard, Voice input or any other tool; the list under it holds the chosen buttons, where you drag the handle to change their order and tap the bin to take one off. A tool must be turned on under Tools to show. A tool that is also pinned on the toolbar slides between its two spots when the bar flips between the suggestions and the tools, the way the emoji button always has. With the tools on a row of their own, a button already on that open row is left off the strip.
 
-**Buttons on the right** moves these buttons from the strip's start, before the words, to its far end, after them.
+**Toolbox button** puts the toolbox launcher first among these buttons, so the toolbox is one tap away while the suggestions show, the same as from the toolbar.
+
+**Buttons on the right** moves these buttons from the strip's start, before the words, to its far end, after them. On a right-to-left layout (Arabic, Hebrew, Urdu) the words run from the right, but the buttons stay on the side and in the order you set, as the toolbar's tools do. Turn on **Reverse the order for right-to-left languages** under [Toolbar](/wasi-master/wmkeyboard/wiki/Appearance) to have both follow the script instead.
 
 **Own size for these buttons** sizes the buttons beside the suggestions apart from the toolbar's tools, with **Button width** and **Button icon size**. Off, they take the toolbar's [Tool width and Tool icon size](/wasi-master/wmkeyboard/wiki/Appearance), so a tool in both places looks the same in each. Turned on, it also brings the English words switch of a phonetic layout up to the same size, instead of the smaller button it otherwise uses.
 
@@ -69,6 +72,7 @@ This group is a page of its own, opened from the Emoji panel row in the Access g
 | Setting | Control | Options / range | Default |
 |---|---|---|---|
 | Grid size | Slider | 36–64 | 44 |
+| Narrowest tab | Slider | 24–48 dp | 40 dp |
 | Emoji size | Slider | 20–36 | 28 |
 | Columns | Slider | Auto, 5–14 | Auto |
 | Row height | Slider | Auto, 36–72 | Auto |
@@ -79,8 +83,8 @@ This group is a page of its own, opened from the Emoji panel row in the Access g
 | Open the last used panel | Toggle | On / Off | Off |
 | One long list | Toggle | On / Off | Off |
 | Panel height | Slider | Same as keyboard to +400 dp | Same as keyboard |
-| History tab | Choice | Recent / Most used / Off | Recent |
-| Clear recents button *(shown only when History tab is Recent)* | Toggle | On / Off | Off |
+| History tab | Choice | Recent / Most used / Both / Off | Recent |
+| Clear recents button *(shown only when History tab is Recent or Both)* | Toggle | On / Off | Off |
 | Kaomoji tab | Toggle | On / Off | Off |
 | Kaomoji | Page | Opens the kaomoji library's settings | |
 | Emoji descriptions | Toggle | On / Off | On |
@@ -94,6 +98,8 @@ This group is a page of its own, opened from the Emoji panel row in the Access g
 **Grid size** is the least each cell of the emoji grid may be. A smaller size fits more columns. When **Emoji size** needs more room than that, the cells grow to fit it.
 
 **Emoji size** is how large each emoji is drawn, on every tab and in search results. The long-press popup keeps its own size regardless.
+
+**Narrowest tab** is how narrow a category tab may get before the tab strip stops sharing out the width and scrolls sideways instead. At 40 dp a 1080p phone holds about ten tabs; at 32 it fits the history tab, every category and the kaomoji tab without scrolling.
 
 **Columns** fixes how many emoji go across a row. On **Auto** the grid fits as many as **Grid size** allows, so a wider screen shows more; a number keeps every emoji in the same column on any screen. **Row height** fixes how tall each row is, in dp; on **Auto** a row is as tall as the emoji size needs. With both fixed, a swipe of a given length always scrolls to the same emoji. [Arrange like](#emoji-categories) sets them, with the emoji size, to match the keyboard you copy, and a fixed grid centres each emoji in its cell.
 
@@ -111,7 +117,7 @@ This group is a page of its own, opened from the Emoji panel row in the Access g
 
 **Panel height** makes the emoji, GIF and sticker panels open taller than the keyboard, so more of them fit on screen at once, while the letters keep their own, more compact height. The three panels share it, so going from one to another never moves the top of the keyboard. The bar across the top of the GIF and sticker panels drags this same setting, and the GIF and sticker tool pages show it too. The panel never covers more than most of the screen, so on a short screen or a phone held sideways it can stay shorter than you set. While you type a search, the panel shrinks as before so the keys fit under it.
 
-**History tab** sets what the panel's first tab shows. **Recent** lists emoji in the order you last used them, and **Most used** ranks by frequency. Favourited emoji are pinned to the front of either list. **Off** removes the tab, and the panel opens on the first emoji category.
+**History tab** sets what the panel's first tab shows. **Recent** lists emoji in the order you last used them, and **Most used** ranks by frequency. **Both** puts your 16 most used at the top under their own heading, then the recents. Favourited emoji are pinned to the front of either list. **Off** removes the tab, and the panel opens on the first emoji category.
 
 **Kaomoji tab** adds a tab to the end of the panel's tab strip with your kaomoji library: Japanese-style faces and Western ASCII emoticons, under tag tabs you can add to, sort and rename. The **Kaomoji** row under it opens the tab's own settings: a separate Emoticons tab, the tag tabs, the edit buttons beside the grid, kaomoji suggestions while you type, and the library itself with its import from Emotic, export and reset. Full coverage: [Kaomoji & text art](/wasi-master/wmkeyboard/wiki/Kaomoji-&-text-art).
 

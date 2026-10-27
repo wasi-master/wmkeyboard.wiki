@@ -72,6 +72,14 @@ Two settings apply to pills only. **Pills per row** goes from 1 to 3: one gives 
 
 Either layout still drags the same way: hold a tool to pick it up, drop it on the toolbar to pin it or elsewhere in the grid to reorder. The tool that follows your finger is drawn in the shape it will land in, and changes between them as you move: a full-width pill with its name over a pill toolbox, narrowing into the toolbar's circle as you carry it up to the bar, and widening again on the way back down. The grid closes up behind it as you go, and the drop keeps whatever arrangement you were looking at. The tool stays where you let go of it rather than flicking home and back.
 
+## Most used or recently used first
+
+The grid follows the order you drag it into until you change **Toolbox order** under **Appearance / Toolbox**. **Most used** puts the tools you open most often first; **Recently used** puts the one you opened last first; **A to Z** sorts them by name, in the keyboard's language. Every way of running a tool counts: a tap on the toolbar or in the toolbox, a search, a key bound to the tool, a hardware shortcut. Tools you have never opened come after the rest, in your own order, so a fresh install looks the same either way.
+
+The grid sorts itself each time the toolbox opens and holds still while it is open. Tap Flashlight in the toolbox and it stays where it was until the next time you open it. A folder sits where its first tool falls, and the tools inside it keep the folder's own order. Dragging still works, but while the grid is sorted by use a drop rearranges your own order rather than the grid you see; **Your order** brings that arrangement back.
+
+The search has its own **Search order before typing** on the same screen. It decides how the search lists every tool before you type anything, so set it to **Recently used** and the tool you want is often waiting at the top. Once you type, the names that start with what you typed come first, as before.
+
 ## Scrolling or pages
 
 By default the toolbox is one grid that scrolls up and down. Turn on **Swipe the toolbox in pages** and it splits into fixed pages you swipe sideways instead, with dots underneath showing where you are. **Tools per page** sets how many each one holds (12 by default, anywhere from 4 to 40). To move a tool onto another page, drag it to the left or right edge of the toolbox and hold it there for a moment: the page turns under your finger, and you can keep going or drop it there.
@@ -106,7 +114,7 @@ While the toolbox is open, the toolbar shows a magnifier at its far end, after y
 
 All 91 tools have a settings screen under `Settings → Tools`, each with its own **Enabled** switch plus whatever options it carries.
 
-**Colorful tool icons** sits at the top of that screen and is on by default. It tints each tool's icon with the tool's own accent color, in the toolbox grid and down this settings list. The pinned row on the keyboard itself is the exception: those icons always take the theme's toolbar-icon color, so the bar stays one color whatever this is set to. Turn the setting off and the toolbox falls back to that same plain foreground color.
+**Colorful tool icons** sits at the top of that screen and is on by default. It tints each tool's icon with the tool's own accent color, in the toolbox grid and down this settings list. The pinned row on the keyboard itself is the exception: those icons take the theme's toolbar-icon color, so the bar stays one color whatever this is set to, unless you turn on **Color the pinned tools** under [Toolbar](/wasi-master/wmkeyboard/wiki/Appearance). Turn the setting off and the toolbox falls back to that same plain foreground color.
 
 Below that, the list is grouped by what the tools do: **Panels**, **Scanners**, **Online tools**, **Create and convert**, **Keyboard modes**, **Cursor**, **Quick actions**, and **Utilities**. Any tool a future group forgets to claim lands in an **Other** catch-all, so nothing goes invisible.
 
@@ -201,6 +209,8 @@ The leader is one switch in a broader hardware-keyboard group. Arrow-key navigat
 - **Toolbox grid size**: 4 tools per row by default, adjustable from 3–6. Icons layout only.
 - **Pills per row**: 2 by default, adjustable from 1–3. Pills layout only.
 - **Fill pills with the tool color**: off by default. Pills layout only, and needs Colorful tool icons on.
+- **Toolbox order**: Your order by default. A to Z sorts by name. Most used and Recently used rank the grid by use; see [above](#most-used-or-recently-used-first).
+- **Search order before typing**: Your order by default. The same three choices, for the search's list before you type.
 - **Swipe the toolbox in pages**: off by default. See [above](#scrolling-or-pages).
 - **Tools per page**: 12 by default, adjustable from 4–40. Only shown once paging is on.
 
@@ -216,6 +226,6 @@ The leader is one switch in a broader hardware-keyboard group. Arrow-key navigat
 - The search lists results only. While it is open you can tap a result or hold it for its settings, but nothing can be dragged in a filtered grid.
 - With paging on, a drag reorders within the page you're holding it over. The pages don't flip under your finger, so moving a tool to another page means dragging it onto the toolbar first, then off again on the page you want. Dragging up onto the toolbar to pin works from any page.
 - The pill layout's arrow follows what the tool actually does, not what kind of tool it is. **Document scanner** gets one because it opens a full-screen scanner, and **Settings** gets one because it opens the settings app, even though neither is a keyboard panel.
-- Tool icon colors only apply in the toolbox and the settings list, and only when **Colorful tool icons** is on. With it off, those icons use the theme's plain foreground color, whatever per-tool override you've set.
+- Tool icon colors apply in the toolbox and the settings list, and on the toolbar too with **Color the pinned tools** on, and only when **Colorful tool icons** is on. With it off, those icons use the theme's plain foreground color, whatever per-tool override you've set.
 
 
