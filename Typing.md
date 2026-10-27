@@ -99,6 +99,8 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 | Punctuation marks | Text field | `.,?!'` | Punctuation suggestions on |
 | Number of suggestions | Slider, 2–6 | 3 | always |
 | Swipe down for more suggestions | Toggle | Off | always |
+| Emoji in the grid | Toggle | On | Swipe down for more suggestions or a scrolling strip on |
+| Fancy text in the grid | Toggle | Off | same |
 | Swipe up for more suggestions | Toggle | Off | always |
 | More suggestions in a grid | Toggle | Off | either swipe on |
 | Emoji takes a slot | Toggle | Off | always |
@@ -131,7 +133,7 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 | Personal dictionary | Nav row | n/a | always (opens the [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary) screen) |
 | Custom dictionaries | Nav row | n/a | always (opens the Custom dictionaries screen) |
 | Suggestion blacklist | Nav row | n/a | always (opens the [Suggestion blacklist](/wasi-master/wmkeyboard/wiki/Suggestion-blacklist) screen) |
-| Word menu | Chips | Never suggest, Add, Delete, Synonyms | always |
+| Word menu | Chips | Never suggest, Add, Delete, Synonyms, Suggest higher or lower | always |
 | Synonym sources | [Provider list](/wasi-master/wmkeyboard/wiki/Providers) | Vocabulary packs, Datamuse thesaurus, Wiktionary, Free Dictionary API, Similar words, all on | always |
 | Adjust rank changes | Choice | Both | always |
 | Delete edits imported lists | Toggle | On | always |
@@ -148,7 +150,7 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 
 All three are covered in full on [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary#words-wait-their-turn).
 
-**Word menu** picks which of the four optional items the press-and-hold menu on a suggested word offers; **Edit** is always on it. **Synonym sources** sets where the menu's **Synonyms** looks, in order: each source is asked only when the ones above it had no synonyms for the word or could not be reached. Drag to reorder, switch a source off to never ask it, or remove it and add it back later with **Add a provider**. **Adjust rank changes** decides which rank controls the word card shows: the learned weight (the personal dictionary's own count), a separate rank adjustment that can move any word up or down, or both. All three settings are covered on [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary#from-the-suggestion-strip).
+**Word menu** picks which of the five optional items the press-and-hold menu on a suggested word offers; **Edit** is always on it. **Synonym sources** sets where the menu's **Synonyms** looks, in order: each source is asked only when the ones above it had no synonyms for the word or could not be reached. Drag to reorder, switch a source off to never ask it, or remove it and add it back later with **Add a provider**. **Adjust rank changes** decides which rank controls the word card shows: the learned weight (the personal dictionary's own count), a separate rank adjustment that can move any word up or down, or both. All three settings are covered on [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary#from-the-suggestion-strip).
 
 **Delete edits imported lists** governs what happens when you delete one of your own imported words from the strip. On, the word is removed from that list's file for good. Off, the list stays untouched and the word is blacklisted instead, the same as a word from a downloaded list, which can't be edited.
 
