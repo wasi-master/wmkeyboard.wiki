@@ -66,7 +66,9 @@ The **Gboard** button asks where the theme is. **Open a file** reads a Gboard th
 
 ## Publishing a theme
 
-Publishing requires no extra packaging. A repository serves the exact `.wmtheme.json` file the Export button produces. Export the theme. Drop the file into your repository's `themes/` folder. Reference it from the repository manifest. See [Addon repository format](/wasi-master/wmkeyboard/wiki/Addon-repository-format) for the manifest shape and a worked theme entry.
+The quickest way to share a theme with everyone is the globe icon on its card, which sends it to the community addon repository through a GitHub issue. See [Sharing with everyone](/wasi-master/wmkeyboard/wiki/Sharing-with-everyone).
+
+To run a repository of your own instead, publishing requires no extra packaging. A repository serves the exact `.wmtheme.json` file the Export button produces. Export the theme. Drop the file into your repository's `themes/` folder. Reference it from the repository manifest. See [Addon repository format](/wasi-master/wmkeyboard/wiki/Addon-repository-format) for the manifest shape and a worked theme entry.
 
 ## Details and edge cases
 

@@ -174,6 +174,10 @@ what's already in the table above:
 - **`raw.githubusercontent.com/wasi-master/wmkeyboard-monkeytype-sounds`** is
   the second pre-added addon repository, a set of key-sound packs. Like the
   one above it is removable, and removing it is permanent.
+- **`raw.githubusercontent.com/wasi-master/wmkeyboard-community-addons`** is
+  the third, themes and layouts other people sent in. Removable the same way.
+  Sending one of your own opens a GitHub issue in your browser; the app itself
+  sends nothing. See [Sharing with everyone](/wasi-master/wmkeyboard/wiki/Sharing-with-everyone).
 - **`raw.githubusercontent.com/tesseract-ocr/tessdata_fast`** 
   is the Tesseract project's own language data, pinned to its 4.1.0 release.
   The [text scanner](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)#which-languages-it-reads) fetches one
@@ -220,8 +224,8 @@ what's already in the table above:
   these are contacted on a fresh install. What travels is your backup file,
   and your sync file if you turn on sync between devices, and nothing else.
   See [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore).
-- **Whatever addon repository you add.** Two are pre-added the first time you
-  open the Addons screen, the two named above, but adding a reference doesn't
+- **Whatever addon repository you add.** Three are pre-added the first time you
+  open the Addons screen, the three named above, but adding a reference doesn't
   fetch anything by itself. See [Installing addons](/wasi-master/wmkeyboard/wiki/Installing-addons) for
   when a repo actually gets contacted.
 - **Ollama and LM Studio** are whatever address you point them at, with no
