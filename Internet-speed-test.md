@@ -25,7 +25,7 @@ Under the chips sit the ways to send it.
 
 - **Send** puts the card into the field, the same way a GIF or a sticker goes. An app that takes no pictures gets the card on its share screen instead, or on the clipboard.
 - **Save** writes it to `Pictures/WM Keyboard`.
-- **Share** hands it to another app's share screen.
+- **Share** opens the [share sheet](/wasi-master/wmkeyboard/wiki/Share-sheet) with the card.
 - **As text** types one line instead of a picture, `↓ 94 Mbps · ↑ 31 Mbps · 18 ms ping (Cloudflare Dhaka)`, with your own numbers.
 - **Run again** starts over.
 

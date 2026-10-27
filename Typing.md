@@ -98,6 +98,7 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 | Punctuation suggestions | Toggle | Off | Suggestions on |
 | Punctuation marks | Text field | `.,?!'` | Punctuation suggestions on |
 | Number of suggestions | Slider, 2–6 | 3 | always |
+| More slots for short words | Toggle | Off | always |
 | Swipe down for more suggestions | Toggle | Off | always |
 | Emoji in the grid | Toggle | On | Swipe down for more suggestions or a scrolling strip on |
 | Fancy text in the grid | Toggle | Off | same |
@@ -127,7 +128,7 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 | Only offer new words | Toggle | Off | always |
 | Word as typed first | Toggle | Off | always |
 | Recent words | Toggle | Off | always |
-| Numbers from the letter keys | Toggle | Off | always |
+| Numbers from the letter keys | Toggle | Off | Number row off |
 | Autopilot | Nav row | n/a | always (opens the Autopilot screen below) |
 | Words on the keys | Nav row | n/a | always (opens the Words on the keys screen below) |
 | Personal dictionary | Nav row | n/a | always (opens the [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary) screen) |
@@ -140,7 +141,7 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 
 
 
-**Suggestions** is the master switch for the whole strip: word completions, typo corrections offered as candidates, and next-word prediction. **Punctuation marks** sets which marks the punctuation chips offer, one per character, in the order you want them. Leave it blank and it falls back to the shipped `.,?!'`. **Number of suggestions** splits the strip evenly, so raising it on a narrow screen buys candidates at the cost of reading each one. **Swipe down for more suggestions** opens a grid of up to 24 words over the keys; **Swipe up for more suggestions** opens up to 12 just above the strip, where you keep your finger down, slide onto a word and lift to use it. **More suggestions in a grid** lines either set up in one column per suggestion slot. See [Suggestions](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction). **Scroll the suggestions** lifts that trade: each word keeps its natural size and the strip scrolls sideways when they overrun it, so five or six candidates read fine on a narrow phone. Short words still fill the strip exactly as before. Turn on **More suggestions arrow** as well and an arrow at the end of the strip opens the rest of the ranked words in a grid over the keys; a swipe down opens the same grid either way. **Shorten long words** picks where a word that still overruns its slot is cut: in the middle, so both its start and its ending stay readable (`Punct…tion`), or at the end (`Punctuat…`). The color the strip paints a correction in lives with the rest of its looks, under [Look & feel / Toolbar](/wasi-master/wmkeyboard/wiki/Appearance).
+**Suggestions** is the master switch for the whole strip: word completions, typo corrections offered as candidates, and next-word prediction. **Punctuation marks** sets which marks the punctuation chips offer, one per character, in the order you want them. Leave it blank and it falls back to the shipped `.,?!'`. **Number of suggestions** splits the strip evenly, so raising it on a narrow screen buys candidates at the cost of reading each one. **More slots for short words** adds up to three slots past that number while the words are short enough to fit them at full size. **Swipe down for more suggestions** opens a grid of up to 24 words over the keys; **Swipe up for more suggestions** opens up to 12 just above the strip, where you keep your finger down, slide onto a word and lift to use it. **More suggestions in a grid** lines either set up in one column per suggestion slot. See [Suggestions](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction). **Scroll the suggestions** lifts that trade: each word keeps its natural size and the strip scrolls sideways when they overrun it, so five or six candidates read fine on a narrow phone. Short words still fill the strip exactly as before. Turn on **More suggestions arrow** as well and an arrow at the end of the strip opens the rest of the ranked words in a grid over the keys; a swipe down opens the same grid either way. **Shorten long words** picks where a word that still overruns its slot is cut: in the middle, so both its start and its ending stay readable (`Punct…tion`), or at the end (`Punctuat…`). The color the strip paints a correction in lives with the rest of its looks, under [Look & feel / Toolbar](/wasi-master/wmkeyboard/wiki/Appearance).
 
 **Remember a new word after** is how many times you have to type a word nothing recognises before it's saved to your personal dictionary at all. It only counts a use once you've moved on and left the word alone, so a typo you go back and fix never counts. Set it to 1 to save every new word straight away, which is what versions before this did. Words already in a dictionary skip this entirely and are counted the moment you type them.
 
@@ -420,8 +421,8 @@ Two groups of its own, Flicks and Other swipes, followed by the three groups of 
 | Flick popup | Toggle | On | always |
 | Tap a swipe-only key to see its swipes | Toggle | Off | always |
 | Flick distance | Slider, 8–48 dp | 22 dp | always |
-| Flick reach | Slider, 80–200% of the key's diagonal | 141% | always (read only while glide typing is on) |
-| A flick onto a letter glides a word | Toggle | Off | always (read only while glide typing is on) |
+| Flick reach | Slider, 80–200% of the key's diagonal | 141% | Glide typing on |
+| A flick onto a letter glides a word | Toggle | Off | Glide typing on |
 | Swipe to add 's | Choice: Off / Comma / Full stop / Apostrophe key | Off | always |
 | Swipe in from the edge to go back | Toggle | Off | always |
 | Multi-finger swipes | Toggle | On | always |

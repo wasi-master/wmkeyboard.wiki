@@ -101,6 +101,7 @@
   * [Privacy](/wasi-master/wmkeyboard/wiki/Privacy)
   * [Reference - Selection actions](/wasi-master/wmkeyboard/wiki/Reference-‐-Selection-actions)
   * [Servers](/wasi-master/wmkeyboard/wiki/Servers)
+  * [Share sheet](/wasi-master/wmkeyboard/wiki/Share-sheet)
   * [Reference - Backup & restore](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore)
   * [About & diagnostics](/wasi-master/wmkeyboard/wiki/About-&-diagnostics)
   * [Statistics](/wasi-master/wmkeyboard/wiki/Statistics)

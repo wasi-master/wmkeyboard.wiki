@@ -47,12 +47,13 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
   - Notifications: what the keyboard may post, toggled by kind: downloads, app updates, backup problems, and a persistent Keyboard controls entry for bringing it back
   - [Selection actions](/wasi-master/wmkeyboard/wiki/Reference-‐-Selection-actions): the bar of actions the keyboard offers for the text you select, with its Actions list, AI buttons and Time zones screens
   - [Floating button](/wasi-master/wmkeyboard/wiki/Floating-button): the button over other apps whose tap, double tap and press and hold open the keyboard, voice typing, the AI or any tool, with its quick menu
+  - [Share sheet](/wasi-master/wmkeyboard/wiki/Share-sheet): whether shares open the keyboard's own sheet or Android's, and its recent and pinned apps
 
 **About**
 - [About & diagnostics](/wasi-master/wmkeyboard/wiki/About-&-diagnostics): version, licence, open-source notices, updates, storage, diagnostics
   - [Statistics](/wasi-master/wmkeyboard/wiki/Statistics): how much you type, and the switch that stops the counting
 
-That's 32 screens in total: the 18 Home rows, plus fourteen sub-screens (Dictionaries, Themes, Fonts, Icons, Key layouts, Phone number formats, Permissions, Keyboard modes, Addons, Data saver, Servers, Notifications, Selection actions, Statistics). Every one of them has its own page in this section except Notifications, which is covered above instead. Several Home rows are hubs with pages of their own underneath, documented on the hub's page rather than on pages of their own: Typing has nine (Automatic corrections, Capitals, punctuation and spacing, Suggestions, Autopilot, Words on the keys, Smart chips, One-time codes, Gestures, Physical keyboard), Gestures three more (Glide typing, Spacebar, Flicks and swipes), Key press three, Appearance two, Layout & size two, and Clipboard three (Clipboard history, Paste chip and codes, Rules and privacy). Several Home rows are hubs with pages of their own underneath, documented on the hub's page rather than on pages of their own: Typing has nine (Automatic corrections, Capitals, punctuation and spacing, Suggestions, Autopilot, Words on the keys, Smart chips, One-time codes, Gestures, Physical keyboard), Gestures three more (Glide typing, Spacebar, Flicks and swipes), Key press three, Appearance two, Layout & size two, and Clipboard three (Clipboard history, Paste chip and codes, Rules and privacy).
+That's 33 screens in total: the 18 Home rows, plus fifteen sub-screens (Dictionaries, Themes, Fonts, Icons, Key layouts, Phone number formats, Permissions, Keyboard modes, Addons, Data saver, Servers, Notifications, Selection actions, Share sheet, Statistics). Every one of them has its own page in this section except Notifications, which is covered above instead. Several Home rows are hubs with pages of their own underneath, documented on the hub's page rather than on pages of their own: Typing has nine (Automatic corrections, Capitals, punctuation and spacing, Suggestions, Autopilot, Words on the keys, Smart chips, One-time codes, Gestures, Physical keyboard), Gestures three more (Glide typing, Spacebar, Flicks and swipes), Key press three, Appearance two, Layout & size two, and Clipboard three (Clipboard history, Paste chip and codes, Rules and privacy). Several Home rows are hubs with pages of their own underneath, documented on the hub's page rather than on pages of their own: Typing has nine (Automatic corrections, Capitals, punctuation and spacing, Suggestions, Autopilot, Words on the keys, Smart chips, One-time codes, Gestures, Physical keyboard), Gestures three more (Glide typing, Spacebar, Flicks and swipes), Key press three, Appearance two, Layout & size two, and Clipboard three (Clipboard history, Paste chip and codes, Rules and privacy).
 
 ## Searching instead of browsing
 
@@ -72,6 +73,12 @@ A search can also succeed on a name another keyboard uses for the same feature. 
 The list moves while you type, and the movement is the answer telling you what it did. The first letter puts a list on screen: the rows rise into place one after another from the top, so you can see how far down the list goes before you have read a word of it. Every letter after that edits the list you are already looking at. Rows that no longer match fade out, the rows that survive slide to their new places rather than blinking there, and the rows the new letter brought in fade in once the sliding has finished. A row that was fourth and is now first is visibly the same row that travelled, which is what lets you keep your eye on one result while you narrow the query around it. Deleting a letter runs the same thing backwards. Clearing the field, or typing a query nothing matches, cross-fades the whole page instead, because that is a different answer rather than the same answer rearranged.
 
 None of that runs when [Reduce motion](/wasi-master/wmkeyboard/wiki/Reference-‐-Accessibility) is on. The rows appear in their new order.
+
+## Seeing what an update added
+
+After an update, the settings that version added are marked where they live. Each new row has a gold border, and a bar at the bottom of every settings screen says how many there are: "7 new settings in this version". The arrows open the previous or next one, scrolled into view and flashed the way a search result is, and the bar then names the one you're on. Tapping the words opens it again. The close button takes the borders and the bar away until the next update.
+
+The keyboard tells a new setting from an old one by comparing the rows it has with the rows the version before it had, so nothing is marked on a first install, or on the first update to a version that does this. A setting above your [depth](#choosing-how-many-settings-you-see) is still counted, and the arrows still open it.
 
 ## Choosing how many settings you see
 
@@ -117,7 +124,7 @@ A slider whose ends are a word rather than a number (**Off**, **Automatic**, **N
 
 ## Asking why a setting is greyed out
 
-A greyed-out switch, slider or button is waiting on another setting, or on something the phone doesn't have. Touch and hold it and a small menu says why, such as "Turn on Show the 🌐 key first" or "Set by your theme". When another setting can unblock it, **Open the setting** under the reason takes you to that setting, scrolled into view and flashed. If that setting is on the same screen, the screen scrolls to it instead of opening again.
+A setting that only works while another one is on is hidden while that one is off, and comes back when you turn it on. A greyed-out switch, slider or button is waiting on something else: your theme, the phone, or a setting that forces its value. Touch and hold it and a small menu says why, such as "Set by your theme". When another setting can unblock it, **Open the setting** under the reason takes you to that setting, scrolled into view and flashed. If that setting is on the same screen, the screen scrolls to it instead of opening again.
 
 - A row that the active theme controls opens that theme's editor, at **Layout for this theme**.
 - A tool on the Tools list that can't run yet, such as web search with no search service set up, opens the tool's own page, where the fix is.
