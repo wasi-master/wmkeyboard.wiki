@@ -124,6 +124,7 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 | Suggest app names | Toggle | Off | always |
 | Inline emoji search | Toggle | On | always |
 | Password manager suggestions | Toggle | On | Android 11+ only |
+| Password manager button | Toggle | On | Android 9+ only. Opens the system autofill service's app from a password field with no saved login on the strip |
 | Smart replies | Toggle | On | Android 11+ only |
 | Only offer new words | Toggle | Off | always |
 | Word as typed first | Toggle | Off | always |
