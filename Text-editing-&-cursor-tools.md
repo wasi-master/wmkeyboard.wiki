@@ -15,7 +15,7 @@ Select answers the same three gestures the tool does. One tap toggles, two quick
 
 Once something is selected, the keyboard can offer what to do with it: [Selection actions](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions) puts the edits, a find and replace, the case options, Call, Open, QR and a good deal more above the keys, depending on what you selected. That bar is off by default and lives under Advanced.
 
-Holding ◀, ▶, ▲, ▼, or Backspace auto-repeats after the keyboard's own key repeat delay, then keeps repeating at an interval you can tune (see [Options](#options) below). That start delay defaults to 300 ms and is adjustable from 150 to 800 ms under Key press.
+Holding ◀, ▶, ▲, ▼, or Backspace auto-repeats after the keyboard's own key repeat delay, then keeps repeating at an interval you can tune (see [Options](#options) below). That start delay defaults to 300 ms and is adjustable from 150 to 3000 ms under Key press.
 
 ## Copying, pasting, and cutting
 
