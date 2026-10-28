@@ -21,8 +21,10 @@ long-pressing the icon does nothing extra.
 Three tools that work outside the keyboard can also go on the home screen as
 icons of their own: **Add to home screen** on the Clock, Notes and To-do list
 pages pins a shortcut to `wmkeyboard://settings/clock`, `…/notes` or `…/todo`.
-The launcher asks first. A tool that works inside the keyboard, like the text
-scanner, needs a text field under it and so has no such icon.
+The launcher asks first. Every other tool with a panel, such as the level, the
+compass or the calculator, has the same row on its page, and its icon opens a
+blank text box with the keyboard up and that tool already open on it. See
+[Tools on the home screen](/wasi-master/wmkeyboard/wiki/The-toolbar#tools-on-the-home-screen).
 
 
 
