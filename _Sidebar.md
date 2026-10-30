@@ -171,6 +171,7 @@
   * [Internet speed test](/wasi-master/wmkeyboard/wiki/Internet-speed-test)
   * [Trackpad](/wasi-master/wmkeyboard/wiki/Trackpad)
   * [Calendar](/wasi-master/wmkeyboard/wiki/Calendar)
+  * [File manager](/wasi-master/wmkeyboard/wiki/File-manager)
   * [Smart home](/wasi-master/wmkeyboard/wiki/Smart-home)
   * [KDE Connect](/wasi-master/wmkeyboard/wiki/KDE-Connect)
   * [Send files](/wasi-master/wmkeyboard/wiki/Send-files)
