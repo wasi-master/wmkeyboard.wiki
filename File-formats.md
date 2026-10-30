@@ -3,6 +3,8 @@ WM Keyboard writes several file formats: themes, layouts, snippet packs, sticker
 
 
 
+**About / Import** gathers every import on one page: downloaded files directly, and a link to the screen that takes each of the rest.
+
 ## Every format at a glance
 
 | Extension | Holds | Exported from |
