@@ -69,6 +69,11 @@ The list is an allow list, not a guarantee: an action that is on is drawn only w
 | Digits | Convert | On | Digits in another script |
 | Zawgyi ⇄ Unicode | Convert | On | Burmese text |
 | Fix spacing | Convert | On | Korean text, [once its downloads are on the phone](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean#fix-spacing) |
+| Add niqqud | Convert | On | Hebrew text, [once its downloads are on the phone](/wasi-master/wmkeyboard/wiki/Downloads-&-mobile-data#hebrew-niqqud) |
+| Add tashkeel | Convert | On | Arabic text, [once its downloads are on the phone](/wasi-master/wmkeyboard/wiki/Downloads-&-mobile-data#arabic-tashkeel) |
+| Switch script | Convert | On | Text in either alphabet while you type Serbian or Uzbek. Rewrites Cyrillic as Latin or Latin as Cyrillic, going by which most of it is in. Foreign words and web addresses stay as they are |
+| Restore ё | Convert | On | Cyrillic text while you type Russian. Only words that can't be read with е change, so все stays все |
+| Fix half-spaces | Convert | On | Persian text. Adds half-spaces to forms such as می‌روم and کتاب‌ها, replaces Arabic ي and ك, and tidies spaces around punctuation |
 | Colour | Convert | On | A colour code |
 | JSON | Convert | Off | A JSON object or array |
 | Base64 | Convert | Off | Base64 text |

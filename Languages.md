@@ -110,6 +110,8 @@ Whether the emoji keywords and word pairs download by themselves depends on **Do
 
 Four languages, `zh`, `ja`, `yue` and `ko`, get an extra group named after themselves (for example "Chinese options"), holding a downloadable conversion dictionary plus extra input-scheme settings. Korean's holds the Hanja dictionary, **Offer Hanja**, and the two downloads behind Fix spacing. It's the only part of a language's screen that isn't identical in shape across every language, so it's covered separately here and in full on [Chinese, Japanese & Korean](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean).
 
+Braille and Hebrew get the same kind of group for their downloads. Braille (6-key chord) holds the contracted braille tables and **Contractions**, which picks the table [your cells are read with](/wasi-master/wmkeyboard/wiki/Music,-braille-&-Morse#contracted). Hebrew holds the [niqqud model and ONNX Runtime](/wasi-master/wmkeyboard/wiki/Downloads-&-mobile-data#hebrew-niqqud), Arabic the [tashkeel model and ONNX Runtime](/wasi-master/wmkeyboard/wiki/Downloads-&-mobile-data#arabic-tashkeel), and Turkish the [spelling rules and their library](/wasi-master/wmkeyboard/wiki/Downloads-&-mobile-data#turkish-spelling).
+
 
 
 - One download/delete row per conversion-dictionary pack for that language: Chinese gets Pinyin, Stroke, and Cangjie tables plus the Traditional characters phrase table; Japanese gets a kana→kanji table; Cantonese gets a Jyutping table plus the same Traditional characters phrase table (one download serves both languages). All six packs are hosted and available to download today.
