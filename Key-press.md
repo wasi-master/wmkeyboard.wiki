@@ -45,6 +45,7 @@ Two of the per-event rows are odd ones out. **Click on key repeat** has nothing 
 | Setting | Control | Options / range | Default |
 |---|---|---|---|
 | Key sound | Toggle | On / Off | Off |
+| Where sounds play *(while Key sound is on)* | Choice | Anywhere / Only through headphones / Only on the phone's speaker | Anywhere |
 | Sound style | Choice (chips) | Click / Standard / Pop / Thock / Chime / Custom / Sound pack | Click |
 | Installed sound library *(Custom only)* | List + import | up to 30 installed sounds | Nothing installed |
 | Installed sound packs *(Sound pack only)* | List + import | up to 20 installed packs | Nothing installed |
@@ -180,7 +181,7 @@ The repeat interval is two sliders, because delete and space are held for opposi
 
 **Holding delete clears words** changes what the repeat takes: one whole word per tick instead of one letter, on ⌫ and ⌦ alike, each clearing the way its own key points. A single press is untouched and still deletes one character. Word clearing runs on **Word delete interval** rather than the letter one, and ships slower on purpose: at 50 ms a word a held key empties a paragraph before you can lift your finger. The words come off the way a delete swipe takes them, so the whitespace beside the cursor goes with the word beyond it. Both settings are off and hidden respectively out of the box; the swipe gestures are separate, under [Delete keys](#delete-keys) above. Once a held delete key has started to repeat, it stays a hold: a thumb that rolls sideways on the key no longer turns it into a swipe, which used to stop the delete with your finger still down.
 
-**Words stop at punctuation**, **Words stop at capitals** and **Words stop at numbers** say what one word is, for the held delete key and for a backspace swipe set to words. With punctuation on, as it ships, `wmkeyboard.pages.dev` goes as `dev`, `.`, `pages` and so on, and an underscore counts as punctuation too; off, all of it goes in one step, up to the last space. With capitals on, `GrapheneOS` goes as `OS` and then `Graphene`. With numbers on, `word1` goes as `1` and then `word`. The word cursor tools have their own settings for this, under [Where a word ends](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#where-a-word-ends).
+**Words stop at punctuation**, **Words stop at capitals** and **Words stop at numbers** say what one word is, for the held delete key and for a backspace swipe set to words. With punctuation on, as it ships, `wmkeyboard.pages.dev` goes as `dev`, `.`, `pages` and so on, and an underscore counts as punctuation too, while an apostrophe inside a word does not, so `don't` goes whole; off, all of it goes in one step, up to the last space. With capitals on, `GrapheneOS` goes as `OS` and then `Graphene`. With numbers on, `word1` goes as `1` and then `word`. The word cursor tools have their own settings for this, under [Where a word ends](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#where-a-word-ends).
 
 **Repeating key interval** is the third of those speeds, and it belongs to the keys you set to repeat yourself, and a row of arrow keys is the usual one. It ships at delete's 50 ms, because an arrow key and a backspace are held for the same reason: keep going until the cursor is where you want it. Delete and space keep their own numbers, so changing this one leaves them alone.
 

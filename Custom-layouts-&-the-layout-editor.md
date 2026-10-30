@@ -128,6 +128,12 @@ While a layout with a theme is on screen, the keyboard draws in it. It replaces 
 
 In the picker, **Inherit** sits alone at the top. **Default (system)** is not another way to inherit: it is the built-in Material You theme, and it's listed first under **Built-in themes**. Picking it pins that grid to Material You whatever theme you set elsewhere. While any layout you type with, one of its pages, one of its panel tabs or a shared panel layout names a theme other than the one you picked, the [Themes screen](/wasi-master/wmkeyboard/wiki/Theming-overview) and the [theme editor](/wasi-master/wmkeyboard/wiki/Theme-editor) list each one in a notice at the top, and its **Clear** button puts them all back to inherit.
 
+### Different keys sideways
+
+**Show this key**, on a key's own page, keeps it to one way up: **Always**, **Upright** or **Sideways**. A key for one way up takes no room the other way and the rest of its row closes up, so a duplicate `g` and `v` for two thumbs can sit in the middle of a row only when the phone is turned sideways. The editor always draws every key so you can reach it. A row left with no keys goes altogether.
+
+**Layout when sideways** is a choice for the whole layout: while the screen is sideways the keyboard draws that layout's keys instead. It offers layouts of the same language that type the same way, since only the grid changes; the language, the suggestions and what the keys compose stay this layout's. Both choices work on a copy of a built-in layout too. Copy it first from the layout's ⋮ menu.
+
 ### Tablet keys
 
 **Add tablet keys automatically** is a switch for the whole layout, not one layer. On a tablet the keyboard widens every ordinary alphabetic grid by a column each side and fills the space with Tab, backslash, caps lock, a second shift and the rest, described in full under [size & position](/wasi-master/wmkeyboard/wiki/Size,-position-&-one‐handed-use#on-a-tablet). It's on for every layout, including yours.
@@ -190,7 +196,7 @@ With a physical keyboard, this editor and the plugin editor take the keys that V
 | `Ctrl+Z`, `Ctrl+Y`, `Ctrl+Shift+Z` | Undo, redo. |
 | `Shift+Alt+F` | Format. |
 | `Alt+Z` | Wrap long lines, or stop wrapping them. |
-| `Ctrl+=`, `Ctrl+-`, `Ctrl+0` | Larger text, smaller text, the usual size. |
+| `Ctrl+=`, `Ctrl+-`, `Ctrl+0` | Larger text, smaller text, the usual size. The size and the wrapping stay as you left them, in every code editor in the app. |
 | `F8`, `Shift+F8` | The next or the previous problem. |
 | `Ctrl+Shift+M` | Show or hide **Problems**. |
 | `F1`, `Ctrl+Shift+P` | Open the menu. |
