@@ -5,7 +5,7 @@ Chinese and Japanese aren't typed directly: you type a *reading* (pinyin, bopomo
 
 ## Two different input flows
 
-**Conversion input methods** (Pinyin, T9 Pinyin, Zhuyin, Cangjie, Cangjie Quick, Stroke for Chinese; Jyutping for Cantonese; Romaji, Flick, and Kana JIS for Japanese) hold what you type in a composing buffer and replace the entire suggestion strip with ranked character/word candidates. Nothing commits until you pick a candidate, press space, or otherwise flush the buffer.
+**Conversion input methods** (Pinyin, ClearFlow Pinyin, T9 Pinyin, Zhuyin, Cangjie, Cangjie Quick, Stroke for Chinese; Jyutping, Yale and Cantonese Pinyin for Cantonese; Romaji, Godan, Flick, Kana JIS and 50 keys for Japanese) hold what you type in a composing buffer and replace the entire suggestion strip with ranked character/word candidates. Nothing commits until you pick a candidate, press space, or otherwise flush the buffer.
 
 **Korean** types the other way. `HangulComposer` composes jamo directly into syllable blocks (ㄱ + ㅏ + ㄴ → 간) with no reading step and no candidate list. There's nothing to convert unless you want Hanja, which [the Korean options](#hanja) can add to the strip. Five keymaps ship: the standard two-set (두벌식) grid, where one key is ㄱ whether it starts or ends a syllable and the composer decides by position, the two three-set (세벌식) grids, 390 and Final, whose keys say for themselves whether they are an initial or a final, and the two 12-key pads, 천지인 (Cheonjiin) and 나랏글 (Naratgeul). On a three-set grid a tense initial is typed by pressing the plain one twice (ᄀ ᄀ → ㄲ), and a vowel after a final never pulls that final into the next syllable. Syllables build the same way in the keyboard's own text boxes, such as the emoji, GIF and clipboard searches, Find and replace, and the AI prompt: backspace there takes back the last jamo rather than the whole block. The same goes for the other keyboards that build letters from keys, Vietnamese Telex and VNI and Khipro. Korean typing gets the ordinary word-suggestion and autocorrect strip instead, backed by a real downloadable dictionary (see [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries)). If you've used a Chinese or Japanese IME before, don't expect Korean to work the same way. It's a direct phonetic keyboard.
 
@@ -23,36 +23,64 @@ Selecting Korean text can offer **Fix spacing**, which corrects the spaces betwe
 
 **나랏글 (Naratgeul)** is the other phone keypad, laid out the way Samsung's is. It has keys for six consonants, ㄱ ㄴ ㄹ ㅁ ㅅ ㅇ, and for the vowels ㅏㅓ, ㅗㅜ, ㅣ and ㅡ. Tap ㅏㅓ once for ㅏ and again for ㅓ, and ㅗㅜ the same way. Every other letter is built from these with two keys that change the last letter you typed. 획추가 adds a stroke and goes round: ㄱ ㅋ, ㄴ ㄷ ㅌ, ㅁ ㅂ ㅍ, ㅅ ㅈ ㅊ, ㅇ ㅎ, and ㅏ ㅑ, ㅓ ㅕ, ㅗ ㅛ, ㅜ ㅠ. 쌍자음 doubles a consonant and undoubles it: ㄱ ㄲ, ㄷ ㄸ, ㅂ ㅃ, ㅅ ㅆ, ㅈ ㅉ. On a vowel it gives the y-form, the same as 획추가: ㅏ ㅑ, ㅓ ㅕ, ㅗ ㅛ, ㅜ ㅠ, and ㅐ ㅒ, ㅔ ㅖ. Both work on a syllable you are still building, so 가 becomes 갸, 롬 becomes 롭 and then 롶, and 각 becomes 갂. A letter that can't stay in the syllable moves out of it: 밥 doubled is 바ㅃ, and 낛 with a stroke is 낙ㅈ. ㅐ, ㅒ, ㅔ and ㅖ have no key: type the vowel and then ㅣ (ㅏ ㅣ is ㅐ), and 획추가 or 쌍자음 on ㅐ gives ㅒ. Once a word is finished with Space or a mark, the two keys do nothing to it. Both keys are also in the [layout editor's](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) action picker, for a pad of your own.
 
+**10 키 (10 key)** is the same pad in Gboard's arrangement: ▶ ends a consonant's cycle without waiting and without a space, so ㄱ, ▶, ㄱ is two ㄱ, and . and , sit either side of ㅇㅁ in place of the .,?! cycle.
+
+**천지인 플러스 (Cheonjiin Plus)** builds vowels from the same three strokes as 천지인, and gives every consonant a key of its own, so most letters take one tap. Tap ㅋ ㅌ ㅍ ㅎ ㅊ again for the tense letter beside them: ㄲ, ㄸ, ㅃ, ㅆ, ㅉ.
+
+**베가 (Vega)** is a phone keypad where every key holds a cycle of letters, vowels included. Tap ㄱㅋ for ㄱ, ㅋ, ㄲ and ㅏㅑ for ㅏ, ㅑ. ㅣㅡ runs ㅣ, ㅡ, ㅢ. As on 천지인, a pause or a Space ends a cycle, so ㄱ, Space, ㄱ is two of them, and ㅐ is ㅏ then ㅣ.
+
+**모아키 (Moakey)** types a whole syllable in one stroke. Drag a consonant key towards a vowel: right for ㅏ, left for ㅓ, up for ㅗ, down for ㅜ, either upper corner for ㅣ, either lower corner for ㅡ. Bend the drag without lifting for the rest. Right and back is ㅐ, forward again ㅑ, back again ㅒ, and left works the same way for ㅔ, ㅕ, ㅖ. Up and back is ㅚ, forward again ㅛ, and up then right is ㅘ. Down and back is ㅟ, forward again ㅠ, and down then left is ㅝ. A lower corner then up is ㅢ. Tap a consonant to end the syllable before it, and one backspace takes back one stroke. **모아키 양손 (Moakey two-hand)** adds ㅣ, ㅡ and ㆍ keys: ㅣ joins the vowel before it (ㅏ ㅣ is ㅐ) and ㆍ gives its y-form (ㅏ ㆍ is ㅑ, and ㆍ again is ㅏ).
+
+나랏글 and 베가 also come centred, with the letters in the middle columns and punctuation down the left.
+
 ## Chinese input schemes
 
-Chinese carries six layouts. Adding it from the language catalogue turns on Pinyin alone, and the other five are a tap away on Chinese's own screen:
+Chinese carries ten typing layouts. Adding it from the language catalogue turns on Pinyin alone, and the other nine are a tap away on Chinese's own screen:
 
 
 
 | Layout | Reading unit | Buffer commits |
 |---|---|---|
 | Pinyin | Romanized syllables (`ni`, `hao`) | Prefix: a multi-syllable buffer offers the whole phrase plus its leading syllables |
+| ClearFlow Pinyin | The same syllables on the [ClearFlow](/wasi-master/wmkeyboard/wiki/Languages-overview) grid | Prefix |
 | T9 Pinyin | Same syllables on a 9-key/T9 grid (`ABC`/`DEF`/`GHI`…) | Prefix |
 | Zhuyin (Bopomofo) | ㄅㄆㄇㄈ… symbols, with four dedicated tone-mark keys (ˇˋˊ˙) | Prefix |
+| 12-key Zhuyin | The same symbols on ten keys of three or four each. The tone key only ends a syllable, since the dictionary has no tones | Prefix |
 | Cangjie (倉頡) | Up to five radical keys, a–y, each printed as its radical glyph | Whole buffer: one code run is one character |
 | Cangjie Quick (速成) | Just the first and last radical of a character | Whole buffer |
+| Wubi 86 (五笔) | Up to four root components, on the letters a–y. Each key's corner shows its stroke zone and root, and z stands in for one you aren't sure of | Four keys at most: one code run is one character or phrase |
 | Stroke (笔画) | Five stroke-class keys (一丨丿丶乙) plus a `＊` wildcard for an uncertain stroke | Whole buffer |
+| 12-key stroke | The same strokes on a phone keypad, with 通 as the wildcard | Whole buffer |
 
 Pinyin, T9 Pinyin, and Zhuyin are all prefix-commit: type `nihao` and the strip offers 你好 first, then leading-syllable candidates like 你 alone. Tapping one consumes only the part of the buffer it covers and re-converts the rest, so you don't have to clear the buffer between characters. Cangjie, Cangjie Quick, and Stroke are the opposite: shape and stroke codes map to exactly one character each, so a commit always consumes everything you've typed.
 
 Each letter on the Pinyin layout carries a digit or symbol on long-press, shown in its corner as on the English layout: the digits on the top row, then `@ # ¥ % & - + ( )` across the middle row and `* " ' : ; ! ?` across the bottom one. With the number row on, the top row's corners stay empty, since its digits are already above it. To give a key other alternates, open the layout in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) and change that key's **Press and hold** list.
 
-Zhuyin and T9 Pinyin don't need their own dictionary. They reuse the Pinyin pack and translate each segmented syllable to its pinyin spelling. Cangjie and Cangjie Quick share one radical-code table. Stroke and Jyutping (below) each have their own pack.
+Wubi's letters are grouped by the first stroke of the roots on them: 一 on g f d s a, 丨 on h j k l m, 丿 on t r e w q, 丶 on y u i o p and 乙 on n b v c x. A code spells a phrase as well as a character: `khlg` offers 中国 and `wyth` offers 信息. An exact code comes first, then whatever starts with it, commonest first. A fifth key starts the next code, so `wythkhlg` offers 信息, and picking it leaves `khlg` converting. The table is Wubi 86 only; a Wubi 98 code spells something else. Like Cangjie and Stroke, Wubi does not learn from your picks.
+
+Zhuyin, 12-key Zhuyin and T9 Pinyin don't need their own dictionary. They reuse the Pinyin pack and translate each segmented syllable to its pinyin spelling. Cangjie and Cangjie Quick share one radical-code table. Stroke and Jyutping (below) each have their own pack.
 
 **Picking syllables on T9 Pinyin.** Each key on the T9 pad stands for three or four letters, so the keys you press could spell several syllables, and the keyboard guesses which. The column down the left of the pad shows what the next syllable could be while you type. WXYZ GHI ABC MNO lists xiao, xian, zhao and zhan, then xia and zha, then xi, yi and zi: longest first, with the keyboard's own guess at the top. Tap one and that syllable is settled. The strip then offers only characters read that way, and the column moves on to the next syllable, so a phrase the strip keeps getting wrong (优点真遗恨 for 有点小遗憾) can be pinned down one syllable at a time. The text you are typing shows a `'` between syllables, so you can see how your keys were split. Delete takes back the last key you pressed, and once only settled syllables are left it unsettles the last one, back to its keys. While you aren't typing a reading, the column lists punctuation (，。？！、：； and more) to tap instead. The column is in the [layout editor's](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) action picker too, as "Pinyin syllable list", for a pad of your own.
 
-### Cantonese: Jyutping
+**ClearFlow Pinyin** is Pinyin with the letters where ClearFlow puts them: the commonest ones in the middle, and tall keys down both sides. It reads the same Pinyin dictionary and takes the same settings, so Jianpin, Fuzzy Pinyin, Double Pinyin and swiping all work on it. Shift's tall key is '词 here, as on the Pinyin layout, and the top corners type ！ and ？. One thing stays QWERTY: [a missed key](#a-missed-key) is repaired from the keys beside it on a QWERTY board, so a slip on this grid is less often caught.
 
-Cantonese is a separate language entry (not a Chinese sub-option) with one layout: standard QWERTY plus a permanent digit row, so the tone numbers 1 to 6 are one tap away. It's a prefix-commit conversion scheme like Pinyin, with its own 163k-entry Jyutping→Hanzi dictionary.
+### Cantonese: Jyutping, Yale and Cantonese Pinyin
+
+Cantonese is a separate language entry (not a Chinese sub-option) with three layouts, one for each way of spelling it. All three are standard QWERTY plus a permanent digit row, all three are prefix-commit conversion schemes like Pinyin, and all three read the same 163k-entry dictionary. Adding Cantonese turns on Jyutping alone, and the other two are a tap away on its screen.
+
+| Layout | 你好 | 粵語 | 水 | How it differs from Jyutping |
+|---|---|---|---|---|
+| Jyutping (粵拼) | `neihou` | `jyutjyu` | `seoi` | |
+| Yale (耶魯) | `neihou`, `neihhou` | `yutyu`, `yuhtyuh` | `seui` | `j` and `ch` for `z` and `c`, `y` for `j`, `eu` for `oe` and `eo`, and `a` for an open `aa` (媽 is `ma`) |
+| Cantonese Pinyin (教院拼音) | `neihou` | `jytjy` | `soey` | `dz` and `ts` for `z` and `c`, `y` for `yu`, `oey` for `eoi`, and `oe` for `eo` |
+
+Tones are optional on all three, and they narrow nothing yet. Jyutping and Yale write them as a digit from 1 to 6 after the syllable. Cantonese Pinyin also takes 7, 8 and 9 for the entering tones, so 粵語 can be `jyt9jy5`. Yale can mark a low tone with an `h` after the vowel instead, as in `sihk` and `neih`, and you can leave it out: `neihou` could be `nei` + `hou` or `neih` + `ou`, and the keyboard reads both and lets the words decide.
+
+Yale and Cantonese Pinyin are Jyutping's dictionary under another spelling, so they need no download of their own. What you pick on one of them moves up on the others, and your own Cantonese word lists work on all three. They always convert on the built-in engine, even with [RIME](#the-rime-engine) picked for Cantonese, because RIME's Cantonese schema spells Jyutping.
 
 ## Double Pinyin
 
-For Pinyin typists who want fewer keystrokes, Double Pinyin encodes every syllable as exactly two keys (one for the initial, one for the final), which the composer expands to full Pinyin before segmenting as usual. Five real schemes are available: Microsoft, Sogou (identical key table to Microsoft), Xiaohe (小鹤), Ziranma, and Pinyin++. Turning one on replaces the syllable-typing rules on the same Pinyin layout. It isn't a separate keyboard.
+For Pinyin typists who want fewer keystrokes, Double Pinyin encodes every syllable as exactly two keys (one for the initial, one for the final), which the composer expands to full Pinyin before segmenting as usual. Five real schemes are available: Microsoft, Sogou (identical key table to Microsoft), Xiaohe (小鹤), Ziranma, and Pinyin++. Turning one on replaces the syllable-typing rules on the Pinyin and ClearFlow Pinyin layouts. It isn't a separate keyboard, because the keys stay the same.
 
 ### Your own scheme
 
@@ -176,7 +204,7 @@ Jianpin is a matching rule, not a second dictionary. Its index is the ~410-sylla
 Two independent toggles relax reading matching for imprecise typing:
 
 - **Fuzzy Pinyin** treats commonly-confused sounds as equivalent, so a syllable typed loosely still finds its characters. It's eleven switches rather than one: six initial groups (zh↔z, ch↔c, sh↔s, n↔l, r↔l, f↔h) and five nasal-ending groups (an↔ang, en↔eng, in↔ing, ian↔iang, uan↔uang), each with a row of its own and all on once the master switch is on. That way you can take the regional nasal endings without paying for n↔l on every syllable that starts with either. Switch one off and a **Match every pair again** row appears to put them all back.
-- **Lazy pronunciation (懶音)**, Cantonese-only, matches the sound mergers common in Hong Kong speech: n↔l, an initial ng- that can drop entirely (我 *ngo5* → *o5*), gw→g and kw→k before a rounded final only (國 *gwok3* → *gok3*, but never 誇 *kwaa1* → *kaa1*), and the coda mergers toward the alveolar place (-ng/-n, -m/-n, -k/-t and -p/-t). It also takes z↔j and c↔ch, which aren't 懶音 at all but Yale-era romanization habit. Every merger works in both directions, because hypercorrection is as common as the merger itself.
+- **Lazy pronunciation (懶音)**, Cantonese-only, matches the sound mergers common in Hong Kong speech: n↔l, an initial ng- that can drop entirely (我 *ngo5* → *o5*), gw→g and kw→k before a rounded final only (國 *gwok3* → *gok3*, but never 誇 *kwaa1* → *kaa1*), and the coda mergers toward the alveolar place (-ng/-n, -m/-n, -k/-t and -p/-t). It also takes z↔j and c↔ch on the Jyutping layout, which aren't 懶音 at all but Yale-era romanization habit. The Yale and Cantonese Pinyin layouts leave those two out, since their own spelling already says which sound a key means. Every merger works in both directions, because hypercorrection is as common as the merger itself.
 
 Fuzzy Pinyin is off by default and lazy pronunciation is on, and they change ranking rather than what you can type. A precisely-typed reading still works exactly as before. Japanese has a matching of its own for the flick pad, covered under [Kana without marks](#kana-without-marks).
 
@@ -201,29 +229,31 @@ Both controls are on the Chinese and Cantonese options pages only, and they are 
 
 ## Handwriting layouts
 
-Chinese, Japanese and Korean each also ship a **Handwriting** layout, for the character you can't spell: a kanji whose reading you don't know, a name, a hanzi you only recognise by shape. Enable it like any other layout of the language, and the keys above the bottom row become a writing area. Write one or several characters, pause, and the best reading goes into your text while the others wait in the suggestion strip for a tap to swap them in. The bottom row keeps ?123, the globe, 、 and 。 (Chinese: ，), space, delete and enter, so you can switch back to your typing layout with one tap. Characters written one after another are never separated by a space. It is the same on-device recognition as the [Handwriting tool](/wasi-master/wmkeyboard/wiki/Handwriting), so the language needs its model downloaded once; the writing area offers the download itself. The F-Droid build reads Chinese and Japanese here with [zinnia](/wasi-master/wmkeyboard/wiki/Handwriting#zinnia-for-chinese-and-japanese), and has no Korean handwriting.
+Chinese, Japanese and Korean each also ship a **Handwriting** layout, as do [296 other languages](/wasi-master/wmkeyboard/wiki/Handwriting#handwriting-as-a-layout), for the character you can't spell: a kanji whose reading you don't know, a name, a hanzi you only recognise by shape. Enable it like any other layout of the language, and the keys above the bottom row become a writing area. Write one or several characters, pause, and the best reading goes into your text while the others wait in the suggestion strip for a tap to swap them in. The bottom row keeps ?123, the globe, 、 and 。 (Chinese: ，), space, delete and enter, so you can switch back to your typing layout with one tap. Characters written one after another are never separated by a space. It is the same on-device recognition as the [Handwriting tool](/wasi-master/wmkeyboard/wiki/Handwriting), so the language needs its model downloaded once; the writing area offers the download itself. The F-Droid build reads Chinese and Japanese here with [zinnia](/wasi-master/wmkeyboard/wiki/Handwriting#zinnia-for-chinese-and-japanese), and has no Korean handwriting.
 
 ## Japanese input
 
-Japanese ships three typing layouts, all feeding the same composer, plus the handwriting one above:
+Japanese ships five typing layouts, all feeding the same composer, plus the handwriting one above:
 
 - **Romaji**: type romanized Japanese on a standard QWERTY layout. Keystrokes transduce to hiragana as you type, handling doubled consonants as っ, disambiguating ん, and recognizing yōon combinations like きゃ. The long-vowel mark ー has its own key at the end of the middle row, as on other Japanese keyboards, and a hyphen typed inside a word reads as ー too, so `ka-do` converts to カード. Between words a hyphen stays a hyphen. Each letter carries a digit or symbol on long-press, shown in its corner as on the English layout, with ¥ on `d` and % on `f` as Japanese keyboards place them.
 - **Flick**: a 12-key pad with kana glyphs directly on the keys. Flick a key in a direction to reach its row-mates (あ flicks left/up/right/down to い/う/え/お).
 - **Kana JIS**: each key emits a kana glyph directly, matching the physical JIS Japanese keyboard layout.
+- **Godan** (五段): romaji on five rows, with the vowels a i u e o down the left and the consonants beside them, the way Gboard draws it. Letters without a key of their own are flicks: k right for `g` and up for `q`, s for `z` and `j`, t for `d` and `c`, h for `b`, `f` and `p`, m up for `l`, y up for `x`, w up for `v`. Flick most keys down for a digit, n up for ん and r for 。？！、. Small kana are the usual `x` spellings, or tap 小゛゜, which turns `ka` into が and `tsu` into っ.
+- **50 keys**: a key for every kana in gojūon order, with あ at the top right and the rows running leftward as a kana chart does. Hold a key for its marked and small forms: か for が, は for ば and ぱ, つ for っ and づ. 小゛゜ does the same to the kana you just typed.
 
 
 
 The Flick pad is an ordinary layout, so you can change it in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor). Each key's sheet has a 3×3 pad with a cell for every flick direction, the four corners included, and a [Shift field for each](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#editing-a-key) so the same pad can type katakana while Shift is on. The editor's preview draws a key's flicks around its edges, so you can see and move every kana on the pad, and the keyboard draws them on the keys the same way unless [Show flick arms on keys](/wasi-master/wmkeyboard/wiki/Gestures#flick-keys) is off. Any key of a Japanese layout can also be told to **become 小゛゜ after a kana**: while the last kana you typed has a small, ゛ or ゜ form, that key shows 小゛゜ and changes it, and once the word is done it goes back to its own job. Give that job to the globe or emoji key and the separate 小゛゜ key can go, which is how phone kana pads save the space. Either key cycles katakana as readily as hiragana, so a pad built on アイウエオ keys reaches ェ from エ and バ or パ from ハ.
 
-All three read the same kana or romaji into `JapaneseComposer`, which converts kana readings to kanji/word candidates using a Mozc-derived dictionary. If nothing in the dictionary matches (or before you've downloaded the pack at all), the reading still commits as plain hiragana, katakana, or half-width katakana, so every Japanese layout works as a bare kana keyboard with zero setup. A phrase the dictionary lists only in kana still gets its kanji reading offered: `またあした` puts また明日 on the strip next to the plain kana, so you don't have to convert また and 明日 one at a time.
+All five read the same kana or romaji into `JapaneseComposer`, which converts kana readings to kanji/word candidates using a Mozc-derived dictionary. If nothing in the dictionary matches (or before you've downloaded the pack at all), the reading still commits as plain hiragana, katakana, or half-width katakana, so every Japanese layout works as a bare kana keyboard with zero setup. A phrase the dictionary lists only in kana still gets its kanji reading offered: `またあした` puts また明日 on the strip next to the plain kana, so you don't have to convert また and 明日 one at a time.
 
 ### Kana without marks
 
-On Flick and Kana JIS, every small kana, ゛ and ゜ is an extra key. **Match kana without marks** lets you leave them off: type かつこう and the candidates still offer 学校, which the dictionary files under がっこう. Each plain kana is also read as the forms the 小゛゜ key would cycle it through (か as が, は as ば or ぱ, つ as っ or づ, や as ゃ, a vowel as its small form), anywhere in the word and as many times as the word needs, so しゆきよう reaches 授業.
+On Flick, Kana JIS and 50 keys, every small kana, ゛ and ゜ is an extra key or a hold. **Match kana without marks** lets you leave them off: type かつこう and the candidates still offer 学校, which the dictionary files under がっこう. Each plain kana is also read as the forms the 小゛゜ key would cycle it through (か as が, は as ば or ぱ, つ as っ or づ, や as ゃ, a vowel as its small form), anywhere in the word and as many times as the word needs, so しゆきよう reaches 授業.
 
 It only ever adds marks. A が or a っ you typed was asked for by name and is never read back as か or つ. Each guessed mark costs the candidate a little, so between two words of about the same frequency the one spelled exactly as you typed it comes first, while a clearly more common marked word leads: かつこう opens with 学校 ahead of the given name 葛洪, and かき still opens with 書き, 描き and 下記 before 鍵 arrives. Nothing the exact spelling offered is removed, so expect a longer list rather than a different one. What's left in the field while you compose is the kana you typed; the marks arrive with the candidate you pick. Picks are learned against the dictionary's reading, so 学校 moves up whether you next type it with its marks or without.
 
-Romaji is never widened. `ga` costs exactly what `ka` does on a QWERTY layout, so `kaki` means かき and nothing else, which keeps the strip as tight as it was.
+Romaji is never widened. `ga` costs exactly what `ka` does on a QWERTY layout (or one flick on Godan), so `kaki` means かき and nothing else, which keeps the strip as tight as it was.
 
 ### Swiping on Kana JIS
 
@@ -231,7 +261,7 @@ With [glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing) on, you can swipe
 
 You don't have to visit ゛ or ゜ on the way. A stroke through か, つ, こ and う reads as かつこう, and [Match kana without marks](#kana-without-marks) finds 学校 in it. When the word you meant doesn't come up, draw the mark: pass over ゛ straight after か and the stroke reads as がつこう. With Match kana without marks off, that's the only way a swipe gets a mark. Small kana are always drawn on their full-size key (つ for っ, や for ゃ), and the candidates put the small form back.
 
-The readings come from the Japanese dictionary, so swiping waits until it's downloaded, and only readings common enough to be swiped are in the list: a rare name still has to be tapped. Conjugated forms the dictionary doesn't list, such as わかった or いきました, don't come out of a single stroke yet. A layout of your own glides the same way if it has a key for most kana. Romaji and Flick don't glide.
+The readings come from the Japanese dictionary, so swiping waits until it's downloaded, and only readings common enough to be swiped are in the list: a rare name still has to be tapped. Conjugated forms the dictionary doesn't list, such as わかった or いきました, don't come out of a single stroke yet. 50 keys glides the same way, and so does a layout of your own with a key for most kana. 50 keys has no ゛ to pass over, so its swipes rely on Match kana without marks. Romaji, Godan and Flick don't glide.
 
 ## Punctuation
 
@@ -325,7 +355,7 @@ In Pinyin it learns three more things:
 
 Nothing you taught it stays forever if you stop using it. After every 3,000 picks or so, each count that hasn't been used in that time is halved, and a count of one goes. A word you pick every day never fades, and one you picked a few times last year stops outranking it.
 
-Learning is scoped separately per reading system (pinyin, T9 Pinyin, zhuyin, jyutping, and Japanese kana readings each keep their own history), because the same word can be spelled several different ways depending on which Chinese scheme you're using. Cangjie, Cangjie Quick, and Stroke don't participate in learning at all: their radical and stroke codes map deterministically to one character, so there's no ambiguity to learn from.
+Learning is scoped separately per reading system (pinyin, T9 Pinyin, zhuyin, Cantonese, and Japanese kana readings each keep their own history, with the three Cantonese spellings sharing one), because the same word can be spelled several different ways depending on which Chinese scheme you're using. Cangjie, Cangjie Quick, and Stroke don't participate in learning at all: their radical and stroke codes map deterministically to one character, so there's no ambiguity to learn from.
 
 This history is governed by the same setting as ordinary word learning:
 
@@ -348,7 +378,7 @@ Opening a Chinese, Cantonese, or Japanese entry from the Languages screen shows 
 | When you switch language mid-reading | Type the first candidate | Same |
 | Regional wording (Standard / Taiwan / Taiwan wording / Hong Kong) | Standard | Same, only shown once Traditional is on |
 | Lazy pronunciation (懶音) | On | Cantonese only |
-| Match kana without marks | On | Japanese only, and only kana typed on Flick or Kana JIS |
+| Match kana without marks | On | Japanese only, and only kana typed on Flick, Kana JIS or 50 keys |
 | Full-width space | Off | Chinese, Cantonese, and Japanese, each on its own |
 | Space steps through candidates | Off | Chinese, Cantonese, and Japanese, each on its own |
 | Jianpin (简拼) | On | Chinese only; ignored under a Double Pinyin scheme |
@@ -377,13 +407,14 @@ You don't have to know that in advance. Adding Chinese, Cantonese or Japanese pu
 | Chinese | Chinese word pairs (comes with Pinyin, for [ranking whole readings](#everyday-pairings)) | ~11 MB | ~85k words, 700k pairs |
 | Chinese | Stroke | ~450 KB | Stroke-order table |
 | Chinese | Cangjie (also covers Cangjie Quick) | ~350 KB | ~29k characters |
+| Chinese | Wubi 86 | ~1.7 MB | ~93k characters and phrases, from the Jidian table in ibus-table-chinese. Characters past U+FFFF are left out |
 | Chinese, Cantonese | Traditional characters phrase table (optional, for [Traditional output](#traditional-characters-and-regional-wording)) | ~1 MB | ~50k phrases, OpenCC |
-| Cantonese | Jyutping | ~3.4 MB | ~163k entries |
+| Cantonese | Jyutping (also covers Yale & Cantonese Pinyin) | ~3.4 MB | ~163k entries |
 | Japanese | Kana → kanji | ~42 MB | ~1.08M entries, Mozc-derived |
 
 When a new version of a pack comes out, its row offers the download again. Until you take it, the copy you already have keeps converting, so an app update never leaves you unable to type. The Pinyin pack got one with the October 2026 rescore, which ranks common characters like 齐 and 议 near the front of their reading instead of behind rare ones. Downloading it replaces the old copy rather than keeping both.
 
-The two shape-based tables have a second source. **Import from FlorisBoard**, in the same group, reads a FlorisBoard language pack (`.flex`) and fills the Cangjie or Stroke pack from the SQLite table inside it, with no download at all. Only those two land, since Wubi, Zhengma and the rest have no composer here; the app names whatever else it found back to you. See [Importing other keyboards](/wasi-master/wmkeyboard/wiki/Importing-from-other-keyboards).
+The shape-based tables have a second source. **Import from FlorisBoard**, in the same group, reads a FlorisBoard language pack (`.flex`) and fills the Cangjie, Stroke or Wubi pack from the SQLite table inside it, with no download at all. Only those three land, since Wubi 98, Zhengma and the rest have no composer here; the app names whatever else it found back to you. See [Importing other keyboards](/wasi-master/wmkeyboard/wiki/Importing-from-other-keyboards).
 
 Each download is checksum-verified before it's used and, once on disk, needs no further network access. See [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy) for what the keyboard contacts and when, and [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries) for how the separate word-list system (which does have entries for plain Japanese and Korean word suggestions, just not for the conversion dictionaries here) works.
 
@@ -461,7 +492,7 @@ Each pack carries its upstream licence in a `licenses` folder inside the zip. Th
 
 Japanese can convert on [Mozc](https://github.com/google/mozc) instead of the keyboard's own engine. Mozc is Google's open-source Japanese engine, the one inside Google Japanese Input and Gboard's Japanese keyboard. Where the built-in engine looks up words, Mozc converts whole sentences, so `kyouhaiitenkidesune` comes out as 今日はいい天気ですね in one pick. It also predicts as you type, splits a reading into its parts (文節) the way a desktop Japanese input method does, and learns from what you pick.
 
-**Japanese engine** picks **Built-in** or **Mozc**, and Built-in is the default. Every Japanese layout converts through Mozc once it's picked: Romaji, Flick (the 12-key pad), Kana JIS and any layout of your own that composes kana. The keys don't change. The keyboard still turns romaji into kana itself, the 小゛゜ key still cycles the last kana, and only the conversion is Mozc's.
+**Japanese engine** picks **Built-in** or **Mozc**, and Built-in is the default. Every Japanese layout converts through Mozc once it's picked: Romaji, Godan, Flick (the 12-key pad), Kana JIS, 50 keys and any layout of your own that composes kana. The keys don't change. The keyboard still turns romaji into kana itself, the 小゛゜ key still cycles the last kana, and only the conversion is Mozc's.
 
 Mozc needs two downloads before it takes over, and the group lists them as they arrive:
 

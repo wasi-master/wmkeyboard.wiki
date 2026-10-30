@@ -1,5 +1,5 @@
 
-WM Keyboard's language catalogue holds 955 entries. Alongside the languages you'd expect are InScript variants, minority Cyrillic alphabets, and a dozen constructed languages. Every one you enable becomes a full input mode with its own layout, dictionary, and settings, and you move between them without leaving the keyboard.
+WM Keyboard's language catalogue holds 1,555 entries. Alongside the languages you'd expect are InScript variants, minority Cyrillic alphabets, and a dozen constructed languages. Every one you enable becomes a full input mode with its own layout, dictionary, and settings, and you move between them without leaving the keyboard.
 
 
 
@@ -148,7 +148,7 @@ Neither script has capitals, so Shift opens a second set of keys instead. On bot
 
 ## What ships
 
-WM Keyboard ships 2,000 layouts in total, in three groups. On a television every one of them is drawn as an even grid for the remote (see [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV)).
+WM Keyboard ships 3,388 layouts in total, in six groups. On a television every one of them is drawn as an even grid for the remote (see [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV)).
 
 36 are built into the app: QWERTY, AZERTY, Dvorak, Colemak, Workman, Halmak, Avro, Khipro Classic, Khipro Dark, Probhat, Jatiya, BSTI, dedicated layouts for French, German, Spanish, Korean, Russian, Arabic, Greek, Hebrew, and Hindi, and the phonetic grids for Hindi, Urdu, Marathi, Gujarati, Punjabi, Odia, Assamese, Tamil, Telugu, Kannada, Malayalam, Persian and Arabic. Two more boards put more than one letter on a key: T9 and Compact QWERTY. See [Ambiguous layouts](/wasi-master/wmkeyboard/wiki/T9-&-Compact-QWERTY) for how those two work. T9 also ships as a layout file for 315 more languages.
 
@@ -166,6 +166,12 @@ Those files include every layout HeliBoard, FlorisBoard and FUTO Keyboard ship t
 - **"Letters row" and "letters on keys" versions** for languages whose usual grid here keeps some letters behind a long-press: Bashkir, Kazakh, Tatar, Chuvash, Yakut, Tajik, Northern and Inari Sami, Esperanto, Ewe, Hausa, Hungarian, Lithuanian, Bosnian, Croatian, Romanian and more. The original layout is still there. The new one sits next to it.
 
 22 languages came with them, mostly minority languages of Russia and the Nordic countries that these keyboards type and WM Keyboard didn't: Kaitag, Abaza, Aghul, Rutul, Tabasaran, Tsakhur, Forest and Tundra Enets, Nganasan, Nenets, Ingrian, Karelian, Ludian, Votic, Lakota, Pite, Ume, Southern and Lule Sami, and Latin-script Kazakh, Kashmiri and Tamazight.
+
+640 more come from comparing every keyboard in Gboard against this list. A board Gboard has and WM Keyboard didn't is here under its language's name with "(Gboard)" after it: Hindi Flick A, Urdu in alphabet order, Baybayin, a desktop-shaped English board with its number row. Where the two had the same keys, the letters Gboard keeps on press and hold were added to the WM Keyboard layout after what each key already offered, so nothing moved. They brought 316 languages, listed under English names. Boards Gboard fills in after you type a consonant, as it does for Amharic, are fixed here: the forms it would show are on press and hold.
+
+77 are [phonetic layouts](/wasi-master/wmkeyboard/wiki/Phonetic-typing-in-more-languages#languages-with-rules-only) for languages that had none, from Maithili and Pashto to Santali in Ol Chiki. Nine language and script pairs came with them.
+
+663 more come from the same comparison against Samsung Keyboard. Samsung's alphabetical and column boards for the Indic languages keep the vowels on one page and the vowel signs and conjuncts on the next, and the key in the corner turns the page. Its QWERTY boards are here for each Latin-script language it offers, as are its versions with ɛ and ɔ on keys, with ñ on a key, and with an apostrophe key. QWERTZ and AZERTY stay only where they are the language's usual board, such as Breton, Occitan and Low German. T9 keypads with Samsung's own letter groups sit alongside the ETSI ones. The rest are its national boards where ours differs, named "(Samsung)". Where a Samsung board matched one of ours, the letters it holds for that language joined the end of our key's long-press, so nothing moved. They bring 286 more languages, nearly all minority languages written in Latin script, and none of them has a word list yet. Its Korean [Moakey, Vega and Cheonjiin Plus](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean) and its 12-key Zhuyin and stroke pads came with typing engines of their own.
 
 The remaining 862 are key grids converted from the [Keyman keyboards repository](https://github.com/keymanapp/keyboards), which is where most of the long tail comes from. They're what takes the language count past 800. See [Keyman layouts](/wasi-master/wmkeyboard/wiki/Keyman-layouts) for what they are and what they can and can't do yet.
 
@@ -228,6 +234,6 @@ All 352 registered languages. Filter by name, id or script;
 click a heading to sort.
 
  [l.id, l.name, l.english, l.script])}
-	placeholder="Filter 955 languages…"
+	placeholder="Filter 1,555 languages…"
 	caption="Generated from the app's language registry."
 />
