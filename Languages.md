@@ -108,7 +108,7 @@ Whether the emoji keywords and word pairs download by themselves depends on **Do
 
 ### Chinese, Japanese, and Cantonese options
 
-Three languages, `zh`, `ja`, and `yue`, get an extra group named after themselves (for example "Chinese options"), holding a downloadable conversion dictionary plus extra input-scheme settings. It's the only part of a language's screen that isn't identical in shape across every language, so it's covered separately here and in full on [Chinese, Japanese & Korean](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean).
+Four languages, `zh`, `ja`, `yue` and `ko`, get an extra group named after themselves (for example "Chinese options"), holding a downloadable conversion dictionary plus extra input-scheme settings. Korean's holds the Hanja dictionary, **Offer Hanja**, and the two downloads behind Fix spacing. It's the only part of a language's screen that isn't identical in shape across every language, so it's covered separately here and in full on [Chinese, Japanese & Korean](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean).
 
 
 

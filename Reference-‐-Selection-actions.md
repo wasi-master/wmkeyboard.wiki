@@ -68,6 +68,7 @@ The list is an allow list, not a guarantee: an action that is on is drawn only w
 | camelCase, snake_case, kebab-case, CONSTANT_CASE | Format | Off | Inside Format's case options |
 | Digits | Convert | On | Digits in another script |
 | Zawgyi ⇄ Unicode | Convert | On | Burmese text |
+| Fix spacing | Convert | On | Korean text, [once its downloads are on the phone](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean#fix-spacing) |
 | Colour | Convert | On | A colour code |
 | JSON | Convert | Off | A JSON object or array |
 | Base64 | Convert | Off | Base64 text |
