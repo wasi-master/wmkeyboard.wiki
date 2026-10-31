@@ -54,7 +54,7 @@ The trackpad is a [panel layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-t
 
 **Show the trail**: on by default. Draws your finger's path and a crosshair while you drag.
 
-**Magnifier**: on by default. Shows the text at the cursor, enlarged, while you drag (see [Visual feedback](#visual-feedback)). The [spacebar cursor swipe](/wasi-master/wmkeyboard/wiki/Gestures#moving-the-cursor-with-a-spacebar-swipe) has a separate switch for the same bubble.
+**Magnifier**: on by default. Shows the text at the cursor, enlarged, while you drag (see [Visual feedback](#visual-feedback)). Turn off **Follow the text** under the spacebar's **Cursor magnifier** and it stays still above the keyboard instead of moving with the cursor. The [spacebar cursor swipe](/wasi-master/wmkeyboard/wiki/Gestures#moving-the-cursor-with-a-spacebar-swipe) has a separate switch for the same bubble.
 
 **Panel layout** opens the layout editor described above.
 
