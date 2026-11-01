@@ -24,7 +24,7 @@ Every match by meaning is listed after the matches by letters, best first, and o
 | Box | What is searched |
 |---|---|
 | [Clipboard](/wasi-master/wmkeyboard/wiki/Clipboard-manager#finding-a-clip-again) | the text of each clip, a link's page title, a file's name, and with pictures on, what a copied image or screenshot shows. Clips marked as passwords are left out. |
-| [Notes](/wasi-master/wmkeyboard/wiki/Notes#the-list-and-the-tags) | each note's title, tags and text. Locked notes are never searched by meaning. |
+| [Notes](/wasi-master/wmkeyboard/wiki/Notes#the-shelf-and-the-tags) | each note's title, tags and text. Locked notes are never searched by meaning. |
 | [Snippets](/wasi-master/wmkeyboard/wiki/Snippets-&-text-expansion#opening-the-panel) | each snippet's label, text and trigger, from every folder |
 | [Emoji](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search#searching-for-an-emoji) | each emoji's English name and keywords, so a query in any language reaches them |
 | [My stickers](/wasi-master/wmkeyboard/wiki/Stickers#searching-and-sending) (Text and pictures) | what each of your own stickers shows, in the pack chip you are on |
