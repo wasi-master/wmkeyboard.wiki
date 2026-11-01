@@ -12,7 +12,7 @@ Open the toolbox and hold-and-drag a tool:
 - Drag a toolbox tool up onto the toolbar to pin it.
 - Drag a tool around inside the toolbox grid to reorder it there.
 - Drag a pinned toolbar tool back down into the toolbox to unpin it.
-- Drop a tool on the middle of another tool to put the two in a folder. See [Folders](#folders).
+- Drop a tool on the middle of another tool to put the two in a folder. See [Folders](#folders). The middle is small on purpose: anywhere else on it, the tool takes that place. With a folder open, the star makes its toolbar button run the first tool on a tap and open the folder on a hold.
 
 It's the same drag-to-pin model Gboard uses. The first time you open the toolbox, a hint explains the drag. Dismiss it and it only resurfaces occasionally as a reminder.
 
@@ -95,6 +95,8 @@ The trade is muscle memory against reach. Paging keeps every tool at the same sp
 Pick a page size that's a multiple of your row size and every page comes out with full rows. Ask for more tools than fit the panel's height and the page will scroll as well as swipe, which rather defeats the point.
 
 ## Folders
+
+Launchers with their own shortcut list, a secondary launcher for one, offer **WM Keyboard tool** there and add any tool with its own icon. **Add to home screen** on a tool's page does the same from here.
 
 A long toolbox is easier to scan in groups. Hold a tool, drag it over the middle of another one, and let go when that tool lights up: the two become a folder in that tool's place. The edges of a tool still mean "put it beside this one", so reordering works as before; only the middle files it. Drop more tools on the folder to add them, and drop a toolbar tool there to unpin it straight into the folder.
 
