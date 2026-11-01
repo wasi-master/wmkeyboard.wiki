@@ -58,6 +58,12 @@ The group **In other apps' selection menus** has a switch for each entry the key
 
 Ask AI and Look up are the same switches as on the [AI tool](/wasi-master/wmkeyboard/wiki/AI-tools#options) and [Look up](/wasi-master/wmkeyboard/wiki/Look-up#options) pages, repeated here so all four sit in one place. Turning a switch off takes its entry out of every app's menu. Turning off the Translate or AI tool takes their entries out too. These switches do not depend on **Selection actions** at the top of the screen, which is the keyboard's own bar.
 
+### Choosing the buttons on the sheet
+
+The same group has a switch for four buttons on the sheet: **Translate on the sheet**, **Ask AI on the sheet**, **Look up on the sheet** and **Save as note on the sheet**. All four are on. **Save as note** keeps the text as a new note in the [Notes](/wasi-master/wmkeyboard/wiki/Notes) tool, and shows while that tool is switched on.
+
+The sheet can't offer **Find**, because Find searches the text box you are typing in and no text box is open while the sheet shows.
+
 ### When the entry is missing
 
 Not every app lists WM Keyboard, Ask AI or Look up in its selection menu, even with every switch above on. The menu is put together by the app you are in, and since Android 11 an app can only see the other apps on the phone it has asked to see in its own manifest. Chrome is allowed to see every app on the phone, so the entries are always in its menu. Other apps see WM Keyboard only when something they asked to see happens to cover it, and that varies from app to app: on one test phone Gmail and WhatsApp could see it, while Telegram and Google Keep could not. An app that can't see it builds its menu without the entries, and other apps' entries go missing along with WM Keyboard's: Google Translate, ChatGPT, a dictionary. Some apps also draw a menu of their own that has no place for other apps' entries at all.
@@ -265,7 +271,7 @@ None of these send anything anywhere themselves: each hands the text to an app y
 
 **Actions** is the list of everything the bar can offer, grouped, searchable, each with its own switch, and with a pencil that lets you drag the actions that are on into the order you want. The full list is on the [settings reference](/wasi-master/wmkeyboard/wiki/Reference-‐-Selection-actions).
 
-**Icon only** picks the actions drawn as their icon with no name, for a shorter row once you know them by sight.
+**Icon only** picks the actions drawn as their icon with no name, for a shorter row once you know them by sight, and **Icon size** on the same screen makes those icons bigger or smaller.
 
 ## Details and edge cases
 

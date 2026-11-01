@@ -66,6 +66,8 @@ Every color row in the app opens the same dialog, here and over in the tool scre
 
 The button in the dialog's title swaps the wheel for **Hue** and **Saturation** bars, for when you'd rather read exact numbers or move one channel at a time. Those bars are also the ones TalkBack can set. In landscape the wheel sits beside the bars instead of above them.
 
+From Android 12 the dialog has two tabs. **Custom** is everything above. **Palette** offers your wallpaper's Material You colors: five swatches for its Primary, Secondary, Tertiary, Neutral and Neutral variant palettes, and a **Tone** bar from 0 (black) to 100 (white) that sets how light all five are. A theme that follows the wallpaper opens on this tab. The shade you pick is saved as a plain color and keeps your opacity.
+
 ### What's what
 
 Every row in the editor paints one part of the keyboard, and the names are only obvious once you know which part is which. The two drawings below put a number on each part. The tables under them say which row colours it.
@@ -240,7 +242,7 @@ A theme's sound is only ever a sound it can actually make. A theme whose sound i
 
 ### Accent
 
-- **Accent** paints the shift-on tint, the active-tool color, and the buttons across the panels.
+- **Accent** paints the shift-on tint, the patch behind a locked Shift, the active-tool color, the buttons across the panels, and the [smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips) on the suggestion strip, the contact chip among them. Those chips stay in Accent rather than the suggestion text color, so they read as answers rather than words.
 - **Gesture trail** is the color of the swipe-typing trail. Auto falls back to Accent, and the field supports alpha.
 
 ### Popups

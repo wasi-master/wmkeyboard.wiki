@@ -10,7 +10,7 @@ The Typing screen is a hub. Seven of its groups are pages of their own (Automati
 | Setting | Type | Default | Shown when |
 | --- | --- | --- | --- |
 | Autocorrect | Toggle | On | always |
-| Autocorrect confidence | Slider, ×1.5–×10 | ×4.0 | Autocorrect on |
+| Autocorrect confidence | Slider, ×1–×10 | ×4.0 | Autocorrect on |
 | Adaptive confidence | Toggle | On | Autocorrect on |
 | Typing rhythm | Slider, 0%–100% | 0% (off) | Autocorrect on |
 | Undo autocorrect with backspace | Toggle | On | Autocorrect on |
@@ -49,7 +49,7 @@ The Typing screen is a hub. Seven of its groups are pages of their own (Automati
 
 **Stop after I refuse a fix** ends the loop where a correction is deleted, the word retyped, and the correction made again. Once you have undone or deleted a correction at the same place that many times (2 by default), the word you type there is left alone. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#when-you-keep-deleting-the-same-fix).
 
-**Learn from my fixes** remembers the typos you repair by hand, and the slips behind them, and **Learn where my taps land** learns where your finger lands on each key from the words you keep. **Learned corrections** opens the list of both. See [Learning from your own fixes](/wasi-master/wmkeyboard/wiki/Autocorrect#learning-from-your-own-fixes).
+**Learn from my fixes** remembers the typos you repair by hand, and the slips behind them, and **Learn where my taps land** learns where your finger lands on each key from the words you keep. **Learned corrections** opens the list of both, along with the corrections you undid, and lets you add, change or remove each entry on its own. See [Learning from your own fixes](/wasi-master/wmkeyboard/wiki/Autocorrect#learning-from-your-own-fixes).
 
 **Learned correction gate** replaces the fixed-ratio rule with one fitted judgement over everything the keyboard knows about a candidate, and holds back from rewriting correctly typed new words. See [The learned gate](/wasi-master/wmkeyboard/wiki/Autocorrect#the-learned-gate). **Context model** reads the whole sentence with a small downloaded language model, **Re-check the previous word** offers a fix for a word behind the caret once the words after it show what you meant, and re-reads the last few after a pause, and **Phrase suggestions** offers the next few words as one chip. See [The context model](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction#the-context-model).
 
@@ -80,6 +80,7 @@ Reached from the Typing hub and from the bottom of Automatic corrections. Three 
 | Space after a suggestion | Toggle | On | always |
 | Wrap the selection with brackets | Toggle | On | always |
 | Close brackets for me | Toggle | Off | always |
+| Close quotes for me | Toggle | Off | always |
 | Continue lists | Toggle | On | always |
 
 **Space before French punctuation** types the space French keeps in front of `!`, `?`, `;`, `:` and `»`, and behind `«`, and stops the two rules above from taking it back. It only does anything in the languages that are written that way (French, Breton, Occitan, Walloon, Picard, Norman and Franco-Provençal), and every other language types exactly as it did before. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#the-space-in-front-of-a-mark).
@@ -99,6 +100,8 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 | Punctuation marks | Text field | `.,?!'` | Punctuation suggestions on |
 | Number of suggestions | Slider, 2–6 | 3 | always |
 | More slots for short words | Toggle | Off | always |
+| Right-to-left words start on the right | Toggle | On | always |
+| Words before you type | Text field | Empty | always |
 | Swipe down for more suggestions | Toggle | Off | always |
 | Emoji in the grid | Toggle | On | Swipe down for more suggestions or a scrolling strip on |
 | Fancy text in the grid | Toggle | Off | same |

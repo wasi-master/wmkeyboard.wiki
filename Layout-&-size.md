@@ -87,7 +87,7 @@ Only single-character keys count, so a `.com` key or an emoticon key never trigg
 
 **Layout & size / Size and position**
 
-At the Simple settings depth this page shows **Resize by dragging**, **Key height** and **Bottom padding**. Set the depth under About › App to see the rest. A setting you reach from search stays on the page until you leave it, whatever the depth.
+At the Simple settings depth this page shows **Resize by dragging**, **Key height** and **Bottom padding**. Set the depth under About › App to see the rest. A setting you reach from a link or search stays on the page until you leave it, whatever the depth.
 
 | Setting | Control | Range | Default |
 |---|---|---|---|

@@ -17,6 +17,8 @@ A sibling only takes the commit from the literal transliteration when it is at l
 
 A word made of a known stem and a common ending is recognised as that word even when the list has never seen the whole. The ending comes off, the stem is read on its own, and the ending goes back onto that reading, so `chelegulo` is ছেলেগুলো from the stem ছেলে and `bondhuder` is বন্ধুদের. The endings are গুলো, গুলা, গুলি, গুলোর, গুলোকে, দের, দেরকে, খানা and খানি. The stem goes through the same fold and known spellings as any other word, and the whole then counts as a dictionary word for ranking and autocorrect rather than a bare letter-for-letter reading. It works on Avro and Borno alike.
 
+A mistyped spelling gets one more chance, and this one is autocorrect. `vako` has no reading of its own, but `valo` is one key away, and `valo` is ভালো. The keys you pressed are checked against the romanized spellings people write (the list above, plus the romanized word list if you've downloaded it), the way an English typo is checked against English words, and the nearby spellings are weighed by how often they're written and by the one or two words before them. The closest word goes on the strip, and a space writes it when the slip is small (the key next door, two letters swapped, one letter too many) and nothing else comes close. The composing text keeps showing what you typed until then, so words don't jump around as you spell them. Backspace right after the space puts the reading back. A word of under four letters, one that's already a known spelling, an English word and a word you've taught the keyboard are all left alone.
+
 <details>
 <summary><b>Note</b></summary>
 
@@ -219,7 +221,7 @@ Bangla ships thirteen layouts. A fresh install turns on one of them, Avro, and o
 - **Khipro Classic**: the compositional layout described above, on QWERTY letters with / in place of shift.
 - **Khipro Dark**: the same grid with Khipro's newer edition, where consonants join only when you press / (see [Khipro Dark](#khipro-dark)).
 - **Avro flick (3×3)** and **Khipro flick (3×3)**: the [English flick board](/wasi-master/wmkeyboard/wiki/Gestures#flick-keys), nine keys with the letters on flick arms, typing through Avro or Khipro Classic instead of English. Every letter Avro and Khipro read is on it, the same as on QWERTY, so nothing is lost but the key count.
-- **প্রভাত (Probhat)**: the fixed Bangla layout popular on Linux, following the standard desktop keymap as shipped by Avro Keyboard and OpenBangla. You type Bengali letters directly, with nothing transliterated.
+- **প্রভাত (Probhat)**: the fixed Bangla layout popular on Linux, following the standard desktop keymap as shipped by Avro Keyboard and OpenBangla. You type Bengali letters directly, with nothing transliterated. Every layout that types letters directly completes and corrects them from the Bangla word list, the same list Avro reads.
 - **জাতীয় (National / Jatiya)**: the Bangladesh national standard fixed layout, also following its desktop keymap.
 - **বিএসটিআই (BSTI)**: the revised national standard, BDS 1738:2018, in the touch arrangement of Ekushey's [Bangla BSTI Mobile](https://github.com/ekushey-org/bangla-bsti-mobile). It looks like Jatiya but is its own grid.
 - **বৈশাখী (Baishakhi)**: another fixed Bangla layout, typed directly with nothing transliterated.

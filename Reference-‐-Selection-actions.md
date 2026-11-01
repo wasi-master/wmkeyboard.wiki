@@ -20,6 +20,10 @@ The Selection actions screen is the switch and two choices, then four doors: the
 | WM Translate in the selection menu | Toggle | Off, listed while the Translate tool is on |
 | Ask AI in the selection menu | Toggle | On, listed while the AI tool is on |
 | Look up in the selection menu | Toggle | On |
+| Translate on the sheet | Toggle | On |
+| Ask AI on the sheet | Toggle | On |
+| Look up on the sheet | Toggle | On |
+| Save as note on the sheet | Toggle | On |
 
 **Selection actions** is the keyboard's bar. Nothing else on the screen is read by the keyboard while it is off, and no selection raises anything. The four selection menu switches at the bottom are separate and work either way.
 
@@ -111,7 +115,7 @@ The pencil on an action's row changes the word the bar draws for it, up to 24 ch
 
 **Advanced / Selection actions / Icon only**
 
-A checkbox per action that is on and has an icon, in the bar's order. A picked action is drawn as its icon alone, with no name beside it, so the ones you know by sight take less of the row; press and hold one to see its name, and a screen reader still says it. The case options are not listed: they are written in the case they apply and have no icon to show instead.
+A checkbox per action that is on and has an icon, in the bar's order. A picked action is drawn as its icon alone, with no name beside it, so the ones you know by sight take less of the row; press and hold one to see its name, and a screen reader still says it. The case options are not listed: they are written in the case they apply and have no icon to show instead. **Icon size**, above the list, sizes those icons from 12 to 28 dp (16 by default); a bigger icon takes the room around it, so the bar stays the same height.
 
 ## AI buttons
 

@@ -175,7 +175,7 @@ With **Choose without lifting** on, a slide steers the highlight from where your
 | Hold a flick to repeat it | Toggle | On / Off | Off |
 | Caps lock double press | Slider | 150–600 ms | 350 ms |
 
-**Press and hold delay** is how long you hold a key before its alternates popup (accents, digits, symbols) appears. **Time before a key repeats** is the separate wait before a held ⌫ or Space starts repeating. The two used to share one number, so slowing down accent popups for a tremor slowed down backspace with it. The same wait covers any key you turned **Repeat while held** on in the [key layout editor](/wasi-master/wmkeyboard/wiki/Key-layouts#a-keys-settings).
+**Press and hold delay** is how long you hold a key before its alternates popup (accents, digits, symbols) appears. Below the default, the popup also grows out of its key faster. For a key's hint with no wait at all, turn on [Swipe down to type the hint](/wasi-master/wmkeyboard/wiki/Gestures). **Time before a key repeats** is the separate wait before a held ⌫ or Space starts repeating. The two used to share one number, so slowing down accent popups for a tremor slowed down backspace with it. The same wait covers any key you turned **Repeat while held** on in the [key layout editor](/wasi-master/wmkeyboard/wiki/Key-layouts#a-keys-settings).
 
 The repeat interval is two sliders, because delete and space are held for opposite reasons. **Delete repeat interval** sets how fast a held ⌫ clears text, and faster is usually better. **Space repeat interval** does the same for a held Space. A runaway row of spaces has to be undone afterwards, so that one is worth setting slower, and it ships slower: delete at 50 ms, space at 100 ms.
 
