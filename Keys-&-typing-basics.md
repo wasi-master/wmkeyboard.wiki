@@ -41,6 +41,10 @@ A few more long-press behaviors live under the same **Press and hold shortcuts**
 
 On the ?123 page of a language with a currency of its own, that key shows the language's currency instead of $, the way Gboard does: ₹ on Hindi and the other Indian languages, ৳ on Bangla, € on German or French, ₽ on Russian, and so on. $ moves to the front of its popup, and your **Currency keys** follow it. A layout that draws its own symbols page keeps whatever it put there.
 
+English, Spanish and Portuguese are written across several currencies, so they go by where your phone is: its SIM, then its network, its time zone and its languages. English shows £ in Britain, € in Ireland and ₹ in India, and stays on $ anywhere the keyboard has no answer for. Portuguese shows R$ in Brazil and € everywhere else. Spanish shows the currency of the Spanish-speaking country you're in, and € outside them.
+
+The letter that holds $, d on QWERTY, leads with the same currency, and $ sits right behind it. To put a different symbol there, set it under **Your hold symbols**. A popup you wrote yourself in the layout editor keeps its order.
+
 ## Shift, caps lock, and auto-capitalization
 
 **Key press / Timing**
