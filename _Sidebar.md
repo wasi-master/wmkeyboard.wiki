@@ -183,6 +183,7 @@
   * [Read back and offline voices](/wasi-master/wmkeyboard/wiki/Read-back-and-offline-voices)
   * [To-do list](/wasi-master/wmkeyboard/wiki/To‐do-list)
   * [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary)
+  * [WM Pass](/wasi-master/wmkeyboard/wiki/WM-Pass)
   * [Resize the keyboard](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)
   * [Providers](/wasi-master/wmkeyboard/wiki/Providers)
   * [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar)
