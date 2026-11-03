@@ -226,6 +226,7 @@ Two gestures take a floating word. **Flick up to pick** reads a straight, mostly
 | Convert units | Toggle | On | Smart chips on |
 | Tool keywords | Toggle | On | Smart chips on |
 | Resolve dates | Toggle | On | Smart chips on |
+| Date chip formats | Text: date patterns separated by `\|` | Empty (the chip's own "Tue 11 Aug") | Resolve dates on (advanced) |
 | Answer weather questions | Toggle | On | Smart chips on |
 | Offer lookups | Toggle | On | Smart chips on |
 | Translate hints | Toggle | On | Smart chips on |
@@ -387,6 +388,7 @@ Three groups: Swipes, Press and hold, and What the spacebar shows.
 | --- | --- | --- | --- |
 | Quick swipe on the spacebar | Choice: Nothing / Language / Cursor / Numpad / Keyboards | Language | always |
 | Press and hold, then swipe | Choice: Nothing / Language / Cursor / Numpad / Keyboards | Cursor | always |
+| Space swipe distance | Slider, 6–60 dp | 12 dp | always (advanced) |
 | 2-D cursor touchpad | Toggle | Off | either swipe slot above is Cursor |
 | Cursor speed | Slider, 4–32 dp | 16 dp | either swipe slot above is Cursor |
 | Cursor magnifier | Toggle | On | either swipe slot above is Cursor |
