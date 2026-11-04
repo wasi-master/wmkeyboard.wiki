@@ -1,4 +1,4 @@
-The **WM Pass** tool types logins from [WM Pass](https://github.com/wasi-master/wm-pass), a separate password manager from the same author. The keyboard does not hold your vault. It asks WM Pass for one value when you tap it, types it into the field, and keeps nothing.
+The **WM Pass** tool is a password book in the keyboard, built on [WM Pass](https://github.com/wasi-master/wm-pass), a separate password manager from the same author. The keyboard does not hold a vault of its own. It shows what WM Pass lists, asks for one value when you tap it, types it into the field, and keeps nothing.
 
 ## Setting it up
 
@@ -8,9 +8,41 @@ The **WM Pass** tool types logins from [WM Pass](https://github.com/wasi-master/
 
 ## Using it
 
-Open the tool while the field you want is focused. Logins saved for the app in front come first, followed by the rest of the vault, because a browser does not tell a keyboard which site it is showing. Tap **Username**, **Password** or **Code** under a login to type that value.
+Open the tool while the field you want is focused. It lists everything in the vault, logins, cards, notes, Wi-Fi networks and every other kind, except what is in WM Pass's trash or on its hidden shelf. Items saved for the app in front come first and wear a phone mark, followed by the rest, because a browser does not tell a keyboard which site it is showing. Tap the search box at the top to look for one; it uses WM Pass's own search.
+
+Under a login, **Username**, **Password** and **Code** type that value straight away. Tap the item itself to open it.
+
+## An item, opened
+
+An open item lists its fields. A plain one, such as a username, a website or a card's expiry date, shows as it is. A secret, such as a password, a card number or a hidden field you added, shows as dots: the keyboard has only its name.
+
+- **Type** puts that one field into the box you are typing in. A secret comes over from WM Pass only on that tap, and goes straight to the field.
+- **Copy** asks WM Pass to copy it. WM Pass puts it on the clipboard itself, marked sensitive and cleared after the time set in WM Pass, so a copied secret never passes through the keyboard.
+- **Open in WM Pass** opens the item there, once the vault is open.
+- **Change password**, on an item that has one, opens a box for the new password. **Save** hands it to WM Pass, which keeps the old one in the item's history.
+
+## Adding a login
+
+**Add a login** opens four boxes: name, username, password and website. The keys type into one box at a time; **Next** moves on, and a tap on any box in the list goes back to it. **New password** fills the password box from WM Pass's generator, set up the way you set it there, and **Show** shows what is in it. **Save** hands the login to WM Pass.
+
+The name can be left empty: WM Pass names the login after the website, or after the app. A login added while an app is in front is tied to that app by its signing certificate, so it comes first there next time. In a browser it is not, since one browser shows every site; give it the website instead.
+
+What you type into these boxes stays in the keyboard's memory until you save or close the tool. It is not learned, is not offered back as a suggestion, and is not kept for undo.
+
+## Two taps, and never in private fields
+
+Typing anything from WM Pass takes two taps: one to open the tool, one on the field you want. The tool types and copies nothing into a field that asks the keyboard not to learn from it, such as a private browser tab, and says so instead.
 
 If the vault is locked, the tool says so and offers **Open WM Pass**. You always unlock in WM Pass itself: the keyboard never sees your master password, and it cannot unlock anything.
+
+## Buttons in WM Pass's own fields
+
+While you type in some of WM Pass's own fields, the strip offers the buttons that sit beside that field there:
+
+- In a card's number, **Scan the card**. In the name on the card and the expiry date as well, when WM Pass's card scanner is set to Google's, since only that one reads them.
+- In a Wi-Fi network's name and password, **Fill in from a QR code** and **Pick a network saved on this phone**.
+
+A tap on a chip has WM Pass press that button, so it does exactly what the button does. The field tells the keyboard which buttons it has and nothing about what it holds, and the chips wear the keyboard's own words, so they follow its language. Each WM Pass screen names its fields afresh, so a tap meant for a screen you have left does nothing. The chips work whether or not **Let WM Keyboard fill** is on, since nothing from the vault comes to the keyboard. They give way to word suggestions once those appear.
 
 ## The code chip
 
@@ -25,9 +57,24 @@ The key fields in WM Keyboard's settings get a WM Pass button once WM Pass has a
 
 If the vault is locked, the button opens WM Pass. Unlock it there, come back, and press the button again.
 
+## Places for copies
+
+Both apps can send backups to the same kinds of place: a folder, a server, or a cloud account. A place you set up in one can be picked in the other, so a server's address and password only have to be typed once.
+
+- In WM Keyboard, open [Backup & restore](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore#locations), press **Add a location**, then **Use a place from WM Pass**. WM Pass opens, asks you to unlock it, and lists its places. Tap one.
+- In WM Pass, the place chooser has **Use a place from WM Keyboard**. WM Keyboard opens its list of locations, behind its app lock if you set one for Backup & restore. Tap one.
+
+The app that receives a place opens it as a new place it hasn't saved yet. Look it over and save it. Each app keeps its own copy from then on: changing or removing the place in one leaves the other alone.
+
+A login the server simply checks comes across whole: a WebDAV, FTP, SFTP, SMB, IMAP or NAS password, an SFTP key, an S3 key pair, a Git token. A sign-in does not. Google Drive, Dropbox, OneDrive and Box are signed in to separately by each app, and the token one app holds would not work in the other. Box and Proton Drive also replace their tokens every time they're used, so two apps sharing one would keep signing each other out. pCloud, MEGA and iCloud Drive keep a session too. For all of those, the receiving app asks you to sign in. A folder on the phone comes without the folder, because Android lets each app into a folder only when you pick it there. A folder inside an account that still has its app's default name, such as "WM Keyboard backups", becomes the other app's default.
+
+Nothing crosses unless you tap a place on the other app's screen. Each app answers only the other one, checked by its signing certificate, and the place goes straight from one app's memory to the other's. It never passes through a file or the clipboard. A nearby computer paired over KDE Connect belongs to WM Keyboard alone and isn't offered.
+
 ## What this means for privacy
 
-A password you type this way passes through the keyboard's process on its way to the field, as anything you type does. It goes through the same path as a generated password, so it is not learned, predicted from or added to your typing statistics. Nothing is written to disk, and no network is involved.
+A password you type this way passes through the keyboard's process on its way to the field, as anything you type does. It goes through the same path as a generated password, so it is not learned, predicted from or added to your typing statistics. So does a password you type into **Add a login** or **Change password** on its way to WM Pass. Nothing is written to disk, and no network is involved.
+
+A password you copy in WM Pass instead goes through the clipboard, so the keyboard's [clipboard history](/wasi-master/wmkeyboard/wiki/Clipboard-manager#passwords-are-handled-deliberately) sees it like any other copy. When WM Pass wipes the clipboard after the time set there, the history drops that clip at the same moment.
 
 Each side checks the other. WM Pass answers only a WM Keyboard signed by a known certificate, and WM Keyboard asks only a WM Pass signed by a known certificate. An app that copied the name gets nothing and is told nothing.
 
