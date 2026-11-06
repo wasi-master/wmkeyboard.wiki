@@ -98,7 +98,7 @@ Updating the app does not change your lists. Until you edit a list, it is worked
 | [Synonyms](/wasi-master/wmkeyboard/wiki/Personal-dictionary#from-the-suggestion-strip) | Vocabulary packs, Datamuse, Wiktionary, Free Dictionary API, Similar words | **Typing / Suggestions / Synonym sources** |
 | [Web and image search](/wasi-master/wmkeyboard/wiki/Search,-Wikipedia-&-dictionary) | SearXNG, Tavily, Brave Search | **Tools / Web search / Providers** |
 | [Background photos](/wasi-master/wmkeyboard/wiki/Online-photos-and-rotation) | Unsplash, Pexels, Wikimedia Commons or another MediaWiki | **Themes / Photo services** |
-| [Currency converter](/wasi-master/wmkeyboard/wiki/Utility-tools) | ExchangeRate-API, Frankfurter, Coinbase, currency-api; for coins Coinbase, currency-api, CoinGecko | **Tools / Currency converter / Currency rates from** |
+| [Currency converter](/wasi-master/wmkeyboard/wiki/Utility-tools) | ExchangeRate-API, Frankfurter, AllRatesToday, Coinbase, currency-api; for coins Coinbase, currency-api, CoinGecko | **Tools / Currency converter / Currency rates from** |
 | [Text scan, online](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)#reading-text-online) | Your vision model, Rens | **Tools / Text scan (OCR) / Online text reader** |
 | [Camera, Translate](/wasi-master/wmkeyboard/wiki/Camera-tool#translating-a-photo) | Rens | **Tools / Camera / Translate photos** |
 | [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary) | Wiktionary, Wiktionary definitions, Free Dictionary API, for words no pack knows | **Tools / Vocabulary / Providers** |
