@@ -30,7 +30,11 @@ Language packs need Android 11 or later, which added the way for an app to load 
 
 **About / Feature libraries** lists every library your phone can use on one page, with its files, its size and whether it is on the phone. It is also on the Storage screen and under Privacy / Downloads. It leaves out what your phone could never run, such as another chip's NPU files. Press a row to open the settings of its feature. On a build that can download, each missing row has **Download**, and **Download all missing** fetches them one after another and keeps going if you leave the page. It skips the NPU runtime until you accept Qualcomm's licence on that row. On the Play edition the two ML Kit and LiteRT-LM modules behind Translate and on-device AI are not listed, and still download from their own screens.
 
+A feature whose model runs on a library that is not on the phone yet fetches the library with its first model download. Its download row says so before you press it: handwriting, the sticker generator, search by meaning, the text scanner's packs and neural phonetic suggestions add **Also downloads the library that runs it**, with the library's size where the build knows it, and **Downloading the library that runs it** with that file's own bytes while it comes in. Handwriting goes further and numbers the two steps.
+
 On the offline build, **Feature libraries** says how many of the app's libraries are on the phone. **Get the files** lists every one still missing, each with its exact file name, size and address, a copy and an open-in-browser button, and **Share** to send the list to another device. **Import** takes the files once they are on the phone. A feature that needs a missing library says so where you use it, with the same **Get the files** button limited to that feature's own files, instead of offering a download that cannot work. The scanner panel in the keyboard points here.
+
+An update can bring a newer version of a library. The old file is then deleted, since the new version cannot use it, and the library shows as missing until you import the new file. On-device AI with a LiteRT model (a `.litertlm` or `.task` file) says so in the chat and the AI tools instead of asking you to wait for a download.
 
 The libraries come from two places:
 
