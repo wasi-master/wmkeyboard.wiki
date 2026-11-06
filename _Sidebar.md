@@ -15,6 +15,7 @@
   * [Performance tooling](/wasi-master/wmkeyboard/wiki/Performance-tooling)
   * [Contributing](/wasi-master/wmkeyboard/wiki/Contributing)
   * [Releasing](/wasi-master/wmkeyboard/wiki/Releasing)
+  * [.wmlm training and evaluation](/wasi-master/wmkeyboard/wiki/wmlm-training-and-evaluation)
   * [Addon repositories: client handling design](/wasi-master/wmkeyboard/wiki/Addon-repositories-client-handling-design)
   * [Addon repositories](/wasi-master/wmkeyboard/wiki/Addon-repositories)
   * [Addon repository format](/wasi-master/wmkeyboard/wiki/Addon-repository-format)
