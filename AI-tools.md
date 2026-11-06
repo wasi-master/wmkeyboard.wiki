@@ -127,6 +127,10 @@ An `http://` address works, for a service on your own network, and that traffic 
 
 </details>
 
+### Usage and balance
+
+Each AI service's own screen has a **Usage** group: the requests and tokens this phone sent this month, any per-minute allowance the service reports, and for DeepSeek and OpenRouter a **Check what is left** button that asks for your balance. See [Usage and credit](/wasi-master/wmkeyboard/wiki/Providers#usage-and-credit).
+
 ### Extra headers
 
 Some services want more in a request than a key. OpenCode Go, for one, reads a session header and a User-Agent of its own, and a gateway in front of a provider may want its own token. An **Extra headers** group on each service's own screen holds them: press the service's row on the list. The model on your device has none. Tap **Add header**, then fill in a name and a value. Each edit saves as you make it, and the value stays hidden until you tap the eye.
@@ -466,7 +470,7 @@ The panel's actions all do the same shape of thing: take the text in a field, ha
 
 The same chats open full-screen in the settings app, at the path above or from a launcher shortcut of their own. Both places share one list of saved conversations. See [AI chat](/wasi-master/wmkeyboard/wiki/AI-chat).
 
-Two more ways in work from any app. The [floating button](/wasi-master/wmkeyboard/wiki/Floating-button#asking-the-ai-about-the-screen), set to **Ask AI about this screen**, opens a chat as a sheet over the screen you're on, with that screen's text attached when screen reading is on. **Ask AI** in the text selection menu opens the same sheet with the selected text; **Ask AI in the selection menu** below takes it out of that menu. **WM Keyboard** in the same menu runs your actions on the selected text directly (Explain, Summarize, Shorter and the rest) and can put the answer in place of the selection; see [In any app's selection menu](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions#in-any-apps-selection-menu).
+Two more ways in work from any app. The [floating button](/wasi-master/wmkeyboard/wiki/Floating-button#asking-the-ai-about-the-screen), set to **Ask AI about this screen**, opens a chat as a sheet over the screen you're on, with that screen's text attached when screen reading is on. **Ask AI** in the text selection menu opens the same sheet with the selected text; **Ask AI in the selection menu** below takes it out of that menu. The phone's assistant gesture can open it too, with **Use as the phone's assistant** below. **WM Keyboard** in the same menu runs your actions on the selected text directly (Explain, Summarize, Shorter and the rest) and can put the answer in place of the selection; see [In any app's selection menu](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions#in-any-apps-selection-menu).
 
 ## Memory
 
@@ -516,6 +520,7 @@ Like every tool, AI has an **Enabled** toggle (on by default) and, if [colorful 
 - **Enter sends the message**: off by default. In the chat on the keyboard, Enter starts a new line and the send button sends. Turn this on to send with Enter instead.
 - **Auto-rename chats**: on by default. The model that answered names each chat from your first message and its reply, in your language, and can rename it later when you ask and accept. See [Naming chats](/wasi-master/wmkeyboard/wiki/AI-chat#naming-chats).
 - **Ask AI in the selection menu**: on by default. Puts **Ask AI** in other apps' menu for selected text. Turn it off to remove the entry; turning the AI tool off removes it as well.
+- **Use as the phone's assistant**: off by default. Lists WM Keyboard among Android's digital assistant apps; once you pick it there, the assistant gesture opens a menu of chat actions over the app you're in. **Choose the phone's assistant**, under it, opens Android's page for the pick. See [Using it as the phone's assistant](/wasi-master/wmkeyboard/wiki/AI-chat#using-it-as-the-phones-assistant).
 - **Actions on the panel**: the whole action list, see [Your own actions](#your-own-actions).
 - **History**: off by default, see [History](#history).
 
