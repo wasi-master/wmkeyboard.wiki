@@ -149,6 +149,7 @@
   * [Offline voice (Parakeet)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Parakeet))
   * [Offline voice (Sherpa)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Sherpa))
   * [Transcription server](/wasi-master/wmkeyboard/wiki/Transcription-server)
+  * [Offline voice (Vosk)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Vosk))
   * [Offline voice (Whisper)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper))
   * [Offline voice (Whistle)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whistle))
   * [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting)
