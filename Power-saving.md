@@ -37,7 +37,7 @@ The keyboard watches a handful of coarse system broadcasts (battery low, battery
 
 
 
-Power saving is twelve independent switches plus one drop with no switch of its own, and a **What to drop** row above them that sets the twelve as a bundle: **Light** (vibration, sounds, animations, the glide trail, glass blur and the background watchers), **Balanced** (Light plus background fetches and the on-device models; the shipped default) or **Aggressive** (Balanced plus glide typing, emoji suggestions and smart chips). Change any switch by hand and the row reads **Custom**. Each switch defaults to whatever gives up the least for the most battery back.
+Power saving is fourteen independent switches plus one drop with no switch of its own, and a **What to drop** row above them that sets the fourteen as a bundle: **Light** (vibration, sounds, animations, moving themes, the glide trail, glass blur and the background watchers), **Balanced** (Light plus background fetches and the on-device models; the shipped default) or **Aggressive** (Balanced plus glide typing, emoji suggestions, smart chips and the floating button). Change any switch by hand and the row reads **Custom**. Each switch defaults to whatever gives up the least for the most battery back.
 
 | Switch | Default | What it drops |
 |---|---|---|
@@ -46,6 +46,7 @@ Power saving is twelve independent switches plus one drop with no switch of its 
 | Animations | On | Every transition and motion effect (the same flag [Reduce motion](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility#reducing-motion) uses), so it can end up on even if you never touched that toggle. |
 | Glide trail | On | Only the comet trail drawn behind a swipe. The swipe itself keeps decoding: see [Glide typing](/wasi-master/wmkeyboard/wiki/Glide-typing). |
 | Glass blur | On | A [glass theme](/wasi-master/wmkeyboard/wiki/Frosted-glass)'s blur of the app behind the keyboard and under its popups, which the system redraws every frame. The glass keeps its rim, grain and wallpaper or image backdrop, and the board stands on that backdrop instead. |
+| Moving themes | On | The parts of a theme that move: an animated background image shows as a still picture, a [moving background](/wasi-master/wmkeyboard/wiki/Theme-editor#moving-background) holds a single frame, and key lighting, the glow under your finger and press particles go. Colours, pictures and key finishes stay. Separate from Animations, so panels can keep their transitions while the theme stands still. |
 | Glide typing | Off | Swipe-to-type entirely. Left off by default: decoding a swipe is the most expensive thing the keyboard does, but it's also why many people installed it, so only the trail is dropped unless you opt into this too. |
 | Emoji suggestions | Off | Scanning what you type for emoji to suggest. Off by default: it's a dictionary look-up on a word you've already typed, and a strip that stops offering emoji reads as broken rather than as saving power. |
 | Smart chips | Off | The calc, currency, unit and keyword chip family: see [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips). Off by default for the same reason as emoji suggestions: a few pattern matches on the current word aren't where a battery goes. Clipboard's own entity detection (pulling codes, numbers and links out of what you copy) isn't affected either way. |
@@ -53,8 +54,11 @@ Power saving is twelve independent switches plus one drop with no switch of its 
 | Screenshot watching | On | Watching the screenshot folder for new images to offer in the clipboard. |
 | On-device models | On | Whisper dictation falls back to the system recognizer, and the letter-swipe action falls back to gesture typing if it was set to handwriting. See [Offline voice](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)) and [Handwriting](/wasi-master/wmkeyboard/wiki/Handwriting). |
 | Media tool pin | On | Putting [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls) on the toolbar by itself while music plays. The pin itself costs nothing to draw, but keeping it right means watching the media session for as long as the keyboard is up. The tool stays reachable from the toolbox. |
+| Floating button | Off | Hides the [floating button](/wasi-master/wmkeyboard/wiki/Floating-button), a small window Android draws over every app. It comes back where you left it when saving ends. Off by default because some people open the keyboard with it; with this off the button stays, and Animations stops its quick menu from animating. |
 
 Power saving also always turns off [Words on the keys](/wasi-master/wmkeyboard/wiki/Words-on-the-keys), the predicted words that float over the keys. Unlike the switches above, this one has no settings row of its own. Whenever power saving is in force, the floating words are off, full stop.
+
+A few things are deliberately left alone. The compass and the bubble level read their sensors only while their panel is open, so they stop the moment you close them. The clipboard listener is what fills your clipboard history, so stopping it would lose what you copy rather than save anything.
 
 Power saving only does anything *useful* if at least one of these is on. Turn every switch off and the tile's toast admits it plainly: "Power saving is on. No feature is set to stop yet."
 
@@ -74,7 +78,7 @@ The **Power saving** group holds the controls above:
 | Low battery is | 20% (5%–50% range) |
 | Off while charging | On |
 
-Below it the twelve switches sit in three cards, shown at the Everything settings depth: **Effects to drop** (Key vibration, Key sounds, Animations, Glide trail, Glass blur), **Typing helpers to drop** (Glide typing, Emoji suggestions, Smart chips) and **Background work to drop** (Background network, Screenshot watching, On-device models, Media tool pin). The key popup and the typing statistics are no longer droppable: the popup is cheap to draw and the counters are a few integer bumps per keystroke, so neither saved anything you could measure.
+Below it the fourteen switches sit in three cards, shown at the Everything settings depth: **Effects to drop** (Key vibration, Key sounds, Animations, Glide trail, Glass blur, Moving themes), **Typing helpers to drop** (Glide typing, Emoji suggestions, Smart chips) and **Background work to drop** (Background network, Screenshot watching, On-device models, Media tool pin, Floating button). The key popup and the typing statistics are no longer droppable: the popup is cheap to draw and the counters are a few integer bumps per keystroke, so neither saved anything you could measure.
 
 ## Details & edge cases
 

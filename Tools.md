@@ -41,7 +41,7 @@ Tools are grouped by what they do, in this order. Each group starts folded shut,
 | Keyboard modes | Keyboard modes, One-handed mode, Split keyboard, Floating keyboard, Keep on screen, Resize |
 | Cursor | The twelve one-tap cursor moves, Selection mode, plus Hide keyboard |
 | Quick actions | Undo, Redo, Copy, Cut, Paste, Autocorrect, Selection actions, English words, Switch language, Fancy text, Secondary layout, Incognito, Sound & haptics, Themes, Power saving, Settings shortcut, Statistics |
-| Utilities | Flashlight, Compass, Bubble level, Calendar, Clock, Weather, Location, Moon phase, Plugins |
+| Utilities | Flashlight, Screenshot, Compass, Bubble level, Calendar, Clock, Weather, Location, Moon phase, Plugins |
 
 Panels is the longest group by far. If twenty rows are too many to scan, turn on **Split the Panels group**, the switch just above the groups. It's off by default. On, Panels gives way to two groups in the same place: **Writing** holds Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Dictionary, Vocabulary, Learn from text, Find & replace and Grammar check, and **Connect and media** holds Camera, Gallery, App launcher, Media controls, Music ID, KDE Connect and Send files. Each of the two remembers whether you left it open, separately from Panels. The switch only changes this screen: the tool pickers elsewhere in settings, such as the floating button's, keep the one Panels group.
 
@@ -131,7 +131,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 | [AI reply](/wasi-master/wmkeyboard/wiki/AI-reply) | AI reply |
 | [Read back and offline voices](/wasi-master/wmkeyboard/wiki/Read-back-and-offline-voices) | Read back |
 | [Utility tools](/wasi-master/wmkeyboard/wiki/Utility-tools) | Calculator, Unit converter, Currency converter, Special symbols, QR code generator, Password generator, Text repeat, Typing speed test |
-| [Instruments](/wasi-master/wmkeyboard/wiki/Instruments) | Flashlight, Compass, Bubble level, Moon phase, Weather |
+| [Instruments](/wasi-master/wmkeyboard/wiki/Instruments) | Flashlight, Compass, Bubble level, Moon phase, Weather, Screenshot |
 | [Internet speed test](/wasi-master/wmkeyboard/wiki/Internet-speed-test) | Internet speed test |
 | [Location](/wasi-master/wmkeyboard/wiki/Location) | Location |
 | [Clock](/wasi-master/wmkeyboard/wiki/Clock) | Clock |
