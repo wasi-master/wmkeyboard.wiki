@@ -1,8 +1,8 @@
 
-There are two.
+There are three.
 
 ```json title="plugin.json (excerpt)"
-"permissions": ["storage", "reminders"]
+"permissions": ["storage", "reminders", "selection"]
 ```
 
 Most plugins declare `[]` and need nothing.
@@ -12,13 +12,13 @@ Most plugins declare `[]` and need nothing.
 Gives you `wm.storage`: a small string-to-string map that belongs to your plugin
 alone.
 
-```lua
-wm.storage.set("items", wm.json.encode(items))
-local saved = wm.storage.get("items")
+```python
+wm.storage.set("items", json.dumps(items))
+items = json.loads(wm.storage.get("items", "[]"))
 ```
 
-- Local to the device. It cannot leave, because the sandbox has no network API
-  for it to leave through.
+- Local to the device. It cannot leave, because the interpreter has no network
+  API for it to leave through.
 - Local to your plugin. No other plugin can read it.
 - Deleted when the user uninstalls you, and clearable by them any time from
   **Tools / Plugins / Manage plugins / your plugin**. An
@@ -28,17 +28,18 @@ local saved = wm.storage.get("items")
 <details>
 <summary><b>Handle quota errors</b></summary>
 
-`set` returns `nil` and a reason when you are over quota. Say something. Do not
-lose the user's data quietly.
+`set` raises `ValueError` when you are over quota. Catch it and say something.
+Do not lose the user's data quietly.
 
 </details>
 
 ## `reminders`
 
 Gives you `wm.reminders`: ask the app to show a line of text in a notification
-at a time you set. Needs `"apiVersion": 2`.
+at a time you set.
 
-```lua
+```python
+due = wm.timestamp(2026, 12, 24, hour=9)
 wm.reminders.set("item:7", due, "Buy milk")
 wm.reminders.cancel("item:7")
 ```
@@ -55,6 +56,28 @@ wm.reminders.cancel("item:7")
   has the app's notifications off.
 - 64 pending, 200 characters of text, up to ten years ahead.
 
+## `selection`
+
+Lets your plugin add buttons to the bar over selected text, listed under
+`actions` in the manifest. A manifest with actions must declare it, as one with
+this permission must have actions.
+
+```python
+def transform(text, action):
+    return text.upper()
+```
+
+- Your script sees text only when the user selected it and tapped one of your
+  buttons. It never sees what they type, the rest of the field, or a password
+  field: the bar does not appear on one.
+- Each tap runs in a fresh interpreter, discarded when `transform` returns. Only
+  what you write to `wm.storage` stays, and storage has no way off the device.
+- The user sees your action names before they install, and can switch each one
+  off in **Advanced / Selection actions**.
+
+[Selection actions](/wasi-master/wmkeyboard/wiki/Plugin-API-reference#selection-actions) has the
+manifest fields.
+
 Declared permissions are shown to the user *before* they install, on the addon
 page and in the file-import confirmation. There is no runtime prompt. With no
 way for data to leave the device, a prompt would have nothing to protect, and a
@@ -69,7 +92,7 @@ no API at all:
 | | |
 |---|---|
 | What the user types | No key event API of any kind. |
-| The text they are writing in | No API returns the field's contents. |
+| The text they are writing in | No API returns the field's contents. A [selection action](#selection) is handed the selection the user tapped it on, and nothing else. |
 | The clipboard | No API. |
 | The network | No HTTP, no sockets, no URL handling. |
 | Files | No paths, no filesystem. |
@@ -104,6 +127,10 @@ So the flow for "encrypt the message I just wrote" is: select it, copy it, open
 your plugin, tap Paste, tap Encode, tap Insert. Six taps instead of two, and in
 exchange nothing on the keyboard can read anyone's messages.
 
+**Both at once:** a [selection action](#selection). The user selects the text
+and taps your button on the bar, and what you return replaces it. Two taps, and
+still only the text they chose.
+
 ## Why it is this short
 
 A keyboard sees everything its user types. Third-party code that could read that
@@ -111,9 +138,9 @@ text *and* reach the network is a keylogger with extra steps. No consent dialog
 makes that untrue, because nobody can audit what a script does with a permission
 after they grant it.
 
-Google Play's Device and Network Abuse policy takes the same view for
-runtime-loaded interpreted code, and names Lua specifically: such code "must not
-allow potential violations of Google Play policies". That is a question about
+Google Play's Device and Network Abuse policy takes the same view of
+interpreted code an app loads at run time, and names Python among its examples:
+such code "must not allow potential violations of Google Play policies". That is a question about
 what is *possible*, not about what is consented to. The only answer that holds
 is not to build the capability.
 

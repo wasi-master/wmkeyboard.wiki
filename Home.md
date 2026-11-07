@@ -24,7 +24,7 @@ on-device LLM.
 ### Yours to shape
 
 Material You themes with a full editor, icon packs, addon repositories you can
-self-host, and sandboxed Lua plugins that add new tools to the keyboard.
+self-host, and sandboxed Python plugins that add new tools to the keyboard.
 
 
 
