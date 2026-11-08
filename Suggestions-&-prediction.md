@@ -84,7 +84,7 @@ Each model has a vocabulary of about twenty thousand words plus four thousand wo
 
 In a right-to-left script the best word starts at the right edge. **Right-to-left words start on the right**, in the same place, turned off keeps the strip and its buttons where they are in every other language.
 
-With the toolbox button on the strip, a swipe up on it opens the pinned tools, the same as the arrow.
+With the toolbox button on the strip, a swipe up on it opens the pinned tools, the same as the arrow, and a swipe down on it or on the toolbar's own toolbox button closes them. **Where the tools go** set to **On a swipe** makes that the only way: the strip keeps the suggestions until you swipe.
 
 ## When the cursor lands in a word
 
@@ -92,9 +92,11 @@ Put the cursor inside a word you have already written, by tapping it or by walki
 
 A word you highlight gets the same answer, abbreviations with a full stop inside them included: select `i.e.` or `e.g.` and the strip offers that, not the words it showed before. A word that only ends in a full stop is left alone, because a chip picked over it would take the sentence's full stop with it.
 
-Phonetic layouts such as Avro answer the same way for a word written in their script: put the cursor in or after আমা and the strip offers আমার, আমাদের and the other words that begin with it, from the layout's own word list. The word is never taken back into the layout's roman letters, so typing there writes a new word at the cursor, and picking a chip replaces the word.
+Phonetic layouts such as Avro answer the same way for a word written in their script: put the cursor in or after আমা and the strip offers আমার, আমাদের and the other words that begin with it, from the layout's own word list. With the cursor inside the word, typing there writes a new word at the cursor, and picking a chip replaces the word.
 
 Right after a word counts too, as in `next word| to`. There the word is normally picked back up as if you were still typing it, so a letter you type goes on the end of it. Some apps won't let the keyboard do that, and in those the strip still answers about the word: picking a chip replaces it, and typing adds to the text.
+
+A phonetic layout such as Avro does the same with words in its own script. The keyboard spells the word back into the Latin letters that type it, so with the cursor after আমি the word is underlined again as `ami`, and typing `r` makes it আমির. It only picks a word up when those letters give back exactly that word; any other word gets the strip, and its chips, but stays as it is while you type. See [Going back to a word](/wasi-master/wmkeyboard/wiki/Bangla#going-back-to-a-word).
 
 That chip is there for the hold, not the tap. Tapping it would replace the word with itself, so it does nothing but put the strip away. Holding it opens the [word menu](/wasi-master/wmkeyboard/wiki/Personal-dictionary#from-the-suggestion-strip), which is how you add the word to your dictionary, open its card to respell or re-rank it, delete it, or block it, all without leaving the sentence. Holding any other chip reaches the same menu, and its **Add** and **Search all words** items are about the word the cursor is in rather than the chip you held.
 

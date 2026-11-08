@@ -139,6 +139,12 @@ A capital that changes the letter also goes around the list and the dictionary, 
 
 You can switch this off per language if you'd rather have the letter-for-letter reading (see **Spellings** under [Options](#options) below). See [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries) for how Bangla's dictionary and these lists fit into suggestions generally.
 
+### Going back to a word
+
+Put the cursor in a Bangla word you have already written, by tapping it or by walking the caret with the spacebar, and the strip answers about that word, the same as it does for an English one (see [When the cursor lands in a word](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction#when-the-cursor-lands-in-a-word)). The keyboard looks for the Latin spelling that types the word: the one the spelling list writes it with (তোমার is `tomar`), then the transliteration rules read backwards. With the cursor right after the word, a spelling that gives back exactly that word picks the word up again, underlined, so the next letter you type goes on the end of it and Space commits it as usual. A word no spelling gives back is left as it is: the strip still offers words for it, and a chip replaces it, but what you type next starts a new word. So does any word with the cursor in the middle of it.
+
+The spelling list is read the first time this is needed, in the background, so the very first word you go back to may only get the rules' spelling.
+
 ## Typing with Khipro
 
 **Borno phonetic** is the keymap of Codepotro's Borno keyboard, read by rules of WM Keyboard's own and ranked against the same word list as Avro, so the strip and Space behave as they do on Avro. It wears the same QWERTY grid, and turning it on next to Avro lets the globe key flip between them. The keys that differ from Avro are `c` for চ and `ch` for ছ, `z` for য, `y` after a consonant for য-ফলা and `w` for ব-ফলা, `kkh` for ক্ষ, `gg` for জ্ঞ, and `A` or `xx` for চন্দ্রবিন্দু. The reph takes `rr`, so `korrm` is কর্ম and `korm` is করম. `ng` is ং, and ঙ্গ before a vowel, so `bangla` is বাংলা and `ranga` is রাঙ্গা. Consonants join only where Bangla usually writes them together, and `n` becomes the nasal of the row it joins: `onk` is অঙ্ক, `onj` is অঞ্জ. Digits come out in Bangla and `$` is ৳.
@@ -320,6 +326,8 @@ One more setting for Bangla lives outside this screen:
 **A few other languages share the Bengali script** but aren't the same language entry: Assamese, Bishnupriya Manipuri, and Sylheti all use Bengali-script layouts and Bengali-style numerals, but none of them bundle a dictionary the way Bangla does. If you're typing one of those, look for it by its own name in the language catalogue rather than under Bangla.
 
 **The near-tie protection can feel inconsistent if you don't know it's there.** Because a phonetic sibling only overrides the literal transliteration when it's at least twice as frequent, two words that are close in frequency won't always resolve the way you expect. This is deliberate, so the keyboard never silently swaps in a different word than what the composing preview showed you a moment before you hit space. It only applies to spellings the fixed list doesn't already name, since a listed spelling settles the commit before frequency is consulted at all.
+
+**Typing over highlighted text on Avro or Khipro starts a Bangla word.** The highlighted text goes and the key you pressed opens a word in its place, the same as typing in an empty spot; it never lands as the Latin letter printed on the key. That holds when an app has only just highlighted its text: Google's search box highlights everything you tapped and then moves the cursor to the start, and a letter typed in between used to go in as a stray `j` or `k` in front of the Bangla.
 
 **The layout editor shows both shift labels at once for Probhat and Jatiya keys**, even though the real keyboard only shows one label per key state. Many fonts render a bare vowel sign (া, ি) as an orphaned, hard-to-read mark on its own, so the editor shows the base and shift labels side by side purely so you can tell keys apart while editing. This doesn't change what's drawn on the actual keyboard.
 
