@@ -138,6 +138,7 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 | Only offer new words | Toggle | Off | always |
 | Word as typed first | Toggle | Off | always |
 | Recent words | Toggle | Off | always |
+| Retype button | Choice: Off / Suggestion bar / Previous-words bar | Off | always; Previous-words bar also needs Recent words on, in a row of their own |
 | Numbers from the letter keys | Toggle | Off | Number row off |
 | Autopilot | Nav row | n/a | always (opens the Autopilot screen below) |
 | Words on the keys | Nav row | n/a | always (opens the Words on the keys screen below) |
@@ -293,6 +294,9 @@ Gestures is a hub of three pages. Its own list is three rows: **Glide typing**, 
 | Pause after a one-letter word | Slider, 100–1500 ms | The shorter of the swiped-word and tapped-word pauses | Two-thumb typing on and All thumbs up |
 | Take the space back | Slider, 0–3000 ms ("Off" at 0) | Twice the swiped-word pause (700 ms) | Two-thumb typing on and All thumbs up |
 | Show the pause on the strip | Toggle | On | Two-thumb typing on and All thumbs up |
+| Two-thumb Backspace | Choice: Current behavior / Undo input step / Retype word / Delete character | Current behavior | Two-thumb typing on |
+| Delete auto-space first | Toggle | Off | Two-thumb typing on; used when Two-thumb Backspace is not Current behavior |
+| Undo Take the space back first | Toggle | Off | Two-thumb typing on; used when Two-thumb Backspace is not Current behavior, with All thumbs up and Take the space back above Off |
 | Swipe finishes typed letters | Toggle | Off | Glide typing on, swipe mode is Type words, and Two-thumb typing off |
 | Glide over Shift to capitalize | Toggle | On | Glide typing on and swipe mode is Type words |
 | What a pass over Shift capitalizes | Choice: Whole word / One letter | Whole word | Glide over Shift to capitalize on |

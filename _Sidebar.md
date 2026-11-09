@@ -61,6 +61,7 @@
   * [Using it without internet](/wasi-master/wmkeyboard/wiki/Using-it-without-internet)
   * [Privacy - Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore)
   * [Privacy - Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions)
+  * [Backup converter](/wasi-master/wmkeyboard/wiki/Backup-converter)
   * [Deleting your data](/wasi-master/wmkeyboard/wiki/Deleting-your-data)
   * [Privacy at a glance](/wasi-master/wmkeyboard/wiki/Privacy-at-a-glance)
   * [Privacy policy (F-Droid edition)](/wasi-master/wmkeyboard/wiki/Privacy-policy-(F‐Droid-edition))
