@@ -73,6 +73,7 @@ Reached from the Typing hub and from the bottom of Automatic corrections. Three 
 | Setting | Type | Default | Shown when |
 | --- | --- | --- | --- |
 | Automatic capital letters | Toggle | On | always |
+| Capitalize every word | Toggle | Off | Automatic capital letters on |
 | Shift changes the case of the selection | Toggle | On | always |
 | Shift changes the case of the word before the cursor | Toggle | Off | Shift changes the case of the selection on |
 | Shift changes the case of the word around the cursor | Toggle | Off | Shift changes the case of the selection on |
@@ -154,7 +155,7 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 | Personal dictionary | Nav row | n/a | always (opens the [Personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary) screen) |
 | Custom dictionaries | Nav row | n/a | always (opens the Custom dictionaries screen) |
 | Suggestion blacklist | Nav row | n/a | always (opens the [Suggestion blacklist](/wasi-master/wmkeyboard/wiki/Suggestion-blacklist) screen) |
-| Word menu | Chips | Never suggest, Add, Delete, Synonyms, Suggest higher or lower | always |
+| Word menu | Chips | Never suggest, Add, Delete, Synonyms, Suggest higher or lower, Correct to | always |
 | Synonym sources | [Provider list](/wasi-master/wmkeyboard/wiki/Providers) | Vocabulary packs, Datamuse thesaurus, Wiktionary, Free Dictionary API, Similar words, all on | always |
 | Adjust rank changes | Choice | Both | always |
 | Delete edits imported lists | Toggle | On | always |
