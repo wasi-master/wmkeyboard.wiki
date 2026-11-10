@@ -133,6 +133,7 @@ Tapping a swatch, or flipping **Dark theme**, reseeds every seed-derived color a
 | Crop image *(image set)* | Opens the [crop dialog](#cropping-an-image) | n/a |
 | Image opacity *(image set)* | Slider, 0–100% | 100% |
 | Image blur *(image set)* | Slider, 0–25 | 0 (off) |
+| Picture on the keys *(image set)* | Toggle; shows the image only on the keys, [details](/wasi-master/wmkeyboard/wiki/Image-backgrounds#picture-on-the-keys) | Off |
 | Play animated image *(image set)* | Toggle | On for a GIF or animated WebP, off otherwise |
 | Landscape background image | Opens **Select a background**, always shown | None |
 | Crop landscape image *(landscape image set)* | Opens the crop dialog | n/a |
@@ -162,7 +163,7 @@ The last two rows stay hidden until you have started using photos, so a theme wi
 | Refraction *(Liquid)* | Slider, 0–100% | 60% |
 | Color split *(Liquid)* | Slider, 0–100% | 25% |
 | Blur behind the keyboard | Toggle; Android 12 and later, off while the phone's blur, power saving or the floating keyboard is in force | Off |
-| Blur strength | Slider, 4–64 dp; also the blur under popups and menus | 24 dp |
+| Blur strength *(blur behind on)* | Slider, 4–64 dp | 24 dp |
 | Board opacity without blur *(blur behind on)* | Slider, 50–100% | 92% |
 | Glass surfaces | Chips: Letter keys, Modifier keys, Enter key, Space bar, Bars, Tool buttons, Chips, Cards, Popups, Menus | All but Enter key |
 | Behind the glass | Segmented row: Auto / Image / Wallpaper / Nothing | Auto |
