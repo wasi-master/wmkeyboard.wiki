@@ -20,6 +20,8 @@ Picking **Recommended** rather than **Everything** during onboarding only decide
 
 A keyboard [mode](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) can carry its own pinned toolbar, separate from this global one. Switching into that mode swaps the whole row. The modes page covers how that works.
 
+Beside the tools, the toolbar and the toolbox can hold buttons you make yourself: another app's shortcut, a switch over one of the keyboard's settings, or a jump to a settings page. See [Custom buttons](/wasi-master/wmkeyboard/wiki/Custom-buttons).
+
 ## Hold a tool for a second action
 
 **Tools / (any tool) / Press and hold on the toolbar**

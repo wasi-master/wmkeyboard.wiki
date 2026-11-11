@@ -195,6 +195,7 @@
   * [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary)
   * [WM Pass](/wasi-master/wmkeyboard/wiki/WM-Pass)
   * [Resize the keyboard](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)
+  * [Custom buttons](/wasi-master/wmkeyboard/wiki/Custom-buttons)
   * [Providers](/wasi-master/wmkeyboard/wiki/Providers)
   * [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar)
 * **Typing**
