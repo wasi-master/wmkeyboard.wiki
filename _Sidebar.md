@@ -20,7 +20,14 @@
   * [Addon repositories](/wasi-master/wmkeyboard/wiki/Addon-repositories)
   * [Addon repository format](/wasi-master/wmkeyboard/wiki/Addon-repository-format)
   * [Architecture](/wasi-master/wmkeyboard/wiki/Architecture)
+  * [Clipboard architecture](/wasi-master/wmkeyboard/wiki/Clipboard-architecture)
+  * [Clipboard data and state](/wasi-master/wmkeyboard/wiki/Clipboard-data-and-state)
+  * [Clipboard decisions](/wasi-master/wmkeyboard/wiki/Clipboard-decisions)
+  * [Clipboard system](/wasi-master/wmkeyboard/wiki/Clipboard-system)
+  * [Clipboard tests](/wasi-master/wmkeyboard/wiki/Clipboard-tests)
   * [Docs component gallery](/wasi-master/wmkeyboard/wiki/Docs-component-gallery)
+  * [Glide engine](/wasi-master/wmkeyboard/wiki/Glide-engine)
+  * [Glide language profiles](/wasi-master/wmkeyboard/wiki/Glide-language-profiles)
 * **Emoji**
   * [Emoji picker & search](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search)
   * [Emoji customization](/wasi-master/wmkeyboard/wiki/Emoji-customization)
@@ -54,6 +61,7 @@
   * [The plugin sandbox](/wasi-master/wmkeyboard/wiki/The-plugin-sandbox)
 * **Privacy**
   * [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields)
+  * [Privacy shade](/wasi-master/wmkeyboard/wiki/Privacy-shade)
   * [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device)
   * [Network activity](/wasi-master/wmkeyboard/wiki/Network-activity)
   * [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy)

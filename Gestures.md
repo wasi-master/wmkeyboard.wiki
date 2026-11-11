@@ -9,7 +9,7 @@ The spacebar has two independent swipe slots: **Quick swipe on the spacebar** (d
 
 
 
-Each slot's options are **Nothing**, **Language**, **Cursor**, **Numpad** or **Keyboards**. Keyboards opens Android's own "Choose input method" list, for changing to a different keyboard app. On **Press and hold, then swipe** it needs no swipe: holding the spacebar past the hold delay opens the list. On the quick swipe it opens as soon as the drag starts. A tap with no movement always types a space, whatever either slot is set to.
+Each slot's options are **Nothing**, **Language**, **Cursor**, **Numpad**, **Keyboards** or **Secondary layout**. Keyboards opens Android's own "Choose input method" list, for changing to a different keyboard app. On **Press and hold, then swipe** it needs no swipe: holding the spacebar past the hold delay opens the list. On the quick swipe it opens as soon as the drag starts. **Secondary layout** works the same way and does what a press on the [Secondary layout tool](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#secondary-layouts) does: it switches to the layout pinned there, and the next swipe or hold switches back. It toggles once per gesture, so a drag after the hold changes nothing more, and it does nothing until the tool has a layout to show. A tap with no movement always types a space, whatever either slot is set to.
 
 **Space swipe distance** sets how far your finger has to move sideways before a press on the spacebar counts as a swipe: 12&nbsp;dp by default, from 6 to 60&nbsp;dp. Raise it if your thumb slides a little on its way to a space and switches the language or moves the cursor.
 
@@ -191,6 +191,8 @@ Each step costs a certain amount of leftward travel. In Words mode the cost shri
 
 While the highlight is up the swipe is still undoable: dragging back to the right shrinks it a step at a time, and dragging all the way back to where the swipe started leaves the text alone entirely. The gesture retraces its own steps, so a word that cost a short pull on the shrinking curve gives itself back for the same short pull.
 
+The same goes for ⌦'s swipe, which before 0.6.7 deleted as it went in an app's text field whatever this setting said.
+
 Turn the setting off to get the older behaviour, where each word or character goes the moment the swipe passes it. Deleted text cannot be given back, so dragging right only re-anchors the gesture, and the next word costs the full first-word distance again instead of picking up where the shrinking curve left off. A few editors cannot hold a selection while the keyboard drives it, and a search box drawn by the keyboard itself (emoji search, for one) has no cursor to select with. The swipe falls back to deleting as it goes in both cases, with no setting to change. It does the same over a word that is still being converted, such as pinyin or Vietnamese Telex, so what is left of the word is still read as one.
 
 ### Swiping up to clear everything
@@ -201,7 +203,7 @@ The swipe has to be steeper than it is wide, so a leftward word swipe that drift
 
 ### Swiping up or down to delete lines
 
-**Swipe up or down to delete lines** (off by default) turns the two vertical swipes on ⌫ into line deletes. A swipe up deletes back to the start of the line the cursor is on. With the cursor already at the start of a line, it deletes the whole line above, so each swipe up takes one more line. A swipe down deletes to the end of the line, then the line below. Keep your finger out after the swipe and it goes on a line at a time, the way holding delete repeats. With **Swipe up to clear all** on as well, the swipe up still clears everything and only the swipe down deletes lines. A delete key your layout already gave an up or down swipe keeps its own. The same two steps are **Delete line** and **Delete line forward** in the layout editor's actions, for any key or swipe.
+**Swipe up or down to delete lines** (off by default) turns the two vertical swipes on ⌫ into line deletes. A swipe up deletes back to the start of the line the cursor is on. With the cursor already at the start of a line, it deletes the whole line above, so each swipe up takes one more line. A swipe down deletes to the end of the line, then the line below. Keep your finger out after the swipe and it goes on a line at a time, the way holding delete repeats. Since 0.6.7, with **Show what you will delete** on, the lines are selected rather than deleted while your finger is out: the highlight grows a line at a time as you hold, the lift deletes it, and bringing your finger back to the key before you lift leaves the text alone. In a text box of the keyboard's own, or with text already selected, the swipe deletes straight away as before. With **Swipe up to clear all** on as well, the swipe up still clears everything and only the swipe down deletes lines. A delete key your layout already gave an up or down swipe keeps its own. The same two steps are **Delete line** and **Delete line forward** in the layout editor's actions, for any key or swipe.
 
 ### Holding delete to clear words
 

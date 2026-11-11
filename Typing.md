@@ -147,6 +147,7 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 | Smart replies | Toggle | On | Android 11+ only |
 | Only offer new words | Toggle | Off | always |
 | Word as typed first | Toggle | Off | always |
+| Mark words you ranked | Toggle | Off | always |
 | Recent words | Toggle | Off | always |
 | Retype button | Choice: Off / Suggestion bar / Previous-words bar | Off | always; Previous-words bar also needs Recent words on, in a row of their own |
 | Numbers from the letter keys | Toggle | Off | Number row off |
@@ -251,6 +252,7 @@ Two gestures take a floating word. **Flick up to pick** reads a straight, mostly
 | Group long numbers | Toggle | On | Smart chips on |
 | Grouping style | Choice: Automatic / Thousands / Lakh and crore | Automatic | Group long numbers on |
 | Call or text a contact | Toggle | Off | Smart chips on |
+| Message with | Choice: Messages (SMS) / WhatsApp / Telegram / Signal / Ask every time | Messages (SMS) | Call or text a contact on |
 | Repeated text | Toggle | On | Smart chips on |
 | Chip after this many repeats | Stepper: 2–6 | 3 | Repeated text on |
 | Keep the text when a chip opens its tool | Toggle | Off | Smart chips on |
@@ -304,7 +306,7 @@ Gestures is a hub of three pages. Its own list is three rows: **Glide typing**, 
 | Pause after a one-letter word | Slider, 100–1500 ms | The shorter of the swiped-word and tapped-word pauses | Two-thumb typing on and All thumbs up |
 | Take the space back | Slider, 0–3000 ms ("Off" at 0) | Twice the swiped-word pause (700 ms) | Two-thumb typing on and All thumbs up |
 | Show the pause on the strip | Toggle | On | Two-thumb typing on and All thumbs up |
-| Two-thumb Backspace | Choice: Current behavior / Undo input step / Retype word / Delete character | Current behavior | Two-thumb typing on |
+| Two-thumb Backspace | Choice: Current behavior / Undo input step / Trim the word's end / Retype word / Delete character | Undo input step | Two-thumb typing on |
 | Delete auto-space first | Toggle | Off | Two-thumb typing on; used when Two-thumb Backspace is not Current behavior |
 | Undo Take the space back first | Toggle | Off | Two-thumb typing on; used when Two-thumb Backspace is not Current behavior, with All thumbs up and Take the space back above Off |
 | Swipe finishes typed letters | Toggle | Off | Glide typing on, swipe mode is Type words, and Two-thumb typing off |
@@ -407,8 +409,8 @@ Three groups: Swipes, Press and hold, and What the spacebar shows.
 
 | Setting | Type | Default | Shown when |
 | --- | --- | --- | --- |
-| Quick swipe on the spacebar | Choice: Nothing / Language / Cursor / Numpad / Keyboards | Language | always |
-| Press and hold, then swipe | Choice: Nothing / Language / Cursor / Numpad / Keyboards | Cursor | always |
+| Quick swipe on the spacebar | Choice: Nothing / Language / Cursor / Numpad / Keyboards / Secondary layout | Language | always |
+| Press and hold, then swipe | Choice: Nothing / Language / Cursor / Numpad / Keyboards / Secondary layout | Cursor | always |
 | Space swipe distance | Slider, 6–60 dp | 12 dp | always (advanced) |
 | 2-D cursor touchpad | Toggle | Off | either swipe slot above is Cursor |
 | Cursor speed | Slider, 4–32 dp | 16 dp | either swipe slot above is Cursor |

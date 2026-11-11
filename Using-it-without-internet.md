@@ -74,7 +74,9 @@ The libraries come from two places:
 | The built-in document scanner | `libwmdocscan.so` |
 | QR and barcode reading without Google | `libwmzxing.so` |
 | The sticker generator, picture upscaling and PaddleOCR text scanning | `libwmimagegen.so`, `libwmimagegen_qnn.so` |
-| On-device AI on a Qualcomm NPU | `libLiteRtDispatch_Qualcomm.so`, `libQnnSystem.so`, `libQnnHtp.so`, `libQnnHtpV75Stub.so`, `libQnnHtpV75Skel.so`, `libQnnHtpV79Stub.so`, `libQnnHtpV79Skel.so`, `libQnnHtpV81Stub.so`, `libQnnHtpV81Skel.so` |
+| On-device AI on a Qualcomm NPU | `libLiteRtDispatch_Qualcomm.so`, `libQnnSystem.so`, `libQnnHtp.so`, `libQnnHtpV73Stub.so`, `libQnnHtpV73Skel.so`, `libQnnHtpV75Stub.so`, `libQnnHtpV75Skel.so`, `libQnnHtpV79Stub.so`, `libQnnHtpV79Skel.so`, `libQnnHtpV81Stub.so`, `libQnnHtpV81Skel.so` |
+| On-device AI on a MediaTek Dimensity NPU | `libLiteRtDispatch_MediaTek.so` |
+| On-device AI on a Google Tensor NPU | `libLiteRtDispatch_GoogleTensor.so` |
 | Google's text and barcode reading in the scanner (ML Kit) | `libmlkit_google_ocr_pipeline.so`, `libbarhopper_v3.so` |
 
 Each file is installed only if its SHA-256 and size match the values built into the app, the same check a download gets. A file of another ABI, another version or another app is refused, and the import report says so. Renaming a library file does no harm: it is told by its checksum.
@@ -131,7 +133,7 @@ A whisper.cpp Whisper model is one `.bin` file, and it is only installed if it m
 
 The [Whistle](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whistle)) model is one file, `whistle.cact`. Only the exact file the app downloads is accepted: its SHA-256 is checked before it is put in place.
 
-The models of the other offline engines, [Asr4All](/wasi-master/wmkeyboard/wiki/Offline-voice-(Asr4All)), Parakeet, Moonshine, [Sherpa](/wasi-master/wmkeyboard/wiki/Offline-voice-(Sherpa)), [Omnilingual](/wasi-master/wmkeyboard/wiki/Offline-voice-(Omnilingual)) and [Vosk](/wasi-master/wmkeyboard/wiki/Offline-voice-(Vosk)), import from the **Import from a file** row at the top of each engine's model list. **Get the files** lists every file of every model not on the phone, straight from Hugging Face at the revision the app pins. A model is several files (a tokenizer, the model itself, for Sherpa a voice detector too), and it is ready once all of them are in. Each file is told by its size and SHA-256 rather than its name, because names like `tokens.txt` and `model.pte` repeat from model to model; a renamed file still installs. A file several models share, such as Sherpa's `silero_vad.onnx`, goes only to the models whose other files you have imported, so import it together with them.
+The models of the other offline engines, [Asr4All](/wasi-master/wmkeyboard/wiki/Offline-voice-(Asr4All)), Parakeet, Moonshine, [Sherpa](/wasi-master/wmkeyboard/wiki/Offline-voice-(Sherpa)), [Omnilingual](/wasi-master/wmkeyboard/wiki/Offline-voice-(Omnilingual)) and [Vosk](/wasi-master/wmkeyboard/wiki/Offline-voice-(Vosk)), import from the **Import from a file** row at the top of each engine's model list. **Get the files** lists every file of every model not on the phone, straight from Hugging Face at the revision the app pins. A model is several files (a tokenizer, the model itself, for Sherpa a voice detector too), and it is ready once all of them are in. Each file is told by its size and SHA-256 rather than its name, because names like `tokens.txt` and `model.pte` repeat from model to model; a renamed file still installs. A file several models share, such as Sherpa's `silero_vad.onnx`, goes only to the models whose other files you have imported, so import it together with them. A Vosk model is one zip, imported as it is: since 0.6.7 the importer under About › Import doesn't open it and judge the files inside one by one, which used to call every one of them "Not a file the keyboard uses".
 
 ## Translation models
 
