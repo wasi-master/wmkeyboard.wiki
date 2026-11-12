@@ -9,7 +9,7 @@ WM Keyboard's look is driven by a theme: a full set of colors, gradients, key sh
 
 
 
-The theme gallery is a two-column grid: the **Default (system)** card first, then your saved custom themes (if you have any), then every built-in theme below them. Tapping a card applies it to the keyboard immediately.
+The theme gallery is a two-column grid: the **Default (system)** card first, then your saved custom themes (if you have any), then every built-in theme below them. Tapping a card applies it to the keyboard immediately. With [Auto theme](#switching-automatically) on, the card goes into whichever half of the pair, light or dark, is due right now, and the selection ring sits on the theme the keyboard is showing; a half set to Random takes no single card, so the tap changes nothing there.
 
 A layout, one of its pages or a panel can keep a [theme of its own](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#a-theme-of-its-own), and that grid then ignores the card you tap here. When one of the layouts you type with does, a notice above the gallery names each place and the theme it uses, for example "the Numpad tab of QWERTY uses Default (system)". **Clear** takes those themes off, so the whole keyboard follows your pick again.
 
