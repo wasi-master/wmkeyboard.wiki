@@ -5,7 +5,7 @@ Fixing a typo three lines up, selecting a whole paragraph, or nudging the cursor
 
 ## Moving and selecting text
 
-Open **Text editing** from the toolbar, or from the toolbox if you haven't pinned it there (see [the toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for pinning and the toolbox in general). On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap Ctrl, then press X.
+Open **Text editing** from the toolbar, or from the toolbox if you haven't pinned it there (see [the toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar) for pinning and the toolbox in general). Two shortcuts are off until you set them: a spacebar swipe set to [Another action](/wasi-master/wmkeyboard/wiki/Gestures#running-any-action-from-a-spacebar-swipe) with Text editing picked, and a key on the symbol pages from **Layout & size / Bottom-row keys / Text editing key on the symbol pages**. On a hardware keyboard, use the [leader key](/wasi-master/wmkeyboard/wiki/Hardware-shortcuts): double-tap Ctrl, then press X.
 
 The panel is a d-pad cluster: ◀ and ▶ span the full height on either side, with ▲, a Select toggle, and ▼ stacked in the middle. A bottom row adds Home, End, and Backspace. Each of those keys sends the field a real key event, the same one a hardware arrow key would send, rather than a movement the keyboard computed itself. So the cursor behaves exactly as it would with a physical keyboard plugged in. Hold Home or End for the start or the end of the whole text. Those two are the exception: Ctrl+Home and Ctrl+End mean nothing to many apps, so the keyboard puts the cursor there itself, and falls back to the key press only in a field that hasn't said where its cursor is. With Select on, they select from the cursor to that end.
 
@@ -49,6 +49,8 @@ The panel above costs one tap to open and another to act. If you reach for the s
 | Selection mode | Every cursor move selects text until you turn it back off |
 
 **Delete everything** clears the field in one tap, for the many fields that have no clear button of their own, and **Undo** brings the text back. A field longer than 200,000 characters on either side of the cursor keeps the rest, which a second tap takes. The same action is in the layout editor's key and flick actions as **Delete everything**, so a key, a swipe on a key or the text-editing panel can carry it too.
+
+**Delete everything before the cursor** and **Delete everything after the cursor** sit beside it in those action lists. They take all the text on one side of the cursor, not only the rest of the line the way **Delete line** and **Delete line forward** do, and a selection goes first. Both go on the strip's undo chip like any other delete. Neither is a toolbar tool: put them on a key or a flick, for example a swipe up and down on a key next to ⌫.
 
 **Select all** is the panel's Select all key on the toolbar: it selects the whole field and leaves selection mode where it found it. **Select word** and **Select line** don't send Ctrl+Shift+Arrow. The keyboard works out the word or line boundaries around the cursor itself and sets the selection directly. Both turn selection mode on afterward. Both do nothing if the cursor sits between spaces or on an empty line. A cursor against marks with no word in reach, as in `example@|`, gets **Select word**'s next best thing: the whole run between the spaces around it, `example@`.
 

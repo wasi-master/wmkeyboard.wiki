@@ -81,6 +81,16 @@ From the third slot on, the strip also keeps up to two words one key off the wor
 
 Tap-to-replace only works while your cursor is still sitting exactly where the glide left it. Move the caret away, or type something else first, and the alternates for that word retire. The same guard governs a plain backspace: press it right after a glide and it deletes the whole swiped word in one go rather than a character at a time, since a wrong swipe shouldn't cost a letter-by-letter cleanup. That takes the trailing space with it, so one press puts the cursor back where the swipe found it. If your swipes tend to come out one or two letters off, turn off **Backspace removes a glided word** (see [Options](#options)) and backspace after a glide deletes one character at a time, the same as after a word typed on the keys.
 
+## Words no list has
+
+A swipe is read against your word lists, so a word missing from all of them can't come back as itself. Draw a friend's name, or a Hinglish word your lists don't carry, and you get whichever listed word the path happens to fit, with more of the same beside it. **Offer the letters you drew** (**Typing / Gestures**, When unsure by default) adds the letters the stroke itself spells: the key where your finger went down, every key where the path turned sharply or you stopped for a moment, and the key where you lifted. They take the strip's last slot. They are never typed for you. The word the keyboard read still goes in, and a tap on the letters replaces it.
+
+**When unsure** offers them right after a swipe, and only when they fit the stroke far better than the best listed word does: within about a third of that word's distance from the path. On real swipes of English words the keyboard already had, that put them beside the right word about once in 14 swipes. **After an undo** keeps them back until you backspace the swiped word, or search it again while proofreading, and then offers them every time, since by then you've said the word was wrong. **Off** leaves the strip to the word lists.
+
+Picking the letters counts as a word you typed yourself, so it goes through the same [waiting room](/wasi-master/wmkeyboard/wiki/Personal-dictionary#words-wait-their-turn) as any new word. A pick from the strip counts twice, so with the default of three sightings, picking the same letters a second time (or picking them once and typing the word once) adds the word to your dictionary. From then on the swipe reads as that word, and the shape of the stroke goes in with it, so the next one is matched to the way you draw it.
+
+The letters have limits a dictionary doesn't. A letter you pass through in a straight line looks like every other key you cross on the way, so it's left out unless you pause on it briefly: "khana" drawn from k straight along the row through h to a comes out "kana" without a stop on the h. A doubled letter shows once, since one key makes one mark, so "accha" comes out "acha". On 2,000 real swipes of English words the letters spelled the word exactly about two times in five, and most misses were the key next door at an end or a cut corner. They aren't offered on phonetic layouts such as Avro, where a swipe spells a romanization rather than the word, or for Chinese and Japanese readings. With FUTO Swipe or Google's library as the engine, **When unsure** waits for an undo too, since only the built-in decoder says how well a word fits the path.
+
 ## When a swipe is a genuine toss-up
 
 Some strokes have no single right answer. On a fixed Bangla layout ক and খ share a key, so a word and its aspirated twin are drawn in exactly the same shape, and on any layout a hurried stroke can fit two words equally well. Rather than commit the likelier one and leave you to notice, **Ask when a glide is unclear** (on by default) offers the choice while your finger is still down.
@@ -199,6 +209,8 @@ Retype through Backspace only clears the word at the cursor. It cannot clear an 
 
 You can also do this with one thumb. **Swipe finishes typed letters** (**Typing / Gestures**, off by default) makes a swipe right after typed letters finish them as one word: type t o, then swipe g e t h e r, and "together" is typed with a space, as a glided word is. With the setting off, the typed letters are a word of their own and the swipe types the next one. Two-thumb typing always works this way, so the setting is only shown while two-thumb typing is off.
 
+Typed letters that are a word by themselves stay one when the joined reading would change them. Tap I, swipe "play", and you get "I play" rather than a word that starts with some other letter, such as "upset". A joined reading that keeps your letters as they are still wins: a and a swipe for "bout" make "about".
+
 A word you only put the caret back on doesn't count as typed letters. Tap at the end of "Hello" and swipe, and the swipe is a new word with its own space, with two-thumb typing on or off. Type or delete a letter in that word first and the swipe finishes it as usual. Up to 0.6.1 the swipe joined the word the caret landed on and came out glued to it.
 
 ## How it picks a word
@@ -266,14 +278,12 @@ A pause or a wiggle on a key does not mark a letter with FUTO Swipe. The model r
 
 The third choice under **Glide engine** is **Google's gesture library (imported)**. This is the closed-source glide engine from Google's own keyboard, the same file HeliBoard and other open keyboards based on AOSP can load. WM Keyboard doesn't include it, host it or download it, because it belongs to Google and isn't licensed for anyone else to hand out. You bring the file yourself.
 
-The file is called `libjni_latinime.so`. GApps packages (the bundles of Google apps that custom Android builds install separately) carry it as `libjni_latinimegoogle.so`, usually inside a folder or zip called "swypelibs"; rename it or not, the keyboard accepts either name. There is one build for each processor type, and the keyboard takes only the exact builds HeliBoard accepts, checked by their SHA-256:
+The file is called `libjni_latinime.so`. GApps packages (the bundles of Google apps that custom Android builds install separately) carry it as `libjni_latinimegoogle.so`, usually inside a folder or zip called "swypelibs"; rename it or not, the keyboard accepts either name. There is one build for each processor type, and the keyboard takes only the exact ARM builds HeliBoard accepts, checked by their SHA-256:
 
 | Processor (ABI) | SHA-256 |
 |---|---|
 | arm64-v8a | `b1049983e6ac5cfc6d1c66e38959751044fad213dff0637a6cf1d2a2703e754f` |
 | armeabi-v7a | `442a2a8bfcb25489564bc9433a916fa4dc0dba9000fe6f6f03f5939b985091e6` |
-| x86_64 | `c882e12e6d48dd946e0b644c66868a720bd11ac3fecf152000e21a3d5abd59c9` |
-| x86 | `bd946d126c957b5a6dea3bafa07fa36a27950b30e2b684dffc60746d0a1c7ad8` |
 
 Almost every phone sold in the last several years is arm64-v8a, and the **Gesture library** row names the one your phone needs. Any other file is refused with a reason: a build for another processor says which one it is, and anything else is "not a build this keyboard knows". The check is strict on purpose. The library is machine code that runs inside the keyboard, written against one exact set of entry points, and a different build would crash it or behave in ways nobody has looked at. Turning off **Verify downloaded files** in Privacy doesn't relax it. Import a file only from a source you trust.
 
@@ -401,6 +411,7 @@ While it measures, each word you swipe is read again in the background under a f
 | Offer a full search while proofreading | Off | Puts a small search button on the suggestion strip when the cursor lands inside a swiped word whose stroke is still kept, for searching that stroke against every word list. Tap it to search, hold it to dismiss. The same search is always available from a held word on the strip; this only saves the hold. See [Going back to a misread swipe](#going-back-to-a-misread-swipe). |
 | Swiped words a full search can reach | 24 | How many of the newest swiped words in the field keep their stroke for the full search, from 0 to 500. Each stroke is a few kilobytes of memory. |
 | Finish long words early | Off | Off, When sure or Eager. Lets a swipe be read as a word it has only started, and lifting types it. A word you have drawn in full is never overtaken by a longer one unless the longer one is clearly likelier; under Prefer my words and Only my words the guess is always one of your own words. See [Finishing a long word early](#finishing-a-long-word-early). |
+| Offer the letters you drew | When unsure | Off, After an undo or When unsure. Puts the letters a stroke marks (where it started, turned, paused and ended) in the strip's last slot, for a word no list has. When unsure offers them right after a swipe whose best word fits it far worse; After an undo waits for a backspace or a full search. Never typed for you. See [Words no list has](#words-no-list-has). |
 | Color the word a lift will type | When sure | Never, When sure, Any early word or Always. Which word on the strip and in the preview gets the strip's own colour, meaning "this is what a lift types", not just bold. |
 | Glide engine | Built-in | Built-in, FUTO Swipe (English, QWERTY) or Google's gesture library (imported). FUTO Swipe reads English swipes on a QWERTY layout with FUTO's neural models, downloaded under their own licence. Google's gesture library reads every language once you import the file yourself. Everything else stays on the built-in decoder. See [The FUTO Swipe engine](#the-futo-swipe-engine) and [Google's gesture library](#googles-gesture-library). |
 | Gesture library | | Imports Google's `libjni_latinime.so` through the file picker, if it is one of the pinned builds for your phone, and shows whether it is loaded. Appears while Google's gesture library is the engine or a file is imported. Not in the Google Play version. See [Google's gesture library](#googles-gesture-library). |

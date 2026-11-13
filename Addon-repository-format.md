@@ -310,7 +310,7 @@ Three things differ from every other type, all because the payload is code:
   install something whose capabilities it cannot describe to the user.
 
 The script must be plain Python source. A Lua plugin, from before 0.6.6, is
-refused; see [Lua is refused](/wasi-master/wmkeyboard/wiki/Plugin-API-reference#lua-is-refused). Build archives with
+refused; see [Lua is refused](/wasi-master/wmkeyboard/wiki/Classic-API-reference-(API-1-to-4)#lua-is-refused). Build archives with
 `tools/build_plugins.py`, which zips `plugins-src/<name>/` deterministically so
 rebuilds do not churn the index.
 

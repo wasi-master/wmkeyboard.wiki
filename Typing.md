@@ -22,6 +22,7 @@ The Typing screen is a hub. Seven of its groups are pages of their own (Automati
 | Learned correction gate | Toggle | On | Autocorrect on |
 | Skip words in capital letters | Toggle | On | Autocorrect on |
 | Correct the word before Enter | Toggle | On | Autocorrect on |
+| Underline corrected words | Toggle | On | Autocorrect on |
 | Correct the word before punctuation | Toggle | On | Autocorrect on |
 | Add missing spaces | Toggle | On | Autocorrect on |
 | Undo backspace from the strip | Toggle | Off | always |
@@ -31,6 +32,7 @@ The Typing screen is a hub. Seven of its groups are pages of their own (Automati
 | Block offensive words | Toggle | On | always |
 | Context-aware suggestions | Toggle | On | always |
 | Context model | Toggle | On | always |
+| Language model strength | Slider, 0–200% in steps of 10 (Advanced) | 100% | Context model on |
 | Re-check the previous word | Toggle | On | always |
 | Shortcuts while converting | Toggle | On | always |
 | Chips on the far side | Toggle | Off | always |
@@ -113,7 +115,9 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 | --- | --- | --- | --- |
 | Suggestions | Toggle | On | always |
 | Punctuation suggestions | Toggle | Off | Suggestions on |
-| Punctuation marks | Text field | `.,?!'` | Punctuation suggestions on |
+| Punctuation marks | Text field | `.,?!'` | Punctuation suggestions on, or Next-word suggestions set to words and punctuation |
+| Next-word suggestions | Choice: Off, Words only, Words and punctuation | Words only | Suggestions on |
+| How many next words | Choice: Fewer, Normal, More (Advanced) | Normal | Next-word suggestions not off |
 | Number of suggestions | Slider, 2–6 | 3 | always |
 | More slots for short words | Toggle | Off | always |
 | Right-to-left words start on the right | Toggle | On | always |
@@ -327,6 +331,7 @@ Gestures is a hub of three pages. Its own list is three rows: **Glide typing**, 
 | Swiped words a full search can reach | Slider, 0–500 | 24 | Glide typing on and swipe mode is Type words |
 | Steadiness of the word while you glide | Choice: Off / Light / Steady / Very steady | Light | Glide typing on and swipe mode is Type words |
 | Finish long words early | Choice: Off / When sure / Eager | Off | Glide typing on and swipe mode is Type words |
+| Offer the letters you drew | Choice: Off / After an undo / When unsure | When unsure | Glide typing on and swipe mode is Type words. See [Words no list has](/wasi-master/wmkeyboard/wiki/Glide-typing#words-no-list-has) |
 | Glide engine | Choice: Built-in / FUTO Swipe (English, QWERTY) / Google's gesture library (imported) | Built-in | Glide typing on and swipe mode is Type words. The last choice is not in the Google Play version. See [The FUTO Swipe engine](/wasi-master/wmkeyboard/wiki/Glide-typing#the-futo-swipe-engine) and [Google's gesture library](/wasi-master/wmkeyboard/wiki/Glide-typing#googles-gesture-library) |
 | Gesture library | Action: Import / Replace (file picker) | | Google's gesture library is the engine, or a library is imported; not in the Google Play version |
 | Remove gesture library | Action, with a confirm | | A library is imported; not in the Google Play version. Removing it switches glides back to the built-in decoder at once |
@@ -412,9 +417,13 @@ Three groups: Swipes, Press and hold, and What the spacebar shows.
 
 | Setting | Type | Default | Shown when |
 | --- | --- | --- | --- |
-| Quick swipe on the spacebar | Choice: Nothing / Language / Cursor / Numpad / Keyboards / Secondary layout | Language | always |
-| Press and hold, then swipe | Choice: Nothing / Language / Cursor / Numpad / Keyboards / Secondary layout | Cursor | always |
+| Quick swipe on the spacebar | Choice: Nothing / Language / Cursor / Numpad / Keyboards / Secondary layout / Another action | Language | always |
+| Action for the quick swipe | Action picker | Nothing | the quick swipe is Another action |
+| Press and hold, then swipe | Choice: Nothing / Language / Cursor / Numpad / Keyboards / Secondary layout / Another action | Cursor | always |
+| Action for press and hold, then swipe | Action picker | Nothing | the hold swipe is Another action |
 | Space swipe distance | Slider, 6–60 dp | 12 dp | always (advanced) |
+| Swipe up on the spacebar | Choice: Nothing / Touchpad / Number pad / Another action | Nothing | always |
+| Action for the swipe up | Action picker | Nothing | the swipe up is Another action |
 | 2-D cursor touchpad | Toggle | Off | either swipe slot above is Cursor |
 | Cursor speed | Slider, 4–32 dp | 16 dp | either swipe slot above is Cursor |
 | Cursor magnifier | Toggle | On | either swipe slot above is Cursor |
@@ -437,13 +446,15 @@ Three groups: Swipes, Press and hold, and What the spacebar shows.
 
 </details>
 
+**Another action** opens the same action list as a multi-finger swipe: text, a tool such as Text editing, an edit, a layer, a layout, another keyboard app, a key or a broadcast. The action runs once when the finger lifts. **Swipe up on the spacebar** replaced two switches, Swipe up for the touchpad and Swipe up for the number pad; whichever was on carries over, and with both on the touchpad is kept.
+
 Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) for the spacebar drags and the language picker, and [Switching languages](/wasi-master/wmkeyboard/wiki/Switching-languages) for what the hold and the swipe do with several languages.
 
 ### Flicks and swipes
 
 **Typing / Gestures / Flicks and swipes**
 
-Two groups of its own, Flicks and Other swipes, followed by the three groups of swipes you lay over the keys yourself: Multi-finger swipes, Chords with ?123 and Swipes on keys.
+Two groups of its own, Flicks and Other swipes, followed by the groups of gestures you lay over the keys yourself: Multi-finger swipes, Pinch and stretch, One-finger swipes, Chords with ?123 and Swipes on keys.
 
 | Setting | Type | Default | Shown when |
 | --- | --- | --- | --- |
@@ -460,6 +471,13 @@ Two groups of its own, Flicks and Other swipes, followed by the three groups of 
 | Multi-finger swipes | Toggle | On | always |
 | 2, 3 and 4 fingers up / down / left / right | Action picker (any key action) | Two fingers: Select all / Paste / Undo / Redo; the rest Nothing | Multi-finger swipes on |
 | Reset swipe actions | Action | | Multi-finger swipes on and a swipe has been changed |
+| Pinch and stretch | Toggle | On | always |
+| Stretch | Action picker (any key action) | Split the keyboard | Pinch and stretch on |
+| Pinch | Action picker (any key action) | Merge the keyboard | Pinch and stretch on |
+| Reset pinch actions | Action | | Pinch and stretch on and a gesture has been changed |
+| One-finger swipes | Toggle | Off; does nothing while glide typing is on | always |
+| Swipe up / down / left / right | Action picker (any key action) | Shift / Hide the keyboard / Delete a word / Next language | One-finger swipes on |
+| Reset one-finger swipes | Action | | One-finger swipes on and a swipe has been changed |
 | Chords with ?123 | Toggle | On | always |
 | ?123 + a key | Action picker (any key action) | ?123 + L: Next language | Chords with ?123 on |
 | Add a chord | Action: a key, then an action | | Chords with ?123 on |
@@ -467,7 +485,7 @@ Two groups of its own, Flicks and Other swipes, followed by the three groups of 
 | Swipes on keys | Toggle | On, with no keys set | always |
 | A key's swipes | Eight directions, each an action picker (text or any key action) | | Swipes on keys on |
 | Add a key | Action: a key, then its directions | | Swipes on keys on |
-| Add a preset | Action: Numbers, Symbols or Editing shortcuts | | Swipes on keys on |
+| Add a preset | Action: Numbers, Symbols, Editing shortcuts or Quick punctuation | | Swipes on keys on |
 | Remove all key swipes | Action | | Swipes on keys on and a key has swipes |
 
 Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) for the flicks, the edge swipe and the possessive swipe, and [Custom layouts](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) for the flick arms a layout carries itself.

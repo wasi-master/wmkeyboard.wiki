@@ -19,13 +19,15 @@ Reference pages for each of these three screens: [Keyboard themes](/wasi-master/
 
 **Appearance / Keys**
 
-Three sliders that apply to every key, whatever layout is active. All three are the global value, and a theme may override any of them:
+Settings that apply to every key, whatever layout is active. The sliders are the global value, and a theme may override any of them:
 
 | Setting | Range | Default |
 |---|---|---|
 | Key corner radius | 0–28 dp | 8 dp |
 | Key label font size | ×0.7–×2.0 | ×1.00 |
+| Letter case on keys | Follow Shift, Lowercase, Capitals | Follow Shift |
 | Key hint font size | ×0.5–×3.0 | ×1.00 |
+| Key hint corner | Top left, top middle, top right, bottom left, bottom middle, bottom right | Top right |
 | Key hint position | −6–16 dp | 1 dp |
 | Key hint side position | −6–16 dp | 0 dp |
 | Key label across | −12–12 dp | 0 dp |
@@ -35,9 +37,11 @@ Three sliders that apply to every key, whatever layout is active. All three are 
 
 **Key label font size** scales every printed letter on the keys themselves. It's separate from the popup bubble that appears on a key press, which has its own size under [Key press](/wasi-master/wmkeyboard/wiki/Key-press) → Key popup.
 
+**Letter case on keys** changes how the letters on the keys are drawn, and nothing else. **Follow Shift** is the usual look: small letters, and capitals while Shift or Caps Lock is on. **Lowercase** always draws small letters, and **Capitals** always draws capitals, like the keycaps of a physical keyboard. What a key types still follows Shift either way. Letters with no capitals, and the keys of a phonetic layout such as Avro, where `t` and `T` type different letters, keep following Shift so the key still shows what it will type.
+
 **Key hint font size** scales the small corner hint on a key: the character or symbol a long-press on that key types. This slider only controls their size once they're showing. The "Press and hold hints" toggle that turns the hints on or off in the first place lives on the [Key press](/wasi-master/wmkeyboard/wiki/Key-press) screen, not here. See [Key basics](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics) for how long-press hints work.
 
-**Key hint position** moves that corner hint up or down. At 0 the hint touches the top edge of the key. Raise it to bring the hint down toward the letter, or go below 0 to push it up into the key's own margin. **Key hint side position** does the same sideways: higher numbers move the hint in from the key's side, and below 0 moves it out to the edge.
+**Key hint position** moves that corner hint up or down. At 0 the hint touches the top edge of the key. Raise it to bring the hint down toward the letter, or go below 0 to push it up into the key's own margin. **Key hint side position** does the same sideways: higher numbers move the hint in from the key's side, and below 0 moves it out to the edge. **Key hint corner** picks which corner the hint sits in, top or bottom, left, middle or right, and the two sliders then measure from that corner: from the bottom edge for a bottom corner, and from the left for a left one. On a middle corner the side slider nudges the hint left or right. In a right-to-left language left and right swap, as the hint's usual corner does.
 
 **Key label across** and **Key label up or down** move the main letter on every key off its centre, so a corner hint made large enough to read, an Arabic haraka at ×2.5 for example, no longer sits under the letter. A layout can also make one key's hint larger than the rest with its **Hint size**, in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor).
 
@@ -57,8 +61,8 @@ The toolbar is the strip above the keys that carries word suggestions while you 
 | Where the tools go | The strip / A button / Always / On a swipe | The strip | The strip is the original arrangement: tools and suggestions share one row and the arrow flips between them, so the tools are only in reach when nothing is being suggested. A button and Always give the tools a row of their own above the suggestions. A button opens and closes that row from the same arrow. Always leaves it open instead. Either way, having the row up costs one row's worth of keyboard height. On a swipe shares the strip again, but the strip rests on the suggestions: the tools come up only when you swipe up on the strip's [toolbox button](/wasi-master/wmkeyboard/wiki/Emoji) and go when you swipe down on either toolbox button, and there is no arrow. Without that button on the strip, the arrow stays as the way in. Only shown while the toolbar is on. |
 | Suggestion strip | Toggle | On | Keeps the suggestion row above the tools row. Turn it off to keep only the tools row and give the suggestion row's height back to the keys, for example if you've turned suggestions off and the row sits empty. It also removes everything else that appears in that row: the paste chip for your last copy, one-time codes, snippet offers and other chips. Voice typing's compact bar still takes the row while you dictate. Only shown while **Where the tools go** is set to Always, because with A button the arrow on the suggestion strip is how you open the tools. |
 | Hide the strip until there are words | Toggle | Off | The other way round from The strip: the tools row stays, and the suggestion row folds away while it has nothing to show, before you start typing, in a field with no suggestions, or with a tool open. The first word to suggest, or a chip such as a one-time code or the paste chip, brings it back. The keyboard is one row taller while the strip shows. Only shown while **Where the tools go** is Always and **Suggestion strip** is on. |
-| Toolbox button before the tools | Toggle | On | The toolbox launcher at the head of the pinned tools. Turn it off to leave the toolbox to the button beside the suggestions. With a tool open, the bar covers the strip, so the button is back for as long as the tool is. Needs **Toolbox button** under [Emoji](/wasi-master/wmkeyboard/wiki/Emoji); without it the toolbar keeps its own. A swipe down on this button puts the tools away under The strip, A button and On a swipe. |
-| Arrow to the tools | Toggle | On | The arrow on the suggestion strip that opens and closes the tools. Turn it off to do that with a swipe on a toolbox button instead: up on the strip's to bring the tools, down on the toolbar's to put them away. The arrow comes back while the toolbox button it would need is hidden. Needs **Toolbox button** under [Emoji](/wasi-master/wmkeyboard/wiki/Emoji). Shown under The strip and A button. |
+| Toolbox button before the tools | Toggle | On | The toolbox launcher at the head of the pinned tools. Turn it off to leave the toolbox to the button beside the suggestions. With a tool open, the bar covers the strip, so the button is back for as long as the tool is. Needs **Toolbox button** under [Beside the suggestions](#beside-the-suggestions); without it the toolbar keeps its own. A swipe down on this button puts the tools away under The strip, A button and On a swipe. |
+| Arrow to the tools | Toggle | On | The arrow on the suggestion strip that opens and closes the tools. Turn it off to do that with a swipe on a toolbox button instead: up on the strip's to bring the tools, down on the toolbar's to put them away. The arrow comes back while the toolbox button it would need is hidden. Needs **Toolbox button** under [Beside the suggestions](#beside-the-suggestions). Shown under The strip and A button. |
 | Tools in landscape | Along the top / Left column / Right column | Along the top | With the phone on its side, takes the tools off the top of the keyboard and stands them in a column down the left or right edge, beside the suggestions and the keys, so they're always in reach. If **Where the tools go** gave them a row of their own, that row's height goes back to the keys. On the strip, the strip keeps only the suggestions and loses its arrow. The column follows the rest of the toolbar settings: your pinned tools and folders in their order, their colors and labels, the hold actions, **Rearrange by dragging** (drag up and down the column), and **Tool layout**, which spreads them down the column, packs them at the top, or lets them scroll. While a panel is open, the way back to the keys sits at the top of the column. A tool that takes the whole keyboard hides the column along with the rest of the bar, as does the toolbar-only view for a hardware keyboard. Portrait is unchanged. Only shown while the toolbar is on. |
 | Swipe down to hide | Toggle | Off | A downward flick anywhere on the toolbar dismisses the keyboard. Only shown while the toolbar is on. |
 | Press and hold delay | Slider, System or 100–1500 ms | System | How long you press a tool on the toolbar or in the toolbox before it counts as a hold: the hold action, the settings page, or picking the tool up. System follows the touch and hold delay in your phone's accessibility settings. Only shown while the toolbar is on. |
@@ -88,6 +92,27 @@ The toolbar is the strip above the keys that carries word suggestions while you 
 | Reset toolbar *(shown only once something on this screen has moved)* | Button (confirms first) | n/a | Puts every slider and switch on this screen back to its default. Which tools are pinned is not affected. |
 
 For the toolbox itself (pinning, reordering, and which tools work before you unlock your phone), see [Tools](/wasi-master/wmkeyboard/wiki/The-toolbar).
+
+### Beside the suggestions
+
+**Appearance / Toolbar / Beside the suggestions**
+
+Tools that stay on the suggestion strip while the words show, so you don't have to flip back to the toolbar for them. Emoji is the only one to begin with. Each button sits at the left end of the strip, before the words, or at the right end, after them, and you pick the end per button: emoji on the left and the clipboard on the right, for example. These buttons don't depend on the toolbar and stay with it switched off.
+
+| Setting | Type | Default | Notes |
+|---|---|---|---|
+| Buttons beside the suggestions | Toggle | On | Shows the buttons below on the strip. Off leaves the strip to the words. |
+| Add a button | Add, then drag to reorder | Emoji | Tap **Add** to pick any tool, such as Clipboard or Voice input. In the list under it, drag a button's handle to change the order, tap its bin to take it off, and tap **Left** or **Right** to send it to the other end of the strip. A new button starts on the left. A tool must be turned on under Tools to show. Only shown while the buttons are on. |
+| Toolbox button | Off / Left / Right | Off | A toolbox launcher among these buttons, at the end you pick, so the toolbox is one tap away while the suggestions show. A swipe up on it brings the pinned tools and a swipe down puts them away. With it on, the toolbar can drop its own toolbox button and the strip its arrow (see [Toolbar](#toolbar) above), and **Where the tools go** can be **On a swipe**. Only shown while the buttons are on. |
+| Own size for these buttons | Toggle | Off | Sizes these buttons apart from the toolbar's tools, with the two sliders below. Off, they take **Tool button width** and **Tool icon size**, so a tool in both places looks the same in each. On also brings a phonetic layout's English words switch up to the same size, instead of the smaller button it otherwise uses. |
+| Button width | Slider, 20–64 dp | 38 dp | Only shown while **Own size for these buttons** is on. |
+| Button icon size | Slider, 14–30 dp | 22 dp | Same condition. |
+
+A tool that is also pinned on the toolbar slides between its two places when the bar changes between the suggestions and the tools. With the tools on a row of their own, a button already on that open row is left off the strip. A phonetic layout's English words switch, which comes by itself, sits on the left.
+
+On a right-to-left layout (Arabic, Hebrew, Urdu) the words run from the right, but each button keeps the side and the order you set, as the toolbar's tools do. Turn on **Reverse the order for right-to-left languages** under [Toolbar](#toolbar) to have both follow the script instead: left and right then swap.
+
+Before 0.6.7 one switch, **Buttons on the right**, moved every button at once, and these settings were under Emoji. A phone with that switch on keeps every button on the right until you move one.
 
 ### Second toolbar
 

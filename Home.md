@@ -9,7 +9,7 @@ The short version
 Dictionaries, prediction, autocorrect, transliteration and emoji search all run on
 device. No telemetry, no cloud round-trips. The network is opt-in, one tool at a time.
 
-### 1,555 languages
+### 1,556 languages
 
 You start in the languages your phone is already set to. Avro-style Bangla phonetic
 typing, CJK input and downloadable dictionaries for 330+ languages are all here, plus

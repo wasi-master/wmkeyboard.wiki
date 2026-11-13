@@ -73,6 +73,8 @@ Letters against digits, so the two pools cannot collide and editing one row neve
 | Ctrl+Shift+Space | Step back |
 | The dedicated 🌐 / language key, if your keyboard has one | Switch to the next layout |
 | Ctrl+Shift, pressed and let go with nothing else | Switch to the next layout, with **Ctrl+Shift changes the language** on (off by default) |
+| Alt+Space | Switch to the next layout, with **Alt+Space changes the language** on (off by default) |
+| Shift+Space | Switch to the next layout, with **Shift+Space changes the language** on (off by default). Off, it types a space |
 
 Keep Ctrl held and each press of Space walks a list on screen. Release Ctrl to commit whatever is highlighted, or press Esc to cancel. A quick tap and release is a one-step switch. With only one layout enabled the chord falls through to the app untouched, so nothing is stolen for a switch that has nowhere to go. Meta+Space is left alone on purpose: that one belongs to Android's own keyboard rotation. The dedicated language key is claimed whatever this setting says, since no app wants it. See [Hardware keyboards](/wasi-master/wmkeyboard/wiki/Hardware-keyboards) for the walkthrough.
 

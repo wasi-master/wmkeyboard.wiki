@@ -25,7 +25,7 @@ Plugins written for API 4 can declare only `storage`, `reminders` and
 
 ### `storage`
 
-Gives you [`storage`](/wasi-master/wmkeyboard/wiki/The-wm-package-(API-5)#storage), and `secrets` for API keys.
+Gives you [`storage`](/wasi-master/wmkeyboard/wiki/API-reference#storage), and `secrets` for API keys.
 
 - Local to the device and to your plugin. No other plugin can read it.
 - Deleted when the user uninstalls you, and clearable by them any time from
@@ -64,12 +64,12 @@ reminders.set("item:7", time.time() + 3600, "Buy milk")
 Adds buttons to the bar over selected text, listed under `actions` in the
 manifest. Your script sees the selection only when the user tapped one of your
 buttons on it, never on a password field. See
-[Selection actions](/wasi-master/wmkeyboard/wiki/Plugin-API-reference#selection-actions).
+[Selection actions](/wasi-master/wmkeyboard/wiki/Classic-API-reference-(API-1-to-4)#selection-actions).
 
 ### `field.write` (API 5)
 
 Type, replace the selection, delete, move the cursor and press the field's
-action key, through [`field`](/wasi-master/wmkeyboard/wiki/The-wm-package-(API-5)#field). The user sees every
+action key, through [`field`](/wasi-master/wmkeyboard/wiki/API-reference#field). The user sees every
 change happen. Refused in password fields and incognito.
 
 ### `clipboard.write` (API 5)
@@ -109,8 +109,8 @@ same page.
 
 | Permission | Gives you | Warning the user reads |
 |---|---|---|
-| `network` | [`http`](/wasi-master/wmkeyboard/wiki/The-wm-package-(API-5)#http): https requests to the hosts in `hosts` | Data you give the plugin can go to those websites, which see your IP address. |
-| `ai` | [`ai`](/wasi-master/wmkeyboard/wiki/The-wm-package-(API-5)#ai): the AI model the user set up | Text goes to that model, online or on the phone. |
+| `network` | [`http`](/wasi-master/wmkeyboard/wiki/API-reference#http): https requests to the hosts in `hosts` | Data you give the plugin can go to those websites, which see your IP address. |
+| `ai` | [`ai`](/wasi-master/wmkeyboard/wiki/API-reference#ai): the AI model the user set up | Text goes to that model, online or on the phone. |
 | `field.read` | `field.selection()`, `field.text_before()`, `field.text_after()`, `field.info()` | The plugin can read what you are writing, each time you tap something in its panel. |
 | `clipboard.read` | `clipboard.get()` | The plugin can read what you copied, each time you tap something in its panel. |
 | `location` | `location.get()` | The plugin can find out where your phone is while its panel is open. |

@@ -117,7 +117,7 @@ For every other keyboard there's **Ctrl+Space changes the language**, on by defa
 
 One thing to know: some apps want Ctrl+Space for themselves, code editors especially, where it shows completions. While you're in a text field the keyboard takes it first. If that bites you, this is the toggle to turn off, and the dedicated language key and the spacebar keep working either way. ⌘+Space is untouched regardless, since it belongs to the system's own keyboard switcher. Whether you see the list depends on **Show the keyboard for shortcuts** below. With that off the switch still happens, and you find out from the spacebar label the next time the keys are up.
 
-Some phones never hand Ctrl+Space to the keyboard at all. Huawei's tablets keep it for their own keyboard, so on a MatePad it does nothing here. For those there's **Ctrl+Shift changes the language**, off by default. Press Ctrl and Shift together, with no other key, and let go: the keyboard moves to the next language, as on Windows, and flashes the list. A shortcut such as Ctrl+Shift+Z is left alone, because another key came between.
+Some phones never hand Ctrl+Space to the keyboard at all. Huawei's tablets keep it for their own keyboard, so on a MatePad it does nothing here. For those there's **Ctrl+Shift changes the language**, off by default. Press Ctrl and Shift together, with no other key, and let go: the keyboard moves to the next language, as on Windows, and flashes the list. A shortcut such as Ctrl+Shift+Z is left alone, because another key came between. Two more chords switch in one step, each behind its own switch under the advanced settings and off by default: **Alt+Space changes the language** and **Shift+Space changes the language**. With only one layout enabled, both go to the app as before, so Shift+Space still types a space.
 
 Switching the keyboard's language doesn't by itself change what a physical key types: Android types the character the phone's own physical-keyboard layout gives the key, and on some tablets that layout is stuck on the system language. **Letter keys follow the on-screen layout**, off by default, fixes that. Each letter key then types the letter in the same place on the layout on screen, so Q types the first key of the top row, A the first of the middle row, and switching language switches the keys with it. Shift and Caps Lock give the capital or the key's shifted character. Digits, punctuation and anything pressed with Ctrl or Alt keep the phone's layout.
 
@@ -196,6 +196,8 @@ Typing Chinese or Japanese, the candidate strip comes up on its own while a read
 | macOS shortcuts | Off |
 | Ctrl+Space changes the language | On |
 | Ctrl+Shift changes the language | Off |
+| Alt+Space changes the language | Off |
+| Shift+Space changes the language | Off |
 | Letter keys follow the on-screen layout | Off |
 | Show the keyboard for shortcuts | On |
 

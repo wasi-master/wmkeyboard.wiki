@@ -1,4 +1,14 @@
 
+<details>
+<summary><b>This tutorial is for API 4</b></summary>
+
+It builds a plugin the API 4 way, with the `ui` and `wm` globals and one
+`on_event` function. API 4 plugins keep working, but new plugins are easier to
+write for API 5. Start with the [Quickstart](/wasi-master/wmkeyboard/wiki/Quickstart) and the
+[tutorial](/wasi-master/wmkeyboard/wiki/Tutorial-a-dictionary-tool).
+
+</details>
+
 By the end of this you will have built the Cipher Tool: a keyboard panel with
 two tabs that encodes and decodes text. Plugins are written in Python. If you
 have written any programming language at all, you already know enough; the
@@ -368,7 +378,7 @@ The keyboard's Python is a small one, the same subset
 lambdas, comprehensions, f-strings, slicing and `try` are all there; `class`,
 `with`, `yield` and decorators are not. A script that uses one is refused with a
 message that names it. The
-[API reference](/wasi-master/wmkeyboard/wiki/Plugin-API-reference#the-python-you-get) has the whole list.
+[API reference](/wasi-master/wmkeyboard/wiki/Classic-API-reference-(API-1-to-4)#the-python-you-get) has the whole list.
 
 <details>
 <summary><b>Two limits worth knowing before you hit them</b></summary>
@@ -415,7 +425,7 @@ repository fills it in for you, and `tools/validate.py` checks it.
 
 ## Where to next
 
-- [**API reference**](/wasi-master/wmkeyboard/wiki/Plugin-API-reference)
+- [**API reference**](/wasi-master/wmkeyboard/wiki/Classic-API-reference-(API-1-to-4))
   Every widget, event and function.
 - [**Permissions**](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions)
   How to ask for storage and reminders, and why there is nothing else to ask for.

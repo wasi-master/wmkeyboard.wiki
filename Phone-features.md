@@ -1,0 +1,159 @@
+A plugin can reach a few things of the phone's, each through one named call
+and one permission. A plugin never gets a camera picture, a file path or a raw
+sensor: the keyboard does the work and hands back only the result.
+
+| Module | Calls | Permission |
+|---|---|---|
+| `device` | `vibrate(ms)`, `flashlight(on)`, `speak(text, language=)`, `battery()` | `device` |
+| `share` | `text(text)`, `open(url)` | `share` |
+| `notify` | `show(text, title=, id=)`, `cancel(id)` | `notifications` |
+| `scan` | `qr(then=)`, `text(then=)` | `scan` |
+| `sensors` | `subscribe(kind, on_reading=, hz=)`, `unsubscribe(token)`, `available()` | `sensors` |
+| `location` | `get(accuracy=, then=)` | risky `location` |
+| `files` | `pick(kind=, then=)`, `save(name, data)` | risky `files` |
+
+`scan` and `files` work from your panel or the floating box, not from a
+[selection action](/wasi-master/wmkeyboard/wiki/Working-with-text#buttons-over-selected-text): they need a screen to
+come back to.
+
+## device
+
+```python
+from wm import device
+
+device.vibrate(40)                 # milliseconds, 1 to 1000
+device.flashlight(True)
+device.speak("Hello", language="en")
+level = device.battery()           # {"level": 0-100, "charging": True or False}
+```
+
+## share
+
+```python
+from wm import share
+
+share.text("Meet at 6")            # the system share sheet
+share.open("https://example.com")  # the browser, after the user confirms
+```
+
+The keyboard always shows what is shared, and where, before it goes. `open`
+takes https links only.
+
+## notify
+
+```python
+from wm import notify
+
+notify.show("Upload finished", title="Photos", id="upload")
+notify.cancel("upload")
+```
+
+The notification is titled with your plugin's name, so it cannot pretend to
+come from another app. Your `title` goes in the small header line beside the
+keyboard's name, and showing the same `id` again replaces the notification.
+It uses the same channel as reminders, so if the user turned notifications off
+for the keyboard, `show` raises `PermissionError`. For a notification at a later time, when your panel is
+closed, use a [reminder](/wasi-master/wmkeyboard/wiki/Saving-data-and-settings#reminders).
+
+## scan
+
+The keyboard swaps your panel for its own QR scanner or text reader. When
+the user takes a code or a line of text, your panel comes back and your
+function gets the result as text:
+
+```python
+from wm import scan
+
+scan.qr(then=found)        # the code's text
+scan.text(then=read)       # text read from the camera
+```
+
+You never get the camera picture. If the user closes the scanner instead,
+your panel comes back and `then` gets `None`.
+
+## sensors
+
+```python
+from wm import sensors
+
+token = sensors.subscribe("accelerometer", on_reading=moved, hz=10)
+
+
+def moved(r):
+    state.tilt = r["x"]
+```
+
+Kinds: `accelerometer`, `gyroscope` and `magnetometer` send `{"x", "y", "z"}`;
+`light`, `steps`, `proximity` and `pressure` send `{"value"}`. `hz` is from 1
+to 30. Readings stop when the panel closes, or with
+`sensors.unsubscribe(token)`. `sensors.available()` lists the kinds the phone
+has. `steps` needs Android's physical activity permission, which the keyboard
+does not ask for, so it is usually missing from that list.
+
+## location
+
+A risky permission: it is off until the user turns it on for your plugin.
+
+```python
+from wm import location
+
+here = location.get()                    # waits
+location.get(accuracy="fine", then=got)  # does not wait
+# {"lat": 23.81, "lon": 90.41, "accuracy": 1500, "time": 1794557000.0}
+```
+
+`accuracy` is `"coarse"`, the default, or `"fine"`. The answer's `accuracy` is
+in metres, and `time` is seconds since 1970. A coarse answer is rounded to
+about a kilometre even when the phone knows better, so your plugin gets no more
+than it asked for.
+
+The keyboard also needs Android's own location permission. The first time a
+plugin asks without it, Android shows its question and `get` raises
+`PermissionError`. Once the user allows it, call `get` again.
+
+## files
+
+A risky permission. The user picks a file in the keyboard's own file manager,
+or in Android's picker where the keyboard has none, and your plugin gets only
+that file:
+
+```python
+from wm import files
+
+files.pick(kind="image", then=got)
+
+
+def got(f):
+    state.name = f["name"]       # "holiday.jpg"
+    state.mime = f["mime"]       # "image/jpeg"
+    picture = f["data"]          # bytes
+
+
+files.save("notes.txt", "milk\neggs\n")   # the user picks where
+```
+
+`kind` is `"any"`, `"image"`, `"text"`, `"audio"`, `"video"` or a MIME type.
+Your plugin never sees a path or a folder. A file can be up to 4 MB, both ways.
+
+`save` opens Android's save screen, where the user picks the folder and may
+change the name. With `then=`, your function gets the name the file was saved
+under. Either call gives `then` the value `None` if the user backs out.
+
+## In the web editor
+
+The web editor answers every call on this page so you can run your code:
+
+| Call | Answer in the web editor |
+|---|---|
+| `device.speak` | your browser's own voice |
+| `device.vibrate` | the browser's vibration, on a phone browser |
+| `device.battery` | 76%, not charging |
+| `share.text`, `share.open` | the browser's share sheet, and a new tab |
+| `notify.show`, `device.flashlight` | a line in the console |
+| `scan.qr`, `scan.text` | a pretend link, and a pretend line of text |
+| `sensors.subscribe` | pretend readings of a phone lying on a table |
+| `location.get` | a pretend place in Dhaka |
+| `files.pick` | a pretend picture, sound or text file of the kind you asked for |
+| `files.save` | a line in the console with the name and size |
+
+The console marks each pretend answer, so you always know which ones were real.

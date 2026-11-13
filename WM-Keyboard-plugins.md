@@ -1,50 +1,88 @@
 
-A plugin is a small Python script that adds a tool to the keyboard. It draws a
-panel (some text, a few buttons, maybe a text box) and does whatever you write
-it to do.
+A plugin is a small Python program that adds a tool to the keyboard. It draws
+a panel, reacts when the user presses things, and can type into the app the
+user is writing in. With the user's say-so, it can also reach a website or
+the user's AI model.
 
 ```python title="main.py"
-def render():
-    return ui.column(
-        ui.label("Hello!", style="title"),
-        ui.button("wave", "Wave back"),
-    )
+from wm import plugin, ui
 
-def on_event(e):
-    if e.id == "wave":
-        wm.log("👋")
+state = plugin.state(count=0)
+
+
+def add():
+    state.count += 1
+
+
+def render():
+    with ui.column():
+        ui.title(f"Pressed {state.count} times")
+        ui.button("Press me", on_click=add, primary=True)
 ```
 
-That is a complete plugin, minus its `plugin.json`.
+That is a whole plugin, apart from a short `plugin.json`. You can write one on
+the phone or in the browser, with a live preview beside the code:
 
-You can also write one on the phone. **Tools / Plugins / Write a plugin** opens an in-app editor with a live preview and starter templates, and its Install button installs the result directly, with no ZIP file.
+**Tools / Plugins / Write a plugin**
 
-## Start here
+## Getting started
 
-- [**Getting started**](/wasi-master/wmkeyboard/wiki/Writing-your-first-plugin)
-  Build a working cipher tool from an empty folder, in plain Python.
-- [**API reference**](/wasi-master/wmkeyboard/wiki/Plugin-API-reference)
-  The manifest, every widget, every event, every wm.* function, and every limit.
+- [**Quickstart**](/wasi-master/wmkeyboard/wiki/Quickstart)
+  A working plugin in five minutes, then every line explained.
+- [**Tutorial**](/wasi-master/wmkeyboard/wiki/Tutorial-a-dictionary-tool)
+  Build a dictionary tool step by step: the internet, errors, saved history, a keyword and a setting.
+- [**Examples**](/wasi-master/wmkeyboard/wiki/Examples)
+  Ten small plugins to copy: a stopwatch, a converter, notes, an AI helper, a game.
+- [**Web editor**](/wasi-master/wmkeyboard/wiki/addons/new?type=plugin)
+  Write and run a plugin in your browser. Nothing to install.
+
+## Guides
+
+One topic a page, in plain words, with code you can run:
+
+- [Drawing the panel](/wasi-master/wmkeyboard/wiki/Drawing-the-panel): layout, text, inputs, lists, pictures, colours.
+- [State and events](/wasi-master/wmkeyboard/wiki/State-and-events): callbacks, `plugin.state`, saving values.
+- [Pages, timers and places](/wasi-master/wmkeyboard/wiki/Pages,-timers-and-places): open and close, several pages, timers, tiles and keywords.
+- [The internet and AI](/wasi-master/wmkeyboard/wiki/The-internet-and-AI): `http`, API keys, the user's own server, `ai`.
+- [Working with text](/wasi-master/wmkeyboard/wiki/Working-with-text): the field, the clipboard, buttons over selected text.
+- [Saving data and settings](/wasi-master/wmkeyboard/wiki/Saving-data-and-settings): `storage`, `secrets`, a settings page, reminders.
+- [Phone features](/wasi-master/wmkeyboard/wiki/Phone-features): vibrate, speak, share, scan, sensors, location, files.
+- [Translating your plugin](/wasi-master/wmkeyboard/wiki/Translating-your-plugin): `_()` and a file per language.
+- [Testing and debugging](/wasi-master/wmkeyboard/wiki/Testing-and-debugging): the web editor's tabs, the phone, automatic tests.
+- [Sharing your plugin](/wasi-master/wmkeyboard/wiki/Sharing-your-plugin): the `.wmplugin` file, updates, addon repositories.
+
+## Reference
+
+- [**API reference**](/wasi-master/wmkeyboard/wiki/API-reference)
+  Every module and function in the wm package, with arguments, results and errors.
 - [**Permissions**](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions)
-  The one thing a plugin can ask for, and the many it cannot.
+  What a plugin can ask for, and which permissions stay off until the user allows them.
 - [**Security**](/wasi-master/wmkeyboard/wiki/The-plugin-sandbox)
-  What the sandbox does, what it leaves out on purpose, and where the limits really are.
+  What the sandbox enforces, how, and where its limits are.
+- [**Help and questions**](/wasi-master/wmkeyboard/wiki/Help-and-questions)
+  Common questions, every error message, and where to ask.
+
+Plugins written for API 4 keep working. Their pages are the
+[classic tutorial](/wasi-master/wmkeyboard/wiki/Classic-tutorial-(API-4)) and the
+[classic API reference](/wasi-master/wmkeyboard/wiki/Classic-API-reference-(API-1-to-4)).
 
 ## What a plugin can do
 
-Compute things, draw its own panel, and add buttons to the bar over selected
-text. A plugin can also be nothing but those buttons: a
-[selection action](/wasi-master/wmkeyboard/wiki/Plugin-API-reference#selection-actions) that turns the
-text you selected into something else, which is also how a
-[Clink action](/wasi-master/wmkeyboard/wiki/Importing-from-other-keyboards#clink-actions) installs.
+- Draw its own panel from the keyboard's widgets, in the user's theme.
+- Put text into the app: through an **Insert** button the user presses, or by
+  typing with the `field.write` permission.
+- Add buttons to the bar over selected text, which turn the selection into
+  something else.
+- Open from the Plugins tool, a toolbar tile, a key, the floating box, or a
+  keyword like `@define rain`.
+- Keep data on the phone, run timers while it is open, and have a settings
+  page the app draws.
+- With the user's permission: reach the websites it lists, ask the user's AI
+  model, read the text being written when the user presses something in its
+  panel, or read the clipboard.
 
-Plugins written for API 5 (the [`wm` package](/wasi-master/wmkeyboard/wiki/The-wm-package-(API-5))) can be
-whole tools: a tile on the toolbar, a floating box, a key or a keyword that
-opens them, timers while they are open, and, when you allow it, the internet,
-your AI model, the text you are writing, the clipboard, your location or files
-you pick. Each of those is a [permission](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions) you see before
-install, and the ones that can read your things or send them away stay off
-until you turn them on.
+Each permission is shown before install. The ones that can read the user's
+things or send them away are [off until the user turns them on](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions#risky-permissions).
 
 ## What a plugin cannot do
 
@@ -69,35 +107,16 @@ are enforced, and what the residual risks honestly are.
 
 </details>
 
-Text still gets into a plugin: you type into its box, tap **Paste** on it, or
-select text and tap one of its buttons on the selection bar. Results come back
-out when you tap **Insert** under a result, or in place of the selection. Every
-one of those is a deliberate tap, on a control the keyboard drew.
-
-## Trying the examples
-
-The five demo plugins in the
-[addon repository](https://github.com/wasi-master/wmkeyboard-addon-repository)
-are meant to be read. Each one is a single `main.py`:
-
-| Plugin | Shows |
-|---|---|
-| **Cipher Tool** | Tabs, inputs, buttons, insertable output. The getting-started build. |
-| **UI Kitchen Sink** | Every widget and every event, with a live event log. |
-| **Todo List** | `wm.storage`, `wm.reminders`, `json` and the date widget: items with due dates, and a reminder when one is due. |
-| **Text Tools** | The paste-in, transform, insert-out flow. |
-| **Math Mode** | A real text engine: a tokenizer, symbol tables, a live result on every keystroke, and options kept in `wm.storage`. |
-
-A new plugin in the editor can start from most of these, and from two written
-for [API 5](/wasi-master/wmkeyboard/wiki/The-wm-package-(API-5)): **Text generator** (placeholder words,
-sentences and paragraphs, drawn with callbacks and `plugin.state`) and
-**Weather** (a forecast from Open-Meteo, with internet access to two listed
-websites, a setting, a timer and a header button).
+Text still gets into a plugin: you type into its box, press **Paste** on it,
+or select text and press one of its buttons on the selection bar. Results come
+back out when you press **Insert** under a result, or in place of the
+selection. Every one of those is a deliberate press, on a control the keyboard
+drew.
 
 <details>
-<summary><b>Enabling plugins</b></summary>
+<summary><b>Turning plugins on</b></summary>
 
-Plugins are **off until you ask for them**. Turn them on here, with **Allow
+Plugins are **off until you ask for them**. Turn them on with **Allow
 plugins**. The first time, the app fetches the library that runs them, from
 Google Play on a Play install and from the project's own data repository
 otherwise. Then install one from the Addons screen, or open a `.wmplugin` file:
@@ -114,7 +133,7 @@ since nothing is left to run it. The keyboard's plugin list and the Plugins
 screen say which ones went.
 
 What each one saved is kept. Install a Python plugin with the same id and its
-data comes back as it was. The five demos above kept their ids in the move, so
+data comes back as it was. The five demo plugins in the [addon repository](https://github.com/wasi-master/wmkeyboard-addon-repository) (Cipher Tool, UI Kitchen Sink, Todo List, Text Tools and Math Mode) kept their ids in the move, so
 installing the Python **Todo List** brings your list back. Only what a plugin
 saved with `wm.storage` is kept; its log and any reminders it had set are not.
 
@@ -125,5 +144,5 @@ deleted on its own.
 **Tools / Plugins / Manage plugins**
 
 A Lua plugin file opened after the update is refused with a reason that says it
-was written in Lua; [Lua is refused](/wasi-master/wmkeyboard/wiki/Plugin-API-reference#lua-is-refused) has
+was written in Lua; [Lua is refused](/wasi-master/wmkeyboard/wiki/Classic-API-reference-(API-1-to-4)#lua-is-refused) has
 the exact rule.

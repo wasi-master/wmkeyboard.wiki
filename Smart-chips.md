@@ -76,7 +76,7 @@ Type a shortcut and then what you're looking for, and a narrow chip offers that 
 | `@web` | Web search, which runs the search as it opens |
 | `@contact` | Your contacts: the first saved name that starts with your words gets the [contact chip](#calling-or-texting-a-contact), to call or text them |
 
-A [plugin](/wasi-master/wmkeyboard/wiki/The-wm-package-(API-5)#the-manifest) can add a shortcut of its own: `@weather dhaka` offers the Weather plugin, which opens and gets "dhaka" to look up. These follow the same rules and the same switch, but they aren't in the list below it; switching the plugin off takes its shortcut away. If two plugins claim the same word, the one installed first keeps it, and a word one of your own shortcuts already uses stays yours.
+A [plugin](/wasi-master/wmkeyboard/wiki/API-reference#the-manifest) can add a shortcut of its own: `@weather dhaka` offers the Weather plugin, which opens and gets "dhaka" to look up. These follow the same rules and the same switch, but they aren't in the list below it; switching the plugin off takes its shortcut away. If two plugins claim the same word, the one installed first keeps it, and a word one of your own shortcuts already uses stays yours.
 
 The list is yours. Tap a shortcut to change it or what it searches, swipe it away to delete it, or add one with **Add a shortcut**. Two shortcuts can lead to the same place, so `!` can open GIFs as well as `@gif`, and `?` can search your contacts. **Back to the standard shortcuts** puts the list above back.
 

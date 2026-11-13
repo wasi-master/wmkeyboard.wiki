@@ -1,5 +1,15 @@
 
-Everything a plugin can use. If it is not here, it does not exist.
+<details>
+<summary><b>For plugins written for API 4</b></summary>
+
+This page covers the `ui` and `wm` globals that API 4 plugins use. New
+plugins should use API 5 and the `wm` package: see the
+[API reference](/wasi-master/wmkeyboard/wiki/API-reference). The manifest, selection action fields
+and the Python subset described here apply to both.
+
+</details>
+
+Everything an API 4 plugin can use. If it is not here, it does not exist.
 
 Plugins are written in Python, a subset of it that matches
 [PyMini](https://github.com/anti-ltd/PyMini), the small interpreter Clink uses.
@@ -344,7 +354,7 @@ can check for that and work without it.
 ### Not in API 4
 
 An API 4 plugin has no network, field, clipboard or file access. Those come
-with [API 5](/wasi-master/wmkeyboard/wiki/The-wm-package-(API-5)), behind [permissions](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions)
+with [API 5](/wasi-master/wmkeyboard/wiki/API-reference), behind [permissions](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions)
 the user grants, and never include reading what the user types.
 
 ## The Python you get

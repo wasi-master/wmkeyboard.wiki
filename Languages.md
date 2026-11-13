@@ -9,7 +9,7 @@ The Languages screen is where you enable languages and layouts, reorder the swit
 
 The **Your languages** group lists each enabled language once, in switch order, one row per entry in `enabledLanguages`. A row's subtitle is a comma-joined list of that language's currently-enabled layout names. Bangla, for example, reads "Avro phonetic, প্রভাত (Probhat), জাতীয় (National)" once all three are on. With one layout enabled the subtitle is that layout's name alone. Tap any row to open that language's own screen (below).
 
-A trailing **Add language** row always closes the group, subtitled "Type in any of 1,555 languages" (that's the size of the whole catalogue, not just what's installed).
+A trailing **Add language** row always closes the group, subtitled "Type in any of 1,556 languages" (that's the size of the whole catalogue, not just what's installed).
 
 Below that sits a **Language data** group with three toggles, on by default except **Download data automatically**, which starts off on F-Droid builds, plus a **Forget remembered apps** row that only turns up once at least one app has a language pinned to it (see Per-app language below).
 
@@ -126,6 +126,7 @@ Braille and Hebrew get the same kind of group for their downloads. Braille (6-ke
 - With Traditional on, a **Standard / Taiwan (臺灣) / Taiwan wording (臺灣用語) / Hong Kong (香港)** region choice appears, defaulting to **Standard**. Taiwan and Hong Kong change only character forms; **Taiwan wording** also swaps words for their Taiwan equivalents (出租車 to 計程車).
 - Cantonese only: **Lazy pronunciation (懶音)**, default **on**, matches common sound mergers (n↔l, ng↔∅, and others) when spelling out a reading.
 - Japanese only: **Match kana without marks**, default **on**, reads a plain kana typed on the Flick, Kana JIS or 50 keys layout as its small, ゛ or ゜ form too, so かつこう finds 学校 (がっこう). An exactly-typed reading wins a near tie, and Romaji typing isn't affected.
+- Japanese only: **Flick only**, default **off**, stops the Flick pad's keys stepping along their row when tapped again (あ, い, う…), so a second tap types the same kana again.
 - Chinese only: **Jianpin (简拼)** (default **on**) lets a syllable be its first letter alone, so `wm` finds 我们 and `haod` finds 好的. Each letter is one syllable, `z`/`c`/`s` also cover `zh`/`ch`/`sh`, and a syllable typed in full is never widened. It does nothing under a Double Pinyin scheme. See [Jianpin](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean#jianpin-简拼-initials-are-enough).
 - Chinese only: **Next-word suggestions (联想)** (default **on**): once a conversion is committed, the strip offers the words that usually come next. Needs the word pairs pack. See [What comes next](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean#what-comes-next-联想).
 - Chinese only: **Date, time and numbers** (default **on**): `rq`, `sj` and `xq` offer the date, time and weekday, and `v` with a number offers it in Chinese numerals. See [Dates and numbers](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean#dates-and-numbers).
@@ -180,6 +181,7 @@ Braille and Hebrew get the same kind of group for their downloads. Braille (6-ke
 | Region (Standard / Taiwan / Taiwan wording / Hong Kong) | Languages → *(zh/ja/yue)* → *(language) options* | Standard |
 | Lazy pronunciation (懶音) | Languages → *yue* → Cantonese options | On |
 | Match kana without marks | Languages → *ja* → Japanese options | On |
+| Flick only | Languages → *ja* → Japanese options | Off |
 | Jianpin (简拼) | Languages → *zh* → Chinese options | On |
 | Next-word suggestions (联想) | Languages → *zh* → Chinese options | On |
 | Date, time and numbers | Languages → *zh* → Chinese options | On |
