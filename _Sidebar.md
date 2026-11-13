@@ -59,6 +59,7 @@
   * [WM Keyboard plugins](/wasi-master/wmkeyboard/wiki/WM-Keyboard-plugins)
   * [Plugins - Permissions](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions)
   * [The plugin sandbox](/wasi-master/wmkeyboard/wiki/The-plugin-sandbox)
+  * [The wm package (API 5)](/wasi-master/wmkeyboard/wiki/The-wm-package-(API-5))
 * **Privacy**
   * [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields)
   * [Privacy shade](/wasi-master/wmkeyboard/wiki/Privacy-shade)

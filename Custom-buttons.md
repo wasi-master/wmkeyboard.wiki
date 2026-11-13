@@ -5,7 +5,7 @@ The fixed tools cover what the keyboard does by itself. Custom buttons cover the
 
 The same page is linked from **Appearance / Toolbar**. You can have up to 24 buttons.
 
-## Three kinds
+## Four kinds
 
 **App shortcut** opens a shortcut another app offers. These are the actions a launcher shows when you hold an app's icon: a new incognito tab, a new note, a contact to call. The picker lists them by app, with each shortcut's own icon, and the button wears that icon on the toolbar.
 
@@ -26,6 +26,8 @@ The same page is linked from **Appearance / Toolbar**. You can have up to 24 but
 A tap writes the same setting its row in Settings writes, so the two always agree. If a [mode](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) sets one of these itself, the mode's value is what the keyboard uses, and the button shows that.
 
 **Settings page** opens a page of these settings in one tap: **Favourites** (the screens and rows you starred, opened over whatever page is showing), the settings home, search, themes, languages, typing, dictionary, clipboard, tools, toolbar, sound and vibration, or this page itself.
+
+**Plugin** opens one of your [plugins](/wasi-master/wmkeyboard/wiki/WM-Keyboard-plugins) straight away, without going through the Plugins list. Plugins whose author offered a tile come first in the picker, but any plugin with a panel can have a button. If you later switch the plugin off or remove it, the button opens the Plugins list, which says why.
 
 ## Where shortcuts come from
 
