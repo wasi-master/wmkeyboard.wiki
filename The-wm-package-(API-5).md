@@ -4,6 +4,10 @@ Python: classes, decorators, `with` blocks, several modules. Set
 `"apiVersion": 5` in `plugin.json`. Plugins written for API 4 keep working
 unchanged with the [globals they had](/wasi-master/wmkeyboard/wiki/Plugin-API-reference).
 
+The plugin editor, on the phone and on the web, completes names from the
+package (type `plugin.` or `from wm.ui import `), shows what each one does,
+and marks a misspelt one such as `plugin.stat`.
+
 ```python title="main.py"
 from wm import plugin, ui, http
 
@@ -49,7 +53,7 @@ API 5 adds three fields to [the manifest](/wasi-master/wmkeyboard/wiki/Plugin-AP
 | Field | What it does |
 |---|---|
 | `hosts` | The websites `http` may reach. Required with `network`. See [Permissions](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions#hosts). |
-| `tool` | Where the plugin shows up. With `tile`, the plugin comes first when the user adds a plugin button in [Custom buttons](/wasi-master/wmkeyboard/wiki/Custom-buttons), which can sit on the toolbar, in the toolbox or on the floating button. A `keyword` is a word the user types as `@weather`; with `chip`, typing `@weather dhaka` offers the plugin on the suggestion strip while [Search shortcuts](/wasi-master/wmkeyboard/wiki/Smart-chips#search-shortcuts) are on, and a tap opens it and calls your `@plugin.keyword("weather")` function with `"dhaka"`. `icon` is a Material Symbols name. |
+| `tool` | Where the plugin shows up. With `tile`, the plugin comes first when the user adds a plugin button in [Custom buttons](/wasi-master/wmkeyboard/wiki/Custom-buttons), which can sit on the toolbar, in the toolbox or on the floating button. Any plugin with a panel can also go on a key, a flick or a multi-finger swipe through the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor)'s "Open a plugin" action. A `keyword` is a word the user types as `@weather`; with `chip`, typing `@weather dhaka` offers the plugin on the suggestion strip while [Search shortcuts](/wasi-master/wmkeyboard/wiki/Smart-chips#search-shortcuts) are on, and a tap opens it and calls your `@plugin.keyword("weather")` function with `"dhaka"`. `icon` is a Material Symbols name. |
 | `settings` | Rows the app draws on your plugin's page: `switch`, `text`, `number`, `choice` and `host`. Read them as `plugin.settings.units`. A `host` setting adds the website the user types to the ones `http` may reach. |
 
 ### Several files
@@ -64,12 +68,62 @@ weather.wmplugin
 ├── main.py
 ├── forecast.py        import forecast
 ├── lib/__init__.py    from lib import parse
+├── locales/bn.json    _("Look up") in Bengali
 └── assets/logo.png    ui.image("assets/logo.png")
 ```
 
-Module names are Python identifiers. A name that is not refuses the install.
+`locales/` holds [translations](#translations). Module names are Python identifiers. A name that is not refuses the install.
 `wm` and the [standard library](/wasi-master/wmkeyboard/wiki/Plugin-API-reference#the-python-you-get) names
 are taken.
+
+### Translations
+
+Write the plugin in English and wrap each piece of text the user reads:
+
+```python
+from wm import ui, _, ngettext
+
+ui.button(_("Look up"), on_click=look_up)
+ui.label(_("Hello, {name}", name=state.user))
+ui.label(ngettext("{n} day", "{n} days", len(state.days)))
+```
+
+Then add a file per language under `locales/`, named by its language tag
+(`bn.json`, `pt-BR.json`, `es-419.json`). Each maps your English to the
+translation. A plural is an object of [CLDR plural forms](https://cldr.unicode.org/index/cldr-spec/plural-rules)
+(`one`, `few`, `many`, `other` and so on):
+
+```json title="locales/ru.json"
+{
+  "@name": "Погода",
+  "@description": "Прогноз на сегодня от Open-Meteo",
+  "@setting.units": "Единицы",
+  "@option.units.metric": "Метрические",
+  "Look up": "Найти",
+  "Hello, {name}": "Привет, {name}",
+  "{n} day": {"one": "{n} день", "few": "{n} дня", "many": "{n} дней"}
+}
+```
+
+- **Which file.** The keyboard picks the one for the language the app is in:
+  the whole tag first (`pt-BR`), then the language (`pt`). Anything a file
+  leaves out stays in English, and so does a plugin with no file for the
+  user's language.
+- **Keys that start with `@`** translate what the app shows from your
+  manifest, before any of your code runs: `@name`, `@description`,
+  `@action.<id>` and `@action.<id>.summary`, `@setting.<key>` and
+  `@setting.<key>.summary`, and `@option.<key>.<value>` for a choice.
+- **Values in braces** are filled after translating, so a translation can put
+  them in its own order. A translation that names a value your code doesn't
+  pass falls back to the English.
+- `from wm import i18n` gives `i18n.language`, the tag of the file in use
+  (`None` for English), and `i18n.locale`, the user's first language whether
+  or not you translated into it.
+- Each file is at most 64 KB. One that isn't a JSON object of text and plural
+  objects refuses the install.
+
+The editor's preview on the phone and on the web runs your English; install
+the plugin to see a translation.
 
 ## Drawing
 
@@ -212,6 +266,13 @@ user did in your panel. Password fields and incognito refuse both.
 `plugin_test.session(mock={...})` gives you `load()`, `event(e)`, `render()`
 and `transform(text, id)`, each returning the result as a dict.
 
-The web editor's preview runs API 5 plugins too, but nothing answers host
-calls there: `http`, `ai`, `field` and the other host modules raise an error,
-so test those against a mock or on the phone.
+The web editor's preview runs API 5 plugins with every widget, header
+buttons, Back and timers. It answers what a browser can:
+
+- `http` reaches the hosts in your manifest, if the site lets other web pages
+  read its answers (many APIs do; the phone has no such limit).
+- `field` writes to a pretend text field, and the console shows what it holds.
+- `ui.toast`, `notify`, `share`, `device.speak` and `secrets` work or are
+  shown in the console. `ui.dialog` uses the browser's own OK and Cancel.
+- `ai`, `location`, `files`, `sensors`, `scan` and reading the clipboard raise
+  `NotImplementedError` there. Install the plugin to try them.
