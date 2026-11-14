@@ -12,6 +12,7 @@ Open the toolbox and hold-and-drag a tool:
 - Drag a toolbox tool up onto the toolbar to pin it.
 - Drag a tool around inside the toolbox grid to reorder it there.
 - Drag a pinned toolbar tool back down into the toolbox to unpin it.
+- With the [second toolbar](/wasi-master/wmkeyboard/wiki/Appearance#second-toolbar) on, drag a tool onto it, off it, or between it and the toolbar the same way.
 - Drop a tool on the middle of another tool to put the two in a folder. See [Folders](#folders). The middle is small on purpose: anywhere else on it, the tool takes that place. With a folder open, the star makes its toolbar button run the first tool on a tap and open the folder on a hold.
 
 It's the same drag-to-pin model Gboard uses. The first time you open the toolbox, a hint explains the drag. Dismiss it and it only resurfaces occasionally as a reminder.
@@ -246,7 +247,7 @@ Calculator, Unit converter and Currency converter fall between the two. Each dra
 
 To back out of any open panel:
 
-- Tap the back arrow at the left end of the toolbar. With the toolbox open, the toolbox button itself turns into that arrow, in its own place, so nothing on the toolbar moves and there aren't two buttons doing the same thing. The icon spins a quarter turn into the arrow as the toolbox opens and back again as it closes; with **Reduce motion** on, it swaps straight away. With any other tool open, the arrow comes up before the toolbox button, so the toolbox stays one tap away.
+- Tap the back arrow at the left end of the toolbar. With the toolbox open, the toolbox button itself turns into that arrow, in its own place, so nothing on the toolbar moves and there aren't two buttons doing the same thing. As the toolbox opens, three of the icon's squares sink into the fourth, which turns into a diamond and loses its right half, leaving the arrow. Closing plays the same motion backwards. If you've replaced either icon with one from an icon pack, the icon spins a quarter turn into the arrow instead. With **Reduce motion** on, it swaps straight away. With any other tool open, the arrow comes up before the toolbox button, so the toolbox stays one tap away.
 - Press the system **Back** button or gesture, which closes the panel instead of dismissing the keyboard.
 - On a hardware keyboard, press Esc, if [Esc closes the tool](#hardware-shortcuts-and-the-leader-key) is on (it is by default).
 
@@ -254,7 +255,7 @@ To back out of any open panel:
 
 **Appearance / Toolbar / Keep a tool open when you switch apps**
 
-Leave an app with a tool open, say to look something up or to change a setting, and the tool is still open when you come back to that app within 30 minutes. What you were doing in it comes back too:
+Leave an app with a tool open, say to look something up or to change a setting, and the tool is still open when you come back to that app within 3 minutes. Set how long it waits, from 1 minute to an hour, with **How long a tool stays open** under the same switch. What you were doing in it comes back too:
 
 - Notes reopens on the note you were writing, with the keys in the editor.
 - The clipboard keeps its search, a clip you were editing, and Combine.
@@ -264,7 +265,7 @@ Leave an app with a tool open, say to look something up or to change a setting, 
 
 The tool comes back once, in the app you left it in. Moving to another text box in the same app with the keyboard still up closes it, as before, and closing a tool yourself means it stays closed. Each app keeps its own, for the last four apps you left with a tool open. If the keyboard was restarted in the meantime, the tool still opens, without the search or the draft.
 
-Some tools never reopen by themselves: Camera, the scanners, Music ID and voice typing (they would switch on a camera or microphone), WM Pass, and the tools that work on the text of the field they were opened over (Find and replace, Learn from text, the typing test, and the share sheet). Nothing reopens in a password box, an incognito field or on the lock screen. Turn the setting off and every new text box opens on the keys.
+Some tools never reopen by themselves: Camera, the scanners, Music ID and voice typing (they would switch on a camera or microphone), WM Pass, and the tools that work on the text of the field they were opened over (Find and replace, Learn from text, the typing test, and the share sheet). Nothing reopens in a password box, an incognito field or on the lock screen. Turn **Keep a tool open when you switch apps** off and nothing is remembered: every new text box opens on the keys.
 
 ## Which tools work before you unlock your phone
 
