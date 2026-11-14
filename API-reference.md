@@ -53,7 +53,7 @@ The editors complete these names as you type and show what each one does.
 | `entry` | no | The script to run. `main.py` by default. |
 | `permissions` | no | See [Permissions](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions). |
 | `hosts` | with `network` | Websites `http` may reach, up to 16. [More](/wasi-master/wmkeyboard/wiki/The-internet-and-AI#asking-for-the-internet). |
-| `tool` | no | Where the plugin opens from: `icon` (a Material Symbols name or `"assets/icon.svg"`, [more](/wasi-master/wmkeyboard/wiki/Pages,-timers-and-places#your-icon)), `tile`, `float`, `keyword`, `chip`, `height`. [More](/wasi-master/wmkeyboard/wiki/Pages,-timers-and-places#where-a-plugin-opens-from). |
+| `tool` | no | Where the plugin opens from: `icon` (a Material Symbols name or `"assets/icon.svg"`, [more](/wasi-master/wmkeyboard/wiki/Pages,-timers-and-places#your-icon)), `color` (`"#RRGGBB"`), `tile`, `float`, `keyword`, `chip`, `height`, `fullBleed`. [More](/wasi-master/wmkeyboard/wiki/Pages,-timers-and-places#where-a-plugin-opens-from). |
 | `settings` | no | Rows on the plugin's settings page, up to 24. A `host` setting adds the server the user types to `hosts`. [More](/wasi-master/wmkeyboard/wiki/Saving-data-and-settings#a-settings-page). |
 | `actions` | with `selection` | Buttons over selected text, up to 16. [More](/wasi-master/wmkeyboard/wiki/Working-with-text#buttons-over-selected-text). |
 | `panel` | no | `false` for a plugin made only of selection actions. |
