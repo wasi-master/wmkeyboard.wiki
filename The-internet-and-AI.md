@@ -47,11 +47,22 @@ temp = r.json()["current"]["temperature_2m"]
 | `http.post(url, json=)` | a JSON body |
 | `http.post(url, data={"a": "1"})` | a form |
 | `http.post(url, data="text")` or `data=b"..."` | text or bytes as they are |
+| `http.post(url, data={"a": "1"}, files={"photo": ("front.jpg", jpeg, "image/jpeg")})` | a multipart form, the way a web page uploads a file |
 | `http.put`, `http.patch`, `http.delete` | the same, with that method |
 | `http.request(method, url, ...)` | any method |
 
 Every call also takes `headers=`, `timeout=` (15 seconds at most) and
-`binary=True` (keep the reply's bytes for a picture or a file).
+`binary=True` (keep the reply's bytes for a picture or a file). A
+`Content-Type` you put in `headers` is sent as it is, so `data=png_bytes` with
+`headers={"Content-Type": "image/png"}` uploads a picture.
+
+A value in `files` is `(name, bytes, type)`, `(name, bytes)`, plain bytes, or
+the dict that [`files.pick`](/wasi-master/wmkeyboard/wiki/Phone-features#files) and
+`files.photo` give, so a picture the user took goes straight on:
+
+```python
+files.photo(then=lambda photo: http.post(UPLOAD, data={"code": code}, files={"image": photo}, then=sent))
+```
 
 What you get back is a `Response`:
 
@@ -122,41 +133,72 @@ builds this step by step.
 
 ## The rules every request follows
 
-- https only. No IP addresses and no `localhost`.
+- https only. No IP addresses and no `localhost`, except the user's own
+  server on the local network ([below](#a-server-on-the-local-network)).
 - Every redirect is checked against `hosts` again.
 - Replies up to 1 MB. 15 seconds at most. 60 requests a minute.
 - Nothing is sent while Data saver is on.
 - Each request shows in the keyboard's Network activity under your plugin's
   name, so the user can see what you sent and where.
 - No cookies are kept between requests.
+- The User-Agent is `WMKeyboard-Plugin`, your plugin's id and its version,
+  such as `WMKeyboard-Plugin com.example.weather/1.0.0`. Services that ask
+  apps to name themselves, such as Open Food Facts, Nominatim and Wikipedia,
+  can tell your plugin apart. You cannot change it.
 
 ## API keys
 
 Some services need a key. Never put yours in the plugin: anyone can unzip a
-`.wmplugin` and read it. Let the user paste their own, and keep it in
-`secrets`, which is encrypted like the keyboard's own API keys and never shown
-in backups or the storage inspector. `secrets` needs the `storage` permission.
+`.wmplugin` and read it. Let the user paste their own.
+
+The simplest way is a `secret` setting. The app draws the row on your
+plugin's page with a hidden box, and you read the key like any other setting:
+
+```json title="plugin.json (excerpt)"
+"permissions": ["network", "storage"],
+"settings": [
+  {"key": "api_key", "type": "secret", "label": "API key"}
+]
+```
+
+```python
+from wm import plugin, ui, http
+
+
+def render():
+    if not plugin.settings.api_key:
+        ui.empty("Add your API key on this plugin's settings page.", icon="key")
+        return
+    ...
+```
+
+The key is kept in `secrets`, which never appears in backups or the storage
+inspector. `secrets` needs the `storage` permission.
+
+You can also ask for the key inside your panel and save it with `secrets`
+yourself. Saved under the same name as a `secret` setting, it shows on the
+page as saved:
 
 ```python
 from wm import plugin, ui, http, secrets
 
-state = plugin.state(key=secrets.get("api_key", ""))
+state = plugin.state(api_key=secrets.get("api_key", ""))
 
 
 def save_key(text):
     secrets.set("api_key", text.strip())
-    state.key = text.strip()
+    state.api_key = text.strip()
 
 
 def render():
-    if not state.key:
+    if not state.api_key:
         ui.input(label="Your API key", kind="password", on_submit=save_key)
         return
     ...
 
 
 def search(q):
-    return http.get(URL, params={"q": q}, headers={"Authorization": "Bearer " + state.key})
+    return http.get(URL, params={"q": q}, headers={"Authorization": "Bearer " + state.api_key})
 ```
 
 ## The user's own server
@@ -172,10 +214,43 @@ plugin's page, and the website the user types there is added to your `hosts`:
 ]
 ```
 
+The user may type a bare name (`money.example.com`) or a whole address with a
+port and a path (`https://money.example.com:8443/firefly`). Only the host is
+checked, so build your addresses from what they typed:
+
 ```python
-base = "https://" + plugin.settings.server
-r = http.get(base + "/api/items")
+def base_url():
+    text = plugin.settings.server.strip().rstrip("/")
+    if "://" not in text:
+        text = "https://" + text
+    return text
+
+
+r = http.get(base_url() + "/api/items")
 ```
+
+### A server on the local network
+
+Many self-hosted services are reached at home as `http://192.168.1.20:8080`
+or `http://nas:9283`. Add `network.local` to reach a server like that:
+
+```json title="plugin.json (excerpt)"
+"permissions": ["network", "network.local"],
+"settings": [
+  {"key": "server", "type": "host", "label": "Your server",
+   "summary": "Like https://money.example.com or http://192.168.1.20:8080"}
+]
+```
+
+It is a [risky permission](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions#networklocal) with its own
+warning, and it covers only the server the user typed: a private IP address,
+a one-word name, or a name ending in `.local`, `.lan`, `.home`, `.home.arpa`,
+`.internal` or `.localdomain`. There, plain http works too. Until the user
+turns it on, a request to that server raises `PermissionError`.
+
+The web editor cannot reach local servers, because browsers block a page
+from doing so; a request there raises `ConnectionError`. Test those on the
+phone, or with mock answers in [automatic tests](/wasi-master/wmkeyboard/wiki/Testing-and-debugging#automatic-tests).
 
 ## The AI model
 

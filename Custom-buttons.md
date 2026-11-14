@@ -27,7 +27,7 @@ A tap writes the same setting its row in Settings writes, so the two always agre
 
 **Settings page** opens a page of these settings in one tap: **Favourites** (the screens and rows you starred, opened over whatever page is showing), the settings home, search, themes, languages, typing, dictionary, clipboard, tools, toolbar, sound and vibration, or this page itself.
 
-**Plugin** opens one of your [plugins](/wasi-master/wmkeyboard/wiki/WM-Keyboard-plugins) straight away, without going through the Plugins list. Plugins whose author offered a tile come first in the picker, but any plugin with a panel can have a button. If you later switch the plugin off or remove it, the button opens the Plugins list, which says why.
+**Plugin** pins one of your [plugins](/wasi-master/wmkeyboard/wiki/WM-Keyboard-plugins) to the toolbar. It does not make a button: a plugin is a tool of its own, with its own icon, that drags, files into folders and shows up in the toolbox search like any other. See [Plugins as tools](/wasi-master/wmkeyboard/wiki/The-toolbar#plugins-as-tools). Plugin buttons made before this became tools in the same place, on the toolbar or in the toolbox.
 
 ## Where shortcuts come from
 

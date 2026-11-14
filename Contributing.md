@@ -130,10 +130,10 @@ A few things worth knowing before you start on any of these:
   codebase at all. See [sharing themes](/wasi-master/wmkeyboard/wiki/Sharing-themes) and, for distributing
   one more widely, [addon repositories](/wasi-master/wmkeyboard/wiki/Addon-repositories).
 - **Docs are this site.** Everything under `docs/src/content/docs/` is an
-  Astro/Starlight site with its own house rules, written down in the docs
-  project's own `CONTENT_GUIDE.md`: page anatomy, component usage, and the
-  "verify every claim in code" ground rule. Read that first if you're adding
-  or editing a page.
+  Astro/Starlight site. Copy the shape of a neighbouring page in the same
+  section, use the components shown in the
+  [component gallery](/wasi-master/wmkeyboard/wiki/Docs-component-gallery), and check every claim
+  against the code before you write it down.
 
 ## Opening a pull request
 

@@ -15,8 +15,9 @@ The editors complete these names as you type and show what each one does.
 [`storage`](#storage) · [`secrets`](#secrets) · [`http`](#http) ·
 [`ai`](#ai) · [`field`](#field) · [`clipboard`](#clipboard) ·
 [`device`](#device) · [`share`](#share) · [`notify`](#notify) ·
-[`reminders`](#reminders) · [`scan`](#scan) · [`sensors`](#sensors) ·
-[`location`](#location) · [`files`](#files) · [translations](#translations) ·
+[`reminders`](#reminders) · [`clock`](#clock) · [`scan`](#scan) · [`sensors`](#sensors) ·
+[`location`](#location) · [`files`](#files) · [`calendar`](#calendar) ·
+[`todo`](#todo) · [`keyboard`](#keyboard) · [translations](#translations) ·
 [`wm` itself](#wm-itself) · [errors](#errors) · [limits](#limits)
 
 ## The manifest
@@ -52,8 +53,8 @@ The editors complete these names as you type and show what each one does.
 | `entry` | no | The script to run. `main.py` by default. |
 | `permissions` | no | See [Permissions](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions). |
 | `hosts` | with `network` | Websites `http` may reach, up to 16. [More](/wasi-master/wmkeyboard/wiki/The-internet-and-AI#asking-for-the-internet). |
-| `tool` | no | Where the plugin opens from: `icon`, `tile`, `float`, `keyword`, `chip`, `height`. [More](/wasi-master/wmkeyboard/wiki/Pages,-timers-and-places#where-a-plugin-opens-from). |
-| `settings` | no | Rows on the plugin's settings page, up to 24. [More](/wasi-master/wmkeyboard/wiki/Saving-data-and-settings#a-settings-page). |
+| `tool` | no | Where the plugin opens from: `icon` (a Material Symbols name or `"assets/icon.svg"`, [more](/wasi-master/wmkeyboard/wiki/Pages,-timers-and-places#your-icon)), `tile`, `float`, `keyword`, `chip`, `height`. [More](/wasi-master/wmkeyboard/wiki/Pages,-timers-and-places#where-a-plugin-opens-from). |
+| `settings` | no | Rows on the plugin's settings page, up to 24. A `host` setting adds the server the user types to `hosts`. [More](/wasi-master/wmkeyboard/wiki/Saving-data-and-settings#a-settings-page). |
 | `actions` | with `selection` | Buttons over selected text, up to 16. [More](/wasi-master/wmkeyboard/wiki/Working-with-text#buttons-over-selected-text). |
 | `panel` | no | `false` for a plugin made only of selection actions. |
 
@@ -112,8 +113,10 @@ has more detail on the built-in modules, strings and dicts.
 
 | | |
 |---|---|
-| `plugin.settings.key` | The user's value for a manifest setting. `switch` gives `True`/`False`, `number` a number, the rest text. Read-only. An undeclared key raises `AttributeError`. |
+| `plugin.settings.key` | The value of a manifest setting. `switch` gives `True`/`False`, `number` a number, `secret` the saved text or `None`, the rest text. An undeclared key raises `AttributeError`. |
 | `plugin.settings.get(key, default=None)` | The same, with a default. |
+| `plugin.settings.set(key, value)` | Change one of your settings; saved at once and shown on the page. A value that does not fit the row raises `ValueError`, a `host` setting `PermissionError`. |
+| `plugin.settings.reset(key)` | Back to the manifest's default; a `secret` is forgotten. |
 | `plugin.id`, `plugin.version` | From the manifest. |
 | `plugin.permissions` | The declared permissions, as a tuple. |
 | `plugin.locale` | The user's language, such as `"bn-BD"`. |
@@ -142,6 +145,7 @@ has more detail on the built-in modules, strings and dicts.
 | `plugin.back()` | Close the top page. `False` if there was none. |
 | `plugin.set_title(text)` | The header text, instead of the plugin's name. |
 | `plugin.close()` | Close the panel. |
+| `plugin.open_settings()` | Open the plugin's page in Settings, where its settings are. Only in answer to something the user did in the panel. |
 | `plugin.refresh()` | Draw again after this call. Events and timers already do. |
 
 A function named `on_event(e)` gets every event no callback took, as a dict.
@@ -159,12 +163,12 @@ Most widgets take `key=`, a stable id for when two widgets would look alike.
 | Widget | |
 |---|---|
 | `ui.column(*children, gap=None, align=None)` | top to bottom |
-| `ui.row(*children, weights=None, gap=None, align=None)` | side by side; `weights=[2, 1]` shares the width |
+| `ui.row(*children, weights=None, gap=None, align=None)` | side by side. Buttons alone split the width evenly; beside a box or text they keep their own width and the rest share what is left. `weights=[2, 1]` sets the shares |
 | `ui.grid(*children, columns=3)` | equal cells |
 | `ui.card(*children, title=None, on_click=None)` | a group; `on_click()` |
 | `ui.section(title, *children, collapsible=False, open=True)` | a titled part |
 | `ui.scroll(*children, height=None)` | scrolls on its own |
-| `ui.tabs(*pages, on_change=None)` with `ui.page(title, *children)` | `on_change(index)` |
+| `ui.tabs(*pages, on_change=None)` with `ui.page(title, *children)` | `on_change(index)`; up to four tabs share the width, more scroll sideways |
 | `ui.spacer(height=8)`, `ui.divider()` | |
 
 ### Text
@@ -213,11 +217,11 @@ Most widgets take `key=`, a stable id for when two widgets would look alike.
 | `ui.progress(value=None)` | a bar from 0 to 1; `None` only says "working" |
 | `ui.chart(data, kind="line", labels=None, height=None)` | `kind` is `line`, `bar` or `spark`; `data` is a list, or a dict of series |
 | `ui.empty(text, icon=None, action=None, on_click=None)` | an empty screen's message and button |
-| `ui.canvas(width, height, shapes, on_tap=None, on_drag=None)` | `on_tap(x, y)`; `on_drag({"x", "y", "dx", "dy", "phase"})` |
+| `ui.canvas(width, height, shapes, on_tap=None, on_drag=None, on_hold=None, drag_after_hold=False)` | `on_tap(x, y)`; `on_drag({"x", "y", "dx", "dy", "phase"})`; `on_hold(x, y)` on a long press. With `drag_after_hold=True` a drag starts only after a long press, so a plain swipe scrolls the panel |
 | `ui.rect(x, y, w, h, color="primary", radius=0, fill=True)` | a shape for the canvas |
 | `ui.circle(x, y, r, color="primary", fill=True)` | |
 | `ui.line(x1, y1, x2, y2, color="primary", width=1)` | |
-| `ui.text_at(x, y, text, color="primary", size=12)` | |
+| `ui.text_at(x, y, text, color="primary", size=12)` | `x, y` is the text's top-left corner; `size` is in the canvas's units, from 4 to 96 |
 
 ### Messages
 
@@ -242,7 +246,7 @@ limit raises `ValueError`. [Guide](/wasi-master/wmkeyboard/wiki/Saving-data-and-
 
 ## secrets
 
-`from wm import secrets`. Needs `storage`. Encrypted text values for API keys:
+`from wm import secrets`. Needs `storage`. Text values for API keys, kept apart from `storage`, out of backups and the storage inspector:
 `secrets.get(name, default=None)`, `secrets.set(name, value)`,
 `secrets.remove(name)`.
 
@@ -255,18 +259,25 @@ limit raises `ValueError`. [Guide](/wasi-master/wmkeyboard/wiki/Saving-data-and-
 | `http.get(url, params=None, **options)` | |
 | `http.post(url, data=None, json=None, **options)` | also `put`, `patch` |
 | `http.delete(url, **options)` | |
-| `http.request(method, url, params=None, data=None, json=None, headers=None, timeout=15, binary=False, then=None, on_error=None)` | |
+| `http.request(method, url, params=None, data=None, json=None, headers=None, timeout=15, binary=False, then=None, on_error=None, files=None)` | |
 
 `data` is text, bytes, or a dict sent as a form. `json` is any value sent as
-JSON. With `then=fn` the call returns at once and `fn` gets the `Response`;
-`on_error=fn` gets any failure.
+JSON. `files` sends a multipart upload form: `{"field": (name, bytes, type)}`,
+`(name, bytes)`, plain bytes, or what `files.pick` and `files.photo` give,
+with a `data` dict as its text fields. Your own `Content-Type` header wins
+over the one the keyboard would pick. With `then=fn` the call returns at once
+and `fn` gets the `Response`; `on_error=fn` gets any failure.
 
 A `Response` has `status_code`, `ok`, `text`, `json()`, `content` (bytes),
 `headers` (lowercase names), `url`, `reason` and `raise_for_status()`, which
 raises `http.HTTPError` (an `OSError`, with `.response`) for 400 and up.
 
 https only, 15 seconds, 1 MB, 60 requests a minute, nothing while Data saver
-is on. [Guide](/wasi-master/wmkeyboard/wiki/The-internet-and-AI).
+is on. Requests carry the User-Agent
+`WMKeyboard-Plugin <id>/<pluginVersion> (+https://wmkeyboard.pages.dev)`. With the risky `network.local`, the server the user typed into a `host`
+setting may also be on the local network, over http or https
+([Permissions](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions#networklocal)).
+[Guide](/wasi-master/wmkeyboard/wiki/The-internet-and-AI).
 
 ## ai
 
@@ -331,6 +342,18 @@ where `seconds` is a time since 1970 such as `time.time() + 3600`;
 `reminders.cancel(id)`; `reminders.list()`. Up to 64. Setting an id again
 moves that reminder.
 
+## clock
+
+`from wm import clock`. Needs `clock`. Rings in the keyboard's own Clock,
+even with the keyboard closed. `clock.alarm(seconds, label=None)` sets a
+one-off alarm at that time since 1970, to the minute, from one minute to 24
+hours ahead. `clock.timer(seconds, label=None)` starts a timer that rings
+after `seconds`, 1 second to 24 hours. Both raise `ValueError` outside those
+bounds, or when called again within 3 seconds. The keyboard shows a message
+naming your plugin each time; after that the alarm or timer belongs to the
+user, who changes or deletes it in Clock. A plugin cannot read the user's
+alarms. [Guide](/wasi-master/wmkeyboard/wiki/Phone-features#clock).
+
 ## scan
 
 `from wm import scan`. Needs `scan`. `scan.qr(then, on_error=None)` (also
@@ -359,9 +382,49 @@ call without Android's location permission asks for it and raises
 `from wm import files`. Needs the risky `files`.
 `files.pick(kind="any", then=None, on_error=None)` gives
 `{"name", "mime", "data"}` with `data` as bytes; `kind` is `any`, `image`,
-`text`, `audio`, `video` or a MIME type. `files.save(name, data, mime=None, then=None, on_error=None)`
+`text`, `audio`, `video` or a MIME type. `files.photo(then=None, on_error=None)`
+opens the keyboard's camera and gives the picture the user keeps in the same
+shape, as a JPEG. `files.save(name, data, mime=None, then=None, on_error=None)`
 lets the user pick where, and `then` gets the name saved under. Both give `None`
 when the user backs out; files are up to 4 MB.
+
+## calendar
+
+`from wm import calendar`. Needs the risky `calendar`. The first call without
+Android's calendar permission asks for it and raises `PermissionError`.
+
+| | |
+|---|---|
+| `calendar.events(start, end, then=None, on_error=None)` | events from `start` to `end` (seconds since 1970, at most 62 days apart), soonest first: `{"id", "title", "start", "end", "all_day", "location", "calendar", "recurring"}`. A repeating event comes once per occurrence; an all-day one runs from local midnight to local midnight |
+| `calendar.calendars()` | the calendars an event can go in: `{"id", "name", "account", "primary"}`, primary ones first |
+| `calendar.add(title, start, end, all_day=False, calendar=None, location=None, notes=None)` | adds an event and returns its id. `calendar` is an id from `calendars()`; `None` is the first one listed |
+
+## todo
+
+`from wm import todo`. Needs the risky `todo`. The keyboard's own
+[To-do list](/wasi-master/wmkeyboard/wiki/To‐do-list), the one its To-do tool shows.
+
+| | |
+|---|---|
+| `todo.list(done=True)` | the tasks in the list's order: `{"id", "text", "done", "due", "all_day", "steps"}`, where `steps` holds the task's steps in the same shape. `due` is seconds since 1970 or `None`. `done=False` leaves out finished tasks |
+| `todo.add(text, parent=None, due=None, all_day=False)` | adds a task, or a step of the task `parent`, and returns it |
+| `todo.update(id, text=None, done=None, due=..., all_day=False)` | changes the text, the tick or the date; `due=None` clears the date and leaving it out keeps it. Returns the task, or `None` when there is none. Ticking a task ticks its steps |
+| `todo.remove(id)` | deletes the task and its steps; `True` when there was one |
+
+## keyboard
+
+`from wm import keyboard`. Needs no permission. The keys under your panel,
+for drills and tools that want the user to type in another language.
+
+| | |
+|---|---|
+| `keyboard.use_language(language)` | shows the keys of `language`, a tag such as `"ja"`, `"ko"` or `"pt-BR"`: the user's own layout for that language when they added one, else the keyboard's default for it. Returns the layout's name, or `None` when the keyboard has no layout for that language |
+| `keyboard.restore()` | back to the user's own layout |
+
+The user's layout comes back by itself when your panel closes, another plugin
+opens or the text field changes. If the user picks a layout themselves in the
+meantime, theirs stays. Works from the keyboard's panel only: in the floating
+box and in a selection action it raises `RuntimeError`.
 
 ## Translations
 
@@ -380,8 +443,21 @@ Files go in `locales/<tag>.json`. [Guide](/wasi-master/wmkeyboard/wiki/Translati
 
 `import wm` gives `wm.log(*values)` (a line in the plugin's log, like
 `print`), `wm.timestamp(year, month, day, hour=12, minute=0, second=0)` (that
-moment in the phone's time zone, in seconds since 1970), `wm.plugin_id`,
-`wm.plugin_version` and `wm.api_version`.
+moment in the phone's time zone, in seconds since 1970),
+`wm.zone_offset(zone=None, seconds=None)` (the UTC offset in seconds of a
+time zone such as `"Asia/Tokyo"` at that moment, now by default, summer time
+included; `None` is the phone's own zone; `ValueError` for a zone the keyboard
+does not know), `wm.plugin_id`, `wm.plugin_version` and `wm.api_version`.
+
+`zone_offset` is for showing a time where it happens: a train in Tokyo leaves
+at Tokyo's 08:00 even when the phone is set to Dhaka.
+
+```python
+import wm
+
+local = departure + wm.zone_offset("Asia/Tokyo", departure)
+print(f"{local // 3600 % 24:02d}:{local // 60 % 60:02d}")
+```
 
 ## Errors
 

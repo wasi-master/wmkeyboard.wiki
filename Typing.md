@@ -24,6 +24,7 @@ The Typing screen is a hub. Seven of its groups are pages of their own (Automati
 | Correct the word before Enter | Toggle | On | Autocorrect on |
 | Underline corrected words | Toggle | On | Autocorrect on |
 | Correct the word before punctuation | Toggle | On | Autocorrect on |
+| Correct the word before an emoji | Toggle | On | Autocorrect on |
 | Add missing spaces | Toggle | On | Autocorrect on |
 | Undo backspace from the strip | Toggle | Off | always |
 | Learn from my fixes | Toggle | On | always |
@@ -111,9 +112,12 @@ Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestion
 
 **Typing / Suggestions**
 
+What the strip suggests is set here; how it looks (the text size, the spacing between words and the colours) is set on **Appearance / Toolbar**, beside the toolbar it shares a bar with. **How the strip looks**, under the Suggestions switch, opens that page at the first of those rows.
+
 | Setting | Type | Default | Shown when |
 | --- | --- | --- | --- |
 | Suggestions | Toggle | On | always |
+| How the strip looks | Opens Appearance › Toolbar | | Standard depth |
 | Punctuation suggestions | Toggle | Off | Suggestions on |
 | Punctuation marks | Text field | `.,?!'` | Punctuation suggestions on, or Next-word suggestions set to words and punctuation |
 | Next-word suggestions | Choice: Off, Words only, Words and punctuation | Words only | Suggestions on |

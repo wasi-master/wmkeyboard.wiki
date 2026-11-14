@@ -7,7 +7,7 @@ The Key press screen collects everything about the physical act of pressing a ke
 
 **Key press**
 
-The Key press screen is a hub. Haptics and sound, Key popup and Press and hold shortcuts are pages of their own; Alternate keys and Timing stay on the hub.
+The Key press screen is a hub of six rows, each opening a page of its own: Haptics and sound, Key popup, Press and hold shortcuts, Delete keys, Alternate keys and Timing. Delete keys, Alternate keys and Timing used to be laid out on the hub itself, under the three rows; they moved behind rows of their own so the hub fits on one screen. Alternate keys is shown from the Everything depth, like its rows were before.
 
 ### Haptics and sound
 
@@ -102,7 +102,7 @@ A theme can carry a key sound of its own, and where it does, it wins over everyt
 
 **Popup shape** and **Popup corner radius** reach past the preview bubble. They set the outline of every popup surface the keyboard draws, press-and-hold alternates, the language picker and the panel menus included. The radius applies only to the rounded and cut shapes. The rest size their corners off the popup itself. A theme can override either one.
 
-**Preview bubble width** and **Preview bubble corner radius** stop at the character bubble. At ×1.00 the width is what the bubble has always drawn: a little wider than the key in the on-key style, and just wide enough for the character when it floats. Above that the bubble grows in proportion to the key under it, in either style. Below it the bubble narrows by giving up the space on each side of the character first. The corner radius starts at **Same as popups**, which follows **Popup corner radius** (or the theme's popup radius); move it up and the bubble keeps a radius of its own while the alternates and menus keep the shared one. Like the shared radius, it only changes the rounded and cut shapes.
+**Preview bubble width** and **Preview bubble corner radius** stop at the character bubble. At ×1.00 the width is what the bubble has always drawn: a little wider than the key in the on-key style, and when it floats, wide enough for a W, so every letter's bubble is the same size whether it shows an i or a w. A longer label, such as a word or a ligature, still widens it. Above that the bubble grows in proportion to the key under it, in either style. Below it the bubble narrows by giving up the space on each side of the character first. The corner radius starts at **Same as popups**, which follows **Popup corner radius** (or the theme's popup radius); move it up and the bubble keeps a radius of its own while the alternates and menus keep the shared one. Like the shared radius, it only changes the rounded and cut shapes.
 
 ### Pop text
 

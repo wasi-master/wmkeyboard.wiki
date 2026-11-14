@@ -1,8 +1,7 @@
 
-Every component in `CONTENT_GUIDE.md`'s table, rendered live. Import them from
+Every building-block component, rendered live. Import them from
 `@components/*`. (The rest of `src/components/` is Starlight overrides and
-homepage furniture, not building blocks for a page.) The conventions live in
-[CONTENT_GUIDE.md](https://github.com/wasi-master/wmkeyboard/blob/main/docs/CONTENT_GUIDE.md).
+homepage furniture, not building blocks for a page.)
 
 ## Inline
 

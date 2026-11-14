@@ -73,7 +73,7 @@ Plugins written for API 4 keep working. Their pages are the
   typing with the `field.write` permission.
 - Add buttons to the bar over selected text, which turn the selection into
   something else.
-- Open from the Plugins tool, a toolbar tile, a key, the floating box, or a
+- Open from the Plugins tool, its own tool in the toolbox or on the toolbar, a key, the floating box, or a
   keyword like `@define rain`.
 - Keep data on the phone, run timers while it is open, and have a settings
   page the app draws.
@@ -107,7 +107,7 @@ are enforced, and what the residual risks honestly are.
 
 </details>
 
-Text still gets into a plugin: you type into its box, press **Paste** on it,
+Text still gets into a plugin: you type into its box, press the paste button inside it,
 or select text and press one of its buttons on the selection bar. Results come
 back out when you press **Insert** under a result, or in place of the
 selection. Every one of those is a deliberate press, on a control the keyboard
@@ -124,6 +124,34 @@ otherwise. Then install one from the Addons screen, or open a `.wmplugin` file:
 **Tools / Plugins / Manage plugins**
 
 </details>
+
+## Using your plugins
+
+The **Plugins** tool lists every plugin that has a panel. Tap one to open it.
+Each row has more behind it:
+
+- **Hold** a row, or tap its **⋮**, for its options: **Settings and
+  permissions**, **Add to toolbar**, **Add to toolbox**, and **Turn off**.
+- **Swipe** a row toward the start for the two used most: the toolbar button
+  and its settings page.
+
+The same list in settings works the same way. There, the options also
+include **Edit the code**, **Delete the stored data** and **Uninstall**, and
+a swipe shows the toolbar button, **Turn on** or **Turn off**, and
+**Uninstall**.
+
+### A plugin as a tool of its own
+
+Any plugin with a panel can have its own button, like the built-in tools.
+Tap the button and the plugin opens at once, without going through the
+Plugins list. Pick where it goes on the plugin's page, under **Show as a
+tool**: **Panel only**, **Toolbar** or **Toolbox**.
+
+**Tools / Plugins / (a plugin) / Show as a tool**
+
+These buttons are [custom buttons](/wasi-master/wmkeyboard/wiki/Custom-buttons) of the plugin
+kind, so you can reorder or remove them there too. Uninstalling a plugin
+removes its button.
 
 ## Lua plugins were retired
 

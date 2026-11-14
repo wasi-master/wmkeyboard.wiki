@@ -66,7 +66,7 @@ everything you created at the top level.
 | Widget | Use it for |
 |---|---|
 | `ui.column(...)` | Things top to bottom. The usual outer container. |
-| `ui.row(..., weights=[3, 1])` | Things side by side. `weights` shares out the width. |
+| `ui.row(..., weights=[3, 1])` | Things side by side. A row of buttons splits the width evenly; next to a box, a button keeps its own width. `weights` shares out the width yourself. A label too long for its button narrows its letters first, then gets smaller, and is cut short with "…" only after both; the user can change that under Appearance › Toolbar › Long words. |
 | `ui.grid(..., columns=3)` | A grid of equal cells: buttons, stats, pictures. |
 | `ui.card(..., title=, on_click=)` | A group that belongs together. Pressable with `on_click`. |
 | `ui.section(title, ..., collapsible=True)` | A titled part of a long panel that the user can fold. |
@@ -120,7 +120,7 @@ Options for `select` and `chips` are a list of values, or of
 
 `ui.list` shows rows made with `ui.item`. A row has a title, and can have a
 subtitle, an icon, text on the right, and actions. The actions show when the
-user presses the **⋯** chip under the row:
+user presses the **⋯** button at the end of the row:
 
 ```python
 def render():
@@ -150,7 +150,9 @@ presses one. This is how Python works everywhere, not only here.
   (`"assets/logo.png"`) or bytes you made. See
   [Sharing your plugin](/wasi-master/wmkeyboard/wiki/Sharing-your-plugin#several-files) for bundling.
 - `ui.icon(name)` shows a [Material Symbols](https://fonts.google.com/icons)
-  icon by name, such as `cloud`, `delete` or `history`.
+  icon by name, such as `cloud`, `delete` or `history`. The icon the keyboard
+  draws for your plugin itself, on its tool, is set in the manifest instead:
+  see [Your icon](/wasi-master/wmkeyboard/wiki/Pages,-timers-and-places#your-icon).
 - `ui.qr(text)` draws a QR code.
 - `ui.stat(label, value, caption=)` shows one big number. `ui.ring(0.7, label=)`
   shows a share as a ring.
@@ -158,10 +160,13 @@ presses one. This is how Python works everywhere, not only here.
   "working".
 - `ui.chart([3, 5, 2], kind="bar", labels=[...])` draws a line, bar or spark
   chart. Pass a dict for several series.
-- `ui.canvas(width, height, shapes, on_tap=, on_drag=)` draws shapes made with
-  `ui.rect`, `ui.circle`, `ui.line` and `ui.text_at`. Coordinates are in your
-  own units, scaled to fit. See the [Tap the dot](/wasi-master/wmkeyboard/wiki/Examples#tap-the-dot)
-  example.
+- `ui.canvas(width, height, shapes, on_tap=, on_drag=, on_hold=)` draws shapes
+  made with `ui.rect`, `ui.circle`, `ui.line` and `ui.text_at`. Coordinates are
+  in your own units, scaled to fit. See the
+  [Tap the dot](/wasi-master/wmkeyboard/wiki/Examples#tap-the-dot) example. A canvas that takes
+  drags also takes the swipes that would scroll the panel; pass
+  `drag_after_hold=True` and a drag starts only after a long press, the way
+  events move in the Calendar tool's Day view.
 - `ui.empty(text, action=, on_click=)` fills an empty screen with a message and
   a button, like "No notes yet. Add one".
 

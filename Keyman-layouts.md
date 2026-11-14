@@ -74,7 +74,7 @@ Five keyboards in the upstream repository declare no language at all. Rather tha
 
 ## Importing one yourself
 
-**Layout & size / Key layouts / Import from another keyboard**
+**Layout & size / Import from another keyboard**
 
 Pick a `.keyman-touch-layout` file. The app reads the grid, then shows you what the conversion did and asks which language the layout belongs to. See [Importing from other keyboards](/wasi-master/wmkeyboard/wiki/Importing-from-other-keyboards) for how that dialog works.
 

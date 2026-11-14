@@ -51,6 +51,8 @@ Each padding is claimed at its own edge before **Keyboard position** gets a say,
 
 **Round top corners** and **Round bottom corners** cut rounded corners out of the docked keyboard, from square (the default) up to 40dp, and the app shows through the cut. The top and bottom are set apart, and **Which corners**, shown once either one is round, picks which of the four corners they apply to. All four by default, so rounding only the top two means leaving the bottom at Square. Round bottom corners suit gesture navigation and a phone whose screen corners are round too. With the older three-button navigation bar, the bar sits below the keyboard and the bottom corners open onto the app above it. The floating keyboard and the television card have round corners of their own and ignore these.
 
+**Inverse top corners** turns the top corners inside out. It draws two small concave curves in the keyboard's colour just above its top corners, so the app above looks rounded at the bottom, as if it were a card resting on the keyboard. The slider sets the curve's radius, from Off (the default) up to 40dp. The curves cover a thin strip of the app's bottom edge but are not part of the keyboard: the app is laid out down to the keys as before, and a tap on a curve still goes to the app. **Which corners** picks the side, so leaving out Top left or Top right draws only the other one. While the curves are on, the keyboard's own top corners stay square whatever **Round top corners** says, since a rounded corner under a curve would leave a notch of app between them. The curves take the board's flat colour (the first colour of a gradient theme), so over a photo background they show that theme's board colour rather than the picture. They are not drawn on the floating keyboard, in resize mode, on a television, or with a glass theme that blurs the app, whose blur would spread into the strip they sit in.
+
 ## Sizing each screen shape
 
 **Layout & size / Size and position / Per screen**
@@ -154,7 +156,7 @@ Pin the **One-handed** tool to your toolbar and tapping it toggles one-handed on
 
 **Split keyboard** divides every row down the middle with a gap between the halves, so your thumbs travel less on a wide screen. It's most useful on tablets, foldables, and phones turned to landscape. It's off by default, and turning it on reveals two more controls. **Split gap** runs from 5% to 60% of the keyboard's width, default 12%; a bigger gap pushes the halves further toward the edges but narrows each key. By default the spacebar splits between the two halves along with everything else. Turn off **Split the spacebar** to keep it as one key that runs across the gap, so both thumbs land on it where they meet; the rest of the bottom row stays in its halves. Like one-handed mode, split is global rather than tied to a screen shape. You can also [stretch two fingers apart](/wasi-master/wmkeyboard/wiki/Gestures#pinch-and-stretch) on the keys to split it and pinch them together to merge it again. On a [honeycomb layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#honeycomb-layouts) each row is cut on one of its own cell edges instead of at its exact middle, so each half stays a honeycomb.
 
-**See-through gap**, off by default, opens the gap up. The app behind shows between the two halves, and a tap there goes to the app, the way a tap above the keyboard does, so on a tablet the middle of the screen stays usable while you type. Only the key rows are cut: the toolbar, the suggestion strip and any open panel still run the whole width. A spacebar kept whole across the gap stays a key. The floating keyboard keeps a solid gap.
+**See-through gap**, off by default, opens the gap up. The app behind shows between the two halves, and a tap there goes to the app, the way a tap above the keyboard does, so on a tablet the middle of the screen stays usable while you type. The suggestion strip, the toolbar and the other rows over the keys split around it too, so the gap runs from the top of the keyboard to the bottom: the suggestions and the spread-out toolbar buttons fall either side of it, never half on each. An open panel has no gap and still runs the whole width. A spacebar kept whole across the gap stays a key. The floating keyboard keeps a solid gap.
 
 **Split only on wide screens** is the second one, off by default. Split is a single global switch, so turning it on in landscape leaves the keyboard split after you rotate back, where half a phone-width keyboard is close to unusable. Turn this on and the split only happens in landscape or on an unfolded screen. Portrait on an ordinary phone stays whole.
 
@@ -242,6 +244,7 @@ Two Quick Settings tiles cover the same ground with no notification and no permi
 | Bottom padding | 32 dp (Android 15+ with gesture navigation) / 8 dp (three-button navigation, or older) |
 | Round top corners | Square (0 dp) |
 | Round bottom corners | Square (0 dp) |
+| Inverse top corners | Off (0 dp) |
 | Which corners | All four |
 | Keyboard width | 100% |
 | Keyboard position | Centre |
