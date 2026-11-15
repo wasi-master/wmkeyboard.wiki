@@ -53,7 +53,7 @@ A tool that belongs to a feature bundle switched off on [Extensions](/wasi-maste
 
 A tool that a future group forgets to claim still shows. It would fall into a trailing **Other** catch-all, so nothing ever goes missing from the list. Every tool has a named home today, though, so that catch-all currently has nothing in it and doesn't appear.
 
-A tune icon marks the tools with settings beyond the switch. Six are toggle-only here, because their real options live somewhere else: **Settings** (shortcut), **[Statistics](/wasi-master/wmkeyboard/wiki/Statistics)** (a shortcut too, whose page only links to the Statistics screen), **Themes**, **Sound & haptics**, **One-handed mode**, and **[Resize](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)**, whose values are all sliders under **Layout & size** anyway.
+A tune icon marks the tools with settings beyond the switch. The app works the mark out from the settings it files under each tool's page, the same list settings search reads, so a tool that gains an option gains the icon with it. A tool whose page holds only its switch, such as a shortcut to another screen or a quick toggle whose options live under **Appearance** or **Layout & size**, has none.
 
  keeps every row of the **Scanners** group: Text scan reads with PaddleOCR, QR & barcode scanner with zxing-cpp, and the document scanner is the built-in one. **Panels** keeps all its rows: Handwriting is there too, reading Chinese and Japanese through zinnia. See [F-Droid build](#f-droid-build) below for the complete gating rule.
 

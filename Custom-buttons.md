@@ -22,6 +22,7 @@ The same page is linked from **Appearance / Toolbar**. You can have up to 24 but
 - Key popup
 - Toolbar names
 - Reduce motion
+- Second toolbar (the [extra row of tools](/wasi-master/wmkeyboard/wiki/Appearance#second-toolbar))
 
 A tap writes the same setting its row in Settings writes, so the two always agree. If a [mode](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) sets one of these itself, the mode's value is what the keyboard uses, and the button shows that.
 
@@ -42,13 +43,22 @@ A shortcut's icon is saved on the phone when you pick it. A backup carries the b
 
 ## Toolbar or toolbox
 
-A new button goes on the toolbar, after your pinned tools, [folders](/wasi-master/wmkeyboard/wiki/The-toolbar#folders) and [apps](/wasi-master/wmkeyboard/wiki/App-launcher#apps-on-the-toolbar). Tap a button on the Custom buttons page to rename it or move it to the toolbox, where your buttons sit in a row at the top of the grid, with their names. The arrows on the page change the order they appear in. Swipe a button away, or press its bin, to delete it.
+A custom button is a tool like Calculator. A new one is pinned at the end of your toolbar's tools; from there you arrange it the way you arrange any tool:
 
-Custom buttons don't drag like tools. The page is where you arrange them.
+- Hold it on the toolbar and drag it into the toolbox to unpin it, or drag a button from the toolbox up onto the toolbar to pin it.
+- Drag it along the toolbar or around the toolbox grid to change its place.
+- Drop it on another tool to make a [folder](/wasi-master/wmkeyboard/wiki/The-toolbar#folders), or on a folder to file it there.
+- In the toolbox it turns up in the search, can be hidden from the grid, and moves up under **Most used** or **Recently used** like the other tools.
+
+A hold that stays put opens the Custom buttons page. On that page, tap a button to rename it or to pin it to the toolbar or put it in the toolbox without dragging. Swipe a button away, or press its bin, to delete it; it leaves the toolbar, the toolbox and any folder with it.
+
+Buttons made in an older version keep the side they were on: one on the toolbar is pinned at the end of your tools, and one in the toolbox's row joins the end of the grid.
+
+A [mode](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) with its own toolbar or toolbox order can list your buttons too. Custom buttons never get a hint number in the toolbar's hint mode or a hardware leader-key letter; those stay with the built-in tools.
 
 ## On the floating button
 
-Every custom button is also an action the [floating button](/wasi-master/wmkeyboard/wiki/Floating-button#gestures) can run, from a tap, a double tap, a hold or a slot in its quick menu. Look for **Your buttons** in the action list. A switch or a page works without bringing the keyboard up, and a shortcut opens its app.
+Every custom button is also an action the [floating button](/wasi-master/wmkeyboard/wiki/Floating-button#gestures) can run, from a tap, a double tap, a hold or a slot in its quick menu. Look for **Your buttons** in the action list. The same **Your buttons** group is in every other place that picks a tool: a tool's **Press and hold on the toolbar**, the buttons [beside the suggestions](/wasi-master/wmkeyboard/wiki/Appearance#beside-the-suggestions), and the layout editor's keys, flicks and long-press alternates, as well as multi-finger swipes. A key or flick set to a custom button wears its icon. A switch or a page works without bringing the keyboard up, and a shortcut opens its app.
 
 ## Details
 

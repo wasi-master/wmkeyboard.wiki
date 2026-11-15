@@ -206,7 +206,8 @@ A greyed-out button, chip or switch can't be pressed yet, but it can still be he
 | --- | --- | --- | --- |
 | Hold a greyed-out AI action | [AI panel](/wasi-master/wmkeyboard/wiki/AI-tools) | Says there is no text to act on yet | None |
 | Hold greyed-out **Replace**, **Insert** or swap | [Translate panel](/wasi-master/wmkeyboard/wiki/Translate) | Says nothing is translated yet, or that the text is already in that language | None |
-| Hold greyed-out previous or next | [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls) | Says the app that is playing doesn't allow it | None |
+| Hold greyed-out previous, next or the seek bar | [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls) | Says the app that is playing doesn't allow it | None |
+| Hold a greyed-out way to send, or **Type on PC** | [KDE Connect panel](/wasi-master/wmkeyboard/wiki/KDE-Connect) | Names the plugin to turn on in KDE Connect on the computer: Clipboard sync, Share and receive, or Remote keyboard | None |
 | Hold greyed-out undo | Voice bar | Says there is no phrase to take back yet | None |
 | Hold the greyed-out check mark | Spelling bar of the [word card](/wasi-master/wmkeyboard/wiki/Personal-dictionary) | Says the spelling has to change first | None |
 | Hold greyed-out **Tidy** or **Combine** | [Clipboard panel](/wasi-master/wmkeyboard/wiki/Clipboard-manager), with clips picked | Says how many text clips it needs | None |

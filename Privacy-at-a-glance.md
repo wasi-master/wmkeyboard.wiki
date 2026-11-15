@@ -81,11 +81,10 @@ Whether any particular build of the app ships with a working built-in key for Tr
 
 **Privacy**
 
-The Privacy screen has four groups, each documented in full on its own page:
+The Privacy screen has these groups, each documented in full on its own page. What the keyboard learns from your typing is set under **Typing / Suggestions / Learning on this device**, beside the personal dictionary, and Android's own backup under **Data / Backup & restore / Android backup**; both lived on this screen before 0.6.6. See [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device) and [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore).
 
 - **Permissions and the lock** (an unnamed group at the top, holding two rows). The first opens the inventory of everything the keyboard can reach, and what it currently holds. See [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions) and, field by field, [Permissions settings](/wasi-master/wmkeyboard/wiki/Reference-‐-Permissions). The second opens the **App lock**, which puts your fingerprint, or a PIN, password or pattern set in the app, in front of the settings screens and delete buttons you choose. It is off until you turn it on, and turning it on or off both ask for a check. See [App lock](/wasi-master/wmkeyboard/wiki/App-lock).
-- **On-device learning** covers what gets learned, incognito mode, and private-browsing detection. See [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device) and [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields).
-- **Android backup** folds the keyboard into Android's own backup system, off by default. See [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore).
+- **Incognito** holds incognito mode and private-browsing detection. See [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields).
 - **Your data** holds one row, **Learned words**, whose delete button sits behind a confirmation. See [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device#clearing-whats-stored).
 
 Every per-tool network toggle mentioned above lives on that tool's own settings screen rather than on Privacy. See [Network policy](/wasi-master/wmkeyboard/wiki/Network-policy) for the full list, or the [tool settings reference](/wasi-master/wmkeyboard/wiki/Tools) for a screen-by-screen field list.

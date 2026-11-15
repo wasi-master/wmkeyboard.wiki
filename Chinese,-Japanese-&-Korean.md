@@ -224,10 +224,11 @@ For a message in the other script you don't need the settings app. Two switches 
 
 - **Hold '词** on the Pinyin layout and let go. A toast says which script the keyboard now writes.
 - **The 繁 button.** Turn on **繁 button** under **Languages & layouts / Chinese / Chinese options / 繁 button** (also on the Cantonese page; off by default). A 繁 button then sits beside the candidates on every Chinese and Cantonese layout, lit while candidates come out Traditional. Like the other buttons beside the words, it shows while the candidate strip is up, not while the toolbar is.
+- **Type the name of the script.** With the button off, it still comes up while a candidate on the strip is the name of a script: type `fanti` or `jianti`, and while 繁体 or 简体 (or 繁體, 簡體) is among the candidates, the 繁 button sits beside them. Tap it to switch, then go on typing the reading or delete it.
 
 A reading you are in the middle of typing switches with it: the candidates on the strip are drawn again in the new script, so you can type `toufa`, see 头发, switch and pick 頭髮. Any layout can carry the switch too: in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) it's the **Simplified / Traditional Chinese** action, and in a layout file it's `{"type": "han_script"}`.
 
-Both controls are on the Chinese and Cantonese options pages only, and they are one setting shared by the two languages. Japanese candidates never pass through this conversion, so the Japanese page does not show them.
+Both controls are on the Chinese and Cantonese options pages only, and they are one setting shared by the two languages. Japanese candidates never pass through this conversion; Japanese has its own switch for the old character forms, in [Old character forms](#old-character-forms-kyujitai).
 
 ## Handwriting layouts
 
@@ -238,7 +239,7 @@ Chinese, Japanese and Korean each also ship a **Handwriting** layout, as do [296
 Japanese ships five typing layouts, all feeding the same composer, plus the handwriting one above:
 
 - **Romaji**: type romanized Japanese on a standard QWERTY layout. Keystrokes turn into hiragana as you type, by the same romaji table Google Japanese Input uses: doubled consonants become っ, yōon like `kya` become きゃ, and the foreign-sound spellings work too (`vo` ゔぉ, `thi` てぃ, `kwa` くぁ, `ye` いぇ), so `vo-karu` offers ヴォーカル. `nn` and `n'` are always one ん, whatever comes after: `konnya` is こんや and `kinnen` きんえん, which means こんにちは takes three n's, `konnnichiha`. A single n before a consonant is ん as well (`shinbun` しんぶん). The long-vowel mark ー has its own key at the end of the middle row, as on other Japanese keyboards, and a hyphen typed inside a word reads as ー too, so `ka-do` converts to カード. Between words a hyphen stays a hyphen. Each letter carries a digit or symbol on long-press, shown in its corner as on the English layout, with ¥ on `d` and % on `f` as Japanese keyboards place them.
-- **Flick**: a 12-key pad laid out the way the iPhone's Japanese keyboard draws it, kana glyphs directly on the keys. Flick a key in a direction to reach its row-mates (あ flicks left/up/right/down to い/う/え/お). The left column switches the pad between ☆123, ABC and あいう, with the globe under them (hold it for emoji); the right column has delete, 空白 (space) and a tall enter. ^_^ types a face, with more on its hold, and becomes 小゛゜ while the last kana you typed has a small, ゛ or ゜ form. わ flicks to を, ん and ー, and 、。?! types 、 and flicks to 。, ？, ！ and …. Tapping a key again also steps along its row, the way most Japanese phones do (toggle input): あ twice is い, three times う, and on to the small ぁぃぅぇぉ. た reaches っ and や the small ゃゅょ the same way. A pause starts the next kana afresh, how long a pause being **Multi-tap pause** under Key press. **Flick only**, in the Japanese options, turns the stepping off, so two taps of あ type あ twice.
+- **Flick**: a 12-key pad laid out the way the iPhone's Japanese keyboard draws it, kana glyphs directly on the keys. Flick a key in a direction to reach its row-mates (あ flicks left/up/right/down to い/う/え/お). The left column switches the pad between ☆123, ABC and あいう, with the globe under them (hold it for emoji); the right column has delete, 空白 (space) and a tall enter. While a reading is waiting to be converted, the space key reads 変換 (convert), since that is what a press does then. ^_^ types a face, with more on its hold, and becomes 小゛゜ while the last kana you typed has a small, ゛ or ゜ form. わ flicks to を, ん and ー, and 、。?! types 、 and flicks to 。, ？, ！ and …. Tapping a key again also steps along its row, the way most Japanese phones do (toggle input): あ twice is い, three times う, and on to the small ぁぃぅぇぉ. た reaches っ and や the small ゃゅょ the same way. A pause starts the next kana afresh, how long a pause being **Multi-tap pause** under Key press. **Flick only**, in the Japanese options, turns the stepping off, so two taps of あ type あ twice.
 - **Kana JIS**: each key emits a kana glyph directly, matching the physical JIS Japanese keyboard layout. Since 0.6.6 the ゛ and ゜ forms are a swipe away, so you don't have to tap a second key: swipe down on か for が (on every kana that takes ゛, う for ゔ included) and up on は, ひ, ふ, へ or ほ for ぱ, ぴ, ぷ, ぺ, ぽ. Swipe up on ⇧ to run 小゛゜ on the kana you just typed, the same as the ゛ key does. The swipes aren't drawn on the keys, which are too narrow for them. With the swipes in hand you can drop the ゛ and ゜ keys in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) and give the space to something else.
 - **Godan** (五段): romaji on five rows, with the vowels a i u e o down the left and the consonants beside them, the way Gboard draws it. Letters without a key of their own are flicks: k right for `g` and up for `q`, s for `z` and `j`, t for `d` and `c`, h for `b`, `f` and `p`, m up for `l`, y up for `x`, w up for `v`. Flick most keys down for a digit, n up for ん and r for 。？！、. Small kana are the usual `x` spellings, or tap 小゛゜, which turns `ka` into が and `tsu` into っ.
 - **50 keys**: a key for every kana in gojūon order, with あ at the top right and the rows running leftward as a kana chart does. Hold a key for its marked and small forms: か for が, は for ば and ぱ, つ for っ and づ. 小゛゜ does the same to the kana you just typed.
@@ -250,6 +251,12 @@ The two other pages of Flick keep the same columns, so switching never moves a k
 The Flick pad is an ordinary layout, so you can change it in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor). Each key's sheet has a 3×3 pad with a cell for every flick direction, the four corners included, and a [Shift field for each](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#editing-a-key) so the same pad can type katakana while Shift is on. The editor's preview draws a key's flicks around its edges, so you can see and move every kana on the pad, and the keyboard draws them on the keys the same way unless [Show flick arms on keys](/wasi-master/wmkeyboard/wiki/Gestures#flick-keys) is off. Any key of a Japanese layout can also be told to **become 小゛゜ after a kana**: while the last kana you typed has a small, ゛ or ゜ form, that key shows 小゛゜ and changes it, and once the word is done it goes back to its own job. Give that job to the globe or emoji key and the separate 小゛゜ key can go, which is how phone kana pads save the space. Either key cycles katakana as readily as hiragana, so a pad built on アイウエオ keys reaches ェ from エ and バ or パ from ハ.
 
 All five read the same kana or romaji into `JapaneseComposer`, which converts kana readings to kanji/word candidates using a Mozc-derived dictionary. If nothing in the dictionary matches (or before you've downloaded the pack at all), the reading still commits as plain hiragana, katakana, or half-width katakana, so every Japanese layout works as a bare kana keyboard with zero setup. A phrase the dictionary lists only in kana still gets its kanji reading offered: `またあした` puts また明日 on the strip next to the plain kana, so you don't have to convert また and 明日 one at a time.
+
+### Old character forms (kyujitai)
+
+**Old character forms**, under **Languages & layouts / Japanese / Japanese options / Old character forms** (off by default), writes the kanji candidates in kyujitai, the forms used before the 1946 reform: 國 for 国, 學 for 学, 會 for 会, 藝 for 芸. The conversion is OpenCC's Japanese one (`jp2t`), over its 235 words and 403 characters, and it reads whole words first where one new form stands for several old ones: 弁 is 辯 in 弁論, 辨 in 弁当 and 瓣 in 弁膜. Kana are never changed, and a character with no old form stays as it is. It works with the built-in conversion and with Mozc alike, and your picks are learned against the dictionary's spelling, so switching back keeps them.
+
+**舊 button**, on the same page, puts a 舊 button beside the candidates on the Japanese layouts, lit while the candidates come out in the old forms; it is the same setting as Chinese's 繁 button, under its Japanese name. With it off, the button still comes up while 旧字体 or 新字体 (or 舊字體) is among the candidates, so typing `kyuujitai` offers the switch. A reading you are in the middle of typing is drawn again in the other forms on the spot.
 
 ### Kana without marks
 
@@ -381,7 +388,7 @@ Learning is scoped separately per reading system (pinyin, T9 Pinyin, zhuyin, Can
 
 This history is governed by the same setting as ordinary word learning:
 
-**Privacy / Learning on this device / Learn from typing**
+**Typing / Suggestions / Learning on this device / Learn from typing**
 
 Turning it off, using incognito mode, or typing into a field that opts out of learning all stop new picks from being recorded, exactly as they do for the regular word suggestion history.
 
@@ -401,6 +408,9 @@ Opening a Chinese, Cantonese, or Japanese entry from the Languages screen shows 
 | Regional wording (Standard / Taiwan / Taiwan wording / Hong Kong) | Standard | Same, only shown once Traditional is on |
 | Lazy pronunciation (懶音) | On | Cantonese only |
 | Match kana without marks | On | Japanese only, and only kana typed on Flick, Kana JIS or 50 keys |
+| Old character forms | Off | Japanese only |
+| 舊 button | Off | Japanese; the same setting as the 繁 button |
+| Backspace takes a whole kana | Off | Japanese only, and only romaji typing |
 | Full-width space | Off | Chinese, Cantonese, and Japanese, each on its own |
 | Space steps through candidates | Off | Chinese, Cantonese, and Japanese, each on its own |
 | Jianpin (简拼) | On | Chinese only; ignored under a Double Pinyin scheme |
@@ -410,6 +420,8 @@ Opening a Chinese, Cantonese, or Japanese entry from the Languages screen shows 
 | The eleven fuzzy pairs, one row each | All on | Chinese only, shown while Fuzzy Pinyin is on |
 | Double Pinyin scheme | Off (full Pinyin) | Chinese only |
 | Custom Double Pinyin scheme | Empty | Chinese only, used when the scheme above is Custom |
+
+**Backspace takes a whole kana** changes what Backspace does to a romaji reading that isn't converted yet. Off, it takes back the last letter you typed, so こんにちは becomes こんにちh, which is how Google Japanese Input works. On, it takes the whole last kana with every letter that spelled it, so こんにちは becomes こんにち and がっこ becomes がっ. A letter still waiting for its vowel goes on its own.
 
 To clear everything the keyboard has learned from your CJK picks:
 
@@ -482,7 +494,7 @@ Chinese and Cantonese can convert on [RIME](https://rime.im/) instead of the key
 
 RIME needs three things before it takes over, and the group lists them as they arrive:
 
-1. **Its library**, about 3 MB. The Google Play edition fetches it from Play, the GitHub edition from the project's data repository, and the F-Droid edition from the same place once **Download feature libraries** is on under Privacy. Picking RIME asks for it, after the usual question on a metered connection.
+1. **Its library**, about 3 MB. The Google Play edition fetches it from Play, the GitHub edition from the project's data repository, and the F-Droid edition from the same place once **Download feature libraries** is on under Privacy. Picking RIME asks for it, after the usual question on a metered connection. If GitHub can't be reached from where you are, set a [GitHub mirror](/wasi-master/wmkeyboard/wiki/Network-policy#where-github-cant-be-reached) first, or the library and the packs won't arrive. Until the library is here, the **RIME status** row says so and its **Compile** button stays greyed.
 2. **A schema pack.** Each row downloads one, together with **RIME essentials** (punctuation, symbols, a word-frequency table and the Simplified and Traditional tables every schema uses). Each pack is checked against a SHA-256 built into the app, like the conversion dictionaries.
 3. **Compiling.** RIME turns schemas into fast lookup tables on the phone, which it calls *deploying*. The **RIME status** row starts it by itself as soon as a download finishes and shows each schema as it goes. **Compile** runs it again. Luna Pinyin takes seconds; Rime Ice, with its far bigger vocabulary, can take a minute or more and a few hundred megabytes of memory while it runs.
 

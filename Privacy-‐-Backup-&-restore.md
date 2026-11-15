@@ -394,7 +394,7 @@ Separately from exporting a file, you can let Android's built-in backup
 system cover the keyboard too (the same mechanism that restores your other
 apps after a factory reset or backs up during a phone-to-phone transfer).
 
-**Privacy / Android backup / Back up with Android**
+**Data / Backup & restore / Android backup / Back up with Android**
 
 This is off by default. With it off, Android's backup agent writes nothing
 for WM Keyboard at all: not a partial copy, nothing. Turn it on and a backup
@@ -447,7 +447,7 @@ ordinary stored settings, so what you tick stays ticked when you come back.
 The automatic backup and sync keep lists of their own. Field by field,
 everything is on [Backup & restore settings](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore).
 
-**Privacy / Android backup / Back up with Android**
+**Data / Backup & restore / Android backup / Back up with Android**
 
 - **Back up with Android** (default **off**). Folds the keyboard into
   Android's own backup and phone-to-phone transfer system, subject to the
@@ -470,7 +470,7 @@ go in expecting the overwrite.
    control, so email, a cable or any file-sync app all work.
 3. Install WM Keyboard on the new phone. Open the file from a file manager,
    or open **Backup & restore** and tap **Import a file**.
-4. Optionally, turn on **Privacy / Android backup / Back up with Android**
+4. Optionally, turn on **Data / Backup & restore / Android backup / Back up with Android**
    for ongoing coverage between manual exports.
 
 If the old phone backs up automatically, you can skip the file. On the new

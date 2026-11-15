@@ -194,6 +194,9 @@ See [Frosted glass](/wasi-master/wmkeyboard/wiki/Frosted-glass).
 | Enter key | Color, alpha | `#4C8DF6` |
 | Enter key icon | Color | `#0B1220` |
 | Pressed key | Color, Auto → blended from Letter keys and Accent | Auto |
+| Pressed key text | Color, Auto → Key text. Advanced | Auto |
+| Pressed function key text | Color, Auto → Modifier key text. Advanced | Auto |
+| Pressed Enter icon | Color, Auto → Modifier key text. Advanced | Auto |
 | Key border | Color, Auto → no border | Auto |
 | Border width *(border color set)* | Slider, 0–3dp | 0dp |
 
@@ -231,7 +234,9 @@ A key's style:
 | Popup background, Popup text | Its preview bubble's colours. Hidden while key popups are off |
 | Key image | A picture for this one key, drawn at the theme's texture fit and opacity. Bin icon clears it |
 | Press effect | Automatic, Stars, Hearts, Sparkle, Confetti, Emoji (with its own emoji field). Hidden under reduce motion |
+| Key text while pressed | This key's label colour while held; Auto follows its class's pressed text |
 | Bold label | Automatic / Off / On |
+| Frosted glass | Automatic / Off / On; only on a theme with frosted glass |
 | Label size | Switch to set one, then a slider from 30% to 200% of a letter's size |
 
 A letter's style follows that letter onto every layout that has it. A key that does one particular thing (an arrow or Home on the text-editing pad, a tool key, a page key) is styled for that thing alone, and a style an older or imported theme gave the whole family still reaches every key with none of its own. The sheet opens half-way, so the pinned preview shows each change as you make it. Anything you leave unset keeps following the theme, and an armed or locked modifier still shows the accent or pressed face whatever colour you gave it. A label size the layout gave the key in the layout editor beats the theme's.

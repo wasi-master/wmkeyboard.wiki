@@ -78,6 +78,7 @@ Reached from the Typing hub and from the bottom of Automatic corrections. Three 
 | --- | --- | --- | --- |
 | Automatic capital letters | Toggle | On | always |
 | Capitalize every word | Toggle | Off | Automatic capital letters on |
+| Capitals in every field | Toggle | Off | Automatic capital letters on |
 | Shift changes the case of the selection | Toggle | On | always |
 | Shift changes the case of the word before the cursor | Toggle | Off | Shift changes the case of the selection on |
 | Shift changes the case of the word around the cursor | Toggle | Off | Shift changes the case of the selection on |
@@ -192,6 +193,29 @@ The three navigation rows at the bottom open their own screens rather than an in
 
 Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction) for the strip itself, [Contact-aware typing](/wasi-master/wmkeyboard/wiki/Contact‐aware-typing) for the three permission-gated toggles, [Password manager chips & smart replies](/wasi-master/wmkeyboard/wiki/Password-manager-chips-&-smart-replies) for the two Android-11 toggles, [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#reducing-typos-before-they-happen) for autopilot, and [Words on the keys](/wasi-master/wmkeyboard/wiki/Words-on-the-keys) for the octopus screen.
 
+### Learning on this device
+
+On the Suggestions page since 0.6.6, beside the personal dictionary; it was on the Privacy screen before.
+
+**Typing / Suggestions / Learning on this device**
+
+| Setting | Control | Default |
+|---|---|---|
+| Learn from typing | Toggle | On |
+| Add words to the system dictionary | Toggle, shown only while Learn from typing is on | Off |
+| Use the Android dictionary | Toggle | On |
+| Expand Android dictionary shortcuts | Toggle | On |
+
+**Learn from typing** is the master switch for the on-device word and word-pair lexicon. Turning it off stops new learning without deleting anything already learned.
+
+**Add words to the system dictionary** also writes learned words to Android's own personal dictionary (System Settings → Languages & input → Dictionary), so other keyboards and the platform spell checker see them too. It's the one setting in this group that writes outside the app, which is why it defaults off even though the keyboard's own learning already covers the same ground. The row only appears while **Learn from typing** is on, since words reach the system dictionary through that same learning path.
+
+**Use the Android dictionary** reads that same system dictionary the other way. Every word in it is a known word: it's suggested, autocorrect leaves it alone, and typing or gliding it never raises the "add to dictionary?" chip. The list is re-read whenever it changes, so a word added in System Settings works at once.
+
+**Expand Android dictionary shortcuts** reads the shortcut column of that list. Type a shortcut you've defined there, say "omw", and it offers the full phrase, "on my way", as a suggestion.
+
+Incognito mode, which pauses this learning, is on [Privacy](/wasi-master/wmkeyboard/wiki/Privacy#incognito).
+
 ### The Autopilot screen
 
 **Typing / Suggestions / Autopilot**
@@ -262,6 +286,7 @@ Two gestures take a floating word. **Flick up to pick** reads a straight, mostly
 | Grouping style | Choice: Automatic / Thousands / Lakh and crore | Automatic | Group long numbers on |
 | Call or text a contact | Toggle | Off | Smart chips on |
 | Message with | Choice: Messages (SMS) / WhatsApp / Telegram / Signal / Ask every time | Messages (SMS) | Call or text a contact on |
+| Open an app by name | Toggle | Off | Smart chips on |
 | Repeated text | Toggle | On | Smart chips on |
 | Chip after this many repeats | Stepper: 2–6 | 3 | Repeated text on |
 | Keep the text when a chip opens its tool | Toggle | Off | Smart chips on |
@@ -318,6 +343,7 @@ Gestures is a hub of three pages. Its own list is three rows: **Glide typing**, 
 | Two-thumb Backspace | Choice: Current behavior / Undo input step / Trim the word's end / Retype word / Delete character | Undo input step | Two-thumb typing on |
 | Delete auto-space first | Toggle | Off | Two-thumb typing on; used when Two-thumb Backspace is not Current behavior |
 | Undo Take the space back first | Toggle | Off | Two-thumb typing on; used when Two-thumb Backspace is not Current behavior, with All thumbs up and Take the space back above Off |
+| Word to retype | Choice: Word at the cursor / Last finished word | Word at the cursor | Two-thumb typing on, with Two-thumb Backspace on Retype word or the Retype button on; which word Retype takes while a later word is open |
 | Swipe finishes typed letters | Toggle | Off | Glide typing on, swipe mode is Type words, and Two-thumb typing off |
 | Glide over Shift to capitalize | Toggle | On | Glide typing on and swipe mode is Type words |
 | What a pass over Shift capitalizes | Choice: Whole word / One letter | Whole word | Glide over Shift to capitalize on |
@@ -381,6 +407,7 @@ A fold further down the Glide typing page, closed until you open it. Every row i
 | Error radius by language | Link, one row per language | None | always |
 | Pause to mark a letter | Slider, 1×–8× | 2.0× | always |
 | Pause strength | Slider, 0.5×–10× | 2.0× | always |
+| Sentence weight | Slider, 0×–2× | 1.0× | always |
 | Loop to double a letter | Toggle | On | always |
 | Loop sensitivity | Slider, 0.5×–2× | 1.0× | Loop to double a letter on |
 | Biggest loop that counts | Slider, 0.4×–1.2× | 0.8× | Loop to double a letter on |

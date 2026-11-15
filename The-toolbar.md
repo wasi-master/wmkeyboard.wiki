@@ -12,7 +12,7 @@ Open the toolbox and hold-and-drag a tool:
 - Drag a toolbox tool up onto the toolbar to pin it.
 - Drag a tool around inside the toolbox grid to reorder it there.
 - Drag a pinned toolbar tool back down into the toolbox to unpin it.
-- With the [second toolbar](/wasi-master/wmkeyboard/wiki/Appearance#second-toolbar) on, drag a tool onto it, off it, or between it and the toolbar the same way.
+- With the [second toolbar](/wasi-master/wmkeyboard/wiki/Appearance#second-toolbar) on, drag a tool onto it, off it, or between it and the toolbar the same way. The second toolbar is the same in every [keyboard mode](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row), so while a mode has its own tool order, the label above the grid says a drop on the second toolbar changes it everywhere.
 - Drop a tool on the middle of another tool to put the two in a folder. See [Folders](#folders). The middle is small on purpose: anywhere else on it, the tool takes that place. With a folder open, the star makes its toolbar button run the first tool on a tap and open the folder on a hold.
 
 It's the same drag-to-pin model Gboard uses. The first time you open the toolbox, a hint explains the drag. Dismiss it and it only resurfaces occasionally as a reminder.
@@ -21,7 +21,7 @@ Picking **Recommended** rather than **Everything** during onboarding only decide
 
 A keyboard [mode](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) can carry its own pinned toolbar, separate from this global one. Switching into that mode swaps the whole row. The modes page covers how that works.
 
-Beside the tools, the toolbar and the toolbox can hold buttons you make yourself: another app's shortcut, a switch over one of the keyboard's settings, or a jump to a settings page. See [Custom buttons](/wasi-master/wmkeyboard/wiki/Custom-buttons).
+Beside the tools, the toolbar and the toolbox can hold buttons you make yourself: another app's shortcut, a switch over one of the keyboard's settings, or a jump to a settings page. Each one is a tool like the others: drag it between the toolbar and the toolbox, onto another tool to make a folder, or around the grid. See [Custom buttons](/wasi-master/wmkeyboard/wiki/Custom-buttons).
 
 ## Plugins as tools
 
@@ -55,7 +55,7 @@ Out of the box, the tools that come in pairs hold to their partner, the same pai
 | Select word | Select all |
 | Select all | Select word |
 
-Every other tool holds to its own settings page. The cursor tools have pairs too (left and right to a word left and right, up and down to page up and down, word left and right to the start and end of the line), but their hold repeats the move, so the pairs only take over once **Hold to repeat on the toolbar** is off; see [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools).
+Every other tool holds to its own settings page, which opens while your finger is still down, a moment after the buzz, so there's no need to hold on and guess when to let go. Start moving in that moment and you pick the tool up to move it instead. The cursor tools have pairs too (left and right to a word left and right, up and down to page up and down, word left and right to the start and end of the line), but their hold repeats the move, so the pairs only take over once **Hold to repeat on the toolbar** is off; see [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools).
 
 All of it is yours to change. Open any tool's own page and the **Press and hold on the toolbar** row picks another tool for its hold to run: hold Text edit to open the clipboard, say. The row shows what a hold does right now. The picker's first row, **Default**, says what the tool does untouched. **Settings page** gets the settings page back on a tool that has a pair, and **Does nothing** is for a tool whose hold you would rather have do nothing at all: it still buzzes, and nothing opens. On a tool that can [float over other apps](#tools-in-a-floating-box), **In a floating box** opens the tool itself in a box over the app.
 
@@ -91,6 +91,10 @@ It opens where you last left it, at the size you last gave it. It never goes up 
 
 To get the box out of the way without closing it, tuck it into the side of the screen, the way the floating button tucks: push it past the left or right edge by its title bar, or tap the line in its title bar to send it to the nearer side. A small tab with the tool's icon stays on that edge. Drag the tab up or down to move it along the edge, and tap it to bring the box back where it was. The tool's button on the toolbar brings it back too. While the box is tucked, the keys type into the app's field.
 
+To see the app under the box for a moment, double-tap its title bar: the box rolls up to just the bar, and another double tap rolls it back down to its size. The tool keeps running while it's rolled up. To read and tap the app through the box instead, tap the drop icon in its title bar. The box fades to half and stops taking touches, so every tap on it lands on the app underneath, while the keys still type into its tool. A small round button with the same drop icon stays on the box's top right corner; tap it to make the box solid again. The tool's own button on the toolbar brings it back solid too, and unrolls a rolled-up box.
+
+Inside the box the tool always fills it, from the title bar to the bottom: the drag bar and the shorter height a tool has over the keys don't apply there. In a note of several lines, the up and down arrow keys move the caret a line at a time, and Home and End go to the start and end of the line.
+
 Only one box is open at a time; opening another tool in it swaps what it shows. While a tool is in the box, its button on the toolbar doesn't open a second copy in the keyboard: the box gives a small bounce to show where the tool already is.
 
 The box never takes the focus away from the app, so the keyboard keeps typing into the app's field. A tool's own text box is the exception: tap a note, a task's name or the text to translate, and the keys type there, as they do with the tool open in the keyboard. That holds with the clipboard or snippets open in the keyboard as well: while a note or task is open for editing in the box, tapping a clip or a snippet puts it there, so you can move clips into a note one after another. Tuck the box to paste into the app instead. If the keyboard is closed, tapping the text box brings it up. **Insert** in the calculator and the converters types the result into the app's field while the keyboard is open, and copies it to the clipboard while it's closed. Translate's **Insert** and **Replace** do the same with the translation.
@@ -106,7 +110,7 @@ The other tools that float work like this in the box:
 
 **Tools / Floating box gestures instead of buttons**
 
-To give the tool more room, turn on **Floating box gestures instead of buttons**. The tuck, keyboard and close buttons leave the title bar, the bar along the bottom gives way to a small grip in the corner, and throws do their jobs instead: throw the box up and it flies off the top of the screen and closes, throw it down and the tool moves into the keyboard, and throw it to either side to tuck it there. A slow drag still just moves it, so only a quick flick counts as a throw. Wherever you threw it from, it opens next time where it was before the throw. With TalkBack, the three buttons' jobs are in the title bar's actions menu. The setting is off by default.
+To give the tool more room, turn on **Floating box gestures instead of buttons**. The tuck, keyboard and close buttons leave the title bar (the see-through drop stays), the bar along the bottom gives way to a small grip in the corner, and throws do their jobs instead: throw the box up and it flies off the top of the screen and closes, throw it down and the tool moves into the keyboard, and throw it to either side to tuck it there. A slow drag still just moves it, so only a quick flick counts as a throw. Wherever you threw it from, it opens next time where it was before the throw. With TalkBack, the three buttons' jobs are in the title bar's actions menu. The setting is off by default.
 
 **Tools / Close floating boxes on a tap outside**
 
@@ -137,7 +141,7 @@ Inside a tool's panel, most buttons are bare icons: the clipboard's filter and l
 - **Icons** (the default) is the grid you've seen above: a round icon per tool with its name in small text underneath, 4 to a row. Compact, and the most tools on screen at once.
 - **Pills** gives each tool a wide rounded row instead, two to a row. The icon sits on the left in the tool's own color and the name reads across the middle at full size. Tools that *open* something get a small arrow on the right, and the arrow is the reason to use this layout. **Appearance** and **Clipboard** take you somewhere. **Flashlight** and **Undo** just do their thing and leave the keys where they are. The arrow tells you which is which before you tap.
 
-Two settings apply to pills only. **Pills per row** goes from 1 to 3: one gives every name the full width, and three really only fits in landscape. **Fill pills with the tool color** paints the whole pill in the tool's accent color and flips the icon and name to white, or to near-black where the accent is too pale for white to read on. It needs **Colorful tool icons** (under **Tools**) on, since that's where the colors come from.
+Two settings apply to pills only. **Pills per row** goes from 1 to 3: one gives every name the full width, and three really only fits in landscape. **Fill pills with the tool color** paints the whole pill in the tool's accent color and flips the icon and name to white, or to near-black where the accent is too pale for white to read on. It needs **Colorful tool icons** (under **Tools**) on, since that's where the colors come from. A filled pill is its tool's color whether the tool is on or off, so a tool that is on, such as **Flashlight** while the light burns, gets a ring around its pill and a dot before the arrow instead.
 
 Either layout still drags the same way: hold a tool to pick it up, drop it on the toolbar to pin it or elsewhere in the grid to reorder. The tool that follows your finger is drawn in the shape it will land in, and changes between them as you move: a full-width pill with its name over a pill toolbox, narrowing into the toolbar's circle as you carry it up to the bar, and widening again on the way back down. The grid closes up behind it as you go, and the drop keeps whatever arrangement you were looking at. The tool stays where you let go of it rather than flicking home and back.
 
@@ -263,7 +267,7 @@ Leave an app with a tool open, say to look something up or to change a setting, 
 - Translate, web search, Wikipedia and the QR generator keep their text, the calculator its sum, and the converters their amount.
 - A plugin's panel opens again, and the plugin starts over from what it saved. No plugin runs while the keyboard is away.
 
-The tool comes back once, in the app you left it in. Moving to another text box in the same app with the keyboard still up closes it, as before, and closing a tool yourself means it stays closed. Each app keeps its own, for the last four apps you left with a tool open. If the keyboard was restarted in the meantime, the tool still opens, without the search or the draft.
+The tool comes back once, in the app you left it in. Moving to another text box in the same app with the keyboard still up closes it, as before, and closing a tool yourself means it stays closed. So does putting the keyboard away yourself with a tool open, with Back, the hide button or a swipe down: Back closes the tool first anyway, and the keyboard only goes down on the next press. Each app keeps its own, for the last four apps you left with a tool open. If the keyboard was restarted in the meantime, the tool still opens, without the search or the draft.
 
 Some tools never reopen by themselves: Camera, the scanners, Music ID and voice typing (they would switch on a camera or microphone), WM Pass, and the tools that work on the text of the field they were opened over (Find and replace, Learn from text, the typing test, and the share sheet). Nothing reopens in a password box, an incognito field or on the lock screen. Turn **Keep a tool open when you switch apps** off and nothing is remembered: every new text box opens on the keys.
 

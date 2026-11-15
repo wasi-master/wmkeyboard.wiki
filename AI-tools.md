@@ -59,7 +59,7 @@ For bugs in the keyboard itself rather than something a model wrote, use the **F
 
 ## Choosing where it runs
 
-The services the AI can use are an **AI providers** list at the top of the tool's settings, the same kind of [provider list](/wasi-master/wmkeyboard/wiki/Providers) the translate and search tools keep. **Add a provider** offers Anthropic (Claude), OpenAI, Google Gemini, xAI (Grok), DeepSeek, Brave Answers, Privatemode AI, Ollama, LM Studio, an OpenAI-compatible service, and On your device. Each row holds its own key, address and model, set up in the sheet that opens when you tap it, with a **Test** button that sends the service one word and shows whether it answered.
+The services the AI can use are an **AI providers** list at the top of the tool's settings, the same kind of [provider list](/wasi-master/wmkeyboard/wiki/Providers) the translate and search tools keep. **Add a provider** offers Anthropic (Claude), OpenAI, Google Gemini, xAI (Grok), DeepSeek, Brave Answers, Privatemode AI, Ollama, LM Studio, an OpenAI-compatible service, and On your device. Each row holds its own key, address and model, set up in the sheet that opens when you tap it, with a **Test** button that sends the service one word and shows whether it answered. With more than one row, **Try the next one when it fails** (an advanced setting under the list, off by default) sends a request on to the next service in the list when the one in use can't be reached, turns the key down or answers with an error before it has written anything; once an answer has started, it is that service's to finish. Your phone's own model is never asked this way.
 
 One row answers at a time. Pick it under **In use**, just below the list, or with the [model picker](#options) on the AI panel; the [chat](/wasi-master/wmkeyboard/wiki/AI-chat) and the settings assistant can each send to another row without changing it. A service can be on the list more than once: a second Anthropic key for work, or two Ollama servers, one at home and one at the office. Give each a nickname, and the picker shows it.
 
@@ -90,6 +90,7 @@ DeepSeek's reasoning models stream their thinking on a separate field. The app f
 - **No Model field.** Brave has one model, so there's nothing to pick.
 - **One message per request.** Brave doesn't accept a system prompt or earlier turns, so the app sends the action's instructions, and in a [chat](#chatting-instead-of-transforming) the earlier messages as a transcript, together with your text as one message.
 - Brave bills each answer for the search it ran plus the tokens in and out. The usage and citation markers it writes into the stream are removed before you see the answer.
+- **Research mode**, on the Brave row's own page under **Tools / AI writing tools / Brave / Research mode** (off by default), turns on Brave's deep research: up to five rounds of searching and reading, for as long as five minutes, and then one answer with its sources. While it works, its progress counts, the reasoning it gives for picking sources and the gaps it found show in the thinking block above the answer, and the answer replaces them when it arrives. Every search in a run is billed, so a researched answer costs several times a plain one; keep it for questions that need it.
 
 ### Privatemode
 
@@ -114,11 +115,12 @@ Pictures aren't sent to Privatemode, and extra headers aren't added to its encry
 
 ### Any other OpenAI-compatible service
 
-**OpenAI-compatible service** is the escape hatch, and it reaches far more than the named services do. Anything that speaks OpenAI's chat-completions shape works: OpenRouter, Groq, Together, Mistral, Cerebras, self-hosted vLLM. Add one row for each service you use. Three fields:
+**OpenAI-compatible service** is the escape hatch, and it reaches far more than the named services do. Anything that speaks OpenAI's chat-completions shape works: OpenRouter, Groq, Together, Mistral, Cerebras, self-hosted vLLM. Add one row for each service you use. Four fields:
 
 - **Server address**: the address up to and including the version segment, for example `https://openrouter.ai/api/v1`. The app adds `/chat/completions` itself. That split exists because services disagree about the prefix (`/v1`, `/openai/v1`, `/api/v1`), so guessing it would break half of them.
 - **Model**: required here, unlike the named providers. There's no sensible default to guess for a service the app knows nothing about.
 - **API key**: optional. A gateway on your own network often wants none.
+- **Endpoint path**: optional, for a server whose chat route isn't `/chat/completions`. What you type is added to the address as typed (`/v1/generate`), and a whole address starting `https://` replaces the address for chat. Leave it empty for `/chat/completions`. The transcription server has the same field for its own route.
 
 <details>
 <summary><b>Note</b></summary>
@@ -474,7 +476,7 @@ Nothing goes to a server until the model calls one of its tools, or you press Co
 
 Off by default. Turn on **AI suggestions** and the provider you set up here offers one short continuation of what you're typing, as a chip in front of the word suggestions. The chip carries a sparkle and an accent outline, so it never passes for a dictionary word. The word suggestions stay where they are, and a [smart chip](/wasi-master/wmkeyboard/wiki/Smart-chips) still wins the strip when one comes up.
 
-A request goes only after a word ends (a space or a punctuation mark) and you stop typing for about 0.6 seconds. In Chinese and Japanese, which put no space between words, a committed Han or kana character counts as a word end too, so the chip can follow 你好 with nothing typed after it. On a pinyin, kana or other conversion layout it waits until the reading is committed and the candidates have left the strip. Any key you press cancels it. The answer has 1.5 seconds to arrive; after that the chip doesn't appear and nothing tells you, since a late suggestion is for text you've already moved past. The chip shows an answer only if it is one line of at most 48 characters that doesn't just repeat your text.
+A request goes only after a word ends (a space or a punctuation mark) and you stop typing for about 0.6 seconds. In Chinese and Japanese, which put no space between words, a committed Han or kana character counts as a word end too, so the chip can follow 你好 with nothing typed after it. On a pinyin, kana or other conversion layout it waits until the reading is committed and the candidates have left the strip. Any key you press cancels it. The answer has 1.5 seconds to arrive; after that the chip doesn't appear and nothing tells you, since a late suggestion is for text you've already moved past. A model on your phone gets at least 8 seconds, since loading it and reading your text take longer than that on a phone; a key pressed meanwhile still cancels it. The chip shows an answer only if it is one line of at most 48 characters that doesn't just repeat your text.
 
 The request asks the model not to think first, where the provider has a way to say so. A model that reasons anyway, such as DeepSeek's default or OpenAI's reasoning models, gets up to 512 tokens and 5 seconds instead, since its reasoning comes out of the same budget as the answer.
 
