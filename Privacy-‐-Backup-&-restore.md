@@ -32,6 +32,7 @@ its own switch:
 | Notes | On | Your notes, their tags, and what is in the trash. Locked notes stay out unless API keys are included; see [Notes](/wasi-master/wmkeyboard/wiki/Notes#backups) |
 | AI memory | Off | What the AI remembers about you, from **AI / Memory**. See [AI memory](/wasi-master/wmkeyboard/wiki/AI-memory) |
 | To-do list | On | Your tasks and their steps, done or not. See [To-do list](/wasi-master/wmkeyboard/wiki/To‐do-list#backups) |
+| Link wallet | On | Your saved links, their names and their order. See [Link wallet](/wasi-master/wmkeyboard/wiki/Link-wallet#backups) |
 
 Sticker packs and icon packs default off because their images make the file
 large, not because there's anything private about them. Turn them on and a
@@ -91,6 +92,7 @@ more than the in-app dialog's one-line summary suggests:
 | Notes | **Replaces,** keeping the locked notes already on the phone when the file was made without them. A keyboard already running reloads the file rather than saving its own list over it. |
 | AI memory | **Replaces.** The saved facts on the phone are swapped for the ones in the file, and the chats pick them up at once. |
 | To-do list | **Replaces.** The list comes from the file, and a keyboard already running reloads it rather than saving its own over it. A task-app sync that is set up keeps its own record on the phone. |
+| Link wallet | **Replaces.** The links come from the file, and the wallet reads them the next time it opens. |
 
 If the file includes API keys, the dialog warns you before you confirm; see
 [Secrets stay out by default](#secrets-stay-out-by-default) below.

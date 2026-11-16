@@ -139,7 +139,7 @@ A leftward drag on ⌫ deletes more than the one character a press does, and **S
 
 **Swipe up to clear all** selects everything in the text box when you swipe straight up on ⌫, and deletes it when you lift. Bring your finger back down first and nothing is deleted. See [Swiping up to clear everything](/wasi-master/wmkeyboard/wiki/Gestures#swiping-up-to-clear-everything).
 
-**Swipe up or down to delete lines** makes a swipe up on ⌫ delete back to the start of the line, or the whole line above when the cursor is at a line's start, and a swipe down delete to the end of the line, then the line below. Held out, it repeats a line at a time. **Swipe up deletes lines** and **Swipe down deletes lines** turn either direction off on its own. **Swipe up to clear all** keeps the swipe up when both are on.
+**Swipe up or down to delete lines** makes a swipe up on ⌫ delete back to the start of the line, or the whole line above when the cursor is at a line's start, and a swipe down delete to the end of the line, then the line below. Held out, it repeats a line at a time, at four times the **Word delete interval** (0.4 seconds at the fastest). **Swipe up deletes lines** and **Swipe down deletes lines** turn either direction off on its own. **Swipe up to clear all** keeps the swipe up when both are on.
 
 **Swipe on forward delete** gives ⌦ the same drag pointed the other way: rightward, over the text after the cursor. It has its own on/off switch and then borrows every other row above, so the two delete keys cannot end up tuned differently. No built-in layout carries a ⌦ key; add one in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor). Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#deleting-more-than-a-character-with-backspace). This group moved here from the [Typing](/wasi-master/wmkeyboard/wiki/Typing) screen: what a key does under a swipe is a key-press matter.
 
@@ -162,6 +162,7 @@ This group is about the press-and-hold popup, not the preview bubble above it. T
 | Closest to the key first | Toggle | On / Off | Off |
 | Centre on the key | Toggle | On / Off | On |
 | Remember the punctuation key's pick | Toggle | On / Off | Off |
+| Most used first | Toggle | On / Off | Off |
 | Order of the alternates | Drag list | Layout's own / Accents / Capital | Layout's own, accents, capital |
 | Choose without lifting | Toggle | On / Off | On |
 
@@ -183,6 +184,8 @@ This one is the keyboard-wide default. A single key can carry a count of its own
 
 **Remember the punctuation key's pick** is off by default. On, the comma and full stop keys beside the spacebar keep what you last picked from their popup: pick `?` from the comma and the key types `?` until you pick something else, with `,` moved to the front of its popup so a plain hold and release puts it back. It works on the letters page only, and only for single marks, so a domain ending such as `.com` is never remembered. In an email or web address field the keys stay as that field needs them. Turning the setting off forgets every pick.
 
+**Most used first** is off by default. On, the keyboard counts what you pick from each key's hold and lists the most picked characters first, so the one you reach for most is a plain hold and release away. Characters you've never picked keep the order the layout and **Order of the alternates** give them, and turning the switch off forgets the counts. The counts stay on the phone.
+
 With **Choose without lifting** on, a slide steers the highlight from where your finger started, across and up alike. The first alternate is lit a row above your finger when the popup opens, and it stays that far above as you move, so sliding up one row's height reaches the next row without your thumb having to climb onto it and cover it.
 
 **Choose without lifting** is the popup's press-and-hold behaviour, and it's on out of the box. The first alternate is highlighted the moment the popup opens, sliding your finger moves the highlight, and letting go types whatever is highlighted. So a hold and a straight release gives you the first alternate, the way every stock keyboard works. Slide well clear of the popup before you let go and nothing is typed. Turn it off and the popup goes back to waiting: it stays open after you lift, and you tap the one you want. That's two steps, but each one is easier to aim, which is worth having if your hands aren't steady.
@@ -202,6 +205,7 @@ With **Choose without lifting** on, a slide steers the highlight from where your
 | Words stop at punctuation | Toggle (shown while a delete takes words) | On / Off | On |
 | Words stop at capitals | Toggle (shown while a delete takes words) | On / Off | Off |
 | Words stop at numbers | Toggle (shown while a delete takes words) | On / Off | Off |
+| Addresses go in one step | Toggle (shown while a delete takes words) | On / Off | On |
 | Word delete interval | Slider | 60–500 ms (shown while the toggle above is on) | 140 ms |
 | Space repeat interval | Slider | 20–200 ms | 100 ms |
 | Repeating key interval | Slider | 20–200 ms | 50 ms |
@@ -214,7 +218,7 @@ The repeat interval is two sliders, because delete and space are held for opposi
 
 **Holding delete clears words** changes what the repeat takes: one whole word per tick instead of one letter, on ⌫ and ⌦ alike, each clearing the way its own key points. A single press is untouched and still deletes one character. Word clearing runs on **Word delete interval** rather than the letter one, and ships slower on purpose: at 50 ms a word a held key empties a paragraph before you can lift your finger. The words come off the way a delete swipe takes them, so the whitespace beside the cursor goes with the word beyond it. Both settings are off and hidden respectively out of the box; the swipe gestures are separate, under [Delete keys](#delete-keys) above. Once a held delete key has started to repeat, it stays a hold: a thumb that rolls sideways on the key no longer turns it into a swipe, which used to stop the delete with your finger still down.
 
-**Words stop at punctuation**, **Words stop at capitals** and **Words stop at numbers** say what one word is, for the held delete key and for a backspace swipe set to words. With punctuation on, as it ships, `end.Then` goes as `Then`, `.` and `end`, and an underscore counts as punctuation too, while an apostrophe inside a word does not, so `don't` goes whole; off, all of it goes in one step, up to the last space. A web or email address, such as `wmkeyboard.pages.dev/typing/` or `test@pm.me`, goes in one step either way ([which runs count](/wasi-master/wmkeyboard/wiki/Gestures)). With capitals on, `GrapheneOS` goes as `OS` and then `Graphene`. With numbers on, `word1` goes as `1` and then `word`. The word cursor tools have their own settings for this, under [Where a word ends](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#where-a-word-ends).
+**Words stop at punctuation**, **Words stop at capitals** and **Words stop at numbers** say what one word is, for the held delete key and for a backspace swipe set to words. With punctuation on, as it ships, `end.Then` goes as `Then`, `.` and `end`, and an underscore counts as punctuation too, while an apostrophe inside a word does not, so `don't` goes whole; off, all of it goes in one step, up to the last space. A web or email address, such as `wmkeyboard.pages.dev/typing/` or `test@pm.me`, goes in one step either way ([which runs count](/wasi-master/wmkeyboard/wiki/Gestures)), unless **Addresses go in one step** is off; then the stops apply inside it too. The held delete key always stops inside an address, whatever that switch says, so holding it in a browser's address bar takes the URL a piece at a time. With capitals on, `GrapheneOS` goes as `OS` and then `Graphene`. With numbers on, `word1` goes as `1` and then `word`. The word cursor tools have their own settings for this, under [Where a word ends](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#where-a-word-ends).
 
 **Repeating key interval** is the third of those speeds, and it belongs to the keys you set to repeat yourself, and a row of arrow keys is the usual one. It ships at delete's 50 ms, because an arrow key and a backspace are held for the same reason: keep going until the cursor is where you want it. Delete and space keep their own numbers, so changing this one leaves them alone.
 

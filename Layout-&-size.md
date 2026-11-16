@@ -46,7 +46,7 @@ What each import asks before it adds anything is described on [Key layouts](/was
 | Setting | Control | Range | Default |
 |---|---|---|---|
 | Number row | Toggle | On / Off | On |
-| Number row height | Slider | 32–100 dp | 42 dp (**40** small tablet / **38** large) |
+| Number row height | Slider | Same as keys, 24–100 dp | 42 dp (**40** small tablet / **38** large) |
 | Hints on the number row | Toggle | On / Off | On |
 | Symbols on shift | Toggle | On / Off | Off |
 | Number row in symbols | Toggle | On / Off | On |
@@ -121,12 +121,15 @@ At the Simple settings depth this page shows **Resize by dragging**, **Key heigh
 | Setting | Control | Range | Default |
 |---|---|---|---|
 | Resize by dragging *(hidden while the keyboard test button is off)* | Button | Opens the keyboard in [resize mode](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard) | |
-| Key height | Slider | 32–100 dp | 48 dp (**46** small tablet / **44** large) |
+| Key height | Slider | 24–100 dp | 48 dp (**46** small tablet / **44** large) |
+| Number row height *(advanced, Number row on)* | Slider | Same as keys, 24–100 dp | The same setting as under Number row |
 | Bottom row height | Slider | 0–96 dp | 0 dp ("Follow keys") |
 | Toolbar height | Slider | 24–80 dp | 44 dp |
 | Left padding | Slider | 0–30% | 0% |
 | Right padding | Slider | 0–30% | 0% |
 | Key spacing | Slider | 0–200% | 100% |
+| Space between columns *(advanced)* | Slider | 0–200% of Key spacing's gap | 100% |
+| Space between rows *(advanced)* | Slider | 0–200% of Key spacing's gap | 100% |
 | Extend edge keys into the gaps | Toggle | On / Off | Off |
 | Bottom padding | Slider | 0–160 dp | 32 dp (Android 15+ with gesture navigation) / 8 dp (three-button navigation, or older) |
 | Hide the system keyboard bar *(Android 16 and up)* | Toggle | On / Off | Off |
@@ -154,8 +157,8 @@ The Size & position values above are your portrait sizes, and the in-app caption
 | Field | Range | Falls back to |
 |---|---|---|
 | Keyboard scale | 50–150% | 100% |
-| Key height | 32–100 dp | this screen's base Key height (48 dp); **33 dp** on landscape |
-| Number row height *(only if Number row is on)* | 32–100 dp | base Number row height (42 dp); **29 dp** on landscape |
+| Key height | 24–100 dp | this screen's base Key height (48 dp); **33 dp** on landscape |
+| Number row height *(only if Number row is on)* | 24–100 dp | base Number row height (42 dp); **29 dp** on landscape |
 | Bottom padding | 0–160 dp | base Bottom padding |
 | Keyboard width | 50–100% | base Keyboard width (100%) |
 | Full-width toolbar *(only if this shape's keys are narrowed)* | On / Off | base Full-width toolbar (Off) |

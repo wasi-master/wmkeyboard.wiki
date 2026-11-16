@@ -67,6 +67,8 @@ The **Data and diagnostics** group, right under the updates, gathers the screens
 - **Statistics** opens [Statistics](/wasi-master/wmkeyboard/wiki/Statistics): your level and achievements, a heatmap of where you tap, how much you type day by day, plus the switch that turns the counting off.
 - **Storage** opens the [storage screen](#seeing-what-the-app-is-using) below, which is where you see what the app keeps on your device and delete any of it.
 - **Resources** opens the [resources screen](#seeing-what-the-keyboard-holds-in-memory) below: memory, processor time and the models loaded right now, with a button to unload each.
+- **Credit and usage** lists what is left with every paid or limited service you use: see [Providers](/wasi-master/wmkeyboard/wiki/Providers#credit-and-usage).
+- **Tools: permissions and space** shows each tool's permissions, last use and space, with ways to take a permission back or delete a tool's downloads: see [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions#tools-permissions-and-space).
 - **Feature libraries** lists the downloadable libraries some features need, which ones are missing, and downloads them in one place.
 - **Import** puts every import in the app on one screen, for setting up after an install.
 - **Diagnostics** opens the [diagnostics screen](#diagnosing-a-problem) covered below.
@@ -83,6 +85,7 @@ The **Settings app** group sits further down, under Feedback, because its rows a
 - **Show where settings are hidden** (off by default) puts a **more settings** row at the end of every group the depth left something out of, and shows Home's left-out rows as a closed **More** group.
 - **Show switched-off settings** (off by default) keeps the settings that only appear once another one is on in view all the time. While the setting they depend on is off they are greyed out and do nothing when tapped, though a drag that starts on one still scrolls the page. The same switch covers a setting greyed out because another setting overrides it, such as a size the active theme's own layout pins: with the switch off that row is hidden too, and comes back once the other setting lets it go. A search result or link to such a row still shows it. Together with the depth at **Everything**, every setting is on screen.
 - **Other paths under the path bar** (on by default) is the **Also under** line under a page's path, which names the other ways you have reached that page in this visit. Off gives its line back to the page. Pages opened by the New settings walk-through or a link never add to it.
+- **Help pictures** is how the pictures and clips in a setting's **?** reach the phone: **Ask** (the default) asks the next time you open an explanation that has one, **All at once** downloads the pack for the look you use, **One at a time** fetches each picture as you open it, and **Off** keeps explanations as words. Once any are on the phone, **Downloaded help pictures** under it shows their size and deletes them. See [Seeing what a setting does](/wasi-master/wmkeyboard/wiki/Settings-AZ#seeing-what-a-setting-does).
 - **Short app name** is a switch, off by default. Turn it on and your app drawer and home screen call the app **WMK** instead of **WM Keyboard**, so a narrow launcher grid doesn't cut the name short. See [Changing the name under the icon](#changing-the-name-under-the-icon).
 - **Show in app drawer** is a switch, on by default. Turn it off and the icon leaves your app drawer and home screen, while the keyboard keeps working. See [Hiding the icon](#hiding-the-icon). Android TV doesn't show this row.
 
@@ -211,6 +214,7 @@ Notes on a few rows:
 - **Sticker packs** lists one row per pack, plus **Images you made stickers from**, the photos the [sticker editor](/wasi-master/wmkeyboard/wiki/Stickers#the-sticker-editor) keeps so you can edit a sticker again later. Deleting that row keeps every sticker and only costs you the ability to resume those edits.
 - **Downloads** covers the things the app fetched and can fetch again: word lists, CJK dictionaries, emoji keyword packs, and the speech and AI models, which are usually the biggest rows on the screen. **Handwriting models** has a row of its own, one item per script the Handwriting tool downloaded; a deleted one downloads again the next time you write in that script.
 - **Search by meaning**, also under Downloads, holds the [Search by meaning](/wasi-master/wmkeyboard/wiki/Search-by-meaning) model, one row for its text half and one for its pictures half, and the search indexes it built from your clipboard, notes, snippets, stickers and photos. Deleting the text model, the indexes, or the whole row turns search by meaning off. Deleting only the pictures model keeps it on Text.
+- **Help pictures**, under Downloads, holds the pictures and clips shown in a setting's **?**. Deleting them also forgets which packs you had, so the next **?** with a picture offers the download again.
 - **Import downloaded files**, above the groups, installs anything the app would otherwise download from a file you fetched elsewhere: language packs, interface languages, feature libraries, voice and AI models, text recognition data and GIF packs, any number at once. On the offline build its **Get the files** button links this version's release page, for interface languages, and the data repository's feature libraries. See [Using it without internet](/wasi-master/wmkeyboard/wiki/Using-it-without-internet).
 - **Your data** is the personal end: learned words, clipboard history, snippets, AI history, and your own imported word lists. This group is also where the reset lives, and it asks twice.
 
@@ -220,7 +224,7 @@ Anything the app writes that no row claims lands in **Other data** under The res
 
 **About / Resources**
 
-**Resources** shows what the keyboard is using while it runs, and lets you unload the models it has loaded. It measures only while the screen is open, every two seconds, and nothing of it runs anywhere else, so it has no on/off switch and costs nothing when closed.
+**Resources** shows what the keyboard is using while it runs, and lets you unload the models it has loaded. The **Resources** tool opens it straight from the keyboard: pin it to the toolbar from the toolbox, or make a [custom button](/wasi-master/wmkeyboard/wiki/Custom-buttons) that opens the page. It measures only while the screen is open, every two seconds, and nothing of it runs anywhere else, so it has no on/off switch and costs nothing when closed.
 
 Android counts memory and processor time for the whole app, not for each feature, and it doesn't tell any app how much battery its parts use. The screen shows what can be measured and says where a figure is an estimate:
 

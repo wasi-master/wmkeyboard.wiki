@@ -129,12 +129,12 @@ Tapping a swatch, or flipping **Dark theme**, reseeds every seed-derived color a
 |---|---|---|
 | Background | Color, alpha | `#17181C` |
 | Gradient background | [Gradient](#gradients), off by default | Off |
-| Background image | Opens **Select a background** | None |
+| Background image | Opens **Select a background**: a still picture or an animation from this device, a photo service, or your collection | None |
 | Crop image *(image set)* | Opens the [crop dialog](#cropping-an-image) | n/a |
 | Image opacity *(image set)* | Slider, 0–100% | 100% |
-| Image blur *(image set)* | Slider, 0–25 | 0 (off) |
-| Picture on the keys *(image set)* | Toggle; shows the image only on the keys, [details](/wasi-master/wmkeyboard/wiki/Image-backgrounds#picture-on-the-keys) | Off |
-| Play animated image *(image set)* | Toggle | On for a GIF or animated WebP, off otherwise |
+| Image brightness *(image set)* | Slider, 20–100%; darkens the picture on the board and on the keys, 0.6.8 | 100% |
+| Image blur *(image set, not playing)* | Slider, 0–25; also blurs the pieces with Picture on the keys | 0 (off) |
+| Play animated image *(GIF or animated WebP set)* | Toggle | On when picked as an animation |
 | Landscape background image | Opens **Select a background**, always shown | None |
 | Crop landscape image *(landscape image set)* | Opens the crop dialog | n/a |
 | Photo credit *(service photo set)* | Opens the photographer's page | n/a |
@@ -185,6 +185,7 @@ See [Frosted glass](/wasi-master/wmkeyboard/wiki/Frosted-glass).
 | Setting | Control | Default |
 |---|---|---|
 | Key shape | Row → picker dialog: None / Rounded / Square / Pill / Cut / Squircle / Arch / Leaf / Slanted / Hexagon / Scalloped / Ticket / Circle | Rounded |
+| Honeycomb grid | Toggle; draws every layout as a [honeycomb](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#honeycomb-layouts) while this theme is on | Off |
 | Letter keys | Color, alpha | `#303338` |
 | Key gradient | [Gradient](#gradients), off by default | Off |
 | Key text | Color | `#E9E9EE` |
@@ -373,7 +374,8 @@ Off by default, so a theme follows the three global sliders: two under Appearanc
 | Tool background width *(on)* | Slider | 38–64dp | your current global value |
 | Toolbar height *(on)* | Slider | 24–80dp | your current global value |
 | Popup height *(on)* | Slider | 32–160dp | your current global value, one per bubble style |
-| Key height *(on)* | Slider | 32–100dp | your current global value |
+| Key height *(on)* | Slider | 24–100dp | your current global value |
+| Number row height *(on)* | Slider | Same as keys, 24–100dp | your current global value |
 | Key spacing *(on)* | Slider | 0–2× | your current global value |
 | Left padding *(on)* | Slider | 0–30% | your current global value |
 | Right padding *(on)* | Slider | 0–30% | your current global value |
@@ -425,12 +427,20 @@ A small particle burst under every key press. With **Emoji**, each character you
 | Texture strength | Slider | 0–100% | The material's |
 | Edge | Choice | None / Stitching / Glow / Ink outline / Glazed rim / Pressed in / Double ring / Dotted / Pixel bevel | The material's |
 | Edge colour | Colour, or Auto | Any | Auto |
-| Edge width *(advanced)* | Slider | 0.5–6 dp | The material's |
+| Edge width *(advanced)* | Slider | 0.1–6 dp | The material's |
 | Label effect | Choice | None / Glow / Pressed in / Raised / Shadow / Dot matrix | The material's |
 | Rainbow sheen | Slider | 0–100% | The material's |
 | Soft shadow | Slider | 0–100% | The material's |
 
 Every control after the first shows the material's own value until you change it. Picking another material clears the changes.
+
+### Key caps art
+
+| Setting | Control | Default |
+|---|---|---|
+| Picture on the keys | Toggle; cuts the background image across the keys, needs an image set under Board, [details](/wasi-master/wmkeyboard/wiki/Image-backgrounds#picture-on-the-keys) | Off |
+
+Until 0.6.8 this switch sat under **Image blur** in the Board section.
 
 ### Moving background
 
