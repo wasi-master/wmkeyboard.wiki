@@ -204,7 +204,6 @@
   * [App launcher](/wasi-master/wmkeyboard/wiki/App-launcher)
   * [Find & replace](/wasi-master/wmkeyboard/wiki/Find-&-replace)
   * [Learn from text](/wasi-master/wmkeyboard/wiki/Learn-from-text)
-  * [Link wallet](/wasi-master/wmkeyboard/wiki/Link-wallet)
   * [Look up](/wasi-master/wmkeyboard/wiki/Look-up)
   * [Notes assistant](/wasi-master/wmkeyboard/wiki/Notes-assistant)
   * [Notes](/wasi-master/wmkeyboard/wiki/Notes)
