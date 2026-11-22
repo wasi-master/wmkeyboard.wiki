@@ -145,7 +145,7 @@ That is a translucent face. For no face at all, pick **None** under [Key shape](
 
 ### Key shapes
 
-The picker lists **None** first, then the twelve shapes in this order. The five simple ones come first, then the seven decorative ones:
+The picker is a grid of every shape drawn at the size of a real key, with its name under it and the one in use on a filled tile. **None** comes first, then the twelve original shapes in this order. The five simple ones come first, then the seven decorative ones:
 
 | Shape | What it looks like | Reads the radius slider? |
 |---|---|---|
@@ -163,6 +163,18 @@ The picker lists **None** first, then the twelve shapes in this order. The five 
 | Ticket | Corners bitten inwards by a circle, like a cinema ticket | No |
 | Circle | A round cap centred in the key, like a typewriter's; wide keys (space, enter) keep a stadium | No |
 
+After those come thirty shapes from the Material 3 Expressive set, none of which reads the radius slider:
+
+| Group | Shapes |
+|---|---|
+| Waves round a circle | Cookie (twelve waves), and the 4-, 6-, 7- and 9-sided cookies |
+| Points and petals | Sun, Very sunny, Flower, Clover, 8-leaf clover, Puffy, Puffy diamond |
+| Stars | Burst and Boom with sharp points, Soft burst and Soft boom with rounded ones |
+| Plain geometry | Oval, Semicircle, Triangle, Arrow, Fan (a quarter circle), Diamond, Clamshell (a wide hexagon), Pentagon, Gem |
+| Pictures | Ghost, Pixel circle, Pixel triangle, Bun, Heart |
+
+Each of them stretches over the whole key rather than sitting in its middle, so the space bar gets one long cookie or heart and a letter key a tall one. They're there for the popups, the tool backgrounds and the chips too, since every shape row in the editor opens this same grid. A shape drawn too small to make out, such as a popup in the first frames of opening, is a plain rectangle until it grows.
+
 The shapes that ignore the slider aren't being lazy about it. Their whole look is a proportion of the key rather than a corner size, so they measure themselves off the key's own width and height. The arch is always half the key's height. The hexagon's points are always a sixth of its width. The scallops count out at roughly the same size whether it's a letter key or a spacebar, up to 64 along a side; a box only a few pixels tall, such as a panel sliding open, is drawn as a plain rectangle until it is big enough for bumps. Wire them to a 0–28dp slider instead and one end of it flattens them into plain rectangles.
 
 Only the drawing changes. Touch targets stay rectangular for every shape, so the gap between two hexagons still belongs to one key or the other, and nothing gets harder to hit.
@@ -179,7 +191,7 @@ Slanted is the one shape that draws slightly outside its key. A parallelogram ke
 
 **Key shadow colour** shows up once there is a shadow. Unset, it's the usual black; pick any colour, and lower its opacity for a soft glow rather than a hard edge. Themes imported from Gboard and FlorisBoard bring their own. Android 8 and older draw every shadow black whatever this says.
 
-Two shapes stay flat however far you push it. Scallop and Ticket are concave, and Android tessellates a concave shadow through a path that pins the render thread hard enough for the system to kill the keyboard, so they keep the shape and lose the shadow. A key you can see through at all stays flat too, even at 90% opacity: the shadow fills the key's whole outline, and through a translucent face it reads as a lighter box inset in every key. That's what keeps a borderless theme looking borderless.
+Some shapes stay flat however far you push it. Scallop and Ticket are concave, and so are most of the Material shapes: the cookies, suns, flowers, clovers, stars, the puffy pair, Arrow, Ghost, the two pixel shapes, Bun and Heart. Android tessellates a concave shadow through a path that pins the render thread hard enough for the system to kill the keyboard, so they keep the shape and lose the shadow. A key you can see through at all stays flat too, even at 90% opacity: the shadow fills the key's whole outline, and through a translucent face it reads as a lighter box inset in every key. That's what keeps a borderless theme looking borderless.
 
 #### No key shape
 
@@ -192,7 +204,7 @@ The keys still answer your finger. A pressed key flashes a rounded shape at your
 <details>
 <summary><b>Note</b></summary>
 
-Only Rounded, Pill, Cut and Squircle shipped with the first version of the format. The other eight, Square among them, came later, and so did None. A theme exported with one of them won't import into a version of the app that predates it: the importer drops a theme whose shape name it doesn't recognise rather than guessing. Stick to Rounded, Pill, Cut, or Squircle in a theme you plan to share widely.
+Only Rounded, Pill, Cut and Squircle shipped with the first version of the format. The other eight, Square among them, came later, and so did None and the thirty Material shapes. A theme exported with one of them won't import into a version of the app that predates it: the importer drops a theme whose shape name it doesn't recognise rather than guessing. Stick to Rounded, Pill, Cut, or Squircle in a theme you plan to share widely.
 
 </details>
 
@@ -347,7 +359,9 @@ A theme's sound is only ever a sound it can actually make. A theme whose sound i
 
 A theme can draw its own icon on the keyboard's own keys: delete, shift in its three states, enter in each wording, the globe, the emoji key and the rest of the Keys group on the [Icons](/wasi-master/wmkeyboard/wiki/Icon-packs#what-you-can-replace) screen. Tap a key's row and pick a picture from [Your icons](/wasi-master/wmkeyboard/wiki/Icon-packs#your-icons), or add one there. The theme keeps its own copy of the picture, so the icon goes with the theme when you export it, and deleting the picture from Your icons later leaves the theme alone. **Remove from the theme** takes it off again.
 
-A theme's icon comes last: an icon pack, or an icon you picked for that key on the Icons screen, wins over it. A row whose key is taken that way says so under its name. Themes imported from Gboard fill these rows with the glyphs they brought.
+**Icon set**, the first row, decides who has the last word on these keys. On **Follow settings**, the default, a theme's icon comes last: an icon pack, or an icon you picked for that key on the Icons screen, wins over it, and a row whose key is taken that way says so under its name. Pick **The app's own icons** or one of your installed icon packs instead, and the theme decides its keys itself while it is on. Each key draws the theme's own picture if it has one, and otherwise the icon from the set you picked; the Icons screen's pack and per-key picks no longer reach these keys. That's how a dark theme can wear white outlined glyphs and a light one a filled set, each switching in with its theme. Tool icons and the rest keep following the Icons screen.
+
+The set travels with an exported theme as the pack's id. A phone that has a pack with that id or that name uses it; one that doesn't treats the row as Follow settings, the same way a missing font falls back. Themes imported from Gboard fill the key rows with the glyphs they brought.
 
 ### Accent
 
