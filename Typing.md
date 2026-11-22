@@ -53,7 +53,7 @@ The Typing screen is a hub. Seven of its groups are pages of their own (Automati
 
 **Undo a correction from the strip** puts the word you typed on a chip so you can take a correction back after backspace can no longer reach it, and **How often to offer the undo** is the bar a correction has to fall under to earn that chip. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#taking-a-correction-back-later).
 
-**Undo backspace from the strip** puts whatever backspace took on a chip on the suggestion strip. Press the chip and the text comes back where it was; the chip then reads Redo and deletes it again, so you can flip between the two. A run of presses, a held backspace or a backspace swipe is one delete, and comes back with one press, and the chip takes the whole strip when you have just emptied the field. Deletes that go forward, past the cursor, get the chip as well: a swipe down on backspace that takes the rest of the line, and the ⌦ key. What they took comes back after the cursor, which stays where it was. It goes as soon as you type, move the cursor or select something, and never shows in a password field. Off by default, because it is a chip after every backspace.
+**Undo backspace from the strip** puts whatever backspace took on a chip on the suggestion strip. Press the chip and the text comes back where it was; the chip then reads Redo and deletes it again, so you can flip between the two. A run of presses, a held backspace or a backspace swipe is one delete, and comes back with one press, and the chip takes the whole strip when you have just emptied the field. Deletes that go forward, past the cursor, get the chip as well: a swipe down on backspace that takes the rest of the line, and the ⌦ key. What they took comes back after the cursor, which stays where it was. The chip waits until the delete has taken at least one whole word, so taking a letter or two off the end of a word you are fixing does not bring it up; in a language written without spaces, ten characters count as a word. It goes as soon as you type, move the cursor or select something, and never shows in a password field. Off by default.
 
 **Remember my undos** is one choice of four, and it governs how long the keyboard holds on to a correction you undid, not whether undoing works. See [Autocorrect](/wasi-master/wmkeyboard/wiki/Autocorrect#how-long-an-undo-lasts).
 
@@ -488,7 +488,7 @@ Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) for the spacebar
 
 **Typing / Gestures / Flicks and swipes**
 
-Two groups of its own, Flicks and Other swipes, followed by the groups of gestures you lay over the keys yourself: Multi-finger swipes, Pinch and stretch, One-finger swipes, Chords with ?123 and Swipes on keys.
+Two groups of its own, Flicks and Other swipes, followed by the groups of gestures you lay over the keys yourself: Multi-finger swipes, Pinch and stretch, Shake the phone, One-finger swipes, Chords with ?123 and Swipes on keys.
 
 | Setting | Type | Default | Shown when |
 | --- | --- | --- | --- |
@@ -509,6 +509,7 @@ Two groups of its own, Flicks and Other swipes, followed by the groups of gestur
 | Stretch | Action picker (any key action) | Split the keyboard | Pinch and stretch on |
 | Pinch | Action picker (any key action) | Merge the keyboard | Pinch and stretch on |
 | Reset pinch actions | Action | | Pinch and stretch on and a gesture has been changed |
+| Shake the phone | Action picker (any key action) | Nothing | always |
 | One-finger swipes | Toggle | Off; does nothing while glide typing is on | always |
 | Swipe up / down / left / right | Action picker (any key action) | Shift / Hide the keyboard / Delete a word / Next language | One-finger swipes on |
 | Reset one-finger swipes | Action | | One-finger swipes on and a swipe has been changed |
