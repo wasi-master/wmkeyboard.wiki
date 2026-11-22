@@ -44,7 +44,7 @@ Home has no toggles of its own. It's pure navigation, plus the [setup card](/was
   - [Addons](/wasi-master/wmkeyboard/wiki/Addons-&-plugins): repositories, installed addons, sticker packs, and the plugin manager. The sticker-pack and plugin managers are also addon-install destinations, so they're covered here rather than under Tools
   - [Data saver](/wasi-master/wmkeyboard/wiki/Reference-‐-Data-saver): what the keyboard may fetch while the connection is metered, feature by feature
   - [Servers](/wasi-master/wmkeyboard/wiki/Servers): F-Droid edition only. Where each online service and each download repository is called
-  - Notifications: what the keyboard may post, toggled by kind: downloads, app updates, backup problems, and a persistent Keyboard controls entry for bringing it back
+  - Notifications: what the keyboard may post, toggled by kind: downloads and long file jobs (saving or restoring files, sticker imports), app updates, backup problems, and a persistent Keyboard controls entry for bringing it back
   - [Selection actions](/wasi-master/wmkeyboard/wiki/Reference-‐-Selection-actions): the bar of actions the keyboard offers for the text you select, with its Actions list, AI buttons and Time zones screens
   - [Floating button](/wasi-master/wmkeyboard/wiki/Floating-button): the button over other apps whose tap, double tap and press and hold open the keyboard, voice typing, the AI or any tool, with its quick menu
   - [Share sheet](/wasi-master/wmkeyboard/wiki/Share-sheet): whether shares open the keyboard's own sheet or Android's, and its recent and pinned apps
@@ -61,7 +61,7 @@ Tap the magnifier on Home, or the one beside the star at the top of any other se
 
 
 
-Rows that carry every word of your query win outright. When nothing carries all of them, the rows carrying the most words answer instead, as long as that's at least half the query, so "emoji row" still finds the emoji rows rather than emptying the screen. Results rank exact and prefix title matches above description-only matches, and each result carries a breadcrumb under its title (like "Tools › Camera") so you know where a row lives before you tap it.
+Rows that carry every word of your query win outright. When nothing carries all of them, the rows carrying the most words answer instead, as long as that's at least half the query, so "emoji row" still finds the emoji rows rather than emptying the screen. Another form of a word counts too, just under the word itself: *typing* finds the rows called "Type", *dictionaries* the Dictionary ones ([other forms of a word](/wasi-master/wmkeyboard/wiki/The-toolbar#other-forms-of-a-word)). Results rank exact and prefix title matches above description-only matches, and each result carries a breadcrumb under its title (like "Tools › Camera") so you know where a row lives before you tap it.
 
 
 Weaker matches sit under a **Mentioned in the description** heading below the ranked ones. On a long list of results, the rail down the right edge is cut into two pieces, one for each of the two sets. Drag the rail to move through the results, and the name of the set you are over shows beside your finger.
