@@ -31,7 +31,7 @@ Any other theme can follow the wallpaper too, one theme at a time. Open it in th
 
 ## Matching the app you type in
 
-**Appearance / Keyboard themes / Match the app colors**
+**Appearance / Keyboard themes / Theme modes / Match the app colors**
 
 Turn on **Match the app colors** and the keyboard dresses itself in the colors of whatever app you are typing in: green in WhatsApp, red in YouTube, blue in Telegram. Nothing is written into your theme. Switch to another app and the colors change with it; turn the switch off and your theme is back exactly as it was.
 

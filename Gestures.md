@@ -49,7 +49,7 @@ Once the cursor is going by itself, the drag works like a joystick. Draw your fi
 
 **Typing / Gestures / Swipe up on the spacebar**
 
-**Swipe up on the spacebar** (default **Nothing**) gives the spacebar a third swipe, beside the two sideways slots. Its options are **Nothing**, **Touchpad**, **Number pad** and **Another action**. Whatever you pick, the finger has to travel 80&nbsp;dp up, and more up than sideways, before the swipe counts, so a tap that rolls a little still types a space. Sideways swipes are untouched: they still run the two slots above, so the default quick swipe keeps switching the language.
+**Swipe up on the spacebar** (default **Nothing**) gives the spacebar a third swipe, beside the two sideways slots. Its options are **Nothing**, **Touchpad**, **Number pad** and **Another action**. Whatever you pick, the finger has to travel 80&nbsp;dp up before the swipe counts, so a tap that rolls a little still types a space. It has to start out more up than sideways, but once it is past the swipe distance going up, it can drift sideways by up to twice as far as it has climbed, so a thumb sweeping an arc still opens it. Sideways swipes are untouched: they still run the two slots above, so the default quick swipe keeps switching the language.
 
 **Touchpad** opens the 2-D touchpad with no hold first. Swipe up from the spacebar, keep your finger down, and the cursor follows it left, right, up and down until you lift. You feel a tick when it opens. For the length of your long-press delay after that, the cursor stays put, so the swipe that opened the touchpad doesn't move it. After that, the rest of the upward swipe still doesn't move the cursor a line up: pause for a moment or move down first, and from then on up and down move the cursor too. This works whatever the slots are set to and whether the 2-D cursor touchpad switch is on, and every cursor setting on this page applies to the drag. With **Keep moving while held** and **Whole keyboard as touchpad** both on, the touchpad scrolls by itself at every edge of the keyboard: the sides keep the cursor moving along the line, and the top and bottom 24&nbsp;dp keep it moving up or down, about five lines a second, until you move back or lift. The band the drag started in doesn't count, so starting on a spacebar near the bottom edge never sets it off.
 
@@ -160,6 +160,8 @@ Where two gestures could claim the same swipe, the rule is fixed rather than gue
 
 The apostrophe is rarely a key of its own, so a possessive usually costs a long press and a tap. Pick a key here, comma, full stop or a real apostrophe key if the layout has one, and a short straight swipe from that key to s adds `'s` to the word before the cursor: "developer" becomes "developer's". Off by default.
 
+The full stop choice means the key beside the spacebar, whatever it shows. With the [smart punctuation key](/wasi-master/wmkeyboard/wiki/Autocorrect#the-smart-punctuation-key) on it may read `?` or `!`, and on a script with its own sentence mark it reads that mark; the swipe starts from it all the same.
+
 The same swipe to another letter adds a contraction instead:
 
 | Swipe to | Adds | Example |
@@ -200,7 +202,7 @@ A layout can carry its own set instead. Open a layout in the [layout editor](/wa
 
 ## Your own actions on a long press
 
-**Layout & size / Bottom-row keys / Hold actions**
+**Layout & size / Bottom row keys / Hold actions**
 
 **Hold actions** is a list of actions that you build once and that shows up in the long-press popup of one bottom-row key on every layout, without opening the layout editor. **Key with your hold actions** picks the key: ⏎ (the default), the comma, or the 🌐 key. FlorisBoard calls this an Fn key, and FUTO puts a menu like it on Enter.
 

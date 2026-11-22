@@ -122,7 +122,7 @@ There's a second way in that doesn't need the setting at all: in any field where
 
 If you'd rather move the cursor with keys than with a drag on the spacebar, **Arrow keys row** under Layout & size adds a row of ←&nbsp;↑&nbsp;↓&nbsp;→ under the spacebar, in the order you choose. Turn on **Arrow keys on top** to have it above the keys instead. See [Layout & size](/wasi-master/wmkeyboard/wiki/Layout-&-size#arrow-keys-row).
 
-**Layout & size / Numerals**
+**Layout & size / Symbols layer / Numerals**
 
 Separately, **numeral system** decides which *glyphs* the number row and keypad show, per language: Arabic can display ٠-٩ while English next to it stays on 0-9. Every language starts on **Auto**, which follows that language's own convention (Arabic and Sorani → Arabic-Indic, Persian/Urdu → Persian, Bangla → Bengali, Devanagari-script languages → Devanagari, everything else → Latin). Override it per language on that language's own screen rather than here (see [Languages](/wasi-master/wmkeyboard/wiki/Languages-overview)).
 
@@ -210,7 +210,7 @@ A handful of related settings live elsewhere:
 - **Automatic capital letters** is on by default, under **Typing / Automatic corrections**.
 - **Autopilot** (**Typing / Suggestions / Autopilot**) and **Shift and Enter type a new line** (**Typing / Enter key**) are both on by default.
 - **Swipe to delete** is on by default, under **Key press / Delete keys**, and starts out deleting a word per step of the swipe.
-- **Number row** (**Layout & size / Number row**) is on, and the numeral commit scope (**Layout & size / Numerals**) starts on "Text fields". Full breakdown at [Layout & size settings](/wasi-master/wmkeyboard/wiki/Layout-&-size).
+- **Number row** (**Layout & size / Number row**) is on, and the numeral commit scope (**Layout & size / Symbols layer / Numerals**) starts on "Text fields". Full breakdown at [Layout & size settings](/wasi-master/wmkeyboard/wiki/Layout-&-size).
 - **Numeral system per language** starts on Auto, under **Languages & layouts / (a language) / Numerals**. See [Languages](/wasi-master/wmkeyboard/wiki/Languages-overview).
 - **Ignore repeated presses** is off by default, under **Accessibility / Touch**. See also [Accessibility](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility).
 

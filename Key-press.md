@@ -110,9 +110,9 @@ A theme can carry a key sound of its own, and where it does, it wins over everyt
 
 | Setting | Control | Options | Default |
 |---|---|---|---|
-| Pop text | Segmented choice | Never, Corrections, Words, Every key | Never |
+| Pop text | Segmented choice | Never, Corrections, Words, Keys only, Every key | Never |
 
-A decoration: what you type floats up out of the keyboard and fades. **Corrections** shows only a word that autocorrect changed, rising from the space bar. **Words** shows every word as you finish it. **Every key** also floats each character up from the key you pressed. Nothing shows while Reduce motion is on, or while [power saving](/wasi-master/wmkeyboard/wiki/Power-saving) stops animations, whatever this is set to; the row says so then.
+A decoration: what you type floats up out of the keyboard and fades. **Corrections** shows only a word that autocorrect changed, rising from the space bar. **Words** shows every word as you finish it. **Keys only** floats each character up from the key you pressed, and no word rises from the space bar when you finish it. **Every key** does both: each character from its key, and each finished word from the space bar. Nothing shows while Reduce motion is on, or while [power saving](/wasi-master/wmkeyboard/wiki/Power-saving) stops animations, whatever this is set to; the row says so then.
 
 
 

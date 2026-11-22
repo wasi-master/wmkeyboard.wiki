@@ -35,6 +35,12 @@ If letters themselves are landing late rather than the strip just being slow to 
 
 To confirm it is the suggestion pass before you start changing things, turn **Suggestions** off under **Typing / Suggestions** and type a line. If the lag goes away, it's the pass, and one of the levers above will help. If it doesn't, it's something else and worth [filing](#filing-a-useful-bug-report) with a diagnostics report attached.
 
+## Text seems to jump back with a glass theme
+
+If words you type seem to vanish, or the field seems to jump back to what it said a moment ago, while taps still land in the right place, look at the theme before anything else. With **Blur behind the keyboard** on, some phones show an old picture of the app above the keyboard: the phone draws that blur itself, and on these phones it keeps showing a frame or two from before your last keystroke. The text in the app is right; only the picture of it is late.
+
+Turn off **Blur behind the keyboard** in the theme editor's Frosted glass section, or pick a theme without it. The glass keeps working over your wallpaper or the board colour. See [Frosted glass](/wasi-master/wmkeyboard/wiki/Frosted-glass) for what the setting does.
+
 ## The settings app is slow to open screens
 
 On a slower phone, turn off **Accessibility / Settings app / Screen transitions**. Screens then open with a plain slide instead of moving the setting's icon and name into the new screen's heading, and each one skips a second layout pass. The keyboard isn't affected. See [Faster settings screens](/wasi-master/wmkeyboard/wiki/Accessibility-‐-Accessibility#faster-settings-screens).
@@ -93,7 +99,7 @@ See [The toolbar](/wasi-master/wmkeyboard/wiki/The-toolbar#panels-and-captured-k
 
 ## A feature says its download did not finish
 
-Several features run on a feature library, native code the app fetches the first time you use them: search by meaning, offline voice typing, the scanners, translation, on-device AI and more. When that fetch fails, the warning names the reason, so a retry is worth it only when the connection was the problem.
+Several features run on a feature library, native code the app fetches the first time you use them: search by meaning, offline voice typing, the scanners, translation, on-device AI and more. When that fetch fails, the warning names the reason, so a retry is worth it only when the connection was the problem. The same reason shows on the library's row in [About / Feature libraries](/wasi-master/wmkeyboard/wiki/Using-it-without-internet#feature-libraries) and, for handwriting, on the language's row under Recognition models, where both used to say only that the download did not finish (since 0.6.8).
 
 | The warning says | What to do |
 |---|---|

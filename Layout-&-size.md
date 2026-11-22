@@ -9,7 +9,7 @@ You can reach this screen from the home screen's **Layout & size** tile, from Ac
 
 **Layout & size**
 
-Size and position (with the per-screen overrides), One-handed, split and floating, and Panel layouts are pages of their own; Your layouts, Import and export, Number row, Arrow keys row, Symbols layer, Numerals and Bottom-row keys stay on the hub. Key height, key spacing and side padding here apply to every layout. A layout can carry its own, set in its [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor), and those win on that layout.
+Your layouts and Import and export are on the hub itself. Under them is one group of rows, each opening a page of its own: Size and position (with the per-screen overrides), One-handed, split and floating, Number row, Arrow keys row, Symbols layer (with Numerals) and Bottom-row keys. Number row and Arrow keys row show whether they are on, and Bottom-row keys shows the bottom row in use. Number row, Arrow keys row, Symbols layer, Numerals and Bottom-row keys used to be laid out on the hub as groups; they moved behind rows like the others so the hub fits on about one screen. Panel layouts is a row in Your layouts. Key height, key spacing and side padding here apply to every layout. A layout can carry its own, set in its [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor), and those win on that layout.
 
 ### Your layouts
 
@@ -104,7 +104,7 @@ Only single-character keys count, so a `.com` key or an emoticon key never trigg
 
 ### Numerals
 
-**Layout & size / Numerals**
+**Layout & size / Symbols layer / Numerals**
 
 | Setting | Control | Options | Default |
 |---|---|---|---|
@@ -218,7 +218,7 @@ Full detail on all three (plus the floating panel's drag pill and resize grip) i
 
 ### Bottom-row keys
 
-**Layout & size / Bottom-row keys**
+**Layout & size / Bottom row keys**
 
 | Setting | Control | Default |
 |---|---|---|

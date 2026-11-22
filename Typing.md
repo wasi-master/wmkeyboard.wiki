@@ -25,6 +25,7 @@ The Typing screen is a hub. Seven of its groups are pages of their own (Automati
 | Underline corrected words | Toggle | On | Autocorrect on |
 | Correct the word before punctuation | Toggle | On | Autocorrect on |
 | Correct the word before an emoji | Toggle | On | Autocorrect on |
+| Autocorrect in web address fields | Toggle | Off | Autocorrect on |
 | Add missing spaces | Toggle | On | Autocorrect on |
 | Undo backspace from the strip | Toggle | Off | always |
 | Learn from my fixes | Toggle | On | always |
@@ -82,8 +83,8 @@ Reached from the Typing hub and from the bottom of Automatic corrections. Three 
 | Shift changes the case of the selection | Toggle | On | always |
 | Shift changes the case of the word before the cursor | Toggle | Off | Shift changes the case of the selection on |
 | Shift changes the case of the word around the cursor | Toggle | Off | Shift changes the case of the selection on |
-| Double space | Choice: Two spaces / Full stop / Tab | Full stop | always |
-| Double space speed | Slider, 50–800 ms | 400 ms | Double space is Full stop or Tab |
+| Double space | Choice: Two spaces / Full stop / Tab / Undo | Full stop | always |
+| Double space speed | Slider, 50–800 ms | 400 ms | Double space is Full stop, Tab or Undo |
 | Automatic space after punctuation | Toggle | Off | always |
 | Marks followed by a space | Text | `.!?।,;:` | Automatic space after punctuation on |
 | Remove a space before punctuation | Toggle | On | always |
@@ -106,7 +107,7 @@ Reached from the Typing hub and from the bottom of Automatic corrections. Three 
 
 **Hide the underline under the word being typed** sits in its own Word being typed group. The app you type in normally underlines the word the keyboard can still change, such as an Avro word before it turns into Bengali; with this on that word shows as plain text, the way Gboard shows it. Nothing else about typing changes. Chrome, web views and some code editors draw their own underline anyway, and a Japanese conversion keeps its segment underline.
 
-**Double space** is one choice: Two spaces, Full stop or Tab. The **Double space speed** slider only appears while it is Full stop or Tab. **Space after a suggestion** lives in this group even though it governs the suggestion strip, not autocorrect. That's where the app's own settings screen files it, so that's where it is here. Each language also has its own switch on its page in Languages & layouts, and Bangla's is off out of the box, so its endings can follow a pick straight away. While any language's switch is off, this row's description names those languages, so a Bangla pick without a space no longer looks like the row being ignored.
+**Double space** is one choice: Two spaces, Full stop, Tab or Undo. Undo types no second space and sends the same undo as the toolbar's Undo tool, so it works in apps that support undo and does nothing in ones that don't; the first space stays for the app's undo to take with the rest of your typing. The **Double space speed** slider only appears while it is Full stop, Tab or Undo, and with Undo it shows at every settings depth, since keeping two spaces typed on purpose apart from an undo comes down to that speed. **Space after a suggestion** lives in this group even though it governs the suggestion strip, not autocorrect. That's where the app's own settings screen files it, so that's where it is here. Each language also has its own switch on its page in Languages & layouts, and Bangla's is off out of the box, so its endings can follow a pick straight away. While any language's switch is off, this row's description names those languages, so a Bangla pick without a space no longer looks like the row being ignored.
 
 Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction) covers Space after a suggestion, and [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) and [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) cover selection-wrap and shift-recase.
 
@@ -530,12 +531,15 @@ Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) for the flicks, 
 | Setting | Type | Default |
 | --- | --- | --- |
 | Shift and Enter type a new line | Toggle | On |
+| Hold Enter for a new line | Toggle | On |
 
 With this on, holding Shift (or pressing it first on a physical keyboard) makes Enter insert a line break instead of triggering the field's Send/Go/Search action. Only a shift you pressed yourself counts: auto-capitalize's own shift doesn't arm it, and caps lock is ignored.
 
 It also puts a small second glyph in the Enter key's top right corner, holding whichever of the two the key isn't currently doing: the newline symbol next to a Send icon, and the Send icon next to the newline symbol once Shift is up. The two trade places on the shift rather than one replacing the other. The long press trades with them: with Shift up, holding Enter offers the field's action (Send, Go, Search) where it would otherwise offer the line break, and choosing it puts Shift back down.
 
 Turning it off doesn't take line breaks away. Press and hold Enter in any field where it shows the app's action, and the popup offers one.
+
+**Hold Enter for a new line** is that hold. Turn it off and holding Enter where it shows Send, Go or Search no longer offers a line break, for anyone who never wants one there and keeps picking it by accident. With Shift and Enter on, a shifted Enter still types the line break, and its hold then offers the app's action, which the corner glyph promises. A [keyboard mode](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) that makes Enter type a line break keeps the hold whatever this says, because that hold is where its Send went.
 
 ## Volume keys
 
@@ -605,7 +609,7 @@ T (toolbox) and ? (cheat sheet) are reserved and can never be bound to a tool. E
 ## Details & edge cases
 
 - **"Space after a suggestion" sits in the wrong-sounding group on purpose.** It reads like a Suggestions setting, but the app itself files it under Capitals, punctuation and spacing, alongside the other space-insertion rules (double-space period/tab, auto-space after punctuation) it shares logic with.
-- **Structured and secure fields gate autocorrect, suggestions and the autopilot bias together. Smart chips use a related but separate check.** Those first three share one check keyed on field kind: plain text only. Password fields, email fields and every keypad field (number, phone, date, time, date-time) lose all three, whatever each toggle says. A URL field is the one exception, and only for suggestions: with **Suggestions in every field** on, the keyboard composes the words you type in a browser's address bar and completes them from the strip, while autocorrect and the autopilot bias stay off there, so an address is never second-guessed. Smart chips instead follow whether the app has asked to hide the suggestion strip. So with **Suggestions in every field** on (the default), a calc or currency chip can still appear in an email field where autocorrect and suggestions stay off. Number, phone, date and password fields block chips either way.
+- **Structured and secure fields gate autocorrect, suggestions and the autopilot bias together. Smart chips use a related but separate check.** Those first three share one check keyed on field kind: plain text only. Password fields, email fields and every keypad field (number, phone, date, time, date-time) lose all three, whatever each toggle says. A URL field is the one exception, and only for suggestions: with **Suggestions in every field** on, the keyboard composes the words you type in a browser's address bar and completes them from the strip, while autocorrect and the autopilot bias stay off there, so an address is never second-guessed. **Autocorrect in web address fields** (off by default) lets autocorrect in too, for people who search from the address bar more than they type addresses; a piece of an address is still left as typed, and nothing typed there is learned. Smart chips instead follow whether the app has asked to hide the suggestion strip. So with **Suggestions in every field** on (the default), a calc or currency chip can still appear in an email field where autocorrect and suggestions stay off. Number, phone, date and password fields block chips either way.
 - **Three separate settings each add a space, and none of them covers the others.** "Automatic space after punctuation" spaces what follows a mark. "Space after a suggestion" spaces a word tapped from the strip. "Space after a glided word" spaces a word a swipe committed. All three treat that space as the keyboard's to take back, so punctuation typed next removes it and a space press is spent on it. Each has its own switch, and turning one off leaves the other two alone.
 - **The two swipe-down settings are independent**: "Swipe down to hide the keyboard" here under Gestures › Spacebar, and "Swipe down to hide" for the toolbar under [Appearance](/wasi-master/wmkeyboard/wiki/Appearance). Turning one on has no effect on the other.
 - **The Handwrite option of What a swipe does is not in the F-Droid build**, since it needs the ML Kit handwriting model. There the picker offers Type words and Slide to a key.
