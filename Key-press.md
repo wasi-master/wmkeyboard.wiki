@@ -251,7 +251,7 @@ The repeat interval is two sliders, because delete and space are held for opposi
 
 
 
-**Press and hold hints** puts a small corner label on each key, previewing its first press-and-hold character.
+**Press and hold hints** puts a small corner label on each key, previewing its first press-and-hold character. The Enter key's corner glyph in chat and search fields (the line break or the app's action, whichever the key isn't doing, see [Enter key](/wasi-master/wmkeyboard/wiki/Typing#enter-key)) follows it too, so turning it off clears that corner as well.
 
 **All accents on press and hold** adds the complete accent set to every Latin letter's popup, on top of whatever the layout already lists. Letters only.
 

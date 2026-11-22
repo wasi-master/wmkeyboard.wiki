@@ -80,6 +80,7 @@ Reached from the Typing hub and from the bottom of Automatic corrections. Three 
 | Automatic capital letters | Toggle | On | always |
 | Capitalize every word | Toggle | Off | Automatic capital letters on |
 | Capitals in every field | Toggle | Off | Automatic capital letters on |
+| Capitals by app | List of apps: Sentence capitals only / No automatic capitals | Empty | Automatic capital letters on |
 | Shift changes the case of the selection | Toggle | On | always |
 | Shift changes the case of the word before the cursor | Toggle | Off | Shift changes the case of the selection on |
 | Shift changes the case of the word around the cursor | Toggle | Off | Shift changes the case of the selection on |
@@ -537,6 +538,8 @@ Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) for the flicks, 
 With this on, holding Shift (or pressing it first on a physical keyboard) makes Enter insert a line break instead of triggering the field's Send/Go/Search action. Only a shift you pressed yourself counts: auto-capitalize's own shift doesn't arm it, and caps lock is ignored.
 
 It also puts a small second glyph in the Enter key's top right corner, holding whichever of the two the key isn't currently doing: the newline symbol next to a Send icon, and the Send icon next to the newline symbol once Shift is up. The two trade places on the shift rather than one replacing the other. The long press trades with them: with Shift up, holding Enter offers the field's action (Send, Go, Search) where it would otherwise offer the line break, and choosing it puts Shift back down.
+
+The corner glyph is a hold hint like the ones on the letters, so it follows [Press and hold hints](/wasi-master/wmkeyboard/wiki/Key-press#press-and-hold-shortcuts). Turn those off and the Enter key's corner is empty too, even with a custom Enter icon that would otherwise look doubled in a search box.
 
 Turning it off doesn't take line breaks away. Press and hold Enter in any field where it shows the app's action, and the popup offers one.
 

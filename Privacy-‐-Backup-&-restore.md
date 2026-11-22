@@ -15,7 +15,7 @@ its own switch:
 
 | Section | Default | What it covers |
 |---|---|---|
-| Settings | On | Every keyboard preference |
+| Settings | On | Every keyboard preference, and the photo on the [privacy shade](/wasi-master/wmkeyboard/wiki/Privacy-shade#a-photo-on-the-shade) if you set one |
 | Include API keys | Off | Translate, GIF, search and AI keys (only shown while Settings is on) |
 | Themes | On | Your custom themes, including their background images |
 | Dictionary | Off | Words and next-word patterns the keyboard learned from you |
@@ -45,7 +45,12 @@ anything you typed.
 
 Tap **Export to a file** to write a `wmkeyboard-backup-<date>-<time>.wmconfig.json`
 file through Android's own save dialog. It goes wherever you choose, not to
-any WM Keyboard server. What you pick is remembered. The automatic backup and
+any WM Keyboard server. With **Protect with a passphrase** on and a passphrase
+set (see [Automatic backup](#automatic-backup)), the file is encrypted under that
+passphrase, the same way the automatic backups are, and is named
+`.wmconfig.enc` instead. Importing it asks for the passphrase. Without a
+passphrase, the file is plain JSON that any text editor can read, clips and
+notes included. What you pick is remembered. The automatic backup and
 sync each have a list of their own, because a file you hand to someone, a copy
 for yourself and what your devices share are three different decisions.
 
@@ -215,7 +220,7 @@ you need the passphrase to restore it. The app stores that passphrase on your
 device, because a backup that runs while you're asleep has nobody to type it.
 So it protects the file where it lands, in a cloud folder for instance, and
 not against a person holding your unlocked device. Write it down. Without it,
-a backup cannot be restored. The same passphrase protects the sync files.
+a backup cannot be restored. The same passphrase protects the sync files, and a file you save with **Export to a file** while it is on.
 The file is sealed with AES-256-GCM under a key derived from the passphrase
 over a random salt kept on this device. A backup of up to 4 MiB, which is
 nearly all of them, is sealed in one piece under PBKDF2-HMAC-SHA256 at
@@ -507,6 +512,9 @@ moves fine as a file you export by hand.
   embedded in the export file and written back to local storage on import,
   so a restore on a different phone gets a working theme with the image
   included rather than just the color settings.
+- **So does the privacy shade's photo.** The keyboard's own copy of it rides
+  in the Settings section and is written back on import. Sync leaves it
+  out, along with the setting that names it, so each phone keeps its own.
 - **A failed write leaves nothing behind.** If the app can't write to the
   file you chose, you get "The app could not write that file." rather than a
   half-written export. An automatic backup goes further. It writes the file
