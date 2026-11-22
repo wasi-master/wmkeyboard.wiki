@@ -62,6 +62,7 @@
   * [The internet and AI](/wasi-master/wmkeyboard/wiki/The-internet-and-AI)
   * [Pages, timers and places](/wasi-master/wmkeyboard/wiki/Pages,-timers-and-places)
   * [Phone features](/wasi-master/wmkeyboard/wiki/Phone-features)
+  * [Answering for a provider list](/wasi-master/wmkeyboard/wiki/Answering-for-a-provider-list)
   * [Saving data and settings](/wasi-master/wmkeyboard/wiki/Saving-data-and-settings)
   * [Sharing your plugin](/wasi-master/wmkeyboard/wiki/Sharing-your-plugin)
   * [State and events](/wasi-master/wmkeyboard/wiki/State-and-events)
