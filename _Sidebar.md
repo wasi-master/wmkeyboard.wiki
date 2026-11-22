@@ -171,6 +171,7 @@
   * [Offline voice (Moonshine)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Moonshine))
   * [Offline voice (Omnilingual)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Omnilingual))
   * [Offline voice (Parakeet)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Parakeet))
+  * [Offline voice (Qwen3-ASR)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Qwen3‐ASR))
   * [Offline voice (Sherpa)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Sherpa))
   * [Transcription server](/wasi-master/wmkeyboard/wiki/Transcription-server)
   * [Offline voice (Vosk)](/wasi-master/wmkeyboard/wiki/Offline-voice-(Vosk))
