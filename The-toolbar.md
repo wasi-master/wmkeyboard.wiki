@@ -1,5 +1,5 @@
 
-WM Keyboard ships 90 tools (panels, sensors, generators, and one-tap actions), but only a handful sit on the toolbar at once. The rest wait one tap away in the toolbox, and you decide which is which by dragging tools between the two.
+WM Keyboard ships 91 tools (panels, sensors, generators, and one-tap actions), but only a handful sit on the toolbar at once. The rest wait one tap away in the toolbox, and you decide which is which by dragging tools between the two.
 
 
 
@@ -73,6 +73,14 @@ The third gesture is optional too. **Rearrange by dragging**, under **Appearance
 - Binding a tool to itself is refused, since that is a slow tap.
 - Nothing is shown while you hold. The buzz says the hold registered; the tool washes out and the drag notice appears only once your finger moves.
 
+### Swipe a tool for more
+
+**Tools / (any tool) / Swipe up on the toolbar**
+
+Each tool's page also has **Swipe up on the toolbar** and **Swipe down on the toolbar**, for two more actions on the same button. They use the same picker as the hold: another tool, one of your own buttons, the tool's settings page, **In a floating box** on a tool that floats, or **Does nothing**. A short flick straight up or down on the button runs it, the moment the finger has gone far enough. A sideways move still scrolls a scrolling bar, and a hold still holds.
+
+Both start at **Default**, which keeps the swipe as it was. Up opens a tool that floats in its box while **Swipe up to float** is on, and does nothing on any other tool. Down is left to the bar, which hides the keyboard while **Swipe down to hide** is on. A swipe you set takes that direction on that one button only; the rest of the bar keeps its swipes. The swipes work on the toolbar and the second toolbar, not in the toolbox, the column of tools beside the keys in landscape, or the buttons beside the suggestions.
+
 ## Tools in a floating box
 
 Some tools can open in a box of their own that floats over whatever app you're in and stays there when the keyboard closes: **Calculator**, **Unit converter**, **Currency converter**, **Clock**, **To-do list**, **Notes**, **Translate**, **Clipboard**, **Calendar**, **Media controls**, **Dictionary**, **Wikipedia**, **Web search** and **Plugins**. The box shows the same panel the tool has in the keyboard, with the same sums, timers, tasks, notes and clips, since it's the same tool.
@@ -101,7 +109,7 @@ Inside the box the tool always fills it, from the title bar to the bottom: the d
 
 Only one box is open at a time; opening another tool in it swaps what it shows. While a tool is in the box, its button on the toolbar doesn't open a second copy in the keyboard: the box gives a small bounce to show where the tool already is.
 
-The box never takes the focus away from the app, so the keyboard keeps typing into the app's field. A tool's own text box is the exception: tap a note, a task's name or the text to translate, and the keys type there, as they do with the tool open in the keyboard. That holds with the clipboard or snippets open in the keyboard as well: while a note or task is open for editing in the box, tapping a clip or a snippet puts it there, so you can move clips into a note one after another. Tuck the box to paste into the app instead. If the keyboard is closed, tapping the text box brings it up. The keyboard keeps its one set of keys while you type in the box, and the suggestion strip over them offers words for the box's text rather than the app's. **Insert** in the calculator and the converters types the result into the app's field while the keyboard is open, and copies it to the clipboard while it's closed. Translate's **Insert** and **Replace** do the same with the translation.
+The box never takes the focus away from the app, so the keyboard keeps typing into the app's field. A tool's own text box is the exception: tap a note, a task's name or the text to translate, and the keys type there, as they do with the tool open in the keyboard. While a note in the box is open for editing, Back closes the editor and keeps what you wrote, as it does in the keyboard; the next Back puts the keyboard away. That holds with the clipboard or snippets open in the keyboard as well: while a note or task is open for editing in the box, tapping a clip or a snippet puts it there, so you can move clips into a note one after another. Tuck the box to paste into the app instead. If the keyboard is closed, tapping the text box brings it up. The keyboard keeps its one set of keys while you type in the box, and the suggestion strip over them offers words for the box's text rather than the app's. **Insert** in the calculator and the converters types the result into the app's field while the keyboard is open, and copies it to the clipboard while it's closed. Translate's **Insert** and **Replace** do the same with the translation.
 
 Translate shares its text box with the keyboard's own search panels, such as GIFs and web search. If you open one of those while Translate is in the box, the box keeps showing its last translation and waits. Its text comes back, ready to type into, once the keyboard is down to its keys again. Text you selected and sent to Translate from the selection bar goes into the box, too. Web search and Wikipedia in the box share that same text box and wait the same way, with their results still on screen.
 
@@ -185,11 +193,13 @@ The toolbox animates all of this. A folder opens by growing out of its cell and 
 
 On the toolbar a pinned folder takes its place among your tools like any of them. Hold it and drag it along the bar to move it, or drag it down onto the open toolbox to unpin it. A folder pinned by an earlier version starts out where that version drew it, after your tools.
 
+A folder on the toolbar takes tools too. Drag a tool, a custom button or a plugin over the middle of the folder's button until it swells, and let go: the tool goes into that folder, off the toolbar if it was pinned there. This works from the toolbar, the second toolbar, the toolbox and another folder. While the toolbox is open, holding a toolbar button opens its settings page only when you let go, as in the toolbox, so a pause before you start dragging doesn't take you to the settings.
+
 Hold a folder and drag it to move the whole folder around the grid. Back, the arrow in the header, or the system back gesture leaves the folder before it closes the toolbox. A folder left with a single tool is no longer a folder, and that last tool goes back to a cell of its own. Folders are saved with your settings, so a backup and restore brings them back. One set of folders is shared by every [keyboard mode](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row); a mode with its own tool order just moves each folder to where its first tool falls.
 
 ## Searching the toolbox
 
-While the toolbox is open, the toolbar shows a magnifier at its far end, after your pinned tools. Tap it and the search takes over the whole keyboard, the toolbar included, with a back button of its own at the left of the search box. The keys come back underneath, and you type the name with the keyboard itself. Every tool that matches is listed, including the ones inside folders, with names that start with what you typed first. Tap one to use it, or press Enter to open the first match. Results fade in one after another, and slide to their new places as you keep typing. Close the search with its back button, its X button or the system back gesture, and the toolbox is the way you left it. To take the magnifier off the toolbar, turn off **Toolbox search** under **Appearance / Toolbox**. To have it next to the back button instead, turn off **Search button at the far end** on the same screen.
+While the toolbox is open, the toolbar shows a magnifier at its far end, after your pinned tools. With the tools on a row of their own (**Where the tools go** set to **A button**) and that row closed, the magnifier sits beside the strip's toolbox button instead. Tap it and the search takes over the whole keyboard, the toolbar included, with a back button of its own at the left of the search box. The keys come back underneath, and you type the name with the keyboard itself. Every tool that matches is listed, including the ones inside folders, with names that start with what you typed first. Tap one to use it, or press Enter to open the first match. Results fade in one after another, and slide to their new places as you keep typing. Close the search with its back button, its X button or the system back gesture, and the toolbox is the way you left it. To take the magnifier off the toolbar, turn off **Toolbox search** under **Appearance / Toolbox**. To have it next to the back button instead, turn off **Search button at the far end** on the same screen.
 
 The names holding another [form of a word](#other-forms-of-a-word) you typed come last: *translating* finds Translate.
 
@@ -205,7 +215,7 @@ The keyboard works this out on the phone with small rules for each language that
 
 **Tools**
 
-All 91 tools have a settings screen under `Settings → Tools`, each with its own **Enabled** switch plus whatever options it carries.
+All 92 tools have a settings screen under `Settings → Tools`, each with its own **Enabled** switch plus whatever options it carries.
 
 **Colorful tool icons** sits at the top of that screen and is on by default. It tints each tool's icon with the tool's own accent color, in the toolbox grid and down this settings list. The pinned row on the keyboard itself is the exception: those icons take the theme's toolbar-icon color, so the bar stays one color whatever this is set to, unless you turn on **Color the pinned tools** under [Toolbar](/wasi-master/wmkeyboard/wiki/Appearance). Turn the setting off and the toolbox falls back to that same plain foreground color.
 
@@ -279,7 +289,7 @@ To back out of any open panel:
 
 **Appearance / Toolbar / Keep a tool open when you switch apps**
 
-Leave an app with a tool open, say to look something up or to change a setting, and the tool is still open when you come back to that app within 3 minutes. Set how long it waits, from 1 minute to an hour, with **How long a tool stays open** under the same switch. What you were doing in it comes back too:
+Leave an app with a tool open, say to look something up or to change a setting, and the tool is still open when you come back to that app within 3 minutes. Set how long it waits, from 10 seconds to an hour, with **How long a tool stays open** under the same switch. Under a minute it goes in steps of 10 seconds (since 0.6.8), then a minute at a time. What you were doing in it comes back too:
 
 - Notes reopens on the note you were writing, with the keys in the editor.
 - The clipboard keeps its search, a clip you were editing, and Combine.
@@ -297,7 +307,7 @@ Some tools never reopen by themselves: Camera, the scanners, Music ID and voice 
 
 Since 0.6.8, small icons at the far end of the toolbar, beside the power-saving leaf, say that something is going on. Each is a tap from what it is about:
 
-- **An alarm about to ring.** Thirty minutes before an alarm, while nothing is being typed, the suggestion strip shows a chip with its time. **Stop** on the chip skips that ring (a one-off alarm turns off), and a tap on the time opens the alarm. Close the chip with its ✕ and an alarm icon stays on the toolbar until the alarm rings; tap it to bring the chip back. This covers the [Clock tool's](/wasi-master/wmkeyboard/wiki/Clock) alarms and the next alarm of your phone's own clock app. For the clock app's alarm, Stop asks that app to dismiss it, and the app may ask you to confirm. Set how long before under **How long before the alarm**, from 5 minutes to 3 hours.
+- **An alarm about to ring.** Thirty minutes before an alarm, while nothing is being typed, the suggestion strip shows a chip with its time. **Stop** on the chip skips that ring (a one-off alarm turns off), and a tap on the time opens the alarm. Close the chip with its ✕ and an alarm icon stays on the toolbar until the alarm rings; tap it to bring the chip back. This covers the [Clock tool's](/wasi-master/wmkeyboard/wiki/Clock) alarms and the next alarm of your phone's own clock app. Only a clock app's alarm counts: other apps, such as a calendar or a sleep tracker, can book a wake-up the same way Android books an alarm, and those no longer show as an alarm you never set. To turn the chip and icon off, switch off **Alarm about to ring** under **Appearance / Toolbar**. For the clock app's alarm, Stop asks that app to dismiss it, and the app may ask you to confirm. Set how long before under **How long before the alarm**, from 5 minutes to 3 hours.
 - **A birthday or a countdown today.** On the day of a birthday written in one of your notes (a line like "Anna's birthday 14 March", found the way the [notes assistant](/wasi-master/wmkeyboard/wiki/Notes-assistant#key-details) finds one), or of a Clock countdown, the strip shows "Today: …". Close it and a cake icon stays for the rest of the day; tap the chip to open the note or the countdown. Locked notes are never read.
 - **A timer, a Pomodoro or the stopwatch running.** An hourglass, a Pomodoro head or a stopwatch shows while one runs in the Clock tool. Tap it to open the Clock on that timer or on the stopwatch.
 - **A task that is due.** Close the [to-do](/wasi-master/wmkeyboard/wiki/To‐do-list) chip of a due task, or keep that chip off, and a list icon stays while the task is still due. Tap it to open your list with each task's time.
@@ -308,7 +318,7 @@ The chips only take the strip while no words are on offer; start typing and your
 
 **Direct boot** is the window right after a restart, before you've entered your PIN or pattern for the first time. The keyboard can't reach its stored data yet. Some tools work anyway.
 
-WM Keyboard exposes 50 of its 90 tools during that window: everything that's pure arithmetic, a sensor reading, or a control over the keyboard's own on-screen state. That's Emoji, Text editing, Trackpad, Numpad, Symbols, One-handed, Split, Floating, Keep on screen, Resize, Hide keyboard, Appearance, Autocorrect, Sound & haptics, Incognito, Selection actions, English words, Find & replace, Text repeat, Modes, Fancy text, Secondary layout, Language, Undo, Redo, Power saving, Calculator, Unit converter, Password generator, QR generator, Flashlight, Compass, Level, Moon phase, Copy, Cut, and all fourteen cursor tools. Paste is the one clipboard button left out: the clipboard itself is credential-encrypted, so before the first unlock the button would be there and do nothing.
+WM Keyboard exposes 50 of its 91 tools during that window: everything that's pure arithmetic, a sensor reading, or a control over the keyboard's own on-screen state. That's Emoji, Text editing, Trackpad, Numpad, Symbols, One-handed, Split, Floating, Keep on screen, Resize, Hide keyboard, Appearance, Autocorrect, Sound & haptics, Incognito, Selection actions, English words, Find & replace, Text repeat, Modes, Fancy text, Secondary layout, Language, Undo, Redo, Power saving, Calculator, Unit converter, Password generator, QR generator, Flashlight, Compass, Level, Moon phase, Copy, Cut, and all fourteen cursor tools. Paste is the one clipboard button left out: the clipboard itself is credential-encrypted, so before the first unlock the button would be there and do nothing.
 
 The other 40 sit it out until you unlock. That covers anything backed by a file on disk (Clipboard, Snippets, Notes, To-do list, Camera, Read back, downloaded speech or AI models), anything that needs a credential or the network (Translate, the online searches, AI, the paired computers of KDE Connect, the signed-in homes of the Smart home tool, Send files), anything that reads a content provider behind the lock screen (Calendar), and anything that has to launch a separate activity (Settings, Statistics, the document scanner). None of it is a toggle. The split is automatic, and it only applies before that first unlock.
 

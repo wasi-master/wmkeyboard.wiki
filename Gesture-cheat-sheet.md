@@ -44,6 +44,7 @@ Tap, hold-to-repeat, and the delete swipe are one state machine on ⌫, so a dra
 | Drag right mid-swipe | Backspace | Gives back one step of the highlight per step of travel | Show what you will delete (On) |
 | Lift after dragging left | Backspace | Deletes everything the swipe highlighted | (same) |
 | Drag right mid-swipe | Backspace | Re-anchors instead of undeleting, so the next leftward word costs full travel again | Show what you will delete (Off) |
+| Lift after dragging left | Backspace | Leaves the highlighted text selected instead of deleting it; the next Backspace deletes it | Swipe selects instead of deleting (Off) |
 | Hold still | Either delete key | Repeats a whole word per tick instead of a character, at the word interval | Holding delete clears words · Word delete interval (Off · 140 ms) |
 | Tap | Forward delete | Deletes the character after the cursor, with its marks and any emoji parts | None |
 | Drag right past a small slop | Forward delete | Cancels the repeat and takes a word or a character after the cursor per step | Swipe on forward delete · Swipe deletes (On · Words) |
@@ -244,7 +245,9 @@ Every default on this page, gathered in one place. "Where" is the settings scree
 | Swipe to delete | Typing → Delete keys | On |
 | Swipe deletes | Typing → Delete keys | Words |
 | Show what you will delete | Typing → Delete keys | On |
+| Swipe selects instead of deleting | Key press → Delete keys | Off |
 | Swipe on forward delete | Typing → Delete keys | On |
+| Shift + Backspace deletes forward | Key press → Delete keys | Off |
 | Holding delete clears words | Key press → Timing | Off |
 | Word delete interval | Key press → Timing | 140 ms (60–500 ms) |
 | Volume keys move the cursor | Typing → Volume keys | Off |
@@ -264,6 +267,7 @@ Every default on this page, gathered in one place. "Where" is the settings scree
 | All accents on press and hold | Key press → Press and hold shortcuts | Off |
 | No accents on press and hold | Key press → Press and hold shortcuts | Off |
 | Your language's letters first | Key press → Press and hold shortcuts | On |
+| Letters from your other languages | Key press → Press and hold shortcuts | On |
 | Shifted letter on press and hold | Key press → Press and hold shortcuts | Off |
 | Press and hold ?123 for the number pad | Key press → Press and hold shortcuts | On |
 | Press and hold enter for emoji | Key press → Press and hold shortcuts | Off |

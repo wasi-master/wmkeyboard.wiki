@@ -45,6 +45,7 @@ One topic a page, in plain words, with code you can run:
 - [Pages, timers and places](/wasi-master/wmkeyboard/wiki/Pages,-timers-and-places): open and close, several pages, timers, tiles and keywords.
 - [The internet and AI](/wasi-master/wmkeyboard/wiki/The-internet-and-AI): `http`, API keys, the user's own server, `ai`.
 - [Working with text](/wasi-master/wmkeyboard/wiki/Working-with-text): the field, the clipboard, buttons over selected text.
+- [Showing files](/wasi-master/wmkeyboard/wiki/Showing-files): previews, thumbnails and syntax colours for the file manager.
 - [Saving data and settings](/wasi-master/wmkeyboard/wiki/Saving-data-and-settings): `storage`, `secrets`, a settings page, reminders.
 - [Phone features](/wasi-master/wmkeyboard/wiki/Phone-features): vibrate, speak, share, scan, sensors, location, files.
 - [Translating your plugin](/wasi-master/wmkeyboard/wiki/Translating-your-plugin): `_()` and a file per language.
@@ -77,6 +78,8 @@ Plugins written for API 4 keep working. Their pages are the
   keyword like `@define rain`.
 - Keep data on the phone, run timers while it is open, and have a settings
   page the app draws.
+- Show file types in the keyboard's file manager, draw their pictures in the
+  grid, and colour the text of code and config files.
 - With the user's permission: reach the websites it lists, ask the user's AI
   model, read the text being written when the user presses something in its
   panel, or read the clipboard.
@@ -138,6 +141,10 @@ Each row has more behind it:
   permissions**, **Add to toolbar**, **Add to toolbox**, and **Turn off**.
 - **Swipe** a row toward the start for the two used most: the toolbar button
   and its settings page.
+
+A plugin's page in settings also lists, under **Files**, the file types it
+shows in the [file manager](/wasi-master/wmkeyboard/wiki/File-manager#previews-from-plugins) (and whether
+it draws their pictures in the grid) and the ones whose text it colours.
 
 The same list in settings works the same way, except that a hold there
 starts picking and the **⋮** holds the options. Its options also include

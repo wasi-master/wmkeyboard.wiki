@@ -82,6 +82,22 @@ A word trigger matches one fixed word. A **pattern** trigger matches the last fe
 
 Each pair of brackets in the pattern is a capture, and `$1` to `$9` put those captures into the text. `$0` is everything the pattern matched. Four transforms are available when you want the capture reshaped: `${1:upper}`, `${1:lower}`, `${1:title}` and `${1:trim}`. A literal dollar sign is `$$`.
 
+#### Sums
+
+`{= … }` works out a sum when the snippet expands, and captures can go into it. Put `: N` before the closing brace to round to N decimal places:
+
+| Pattern | Snippet text | You type | You get |
+|---|---|---|---|
+| `^ate (\d+(?:\.\d+)?) g of peanuts$` | `{= 0.2365 * $1 : 2} g protein` | `ate 125 g of peanuts` + space | 29.56 g protein |
+| `^tip (\d+(?:\.\d+)?)$` | `Tip: {= $1 * 0.15 : 2}` | `tip 40` + space | Tip: 6.00 |
+| `^(\d+) ?km$` | `$1 km is {= $1 / 1.609 : 1} miles` | `10 km` + space | 10 km is 6.2 miles |
+
+The sum is read by the same engine as the [calculator](/wasi-master/wmkeyboard/wiki/Utility-tools#doing-the-math): `+`, `-`, `*`, `/`, `^`, `%`, brackets, decimals and its functions such as `sqrt(…)` or `round(…)`. It runs on the phone and never needs the internet. With `: 2` the result always has two places (`47.30`); without a count it is written as short as it can be (`47.3`). The decimal mark in the result is always a full stop.
+
+Inside the braces a capture only ever stands for a number. It may have a sign and one decimal mark, a full stop or a comma (`12,5` counts as twelve and a half). If a capture holds anything else, or the sum can't be worked out (a division by zero, a typo), the placeholder is left in the text as you wrote it so the mistake is easy to spot. Tapping such a snippet in the panel leaves a blank where the sum would go, the same as a bare `$1`. A sum also works in a snippet with no pattern at all: `{= 365 * 24}` gives 8760.
+
+Remember **Words to match** (below) when you type it: `ate 125 g of peanuts` is five words, so typed, that snippet needs the cap raised to at least five. Said with [voice typing](/wasi-master/wmkeyboard/wiki/Voice-typing) it works as it is, as the next part explains.
+
 Some details:
 
 - **Matching is case-insensitive** by default, so `HELLO John` works too. Start the pattern with `(?-i)` if you want it to care.
@@ -91,6 +107,7 @@ Some details:
 - **A pattern never reaches across a line break**, so a snippet can't swallow the paragraph above the one you're writing.
 - **The shortest match wins.** If two patterns both fit, the one that eats fewer of your words is the one that runs. A plain word trigger always beats a pattern.
 - **A pattern can start on the space in front of a word.** `\s+([.,?!:;])` with the text `$1` pulls a stray space back out from in front of a full stop or a comma. The space and the word after it count as one word for the words-to-match cap.
+- **Dictation counts too.** A phrase you dictate is tried against your patterns the moment it lands. First the whole phrase, whatever **Words to match** says, since it is one thing you said: `^ate (\d+) g of peanuts$` fits "ate 125 g of peanuts" as a phrase, and a full stop the recognizer put at its end is taken with it. Then the words at its end, as when you type them. The space dictation leaves after a phrase stays after what the snippet writes.
 - **Backspace takes it back.** One press right after an expansion restores exactly what you typed, spacing and capitals included, and the pattern won't fire again on that same text.
 
 Patterns run on every space you type, so the keyboard is careful about what they cost. Start a pattern with a plain word (`^hello `, `^/gh `) and it can be skipped entirely unless that word is actually behind your cursor, which is nearly always. A pattern that starts with something variable instead, like `^(.+)$` or `^\d+`, has to be tried after every word. The editor says so when you write one. A pattern that turns out to be pathologically slow is stopped rather than allowed to stall your typing.
@@ -218,6 +235,10 @@ A snippet's text can include any of these tokens. They're substituted the moment
 A modifier the keyboard doesn't know is skipped, so a typo leaves the text as it was instead of breaking the snippet.
 
 `{date:pattern}` takes any date pattern you like, for example `` {date:EEEE 'week' w} `` or `` {date:dd/MM/yy} ``. A `+` or `-` and a number of seconds before the colon shifts it: `{date+86400:dd/MM/yy}` is tomorrow, `{date-86400}` was yesterday, and a bare `{date+3600}` is an hour from now in the usual format. A letter after the number counts in calendar units instead of seconds: `m` minutes, `h` hours, `d` days, `w` weeks, `M` months and `y` years. So `{date-1M:MMMM yyyy}` is last month, "October 2026" all through November, however many days the month has. It's checked before the plain `{date}` token, so a literal pattern can't be partly swallowed by it. A malformed pattern quietly expands to nothing instead of breaking the rest of the snippet. Tokens the expander doesn't recognize, like `{nope}`, are left untouched. A variable with nothing to draw on expands to an empty string rather than leaving the raw token behind, which is what you get from `{app}` outside the keyboard or `{clip}` with an empty clipboard.
+
+The pattern letters are case-sensitive, and a doubled letter pads with a zero. For "21/11/2026 03:17 PM" write `{date:dd/MM/yyyy hh:mm a}`: `dd`, `MM`, `hh` and `mm` always give two digits, `a` adds AM or PM, and `HH` gives the 24-hour clock instead. Two letters catch people out. A capital `Y` is the year of the week, which differs from the calendar year in the last days of December and the first of January, so use a small `y`. A small `m` is minutes and a capital `M` is the month. A space after the colon goes into the text as well.
+
+A date can also be written in another calendar. Put `@` and the calendar's name after `date` and any shift, before the colon: `{date@hijri:d MMMM y}` gives today's Hijri date, the day, the month's name and a year like 1448, and `{date+1d@hijri}` is tomorrow's in the usual format. The same pattern letters work, and `y`, `M` and `d` count in that calendar. So does a shift: `{date+1M@hijri:MMMM}` is next Hijri month. `hijri` is the Umm al-Qura calendar most phones show; `islamic` (the astronomical one), `islamic-civil` and `islamic-tbla` follow other rules and can differ from it by a day. Other names are `persian` (or `jalali`), `hebrew`, `buddhist`, `chinese`, `coptic`, `ethiopic`, `indian`, `japanese`, `dangi`, `roc` and `gregorian`. A name the keyboard doesn't know expands to nothing. The month names come in the phone's language.
 
 ### Fill-in fields
 

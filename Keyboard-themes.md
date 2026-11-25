@@ -171,7 +171,7 @@ The last two rows stay hidden until you have started using photos, so a theme wi
 | Color split *(Liquid)* | Slider, 0–100% | 25% |
 | Blur behind the keyboard | Toggle; Android 12 and later, off while the phone's blur, power saving or the floating keyboard is in force. On some phones the app above can show an old picture while it's on; turn it off if text seems to jump back | Off |
 | Blur strength *(blur behind on)* | Slider, 4–64 dp | 24 dp |
-| Board opacity without blur *(blur behind on)* | Slider, 50–100% | 92% |
+| Board opacity without blur *(blur behind on)* | Slider, 25–100% | 92% |
 | Glass surfaces | Chips: Letter keys, Modifier keys, Enter key, Space bar, Bars, Tool buttons, Chips, Cards, Popups, Menus | All but Enter key |
 | Behind the glass | Segmented row: Auto / Image / Wallpaper / Nothing | Auto |
 | Part of the wallpaper *(wallpaper in use)* | Segmented row: Bottom / Middle / Top | Bottom |
@@ -193,6 +193,7 @@ See [Frosted glass](/wasi-master/wmkeyboard/wiki/Frosted-glass).
 |---|---|---|
 | Key shape | Row → picker grid: None / Rounded / Square / Pill / Cut / Squircle / Arch / Leaf / Slanted / Hexagon / Scalloped / Ticket / Circle, then the Material shapes: Cookie / Sun / Flower / Clover / Oval / Semicircle / Triangle / Arrow / Fan / Diamond / Clamshell / Pentagon / Gem / Very sunny / 4-, 6-, 7- and 9-sided cookie / 8-leaf clover / Burst / Soft burst / Boom / Soft boom / Puffy / Puffy diamond / Ghost / Pixel circle / Pixel triangle / Bun / Heart | Rounded |
 | Honeycomb grid | Toggle; draws every layout as a [honeycomb](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#honeycomb-layouts) while this theme is on | Off |
+| Pointed honeycomb corners | Toggle; keeps the hexagons of any honeycomb pointed instead of rounding them by the corner radius | Off |
 | Letter keys | Color, alpha | `#303338` |
 | Key gradient | [Gradient](#gradients), off by default | Off |
 | Key text | Color | `#E9E9EE` |

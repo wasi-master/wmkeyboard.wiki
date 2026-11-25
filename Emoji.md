@@ -17,6 +17,7 @@ The Emoji screen collects every setting behind emoji access, suggestions, the pa
 | Panel layout | Nav row | n/a | opens the emoji panel's layout editor |
 | Emoji panel | Nav row | n/a | opens the [Emoji panel](#emoji-panel) page |
 | Emoji mixes | Nav row | n/a | opens the [Emoji mixes](/wasi-master/wmkeyboard/wiki/Emoji-mixes) page: its sources and where mixes show |
+| Dynamic stickers | Nav row | n/a | opens the [Dynamic stickers](/wasi-master/wmkeyboard/wiki/Dynamic-stickers) page: templates drawn with your words |
 
 The emoji button on the suggestion strip, and any other tool you keep there, is set under [Appearance / Toolbar / Beside the suggestions](/wasi-master/wmkeyboard/wiki/Appearance#beside-the-suggestions). It used to be on this screen.
 
@@ -25,6 +26,8 @@ The emoji button on the suggestion strip, and any other tool you keep there, is 
 **Panel layout** and **Emoji panel** are the two doors to the panel itself, side by side: the first edits the panel's grid of tabs, search and rows, the second holds every other panel setting. They sit together in this group so that everything about the panel starts from one place.
 
 **Emoji mixes** opens the page for two-emoji stickers. The keyboard ships no source for them; the page takes one you add and sets where its mixes show. See [Emoji mixes](/wasi-master/wmkeyboard/wiki/Emoji-mixes).
+
+**Dynamic stickers** opens the page for templates drawn with the words you type: when the sticker row offers them, how they are sent, their fonts, packs and feeds, and the builder. See [Dynamic stickers](/wasi-master/wmkeyboard/wiki/Dynamic-stickers).
 
 Two more emoji-access toggles live on a different screen. See [Details & edge cases](#details--edge-cases) below.
 
@@ -67,6 +70,7 @@ This group is a page of its own, opened from the Emoji panel row in the Access g
 | Switch to GIFs and stickers | Choice | Off / Top / Bottom | Bottom |
 | Open the last used panel | Toggle | On / Off | Off |
 | One long list | Toggle | On / Off | Off |
+| Suggested tab | Toggle | On / Off | Off |
 | Panel height | Slider | Same as keyboard to +400 dp | Same as keyboard |
 | History tab | Choice | Recent / Most used / Both / Off | Recent |
 | Clear recents button *(shown only when History tab is Recent or Both)* | Toggle | On / Off | Off |
@@ -99,6 +103,8 @@ This group is a page of its own, opened from the Emoji panel row in the Access g
 **Open the last used panel** makes the three behave as one panel. The emoji key and the emoji tool open whichever of emoji, GIFs and stickers you had open last, and with any of the three open, they close it. Off by default, so the emoji key always opens emoji. The keyboard forgets the last panel when it restarts.
 
 **One long list** turns the panel into a single list you scroll from top to bottom, with each category's name as a short heading over it, instead of a page per category that you swipe sideways through. A swipe runs from one category into the next. The tabs still jump: tap one and the list moves to that heading, and the tab bar follows the list as you scroll. Your history comes first, and with **Kaomoji and Emoticons** on, those two come last. Only the rows on screen are drawn, so the whole catalog in one list scrolls as smoothly as one page.
+
+**Suggested tab** puts a tab before your history with emoji for the words before the cursor, found the way the suggestion strip finds an emoji for a word. See [Emoji for what you wrote](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search#emoji-for-what-you-wrote). Off by default. Added in 0.6.8 (#1554).
 
 **Panel height** makes the emoji, GIF and sticker panels open taller than the keyboard, so more of them fit on screen at once, while the letters keep their own, more compact height. The three panels share it, so going from one to another never moves the top of the keyboard. The bar across the top of the emoji, GIF and sticker panels drags this same setting, and the GIF and sticker tool pages show it too. The panel never covers more than most of the screen, so on a short screen or a phone held sideways it can stay shorter than you set. While you type a search, the panel shrinks as before so the keys fit under it.
 

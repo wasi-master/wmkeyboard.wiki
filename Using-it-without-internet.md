@@ -12,6 +12,8 @@ Typing, prediction, autocorrect, gesture typing, the clipboard and every tool th
 
 Anything the offline build turns down says that this is the offline build, and gives the two ways out: get the file on another device and import it, or install the standard build over this one from the same release page. The standard build installs like an update, so your settings, themes and learned words stay (see [Switching builds](/wasi-master/wmkeyboard/wiki/Which-build-you-have#switching-builds)). That holds for a download, a feature library, an online service such as search or AI, the speed test and the update check alike, so none of them says to check the connection when no connection could help.
 
+The offline build doesn't offer Gemini Nano in the AI chat either, though it would answer on the phone: Android's AICore service downloads and updates the model over its own connection, and this build promises to reach nothing.
+
 A standard build whose network access the phone has switched off is not the offline build, and since 0.6.6 it no longer calls itself one. Some systems let you take the internet permission away from a single app (GrapheneOS calls it the **Network** permission), and the app then sees exactly what the offline build sees. In that case every refusal says that network access is off in the phone's settings and where to turn it back on, instead of sending you to the release page for a build you already have. **Version** under About names the build that is installed: "Standard build" or "Offline build".
 
 ### Interface languages
@@ -46,14 +48,14 @@ The libraries come from two places:
 | What it adds | Files |
 |---|---|
 | On-device AI with LiteRT-LM models (`.task`, `.litertlm`) | `liblitertlm_jni.so` |
-| The LiteRT Whisper models for offline voice typing, and the sticker editor's background remover | `libtensorflowlite_jni.so` |
+| LiteRT: the LiteRT Whisper models for offline voice typing, the sticker editor's background remover, the text scanner's PaddleOCR reader and search by meaning, with their NPU builds | `libLiteRt.so` (in the `litert` package), `liblitert_jni.so` (in the `litert-api` package) |
 | Google's handwriting recognition (ML Kit) | `libdigitalink.so` |
 | whisper.cpp Whisper models, the Whistle engine and voice noise reduction | `libwmwhispercpp.so`, `libwmwhispercpp_v82.so`, `libwmwhispercpp_i8mm.so`, `libwmwhispercpp_opencl.so`, `libwmwhistle.so`, `libwmdenoise.so` |
 | whisper.cpp on Mali, Xclipse and PowerVR GPUs | `libwmwhispercpp_vulkan.so` |
 | Smaller voice uploads to a transcription server | `libwmopus.so` |
 | The Asr4All, Parakeet and Moonshine voice engines, and the FUTO swipe engine | `libwmexecutorch.so` |
-| The same with Qualcomm's NPU delegate, for models exported for a Snapdragon NPU | `libwmexecutorch_qnn.so` |
-| The same with MediaTek's NPU delegate, for models exported for a Dimensity 9300 or 9400 | `libwmexecutorch_neuron.so` |
+| The same with Qualcomm's NPU delegate, for the ExecuTorch NPU builds of Parakeet and Moonshine on a Snapdragon | `libwmexecutorch_qnn.so` |
+| The same with MediaTek's NPU delegate, for the ExecuTorch NPU builds of Parakeet and Moonshine on a Dimensity 9300 or 9400 | `libwmexecutorch_neuron.so` |
 | The same with the Vulkan GPU delegate, for models exported for the GPU | `libwmexecutorch_vulkan.so` |
 | NPU builds of Parakeet and Moonshine, on sherpa-onnx's QNN recognizers | `libwmsherpa_qnn.so` |
 | The Sherpa, Omnilingual and Qwen3-ASR voice engines, Read back voices, neural phonetic typing, Add niqqud and Add tashkeel | `libonnxruntime.so`, `libwmsherpa.so`, `libwmxlit.so` |
@@ -75,10 +77,10 @@ The libraries come from two places:
 | The built-in document scanner | `libwmdocscan.so` |
 | QR and barcode reading without Google | `libwmzxing.so` |
 | Sums with units, constants and dates in the calculator (Numbat) | `libwmnumbat.so` |
-| The sticker generator, picture upscaling and PaddleOCR text scanning | `libwmimagegen.so`, `libwmimagegen_qnn.so` |
-| On-device AI on a Qualcomm NPU | `libLiteRtDispatch_Qualcomm.so`, `libQnnSystem.so`, `libQnnHtp.so`, `libQnnHtpV73Stub.so`, `libQnnHtpV73Skel.so`, `libQnnHtpV75Stub.so`, `libQnnHtpV75Skel.so`, `libQnnHtpV79Stub.so`, `libQnnHtpV79Skel.so`, `libQnnHtpV81Stub.so`, `libQnnHtpV81Skel.so` |
-| On-device AI on a MediaTek Dimensity NPU | `libLiteRtDispatch_MediaTek.so` |
-| On-device AI on a Google Tensor NPU | `libLiteRtDispatch_GoogleTensor.so` |
+| The sticker generator, picture upscaling and PaddleOCR text scanning; `libwmimagegen_qnn.so` runs the generator's and the upscaler's NPU builds on a Snapdragon | `libwmimagegen.so`, `libwmimagegen_qnn.so` |
+| On-device AI, search by meaning and Whisper Tiny on a Qualcomm NPU | `libLiteRtDispatch_Qualcomm.so`, `libQnnSystem.so`, `libQnnHtp.so`, `libQnnHtpV73Stub.so`, `libQnnHtpV73Skel.so`, `libQnnHtpV75Stub.so`, `libQnnHtpV75Skel.so`, `libQnnHtpV79Stub.so`, `libQnnHtpV79Skel.so`, `libQnnHtpV81Stub.so`, `libQnnHtpV81Skel.so` |
+| On-device AI, search by meaning and Whisper Tiny on a MediaTek Dimensity NPU | `libLiteRtDispatch_MediaTek.so` |
+| On-device AI and search by meaning on a Google Tensor NPU | `libLiteRtDispatch_GoogleTensor.so` |
 | Google's text and barcode reading in the scanner (ML Kit) | `libmlkit_google_ocr_pipeline.so`, `libbarhopper_v3.so` |
 
 Each file is installed only if its SHA-256 and size match the values built into the app, the same check a download gets. A file of another ABI, another version or another app is refused, and the import report says so. Renaming a library file does no harm: it is told by its checksum.
@@ -110,7 +112,7 @@ Each screen that downloads something has an import row with two buttons, one abo
 | PaddleOCR's handwriting models for other scripts | The same row | The model and its character list, such as `ppocrv5-ink-latin.mnn` and `ppocrv5-ink-latin-keys.txt` |
 | Text recognition data | **Tools / Text scan (OCR) / Language data**, below the languages | `<language>.traineddata`, or PaddleOCR's `ocr_det_fp16.tflite`, `ocr_rec_fp16.tflite` and `keys_v5.txt` for Chinese and Japanese. The F-Droid build has no `.traineddata` languages, and its PaddleOCR files are `ppocrv5-det.mnn`, `ppocrv5-rec.mnn` and `keys_v5.txt` |
 | Firefox Translations models | **Tools / Translate / Providers / On device (Firefox Translations)**, below each list of directions | Each direction's model, lexical table and vocabulary files. Told by size and checksum, packed as published or unpacked |
-| GIF packs | **Tools / GIFs / Providers**, on the Offline GIF packs screen | A CleverKeys GIF pack zip |
+| GIF packs | **Tools / GIFs / Providers**, on the Offline GIF packs screen | A CleverKeys GIF pack zip, a zip of your own `.gif` and `.webp` files, or the files themselves |
 | Offline dictionaries for the Dictionary tool | **Tools / Dictionary / Dictionary sources**, on each offline dictionary's screen | `wiktionary.wmdict.gz` or `oewn.wmdict.gz` |
 | Google's gesture library, which you bring yourself (not in the Google Play version) | **Typing / Gestures / Gesture library** | `libjni_latinime.so` or `libjni_latinimegoogle.so`, only the [pinned builds](/wasi-master/wmkeyboard/wiki/Glide-typing#googles-gesture-library), told by name or by checksum |
 | Feature libraries (offline build) | **Privacy / Downloads / Feature libraries**, and the banner of each feature that needs one | `<sha256>-<library>.so` from the data repository's `natives` release, or a vendor's `.aar` |
@@ -138,6 +140,8 @@ The [Whistle](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whistle)) model is one
 
 The models of the other offline engines, [Asr4All](/wasi-master/wmkeyboard/wiki/Offline-voice-(Asr4All)), Parakeet, Moonshine, [Sherpa](/wasi-master/wmkeyboard/wiki/Offline-voice-(Sherpa)), [Omnilingual](/wasi-master/wmkeyboard/wiki/Offline-voice-(Omnilingual)), [Qwen3-ASR](/wasi-master/wmkeyboard/wiki/Offline-voice-(Qwen3‐ASR)) and [Vosk](/wasi-master/wmkeyboard/wiki/Offline-voice-(Vosk)), import from the **Import from a file** row at the top of each engine's model list. **Get the files** lists every file of every model not on the phone, straight from Hugging Face at the revision the app pins. A model is several files (a tokenizer, the model itself, for Sherpa a voice detector too), and it is ready once all of them are in. Each file is told by its size and SHA-256 rather than its name, because names like `tokens.txt` and `model.pte` repeat from model to model; a renamed file still installs. A file several models share, such as Sherpa's `silero_vad.onnx`, goes only to the models whose other files you have imported, so import it together with them. A Vosk model is one zip, imported as it is: since 0.6.7 the importer under About › Import doesn't open it and judge the files inside one by one, which used to call every one of them "Not a file the keyboard uses".
 
+The ExecuTorch NPU builds of [Parakeet](/wasi-master/wmkeyboard/wiki/Offline-voice-(Parakeet)#npu-builds-through-executorch) and [Moonshine](/wasi-master/wmkeyboard/wiki/Offline-voice-(Moonshine)#on-a-dimensity-or-snapdragon-npu-through-executorch) import the same way. Their encoders and Parakeet's shared CPU program are not on Hugging Face but on the data repository's [`models` release](https://github.com/wasi-master/wmkeyboard-data/releases/tag/models), named `<sha256>-<name>`; **Get the files** links them there. They work only with the matching feature library above, `libwmexecutorch_qnn.so` or `libwmexecutorch_neuron.so`.
+
 ## Translation models
 
 The offline build translates with Firefox Translations, on a 64-bit phone with Android 9 or later. To set it up:
@@ -150,7 +154,7 @@ The links go to WM Keyboard's copy of Mozilla's files, the `translations` releas
 
 ## GIF packs
 
-The GIF panel can show packs of GIFs kept on the phone, with no key and no connection. It reads [CleverKeys' offline GIF packs](https://github.com/tribixbite/CleverKeys/releases/tag/CleverKeys-GIF): download one in the browser and import it under **Tools / GIFs / Offline GIF packs**. Once a pack is installed, the GIF panel gains an **Offline** chip beside any online source, with its own grid, search and category chips. See [GIFs](/wasi-master/wmkeyboard/wiki/GIFs#offline-gif-packs).
+The GIF panel can show packs of GIFs kept on the phone, with no key and no connection. It reads [CleverKeys' offline GIF packs](https://github.com/tribixbite/CleverKeys/releases/tag/CleverKeys-GIF): download one in the browser and import it under **Tools / GIFs / Offline GIF packs**. A zip of your own GIF files imports there too, and so do the files themselves (see [Your own GIFs](/wasi-master/wmkeyboard/wiki/GIFs#your-own-gifs)). Once a pack is installed, the GIF panel gains an **Offline** chip beside any online source, with its own grid, search and category chips. See [GIFs](/wasi-master/wmkeyboard/wiki/GIFs#offline-gif-packs).
 
 Only the **Discord community** packs carry animated GIFs. The **thumbnail** packs hold 80-pixel stills, previews with nothing behind them to send, so the import refuses them and says why.
 

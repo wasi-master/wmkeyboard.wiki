@@ -52,8 +52,9 @@ and checks are about this plugin and this keyboard, not Python in general.
 
 ### Trying a provider or an action
 
-**Try** lists the providers and selection actions your `plugin.json`
-declares. Pick one and press **Try it**. A provider gets the request its list
+**Try** lists the providers, selection actions and file previews your
+`plugin.json` declares. A preview asks for a file from your computer and
+shows what your plugin draws for it, and its thumbnail when it has one. Pick one and press **Try it**. A provider gets the request its list
 sends, filled in with an example you can edit; an action gets a line of
 text. The pane shows the reply, what `print()` wrote, how long the call took,
 and, for a provider, whether the list can read the reply and how many results
@@ -159,6 +160,12 @@ runs it:
 Each gives back a dict: `ok`, the drawn `ui`, any `error`, and the `host`
 block (timers, header buttons, how many `then=` answers are waiting).
 
+`plugin_test.preview(id, file, mock=None, name=None, mime=None)` runs a
+[file preview](/wasi-master/wmkeyboard/wiki/Showing-files) on `file`, a file in your
+plugin's folder or bytes, the way the file manager runs it, and gives back the
+same kind of dict with the preview's `ui`. `plugin_test.thumbnail(...)` takes
+the same arguments and gives the picture as base64 in `value`.
+
 Events look like this. A widget's id is its type and text, such as
 `"button:Look up"` or `"input:Word"`, unless you passed `key=`:
 
@@ -228,14 +235,21 @@ assert json.loads(posts[0]["body"]) == {"amount": 2}
 handy for a long mock reply kept in its own file. Files under `tests/` stay
 out of the plugin's archive, so that is a good place for them.
 
-An API 5 plugin's other `.py` files are modules `test.py` can import, to
-test them on their own without a session:
+An API 5 plugin's `.py` files, `main.py` among them, are modules `test.py`
+can import, to test them on their own without a session. The test runs with
+what the plugin has, so those files can import `wm` and Python's own modules
+(`base64`, `datetime`, `hashlib` and the rest):
 
 ```python
 import fares          # fares.py beside main.py
+import main
 
 assert fares.total([2.9, 1.0]) == 3.9
+assert main.label_for(3) == "3 stops"
 ```
+
+A call to the keyboard from there, such as `wm.http`, has nothing to answer it
+and raises; test those through `plugin_test.session(mock=...)`.
 
 ## Reading an error
 

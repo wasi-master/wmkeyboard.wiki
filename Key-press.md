@@ -128,6 +128,7 @@ A decoration: what you type floats up out of the keyboard and fades. **Correctio
 | Swipe to delete | Toggle | On | always |
 | Swipe deletes | Words / Characters | Words | Swipe to delete on |
 | Show what you will delete | Toggle | On | Swipe to delete on |
+| Swipe selects instead of deleting | Toggle | Off | Swipe to delete on |
 | Word delete distance | Slider, 32–120 dp | 72 dp | Swipe deletes = Words |
 | Character delete distance | Slider, 8–48 dp | 20 dp | Swipe deletes = Characters |
 | Swipe up to clear all | Toggle | Off | always |
@@ -135,10 +136,11 @@ A decoration: what you type floats up out of the keyboard and fades. **Correctio
 | Swipe up deletes lines | Toggle | On | Swipe up or down to delete lines on |
 | Swipe down deletes lines | Toggle | On | Swipe up or down to delete lines on |
 | Swipe on forward delete | Toggle | On | always |
+| Shift + Backspace deletes forward | Toggle | Off | always |
 | Drag from Shift and Ctrl | Toggle | On | always |
 | Backspace as a key press on web pages | Toggle | On | always |
 
-A leftward drag on ⌫ deletes more than the one character a press does, and **Swipe deletes** sets what one step of it takes off. **Word delete distance** is how far you drag before the first word goes, with later words coming off faster on a fixed curve, so that one number tunes the whole gesture; **Character delete distance** is the flat cost of one character, with no curve. **Show what you will delete** makes the swipe select the text and delete it when you lift your finger, so a swipe that went too far can be dragged back.
+A leftward drag on ⌫ deletes more than the one character a press does, and **Swipe deletes** sets what one step of it takes off. **Word delete distance** is how far you drag before the first word goes, with later words coming off faster on a fixed curve, so that one number tunes the whole gesture; **Character delete distance** is the flat cost of one character, with no curve. **Show what you will delete** makes the swipe select the text and delete it when you lift your finger, so a swipe that went too far can be dragged back. **Swipe selects instead of deleting** (since 0.6.8) keeps the selection when you lift instead of deleting it: press ⌫ to delete it, type over it, or use the selection tools on it.
 
 **Swipe up to clear all** selects everything in the text box when you swipe straight up on ⌫, and deletes it when you lift. Bring your finger back down first and nothing is deleted. See [Swiping up to clear everything](/wasi-master/wmkeyboard/wiki/Gestures#swiping-up-to-clear-everything).
 
@@ -146,9 +148,11 @@ A leftward drag on ⌫ deletes more than the one character a press does, and **S
 
 **Swipe on forward delete** gives ⌦ the same drag pointed the other way: rightward, over the text after the cursor. It has its own on/off switch and then borrows every other row above, so the two delete keys cannot end up tuned differently. No built-in layout carries a ⌦ key; add one in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor). Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#deleting-more-than-a-character-with-backspace). This group moved here from the [Typing](/wasi-master/wmkeyboard/wiki/Typing) screen: what a key does under a swipe is a key-press matter.
 
+**Shift + Backspace deletes forward** (since 0.6.8) turns a ⌫ pressed after you tap Shift into a forward delete: a tap takes the character after the cursor, and a hold keeps deleting forward until you lift. The press uses the Shift up, so the next ⌫ goes back as usual. Only a Shift you tapped counts; caps lock, and the capital the keyboard turns on at the start of a sentence, leave ⌫ alone.
+
 **Backspace as a key press on web pages** sends ⌫ to a text box on a web page, in a browser or inside an app, the way a physical keyboard sends it instead of deleting the text directly. Code editors on a page, such as Violentmonkey's script editor, only delete when they see that key press and put back text deleted any other way. The browser then decides how much one press removes. A language set to delete whole conjuncts keeps the direct delete. Turn it off if backspace misbehaves on a site.
 
-What the first press after a paste deletes is set on the Clipboard screen, not here: **Backspace removes a paste**, on by default, makes it take the whole paste. See the [Clipboard options](/wasi-master/wmkeyboard/wiki/Clipboard-manager#options).
+What the first press after a paste deletes is set on the Clipboard screen, not here: **Backspace removes a paste**, off by default, makes it take the whole paste. See the [Clipboard options](/wasi-master/wmkeyboard/wiki/Clipboard-manager#options).
 
 ### Alternate keys
 
@@ -239,6 +243,7 @@ The repeat interval is two sliders, because delete and space are held for opposi
 | Top row press and hold | Segmented | Auto / Digits / Symbols / None | Auto |
 | Your hold symbols | Dialog | Symbols per letter, the top row again for under a number row, each digit's popup, SwiftKey, Gboard and Samsung presets, Clear all | None |
 | Your language's letters first | Toggle | On / Off | On |
+| Letters from your other languages | Toggle | On / Off | On |
 | Shifted letter on press and hold | Toggle | On / Off | Off |
 | Press and hold ?123 for the number pad | Toggle | On / Off | On |
 | Press and hold enter for emoji | Toggle | On / Off | Off |
@@ -259,7 +264,11 @@ The repeat interval is two sliders, because delete and space are held for opposi
 
 **Top row press and hold** decides what a hold on q to p types, apart from the number row. The built-in layouts put the digits 1 to 0 there. **Auto**, the default, keeps them while the [number row](/wasi-master/wmkeyboard/wiki/Keys-&-typing-basics#number-row-and-numerals) is off and drops them while it's on, because the row already has them. **Digits** keeps them with the row on as well. **Symbols** swaps each digit for the symbol above it on a number row, so the top row holds `! @ # $ % ^ & * ( )` and the corner hints show them, with the number row on or off. **None** drops the digits either way, and those keys open with their accents or have no popup. It applies to any layout that puts digits on its letters, QWERTZ and AZERTY included. To put a different character on one key, edit its alternates in the [layout editor](/wasi-master/wmkeyboard/wiki/Key-layouts).
 
-**Your language's letters first** is on out of the box. Most letter keys open their popup with a number or symbol (7 on u, @ on a), and this moves the letters of the language you're typing in front of it. On German, a hold on u types ü, o gives ö, a gives ä and s gives ß, and those are the corner hints too. The number stays in the popup, right behind them. Which letters count comes from each language's standard alphabet, so an accent your language doesn't use stays where it was, and English, which has no accented letters, doesn't change at all. It follows the active language, and works with **All accents on press and hold** too. A key whose popup you wrote yourself in the layout editor, or any key of a layout you made or imported, keeps the order you wrote: put the number first there and it stays first. Turn it off to get the number first again everywhere.
+**Your language's letters first** is on out of the box. Most letter keys open their popup with a number or symbol (7 on u, @ on a), and this moves the letters of the language you're typing in front of it. On German, a hold on u types ü, o gives ö, a gives ä and s gives ß, and those are the corner hints too. The number stays in the popup, right behind them. Which letters count comes from each language's standard alphabet, so an accent your language doesn't use stays where it was, and English, which has no accented letters, doesn't change at all. On the Arabic, Cyrillic, Greek, Armenian, Georgian, Hebrew, Syriac and Thaana keyboards, every letter of the key's own script counts, so a hold on the Persian ا types آ and the other alef forms come next. It follows the active language, and works with **All accents on press and hold** too. A key whose popup you wrote yourself in the layout editor, or any key of a layout you made or imported, keeps the order you wrote: put the number first there and it stays first. Turn it off to get the number first again everywhere.
+
+Since 0.6.8 a letter key also holds the letters of the language you're typing that its popup doesn't list yet, whatever the switches above say. Borrow QWERTY for Portuguese with **Use a layout from another language** and a hold on a offers ã, o offers õ, with no need for **All accents on press and hold**. They go at the end of the popup, after what the layout lists, and **Your language's letters first** moves them to the front on a shipped layout. On a layout of your own, a borrowed one included, they stay at the end, so turn on **Most used first** or put **Accents** first under **Order of the alternates** to bring them forward. Only a key that already opens a popup gets them. **No accents on press and hold** takes them out with the rest, and boards that build letters out of keystrokes, such as Vietnamese Telex, don't get them.
+
+**Letters from your other languages** (on by default, since 0.6.8) does the same for every other language you have enabled. With French and Turkish next to English, the English QWERTY holds ç on c, ğ on g and ş on s, so a word with one of them doesn't mean switching layouts. Gboard does the same with a multilingual setup. The letters go at the end of the popup, after the ones of the language you're typing, and only letters the popup lacks are added, so the hint and a plain hold stay as they were. It only works between Latin-script languages on a Latin keyboard: Bangla or Russian enabled next to English add nothing. Turn it off to keep each layout's popups to its own language. For every accent of every language instead, use **All accents on press and hold**.
 
 **Shifted letter on press and hold** adds the character each key types under Shift to the end of its popup. In Latin scripts that's the capital. In scripts without capitals, like Arabic, Persian or Devanagari, it's the second letter or mark printed on the key, so you can skip Shift for it. Layouts that keep their shifted keys on a page of their own, which is most [Keyman layouts](/wasi-master/wmkeyboard/wiki/Keyman-layouts), get them from that page. A key that already lists it keeps the one the layout wrote. It also pairs with the [drag off ?123 or ABC](/wasi-master/wmkeyboard/wiki/Gestures#dragging-from-123-or-abc), where the Shift key is on the layer your finger has left.
 
