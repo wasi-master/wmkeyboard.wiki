@@ -389,8 +389,7 @@ plugin stays loaded. Fix the script. Rebuild the ZIP. Reinstall it.
 The keyboard's Python is a small one, the same subset
 [Clink](/wasi-master/wmkeyboard/wiki/Importing-from-other-keyboards#clink-actions) runs. Functions,
 lambdas, classes, decorators, `with`, comprehensions, f-strings, slicing,
-`try`, generators and `match` are all there; `async` is not. A script that
-uses it is refused with a message that names it. The
+`try`, generators, `match` and `async` are all there; `open` is not. The
 [API reference](/wasi-master/wmkeyboard/wiki/Classic-API-reference-(API-1-to-4)#the-python-you-get) has the whole list.
 
 <details>

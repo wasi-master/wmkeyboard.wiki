@@ -373,7 +373,7 @@ mapping, class, `|` and `as` patterns, with guards), generators (`yield`,
 (with `{x=}`, which writes `x=` before the value), slicing, slice assignment
 (`items[1:3] = new`, `del items[::2]`), tuple unpacking with a starred target
 (`first, *rest = items`), `*` and `**` spreads in calls and displays, chained
-comparisons, `b"…"` bytes literals, type annotations (read and ignored),
+comparisons, `@` for classes that define `__matmul__`, `b"…"` bytes literals, type annotations (read and ignored),
 `import`, `from module import *` and `from __future__ import …`. An exception
 raised with `raise … from cause` keeps the cause as `__cause__`, and one raised
 while another is being handled keeps that one as `__context__`; a bare `raise`
@@ -389,7 +389,16 @@ class attributes, and the operator methods `__str__`, `__repr__`, `__eq__`,
 (reflected forms too), `__len__`, `__iter__` and `__next__`, `__getitem__`,
 `__setitem__`, `__delitem__`, `__contains__`, `__call__`, `__bool__`,
 `__enter__` and `__exit__`, `__getattr__`, `__setattr__`, `__new__`,
-`__init_subclass__` and `__class_getitem__`. A class derived from `Exception`
+`__init_subclass__` and `__class_getitem__`. In-place operators ask
+`__iadd__` and its kin first, and builtins that want a number ask for one:
+`int()` calls `__int__`, `float()` `__float__`, `abs()` `__abs__`, `round()`
+`__round__`, `divmod()` `__divmod__`, `bytes()` `__bytes__`, `math.floor()`
+`__floor__`, and indexing, slicing, `range()` and `hex()` call `__index__`.
+Descriptors work as in Python: a class attribute with `__get__` and `__set__`
+or `__delete__` takes over reading and writing that name on instances,
+`__set_name__` hears the name it was given, and `__getattribute__` sees every
+lookup. `obj.__dict__` and `vars(obj)` are the instance's own attributes,
+live, so writing to them sets attributes. A class derived from `Exception`
 or one of its kinds can be raised and caught by its own name or any base.
 Several bases are put in the order Python uses (C3), and a bad mix is refused
 as Python refuses it. Metaclasses work too: a class derived from `type` can
@@ -397,26 +406,47 @@ shape the classes made with `metaclass=` (its `__new__` and `__init__`),
 decide what calling them does (`__call__`), answer `isinstance` and
 `issubclass` (`__instancecheck__`, `__subclasscheck__`), and give those classes
 methods, properties, `len()`, `for` and `[]`. Other class keywords go to
-`__init_subclass__`. The built-in types (`dict`, `list`, `str`) still cannot be
-subclassed.
+`__init_subclass__`.
 
-**Not there:** `async` and `await`. A script that uses them is refused with a
-message that names them, not a vague syntax error. String escapes are Python's: `\n`, `\t`, `\r`,
-`\a`, `\b`, `\f`, `\v`, octal `\101`, `\x41`, `\u00e9`, `\U0001F600`,
-`\\` and the quotes. An escape Python does not know, such as `\q`, keeps its
-backslash. `\N{BULLET}`, which names a character by its Unicode name, is
-refused with an error: write the character itself, or `\u2022`.
+A class can derive from `dict`, `list`, `str`, `int`, `float`, `tuple`, `set`
+or `bytes`, and each instance is a value of that type: `isinstance(d, dict)`
+holds, the type's methods and operators work on it, and `json.dumps`, string
+methods and `wm` functions take it as one. Its own methods override the
+type's, `super().__setitem__(key, value)` and `dict.__getitem__(self, key)`
+reach the type's, and a dict subclass's `__missing__` answers for a key it
+lacks. A str, int or tuple subclass hashes as its value, so `{Name("a"): 1}`
+finds `"a"`. As in Python, what the type's own methods hand back is the plain
+type: `S("a").upper()` is a `str`, and `L([1]) + [2]` a `list`. The type
+must be the only built-in base: `class X(dict, list)` and `class B(bool)` are
+refused, as Python refuses them.
 
-**Numbers:** integers are exact across 64 bits, with `<<`, `>>`, `&`, `|`, `^`
-and `~` and their `<<=`-style assignments; `int.from_bytes`, `n.to_bytes` and
-`n.bit_length()` read and write binary fields. There are no big integers, so a
-result past 64 bits, such as `2 ** 64` or `math.factorial(25)`, carries on as a
-float. Integers compare exactly too, so `2 ** 53 + 1 > 2 ** 53`, and nothing
-is less than, greater than or equal to `float("nan")`. `1 is True` is false, as
+**Async:** `async def`, `await`, `async for`, `async with` and async
+comprehensions work. `asyncio` runs them one coroutine at a time, with no
+event loop: awaiting a coroutine runs it to its end, and `asyncio.sleep`
+returns at once.
+
+String escapes are Python's: `\n`, `\t`, `\r`, `\a`, `\b`, `\f`, `\v`,
+octal `\101`, `\x41`, `\u00e9`, `\U0001F600`, `\N{BULLET}` (a character by its
+Unicode name), `\\` and the quotes. An escape Python does not know, such as
+`\q`, keeps its backslash.
+
+**Numbers:** integers are exact at any size, as in Python: `2 ** 100`,
+`math.factorial(50)` and a UUID's 128-bit `.int` are whole numbers, not
+floats. `<<`, `>>`, `&`, `|`, `^` and `~` work on them, with their
+`<<=`-style assignments, and `int.from_bytes`, `n.to_bytes` and
+`n.bit_length()` read and write binary fields. An integer may grow to `2 ** 20`
+bits, about 315,000 digits, and past that an `OverflowError` says so. Turning
+one into decimal text or back stops at 4,300 digits, CPython's own limit,
+which `sys.set_int_max_str_digits` moves. Integers compare exactly with floats
+too, so `2 ** 53 + 1 > 2 ** 53`, and nothing is less than, greater than or
+equal to `float("nan")`. `1 is True` is false, as
 in Python. `int()` reads text as Python does: `_` between digits, digits of
 any script (`int("৩")` is 3), and with base 0 a `0x`, `0o` or `0b` prefix.
 Format specs take `#` for that prefix: `f"{255:#x}"` is `"0xff"`. Dividing by
 zero raises `ZeroDivisionError` in CPython's words, and so does `0 ** -1`.
+A float prints with the fewest digits that read back as the same float, as
+Python prints it: `0.1 + 0.2` is `0.30000000000000004` and `1e16 + 2` is
+`1.0000000000000002e+16`.
 
 **Built-in functions:** `abs`, `all`, `any`, `bin`, `bool`, `callable`, `chr`,
 `classmethod`, `delattr`, `dict`, `divmod`, `enumerate`, `filter`, `float`,
@@ -424,11 +454,13 @@ zero raises `ZeroDivisionError` in CPython's words, and so does `0 ** -1`.
 `issubclass`, `iter`, `len`, `list`, `map`, `max`, `min`, `next`, `object`,
 `oct`, `ord`, `pow`, `print`, `property`, `range`, `repr`, `reversed`,
 `round`, `set`, `setattr`, `sorted`, `staticmethod`, `str`, `sum`, `super`,
-`tuple`, `type`, `vars` and `zip`, and `ascii`, `bytearray`, `dir`, `eval`,
-`exec`, `frozenset`, `globals`, `locals` and `slice`. `eval` and `exec` run in
-the same sandbox, on the same step budget, and see the scope they are called
-from; `globals()` and `locals()` hand back copies. There is no `open`,
-`compile` or `__import__`. `map`, `filter`, `zip`, `enumerate`, `reversed` and
+`tuple`, `type`, `vars` and `zip`, and `__import__`, `aiter`, `anext`,
+`ascii`, `bytearray`, `dir`, `eval`, `exec`, `frozenset`, `globals`, `locals`,
+`memoryview` and `slice`. `eval` and `exec` run in the same sandbox, on the
+same step budget, and see the scope they are called from. `locals()` hands
+back a copy; `globals()` is the module's own dict, so a name set in it is a
+global from then on. There is no `open` or `compile`, and `__import__` reaches
+only what `import` reaches. `map`, `filter`, `zip`, `enumerate`, `reversed` and
 `range` are lazy, as in Python: `range(10**12)` holds three numbers, not a
 trillion.
 
@@ -470,12 +502,12 @@ on an event. Writing still takes brackets: `d["name"] = value`.
 
 | Module | What it has |
 |---|---|
-| `math` | `sqrt`, `isqrt`, `floor`, `ceil`, `trunc`, `fabs`, `pow`, `exp`, `exp2`, `expm1`, `log`, `log2`, `log10`, `log1p`, the trigonometric and hyperbolic functions, `degrees`, `radians`, `hypot`, `dist`, `gcd`, `lcm`, `factorial`, `comb`, `perm`, `prod`, `fsum`, `isclose`, `isnan`, `isinf`, `isfinite`, `copysign`, `fmod`, `remainder`, `modf`, `frexp`, `ldexp`, `cbrt`, and `pi`, `e`, `tau`, `inf`, `nan` |
+| `math` | `sqrt`, `isqrt`, `floor`, `ceil`, `trunc`, `fabs`, `pow`, `exp`, `exp2`, `expm1`, `log`, `log2`, `log10`, `log1p`, the trigonometric and hyperbolic functions, `degrees`, `radians`, `hypot`, `dist`, `gcd`, `lcm`, `factorial`, `comb`, `perm`, `prod`, `fsum`, `isclose`, `isnan`, `isinf`, `isfinite`, `copysign`, `fmod`, `remainder`, `modf`, `frexp`, `ldexp`, `cbrt`, `erf`, `erfc`, `gamma`, `lgamma`, `nextafter`, `ulp`, `fma`, `sumprod`, and `pi`, `e`, `tau`, `inf`, `nan`. A value a function does not have raises CPython's `ValueError: math domain error` (`math.sqrt(-1)`), and one too big for a float `OverflowError: math range error` (`math.exp(1000)`). |
 | `json` | `dumps` and `loads`. `dumps` takes `indent`, `sort_keys`, `separators` and `ensure_ascii`. Unlike Python, `ensure_ascii` is off unless you turn it on, so text in other scripts is written as it is. Bad JSON raises an error. |
-| `re` | `search`, `match`, `fullmatch`, `findall`, `finditer`, `sub`, `subn`, `split`, `escape` and `compile`, whose pattern objects have the same methods; the flags `I`, `M`, `S`, `X` (verbose: spaces and `#` comments in the pattern are skipped), `A` (`\d`, `\w` and `\s` match ASCII only) and `U`, also spelled out, or written at the start of the pattern as `(?i)`, `(?m)`, `(?s)`, `(?x)`, `(?a)`. Patterns take lookahead `(?=…)` `(?!…)`, fixed-width lookbehind `(?<=…)` `(?<!…)` and backreferences `\1` `(?P=name)`; not possessive quantifiers or atomic groups. Matching spends steps like any loop. |
+| `re` | `search`, `match`, `fullmatch`, `findall`, `finditer`, `sub`, `subn`, `split`, `escape` and `compile`, whose pattern objects have the same methods; the flags `I`, `M`, `S`, `X` (verbose: spaces and `#` comments in the pattern are skipped), `A` (`\d`, `\w` and `\s` match ASCII only) and `U`, also spelled out, or written at the start of the pattern as `(?i)`, `(?m)`, `(?s)`, `(?x)`, `(?a)`. Patterns take lookahead `(?=…)` `(?!…)`, fixed-width lookbehind `(?<=…)` `(?<!…)`, backreferences `\1` `(?P=name)`, and the escapes `\x41`, `\u00e9`, `\N{BULLET}` and octal `\101`; not possessive quantifiers or atomic groups. A pattern made from bytes, `re.compile(rb"\d+")`, searches bytes and gives bytes back. Matching spends steps like any loop. |
 | `time` | `time()` and `monotonic()` in seconds; `parts()` or `parts(seconds)`, a dict of `year`, `month`, `day`, `hour`, `minute`, `second`, `weekday` (Monday is 0) and `yearday` in the phone's time zone; `format(pattern)` or `format(pattern, seconds)` with a Unicode date pattern such as `"EEE d MMM yyyy"`, which writes day and month names in English. Left out, `seconds` is now. |
-| `random` | `random`, `randint`, `randrange`, `choice`, `choices`, `shuffle`, `sample`, `uniform`, `seed` |
-| `sys` | `version`, `version_info` (3.12, readable as `.major` and so on), `hexversion`, `platform` (`"android"`), `maxsize`, `maxunicode`, `byteorder`, `argv`, `path`, `modules`, `exit`, `exc_info`, `intern`, `getrecursionlimit`, `setrecursionlimit`, and `stdout`, `stderr` and `stdin`. Both output streams write to the plugin's log, a line at a time, as `print` does; `stdin` has nothing to read. Setting `sys.stdout` to an object with a `write` method sends `print` there. |
+| `random` | `random`, `randint`, `randrange`, `getrandbits`, `choice`, `choices`, `shuffle`, `sample`, `uniform`, `seed` |
+| `sys` | `version`, `version_info` (3.12, readable as `.major` and so on), `hexversion`, `platform` (`"android"`), `maxsize`, `maxunicode`, `byteorder`, `argv`, `path`, `modules`, `exit`, `exc_info`, `intern`, `getrecursionlimit`, `setrecursionlimit`, `get_int_max_str_digits`, `set_int_max_str_digits`, `float_info`, `int_info`, `hash_info`, `audit` (which nothing listens to), and `stdout`, `stderr` and `stdin`. Both output streams write to the plugin's log, a line at a time, as `print` does; `stdin` has nothing to read. Setting `sys.stdout` to an object with a `write` method sends `print` there. |
 
 `time.format` takes the patterns Android and Java use (`yyyy`, `MM`, `d`, `HH`,
 `mm`, `EEE`, `MMMM` and so on), not C's `%Y-%m-%d`.

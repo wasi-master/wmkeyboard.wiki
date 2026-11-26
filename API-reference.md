@@ -82,32 +82,44 @@ needs:
   expressions, which run only as far as something asks
 - the walrus `:=`, `...`, `eval` and `exec`, `from module import *`, and
   `from __future__ import annotations`
+- `async def`, `await`, `async for` and `async with`, which `asyncio` runs one
+  coroutine at a time (see below)
 - list, dict and set comprehensions, f-strings (`{x=}` too), slicing, slice
   assignment, unpacking with a starred target (`first, *rest = items`), type
   annotations (read and ignored)
-- your own exceptions: `class NotFound(Exception): pass`
-- exact 64-bit integers with `<<`, `>>` and the other bit operators,
-  `int.from_bytes` and `n.to_bytes` for binary formats; past 64 bits a result
-  becomes a float, since there are no big integers
-- Python's string escapes, `\x41`, `\u00e9` and `\U0001F600` included, though
-  not `\N{name}`
+- your own exceptions: `class NotFound(Exception): pass`, and every builtin
+  exception class Python has, `ExceptionGroup` apart
+- subclasses of `dict`, `list`, `str`, `int`, `float`, `tuple`, `set` and
+  `bytes`, with `super()` reaching the type's methods and `__missing__` for a
+  dict subclass
+- integers of any size, as Python's are, with `<<`, `>>` and the other bit
+  operators, and `int.from_bytes` and `n.to_bytes` for binary formats
+- complex numbers: `1 + 2j`, `complex("1+2j")`, `z.real`, `z.imag`,
+  `abs(z)`, and `cmath` for their square roots, logarithms and the rest
+- Python's string escapes, `\x41`, `\u00e9`, `\U0001F600` and `\N{BULLET}`
+  included
 - Python's sorting (stable, with `key` and `reverse`), dict keys (`1` and
   `1.0` are one key; `__hash__` and `__eq__` decide for your classes),
   `frozenset`, `bytearray`, and `re.compile` with lookahead, lookbehind and
   backreferences
 - `type(x)` answers with the type (`type(1) is int`), and `d.keys()`,
   `d.values()` and `d.items()` are live views of the dict, as in Python
+- descriptors (`__get__`, `__set__`, `__set_name__`), `__getattribute__`, a
+  live `obj.__dict__`, in-place methods such as `__iadd__`, and the number
+  hooks (`__index__`, `__int__`, `__float__`, `__abs__`, `__round__` and the
+  rest) that the builtins and `math` ask
 
-Not there: `async` and `await`, `compile`, `open` and `__import__`, big
-integers, and subclasses of `dict`, `list` or `str`. A script that uses
-`async` is refused with a message that names it.
+`hash()` of a number or a tuple is CPython's, so `hash(2)` is 2 and
+`hash(2.5)` is the same on the phone as on a computer.
+
+Not there: `compile`, `open` and `%` formatting of bytes.
 
 **Modules you can import:**
 
 | | |
 |---|---|
 | Built in | `math`, `random`, `time`, `json`, `re`, `sys` |
-| Python's own | `abc`, `base64`, `bisect`, `collections`, `collections.abc`, `contextlib`, `copy`, `dataclasses`, `datetime`, `enum`, `fnmatch`, `functools`, `hashlib`, `heapq`, `hmac`, `html`, `io`, `itertools`, `keyword`, `logging`, `numbers`, `operator`, `os.path`, `statistics`, `string`, `textwrap`, `traceback`, `types`, `typing`, `unicodedata`, `urllib.parse`, `uuid`, `warnings` |
+| Python's own | `abc`, `argparse`, `array`, `ast`, `asyncio`, `base64`, `binascii`, `bisect`, `builtins`, `calendar`, `cmath`, `codecs`, `collections`, `collections.abc`, `configparser`, `contextlib`, `contextvars`, `copy`, `copyreg`, `csv`, `dataclasses`, `datetime`, `decimal`, `difflib`, `email` and its modules, `enum`, `errno`, `fnmatch`, `fractions`, `functools`, `gzip`, `hashlib`, `heapq`, `hmac`, `html`, `importlib` (with `.util`, `.metadata`, `.resources`), `inspect`, `io`, `ipaddress`, `itertools`, `keyword`, `logging`, `mimetypes`, `numbers`, `operator`, `os.path`, `pickle`, `pprint`, `secrets`, `shlex`, `statistics`, `string`, `struct`, `textwrap`, `token`, `tokenize`, `traceback`, `types`, `typing`, `unicodedata`, `unittest` and `unittest.mock`, `urllib.parse`, `uuid`, `warnings`, `weakref`, `zlib` |
 | The keyboard's | `wm` and its modules on this page |
 | Yours | every other `.py` file in your plugin: `import helpers` |
 
@@ -117,16 +129,57 @@ integers, and subclasses of `dict`, `list` or `str`. A script that uses
 `"EEE d MMM yyyy"`, and Python's own `localtime`, `gmtime`, `strftime`,
 `strptime`, `mktime`, `asctime`, `perf_counter` and `time_ns`. It has no
 `sleep`: a plugin waits with a timer. `sys` has `version_info` (3.12),
-`platform` (`"android"`), `maxsize`, `argv`, `exit`, `getrecursionlimit` and
-`setrecursionlimit`. `sys.stdout.write`, `print(..., file=sys.stderr)`,
+`platform` (`"android"`), `maxsize`, `argv`, `exit`, `getrecursionlimit`,
+`setrecursionlimit`, `float_info`, `int_info`, `hash_info` and
+`set_int_max_str_digits`. `sys.stdout.write`, `print(..., file=sys.stderr)`,
 `logging` and `warnings` all write to the plugin's log, where `print` goes.
 `os` is only its path functions and an empty `environ`: files go through
 [`wm.storage`](#storage) and [`wm.files`](#files). `unicodedata` has normal
-forms, categories and digit values, but not character names. In `itertools`, `count`, `cycle` and `repeat` are endless
-iterators: `islice`, `takewhile`, `zip` and `next()` take only what they need
-from them. `typing.NamedTuple` classes unpack and compare like tuples. The
-[classic reference](/wasi-master/wmkeyboard/wiki/Classic-API-reference-(API-1-to-4)#the-python-you-get) has more detail
-on the built-in modules, strings and dicts.
+forms, categories, digit values and character names. Everything in
+`itertools` hands out one item at a time, as in Python: `count`, `cycle` and
+`repeat` go on without end, and `chain`, `groupby` and `tee` read their input
+only as far as you take from them. `collections.Counter`, `defaultdict` and `OrderedDict` are dict
+subclasses and `namedtuple` and `typing.NamedTuple` make tuple subclasses, as
+in Python, so they go into `json.dumps` and pass `isinstance(x, dict)` or
+`isinstance(p, tuple)`. In `enum`, an `IntEnum`, `StrEnum` or `IntFlag`
+member, or one of `class Color(str, Enum)`, is a value of that type:
+`Color.RED == "red"`, and `json.dumps` writes its value. `Flag` members
+combine with `|`, `&`, `^` and `~`, and `Enum("Animal", "ANT BEE")` makes an
+enum from names.
+
+`asyncio` has no event loop. Awaiting a coroutine runs it to its end there and
+then, so `create_task` starts one at once, `gather` awaits each in turn and
+`sleep` returns without waiting; waiting on something only another task could
+finish, such as an empty `Queue`, raises `RuntimeError`. `unittest` runs
+`TestCase` classes with Python's assertion messages, and `unittest.mock` has
+`Mock`, `MagicMock`, `AsyncMock`, `PropertyMock`, `patch` (with `.object`,
+`.dict` and `.multiple`), `call`, `ANY`, `mock_open`, `create_autospec` and
+`seal`. `zlib`, `gzip`, `struct`, `array`, `binascii` and `base64` work on bytes
+in memory. `str.encode`, `bytes.decode` and `codecs` know UTF-8 (with or without
+a signature), UTF-16, UTF-32, ASCII, Latin-1, Windows-1252, `unicode_escape`,
+`rot13` and `hex`. `argparse` parses the list you give it; on bad input it
+writes the usage to the log and raises `SystemExit`. `inspect` reads
+signatures and kinds of object but has no source to show, `ast` has only
+`literal_eval`, `importlib.import_module` imports by name, and
+`importlib.metadata` finds no installed packages. A `weakref` keeps its object
+alive, since there is no garbage collector to watch it go. `secrets` draws on
+a seed taken once from the system's random source. `uuid` has `uuid1`,
+`uuid3`, `uuid4` and `uuid5`; with no hardware address to read, `uuid1` uses
+a random node, as CPython does when it finds none. `io.TextIOWrapper` reads
+and writes text over a `BytesIO`.
+
+`decimal`, `pickle`, `ipaddress` and `tokenize` are CPython's own modules,
+run as they are. `decimal` is the pure-Python one CPython keeps beside its C
+copy: exact and complete, but slower. A `Decimal` hashes like the int it
+equals, though it is a different dict key from that int. `pickle` turns
+values to bytes and back with `dumps` and `loads`, protocols 0 to 5, and
+reads pickles CPython wrote; with no files, `dump` and `load` take a
+`BytesIO`. `tokenize` is Python 3.11's tokenizer, the last one written in
+Python, so an f-string comes out as one `STRING` token rather than 3.12's
+`FSTRING_START` and the rest, and a `\r\n` line end comes out as `\n`.
+
+The [classic reference](/wasi-master/wmkeyboard/wiki/Classic-API-reference-(API-1-to-4)#the-python-you-get) has more
+detail on the built-in modules, strings and dicts.
 
 ## plugin
 
