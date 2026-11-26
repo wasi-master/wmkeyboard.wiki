@@ -1,5 +1,5 @@
 
-WM Keyboard ships 91 tools (panels, sensors, generators, and one-tap actions), but only a handful sit on the toolbar at once. The rest wait one tap away in the toolbox, and you decide which is which by dragging tools between the two.
+WM Keyboard ships 92 tools (panels, sensors, generators, and one-tap actions), but only a handful sit on the toolbar at once. The rest wait one tap away in the toolbox, and you decide which is which by dragging tools between the two.
 
 
 
@@ -58,7 +58,7 @@ Out of the box, the tools that come in pairs hold to their partner, the same pai
 
 Every other tool holds to its own settings page, which opens while your finger is still down, a moment after the buzz, so there's no need to hold on and guess when to let go. Start moving in that moment and you pick the tool up to move it instead. The cursor tools have pairs too (left and right to a word left and right, up and down to page up and down, word left and right to the start and end of the line), but their hold repeats the move, so the pairs only take over once **Hold to repeat on the toolbar** is off; see [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools).
 
-All of it is yours to change. Open any tool's own page and the **Press and hold on the toolbar** row picks another tool for its hold to run: hold Text edit to open the clipboard, say. The row shows what a hold does right now. The picker's first row, **Default**, says what the tool does untouched. **Settings page** gets the settings page back on a tool that has a pair, and **Does nothing** is for a tool whose hold you would rather have do nothing at all: it still buzzes, and nothing opens. On a tool that can [float over other apps](#tools-in-a-floating-box), **In a floating box** opens the tool itself in a box over the app. A tool you keep beside the suggestions holds the same way there as on the toolbar. The toolbox button has a hold of its own too: it opens the toolbox settings, and **Press and hold the toolbox button** under **Appearance / Toolbox** picks another tool, one of your buttons or nothing at all.
+All of it is yours to change. Open any tool's own page and the **Press and hold on the toolbar** row picks another tool for its hold to run: hold Text edit to open the clipboard, say. The row shows what a hold does right now. The picker's first row, **Default**, says what the tool does untouched. **Settings page** gets the settings page back on a tool that has a pair, and **Does nothing** is for a tool whose hold you would rather have do nothing at all: it still buzzes, and nothing opens. On a tool that can [float over other apps](#tools-in-a-floating-box), **In a floating box** opens the tool itself in a box over the app. When a hold on the toolbar runs another tool or one of your buttons, the name of what it runs pops up over the button the moment the hold counts, the way a key's long-press shows its popup, so you know you've held long enough before you let go. A tool you keep beside the suggestions holds the same way there as on the toolbar. The toolbox button has a hold of its own too: it opens the toolbox settings, and **Press and hold the toolbox button** under **Appearance / Toolbox** picks another tool, one of your buttons or nothing at all.
 
 The picker fills the screen. The tools sit in the same groups as on the Tools page, with a search field over them that matches a tool's name or its description. Tap a group's heading to fold it away; a folded heading still shows how many tools it holds. The key and swipe action picker in the layout editor works the same way. Each picker opens again with the groups folded and scrolled the way you left them, until the app is closed. The first time, it opens on the current choice.
 
@@ -77,7 +77,7 @@ The third gesture is optional too. **Rearrange by dragging**, under **Appearance
 
 **Tools / (any tool) / Swipe up on the toolbar**
 
-Each tool's page also has **Swipe up on the toolbar** and **Swipe down on the toolbar**, for two more actions on the same button. They use the same picker as the hold: another tool, one of your own buttons, the tool's settings page, **In a floating box** on a tool that floats, or **Does nothing**. A short flick straight up or down on the button runs it, the moment the finger has gone far enough. A sideways move still scrolls a scrolling bar, and a hold still holds.
+Each tool's page also has **Swipe up on the toolbar** and **Swipe down on the toolbar**, for two more actions on the same button. They use the same picker as the hold: another tool, one of your own buttons, the tool's settings page, **In a floating box** on a tool that floats, or **Does nothing**. A short flick straight up or down on the button runs it, the moment the finger has gone far enough. As the swipe sets off, a bubble over the button names what it will run, with an arrow for the direction. A sideways move still scrolls a scrolling bar, and a hold still holds.
 
 Both start at **Default**, which keeps the swipe as it was. Up opens a tool that floats in its box while **Swipe up to float** is on, and does nothing on any other tool. Down is left to the bar, which hides the keyboard while **Swipe down to hide** is on. A swipe you set takes that direction on that one button only; the rest of the bar keeps its swipes. The swipes work on the toolbar and the second toolbar, not in the toolbox, the column of tools beside the keys in landscape, or the buttons beside the suggestions.
 
@@ -136,11 +136,32 @@ A drag on any part of a tool that does nothing with a drag already moves the box
 
 The box draws over other apps through the same **Display over other apps** permission the floating button uses. The first time you open a box without it, the keyboard explains why and opens Android's page for it.
 
-## Tools on the home screen
+## Tools outside the keyboard
 
-**Tools / (any tool) / Add to home screen**
+**Tools / Shortcuts to tools**
 
-A tool with a panel can have an icon of its own on your home screen, so the level, the compass or the unit converter can stand in for an app you no longer need. **Add to home screen** on the tool's page asks your launcher to pin it. Tapping the icon opens a blank text box with the keyboard up and that tool already open on it. Whatever the tool types, such as a sum, a translation or a password, lands in the box, and **Copy** and **Share** under it take it from there. Each tool opens as its own entry in Recents, under the tool's name, so you can switch from the compass to the converter the way you switch apps, and tapping an icon again brings its tool back where you left it. An icon pinned before 0.6.6 still opens in one shared screen; pin it again to give it its own entry. The tool opens in WM Keyboard only, so if another keyboard is in use the screen says so and offers to switch. The Clock, Notes and To-do list pin their own screens in the app instead.
+A tool with a panel can open without a text field to type in, the way an app does: from an icon on your home screen, from its own entry in the app list, from the menu a press and hold on the WM Keyboard icon opens, or from **Open outside the keyboard** on its page in settings. A settings search for a tool's name lists the tool first, with an **Open** button on its row. Where it opens depends on the tool:
+
+- **Full screen**: the tools that can [float](#tools-in-a-floating-box), plus the compass, the bubble level, the moon phase, the weather and the password generator. The tool fills the screen with the same panel it has in the keyboard, and with what you had in it, since it is the same tool. Its bar has a back arrow, a pop-out button that moves the tool into a floating box over whatever you open next, and a button for the tool's settings page. A search box or text box inside the tool brings WM Keyboard up under it, and the screen makes room for the keys.
+- **Its own screen in the app**: the Clock, Notes and To-do list.
+- **Over a text box of its own**: every other tool, such as the trackpad or the emoji. The keyboard comes up with that tool already open on it, and whatever the tool types, such as a translation or a password, lands in the box, where **Copy** and **Share** take it from there.
+
+Each tool opens as its own entry in Recents, under the tool's name, so you can switch from the compass to the converter the way you switch apps, and opening a tool again brings it back where you left it. A tool shows in one place at a time: open the calculator full screen and it leaves the floating box or the keyboard, and if you open it there while it is full screen, the full-screen page says so and offers **Open it here again**. The tools run in WM Keyboard, so they open only while it is your keyboard. With another keyboard in use, the screen says so and offers to switch.
+
+**Shortcuts to tools** on the Tools screen sets all three ways in for every tool at once, and a tool's own page sets them for that tool:
+
+- **Home screen**: **Add a tool to the home screen** picks a tool, and your launcher asks where to put its icon. On a tool's page the same row is **Add to home screen**. Each tool has an icon of its own, drawn in the app's colours. An icon pinned before 0.6.6 still opens in one shared screen; pin it again to give it its own entry.
+- **App icon menu**: the lines a press and hold on the WM Keyboard icon shows, top line first. It starts with the four settings pages it has always had (Keyboard themes, Chat with the AI, Languages and Keyboard tools). Drag a line to move it, swipe it away to take it out, and **Add to the menu** adds a settings page or a tool. Android keeps a set number of lines per icon, which the screen names, and most launchers draw only the first four or five. **Back to the default menu** brings the four pages back. On a tool's page, **In the app icon's menu** adds or removes that tool.
+- **App list**: a switch per tool. A tool turned on gets an icon of its own among your apps, under its name, which you can move to the home screen or into a folder like any other app. On a tool's page the switch is **Show in the app list**.
+
+Launchers with their own shortcut list, a secondary launcher for one, offer **WM Keyboard tool** there and add any tool with its own icon. The same list starts with the four settings pages. Add those from there in a launcher that isn't your default home app: such a launcher can't open the app icon's menu, and a line copied from that menu opens the app's home page instead.
+
+<details>
+<summary><b>Icons from the old menu</b></summary>
+
+Before 0.6.8 the app icon's menu was fixed. If you dragged one of its four lines onto your home screen back then, that icon now shows as disabled: Android keeps a copy of a fixed line once the app drops it, and won't let the app touch it again. Remove it and drag the line back from the new menu.
+
+</details>
 
 ## What does this button do?
 
@@ -176,8 +197,6 @@ The trade is muscle memory against reach. Paging keeps every tool at the same sp
 Pick a page size that's a multiple of your row size and every page comes out with full rows. Ask for more tools than fit the panel's height and the page will scroll as well as swipe, which rather defeats the point.
 
 ## Folders
-
-Launchers with their own shortcut list, a secondary launcher for one, offer **WM Keyboard tool** there and add any tool with its own icon. **Add to home screen** on a tool's page does the same from here. The same list starts with the settings pages from the app icon's long-press menu (Themes, AI chat, Languages and Tools). Add them from there in a launcher that isn't your default home app: such a launcher can't open the long-press shortcuts themselves, and one copied from that menu opens the app's home page instead.
 
 A long toolbox is easier to scan in groups. Hold a tool, drag it over the middle of another one, and let go when that tool lights up: the two become a folder in that tool's place. The edges of a tool still mean "put it beside this one", so reordering works as before; only the middle files it. Drop more tools on the folder to add them, and drop a toolbar tool there to unpin it straight into the folder.
 
@@ -215,7 +234,7 @@ The keyboard works this out on the phone with small rules for each language that
 
 **Tools**
 
-All 92 tools have a settings screen under `Settings → Tools`, each with its own **Enabled** switch plus whatever options it carries.
+All 93 tools have a settings screen under `Settings → Tools`, each with its own **Enabled** switch plus whatever options it carries.
 
 **Colorful tool icons** sits at the top of that screen and is on by default. It tints each tool's icon with the tool's own accent color, in the toolbox grid and down this settings list. The pinned row on the keyboard itself is the exception: those icons take the theme's toolbar-icon color, so the bar stays one color whatever this is set to, unless you turn on **Color the pinned tools** under [Toolbar](/wasi-master/wmkeyboard/wiki/Appearance). Turn the setting off and the toolbox falls back to that same plain foreground color.
 
@@ -318,9 +337,9 @@ The chips only take the strip while no words are on offer; start typing and your
 
 **Direct boot** is the window right after a restart, before you've entered your PIN or pattern for the first time. The keyboard can't reach its stored data yet. Some tools work anyway.
 
-WM Keyboard exposes 50 of its 91 tools during that window: everything that's pure arithmetic, a sensor reading, or a control over the keyboard's own on-screen state. That's Emoji, Text editing, Trackpad, Numpad, Symbols, One-handed, Split, Floating, Keep on screen, Resize, Hide keyboard, Appearance, Autocorrect, Sound & haptics, Incognito, Selection actions, English words, Find & replace, Text repeat, Modes, Fancy text, Secondary layout, Language, Undo, Redo, Power saving, Calculator, Unit converter, Password generator, QR generator, Flashlight, Compass, Level, Moon phase, Copy, Cut, and all fourteen cursor tools. Paste is the one clipboard button left out: the clipboard itself is credential-encrypted, so before the first unlock the button would be there and do nothing.
+WM Keyboard exposes 50 of its 92 tools during that window: everything that's pure arithmetic, a sensor reading, or a control over the keyboard's own on-screen state. That's Emoji, Text editing, Trackpad, Numpad, Symbols, One-handed, Split, Floating, Keep on screen, Resize, Hide keyboard, Appearance, Autocorrect, Sound & haptics, Incognito, Selection actions, English words, Find & replace, Text repeat, Modes, Fancy text, Secondary layout, Language, Undo, Redo, Power saving, Calculator, Unit converter, Password generator, QR generator, Flashlight, Compass, Level, Moon phase, Copy, Cut, and all fourteen cursor tools. Paste is the one clipboard button left out: the clipboard itself is credential-encrypted, so before the first unlock the button would be there and do nothing.
 
-The other 40 sit it out until you unlock. That covers anything backed by a file on disk (Clipboard, Snippets, Notes, To-do list, Camera, Read back, downloaded speech or AI models), anything that needs a credential or the network (Translate, the online searches, AI, the paired computers of KDE Connect, the signed-in homes of the Smart home tool, Send files), anything that reads a content provider behind the lock screen (Calendar), and anything that has to launch a separate activity (Settings, Statistics, the document scanner). None of it is a toggle. The split is automatic, and it only applies before that first unlock.
+The other 41 sit it out until you unlock. That covers anything backed by a file on disk (Clipboard, Snippets, Notes, To-do list, Camera, Read back, downloaded speech or AI models), anything that needs a credential or the network (Translate, the online searches, AI, the paired computers of KDE Connect, the signed-in homes of the Smart home tool, Send files), anything that reads a content provider behind the lock screen (Calendar), and anything that has to launch a separate activity (Settings, Statistics, the document scanner). None of it is a toggle. The split is automatic, and it only applies before that first unlock.
 
 **Hide toolbar & clipboard on lock screen** under **Appearance / Toolbar** is a different thing, and it's off by default. It hides the *entire* toolbar rather than filtering it, any time the screen is locked, including long after you've unlocked the phone once since the last restart. Turn it on if you'd rather not have a pinned tool or the suggestion strip visible while you reply to a notification from the lock screen. Everything comes back the moment you unlock, even in the text box the keyboard was open in when the screen turned off, and even when a fingerprint unlocks the phone straight from a dark screen.
 

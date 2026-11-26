@@ -13,6 +13,8 @@ A search field sits above everything else on the screen, pinned under the title 
 
 A **Colorful tool icons** toggle sits above the list, on by default. It tints each tool's icon with its own accent colour, here and in the toolbox alike. Turn it off and every icon falls back to the theme's plain foreground colour.
 
+**Shortcuts to tools** opens one page for every tool's home-screen icon, its entry in the app list and its line in the app icon's menu, which you can reorder and fill with settings pages and tools. See [Tools outside the keyboard](/wasi-master/wmkeyboard/wiki/The-toolbar#tools-outside-the-keyboard).
+
 **Built-in file manager**, on by default, decides what a tool opens when it wants a file: the keyboard's own [file manager](/wasi-master/wmkeyboard/wiki/File-manager), or with it off, Android's picker. The Play Store build doesn't have this switch or the file manager.
 
 **Close floating boxes on a tap outside**, off by default, is for the tools that can open in a [box over other apps](/wasi-master/wmkeyboard/wiki/The-toolbar#tools-in-a-floating-box). On, a tap anywhere else on the screen closes the box. Taps on the keyboard don't count.
@@ -40,7 +42,7 @@ Tools are grouped by what they do, in this order. Each group starts folded shut,
 
 | Group | Tools |
 |---|---|
-| Panels | Emoji, Clipboard, Snippets, Notes, To-do list, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect, Smart home, Send files, Files, Music ID, WM Chroma |
+| Panels | Emoji, Clipboard, Snippets, Notes, To-do list, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect, Smart home, Send files, Files, Music ID, WM Chroma, Remote |
 | Scanners | Text scan (OCR), QR & barcode scanner, Document scanner |
 | Online tools | Translate, GIFs, Stickers, Web search, Image search, Wikipedia, Currency converter, Internet speed test, AI writing tools, AI reply |
 | Create and convert | Special symbols, Calculator, Unit converter, QR code generator, Password generator, Text repeat, Read back, Typing speed test |
@@ -49,7 +51,7 @@ Tools are grouped by what they do, in this order. Each group starts folded shut,
 | Quick actions | Undo, Redo, Copy, Cut, Paste, Autocorrect, Selection actions, English words, Switch language, Fancy text, Secondary layout, Incognito, Privacy shade, Sound & haptics, Themes, Power saving, Settings shortcut, Statistics, Resources |
 | Utilities | Flashlight, Screenshot, Compass, Bubble level, Calendar, Clock, Weather, Location, Moon phase, Plugins |
 
-Panels is the longest group by far. If twenty rows are too many to scan, turn on **Split the Panels group**, the switch just above the groups. It's off by default. On, Panels gives way to two groups in the same place: **Writing** holds Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Dictionary, Vocabulary, Learn from text, Find & replace and Grammar check, and **Connect and media** holds Camera, Gallery, App launcher, Media controls, Music ID, KDE Connect, Send files, Files and WM Chroma. Each of the two remembers whether you left it open, separately from Panels. The switch only changes this screen: the tool pickers elsewhere in settings, such as the floating button's, keep the one Panels group.
+Panels is the longest group by far. If twenty rows are too many to scan, turn on **Split the Panels group**, the switch just above the groups. It's off by default. On, Panels gives way to two groups in the same place: **Writing** holds Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Dictionary, Vocabulary, Learn from text, Find & replace and Grammar check, and **Connect and media** holds Camera, Gallery, App launcher, Media controls, Music ID, KDE Connect, Send files, Files, WM Chroma and Remote. Each of the two remembers whether you left it open, separately from Panels. The switch only changes this screen: the tool pickers elsewhere in settings, such as the floating button's, keep the one Panels group.
 
 The two AI tools are also on the Home screen's **AI** row, next to the chat and the history. Their switches there and here are the same switch.
 
@@ -68,12 +70,13 @@ Every tool's detail screen, reached by tapping its row above, starts with its sw
 
 
 1. **Turn on**: the same switch as on the list screen, repeated here. Its subtitle reads "Show this tool on the toolbar and in the toolbox".
-2. The tool's own settings: see the tool's guide page, linked from the table below.
-3. **Toolbar and toolbox**: a closed fold at the end, its heading naming what it holds. It stays open on that device once you open it.
+2. The ways the tool opens outside the keyboard, on every tool with a panel: **Open outside the keyboard** opens it now, full screen, on its own screen in the app or over a text box of its own; **Add to home screen** asks the launcher for an icon; **Show in the app list** (off by default) gives the tool an icon among your apps; **In the app icon's menu** (off by default) adds it to the menu a press and hold on the WM Keyboard icon opens. All but the first sit at the Standard depth. See [Tools outside the keyboard](/wasi-master/wmkeyboard/wiki/The-toolbar#tools-outside-the-keyboard).
+3. The tool's own settings: see the tool's guide page, linked from the table below.
+4. **Toolbar and toolbox**: a closed fold at the end, its heading naming what it holds. It stays open on that device once you open it.
    - **Show in toolbox**: on by default, and only shown while the tool is on. Switch it off and the tool leaves the toolbox grid but stays on everywhere else: pinned on the toolbar, opened by its keyword, reached from [selection actions](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions) or a hardware leader-key letter. It is for a tool you only ever reach one of those other ways, such as AI through a selection action, so the grid is one cell shorter. Each tool has its own switch.
    - **Icon colour**: only shown while **Colorful tool icons** is on. Tap it to open the [colour picker](/wasi-master/wmkeyboard/wiki/Theme-editor#the-color-picker) for just this tool's icon. The row reads Auto until you customise it, then shows the swatch with a restore control beside it. With **Gradient tool colors** on as well, this one row becomes two: **Icon colour, top left** and **Icon colour, bottom right**, one per end of the gradient. Leave the bottom-right one alone and it keeps tracking whatever you pick for the top left.
    - **Press and hold**: what a press and hold on the tool does while it is pinned to the toolbar.
-4. **Keyword shortcut**: a collapsed card, shown only for the tools that ship a built-in keyword. Tap its header to open it, and it stays open on that device. It holds a "Trigger words" field and a **Match capitals** switch, plus a "Reset to defaults" row once you've edited the words. Type one of a tool's words on its own (`wiki`, `calc`, `qr`, and so on) and a chip appears that opens the tool. [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips#keyword-chips-open-a-tool) documents the feature in full. This screen only lets you edit or clear the words for one tool at a time. While smart chips or Tool keywords are off, a note under the card says so, and its **Turn on** button switches both on from here.
+5. **Keyword shortcut**: a collapsed card, shown only for the tools that ship a built-in keyword. Tap its header to open it, and it stays open on that device. It holds a "Trigger words" field and a **Match capitals** switch, plus a "Reset to defaults" row once you've edited the words. Type one of a tool's words on its own (`wiki`, `calc`, `qr`, and so on) and a chip appears that opens the tool. [Smart chips](/wasi-master/wmkeyboard/wiki/Smart-chips#keyword-chips-open-a-tool) documents the feature in full. This screen only lets you edit or clear the words for one tool at a time. While smart chips or Tool keywords are off, a note under the card says so, and its **Turn on** button switches both on from here.
 
 The tool's own settings are specific to it, and most of them are already covered on that tool's own guide page, linked from the table below rather than repeated here. Where a tool page used to repeat a switch that another screen owns (the emoji key on the toolbar, the split gap, the floating width, automatic incognito, the three smart-chip switches), it now shows a row with the current value that opens the owner.
 

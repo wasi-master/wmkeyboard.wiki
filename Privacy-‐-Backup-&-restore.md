@@ -170,7 +170,12 @@ as you like, of any kind, on the Backup & restore screen:
 | **NFS** | An NFS export on your network that allows this phone | Yes |
 
 None of these send anything to a WM Keyboard server. There is no account with
-us, and nothing of yours passes through anything we run. **Test the
+us, and nothing of yours passes through anything we run.
+
+Each location that holds files, everything above except a picked folder,
+Git and email, also shows in the keyboard's [Files tool](/wasi-master/wmkeyboard/wiki/File-manager#servers-and-clouds)
+under **Servers and clouds**, to browse and change like a folder on the phone.
+The Files tool's own page adds them too, with backups off until you tick them. **Test the
 connection** in each location's sheet tells you straight away whether it
 works, rather than after the first night's backup fails.
 
@@ -347,7 +352,7 @@ Syncing again replaces a device's counts; it never adds them a second time.
 - **With a paired computer:** pair WM Keyboard on a computer over [KDE Connect](/wasi-master/wmkeyboard/wiki/KDE-Connect#pairing-with-wm-keyboard-on-a-computer) and it becomes a location of its own, **Nearby device**, ticked under **Sync through**, with sync turned on. The two hand each other their sync files directly while both are on the same network and the keyboard is open, so no cloud service is involved. **Sync with paired devices**, on by default, decides whether pairing does this.
 - **With your private space or work profile:** Android keeps each profile's files apart, so a folder location set up in one profile isn't writable from the other. Add an **Other profile** location in WM Keyboard in both profiles instead, with the same pairing code: tap **Copy the code** in one and **Paste a code** in the other. Adding it ticks it under **Sync through** and turns sync on. The first time, the copy in the private space or work profile takes your main profile's settings, and adds only what the main one doesn't have. While both copies are running, they hand each other their sync files over the phone's own loopback address (127.0.0.1), so nothing leaves the phone, and a private space that was locked catches up the next time you unlock it. Android 17 and later keep apps in different profiles apart: there the location shows a one-time `adb` command to run for each profile, then a restart.
 
-  Clips cross with the sync files when **Clipboard** is ticked under **What syncs**, so a copy reaches the other profile with the next sync. Turn on **Send each copy at once** in the Other profile location for it to go the moment you copy, while the two copies are linked. Each copy is sent on its own, in order, and lands at the top of the other profile's clipboard history; it isn't put on that profile's system clipboard, and it isn't sent back. Passwords and other clips the history hides never go, and a copy made while the history is off or paused stays where it is. The switch is off by default and set per location, so turn it on in the profile you copy in. A copy made while the other profile isn't running still goes with the next sync.
+  Clips cross with the sync files when **Clipboard** is ticked under **What syncs**, so a copy reaches the other profile with the next sync. Turn on **Send each copy at once** in the Other profile location for it to go the moment you copy, while the two copies are linked. Each copy is sent on its own, in order, and lands at the top of the other profile's clipboard history; it isn't put on that profile's system clipboard, and it isn't sent back. Passwords and other clips the history hides never go, and a copy made while the history is off or paused stays where it is. The switch is off by default and set per location, so turn it on in the profile you copy in. A copy made while the other profile isn't running still goes with the next sync. If you'd rather choose which clips cross, leave the switch off and use **Send to other profile** on a held clip, as the [clipboard page](/wasi-master/wmkeyboard/wiki/Clipboard-manager) describes: it needs no sync at all, and reaches the other profile through the share sheet when the link isn't up.
 - **Pausing:** **Pause sync** holds the scheduled and automatic syncs back for
   1 hour, 1 day, 1 week, or until you resume, and keeps everything else as it
   is. **Sync now** still works. Resuming syncs straight away.

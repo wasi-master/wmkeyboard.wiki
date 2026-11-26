@@ -41,11 +41,11 @@ Set a slot to **Cursor** and the drag moves the text cursor instead of typing. T
 
 Once the cursor is going by itself, the drag works like a joystick. Draw your finger back towards where the swipe began and the cursor slows down instead of stepping back, down to about a sixth of its speed close to the start; move out again and it speeds back up. It stops while your finger is back over the starting point, and turns round only once you cross it and go out on the other side.
 
-**Whole keyboard as touchpad** (off by default) hands the drag the whole key area once a swipe has turned into a cursor drag, the way SwiftKey's does. The keys dim, and a second finger landing on them types nothing until you lift. Your finger could always wander off the spacebar mid-drag; what changes is that the edges Keep moving while held uses are the sides of the keyboard instead of the ends of the spacebar, and its hold-still reach is a fifth of the keyboard's width. When the drag also moves up and down (the 2-D cursor touchpad, or Swipe up on the spacebar set to Touchpad), the keyboard's top and bottom edges keep the cursor moving between lines the same way.
+**Whole keyboard as touchpad** (off by default) hands the drag the whole key area once a swipe has turned into a cursor drag, the way SwiftKey's does. The keys dim, and a second finger landing on them types nothing until you lift. Your finger could always wander off the spacebar mid-drag; what changes is that the edges Keep moving while held uses are the sides of the keyboard instead of the ends of the spacebar, and its hold-still reach is a fifth of the keyboard's width. When the drag also moves up and down (the 2-D cursor touchpad, or Swipe up on the spacebar set to Touchpad), the keyboard's top and bottom edges keep the cursor moving between lines the same way, once the finger has travelled a line's distance toward that edge. A thumb that only settles a little lower on the spacebar doesn't start it.
 
 **Typing / Gestures / 2-D cursor touchpad**
 
-**2-D cursor touchpad** (off by default) turns the same drag into a touchpad. A vertical component now steps the cursor up and down through the text too, on the same Cursor speed distance. Both axes send real arrow-key events rather than computing a raw text offset, so vertical movement follows whatever line-wrapping the app is doing instead of guessing at it. Move the cursor directly changes that in one-line fields, where up and down go to the start and end of the text. Only movement that is mostly up or down counts toward a line step: the small wobble of a sideways drag drains away instead of adding up into a jump to another line. The toggle only appears once one of the two swipe slots above is set to Cursor, or Swipe up on the spacebar is set to Touchpad, and Cursor speed appears beside it.
+**2-D cursor touchpad** (off by default) turns the same drag into a touchpad. A vertical component now steps the cursor up and down through the text too, one line for about a key row of travel (or your Cursor speed distance, if that is longer). Both axes send real arrow-key events rather than computing a raw text offset, so vertical movement follows whatever line-wrapping the app is doing instead of guessing at it. Move the cursor directly changes that in one-line fields, where up and down go to the start and end of the text. Only movement that is mostly up or down counts toward a line step: the small wobble of a sideways drag drains away instead of adding up into a jump to another line. The toggle only appears once one of the two swipe slots above is set to Cursor, or Swipe up on the spacebar is set to Touchpad, and Cursor speed appears beside it.
 
 **Typing / Gestures / Swipe up on the spacebar**
 
@@ -126,7 +126,7 @@ With glide typing on, a letter with flick arms shares each swipe with the glide.
 
 ### Thumb-Key and MessagEase grids
 
-**Languages / (a language) / Layouts**
+**Languages & layouts / (a language) / Layouts**
 
 The grids of [Thumb-Key](https://github.com/dessalines/thumb-key) ship as layouts of their own, one Thumb-Key board and one MessagEase board for each language Thumb-Key has them for: **português thumb-key** sits under Portuguese, and English, German, French, Spanish, Russian and the rest have theirs. Enable one under the language's layouts like any other. Each is the three-by-three letter grid with a fourth column for emoji, numbers and ⌫, and a wide space bar beside ⏎, laid out the way Thumb-Key lays it out.
 

@@ -31,11 +31,9 @@ and the title says Heads or Tails.
 
 2. Under **Start from**, choose **A blank plugin**. Type a name and press **Create**.
 
-3. Open the menu (⋮) and choose **Name and permissions**. Turn on **Use API 5 (the wm package)**. Press **Save**.
+3. Delete the code in the editor. Paste the code from above.
 
-4. Delete the code in the editor. Paste the code from above.
-
-5. Look at the **Preview** beside the code. Press **Flip**.
+4. Look at the **Preview** beside the code. Press **Flip**.
 
 With **Run as you type** on, the preview runs your code again each time you
 stop typing. Errors show in the **Console** tab under the code.
@@ -44,13 +42,11 @@ stop typing. Errors show in the **Console** tab under the code.
 
 2. Choose **A blank plugin**. Type a name and press **Create**.
 
-3. Open the menu (⋮) and choose **Name and permissions**. Turn on **Use API 5 (the wm package)**. Press **Save**.
+3. Replace the code with the code from above.
 
-4. Replace the code with the code from above.
+4. Press the run button. The preview shows the panel. Press **Flip**.
 
-5. Press the run button. The preview shows the panel. Press **Flip**.
-
-6. Press **Install the plugin** to put it in the keyboard's Plugins tool.
+5. Press **Install the plugin** to put it in the keyboard's Plugins tool.
 
 <details>
 <summary><b>Turn plugins on first</b></summary>

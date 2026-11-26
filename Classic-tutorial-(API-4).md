@@ -388,9 +388,9 @@ plugin stays loaded. Fix the script. Rebuild the ZIP. Reinstall it.
 
 The keyboard's Python is a small one, the same subset
 [Clink](/wasi-master/wmkeyboard/wiki/Importing-from-other-keyboards#clink-actions) runs. Functions,
-lambdas, comprehensions, f-strings, slicing and `try` are all there; `class`,
-`with`, `yield` and decorators are not. A script that uses one is refused with a
-message that names it. The
+lambdas, classes, decorators, `with`, comprehensions, f-strings, slicing,
+`try`, generators and `match` are all there; `async` is not. A script that
+uses it is refused with a message that names it. The
 [API reference](/wasi-master/wmkeyboard/wiki/Classic-API-reference-(API-1-to-4)#the-python-you-get) has the whole list.
 
 <details>
@@ -435,6 +435,9 @@ repository, add an entry pointing at the file:
 The `sha256` is **required** for plugins, unlike every other addon type. The app
 will not install code it cannot verify. `tools/build_index.py` in the sample
 repository fills it in for you, and `tools/validate.py` checks it.
+
+`wmpy publish --repo` writes this entry for you, and `wmpy publish` sends the
+plugin to the community repository for review. See [Publishing](/wasi-master/wmkeyboard/wiki/Publishing).
 
 ## Where to next
 

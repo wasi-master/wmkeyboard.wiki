@@ -77,6 +77,10 @@ What you get back is a `Response`:
 | `r.url` | the address that answered, after redirects |
 | `r.raise_for_status()` | raises `http.HTTPError` for 400 and up, else gives back `r` |
 
+Code written for `requests`, `httpx` or `urllib.request` runs too: they are
+built in and go through the same call, with the same rules. See
+[requests, httpx and urllib](/wasi-master/wmkeyboard/wiki/requests,-httpx-and-urllib).
+
 ## Errors
 
 | Error | Means |

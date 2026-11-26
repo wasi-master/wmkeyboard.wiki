@@ -6,7 +6,7 @@ so it's worth keeping them apart.
 
 
 
-The badge sits at the right end of the toolbar whenever incognito is on, from either source. It never pushes a tool off the bar: when the pinned tools fill it, they shrink a little together to make room. Tap it to see why: a toast names the app when its field asked for incognito, which some apps do outside any private tab, or says the Incognito switch is on. When the Incognito tool is pinned to the toolbar, the badge stays hidden: the tool's highlighted button already shows that incognito is on. The keyboard also wears a large, faint incognito mark behind the keys, centred on the key rows, the number row and an arrow row included, so the sign stays in view while a tool or the clipboard has taken the toolbar's place. A tool with no keys under it, such as the clipboard before you search it, has the mark centred on the tool's own area instead. **Mark on the keyboard**, under **Tools / Incognito**, switches that mark off and leaves the badge. **Badge on the toolbar**, in the same place, does the opposite: off, the toolbar's tools stay where they are and the mark is the only sign.
+The badge sits at the right end of the toolbar whenever incognito is on, from either source. It never pushes a tool off the bar: when the pinned tools fill it, they shrink a little together to make room. Tap it to see why: a toast names the app when its field asked for incognito, which some apps do outside any private tab, or says the Incognito switch is on. When the Incognito tool is pinned to the toolbar, the badge stays hidden: the tool's highlighted button already shows that incognito is on. The keyboard also wears a large, faint incognito mark behind the keys, centred on the key rows, the number row and an arrow row included, so the sign stays in view while a tool or the clipboard has taken the toolbar's place. A tool with no keys under it, such as the clipboard before you search it, has the mark centred on the tool's own area instead. **Mark on the keyboard**, under **Tools / Incognito**, switches that mark off and leaves the badge. **Badge on the toolbar**, in the same place, does the opposite: off, the toolbar's tools stay where they are and the mark is the only sign. **Colour behind the keys**, off by default, adds a third sign: a colour of your choice over the board behind the keys.
 
 ## Turning incognito on
 
@@ -293,6 +293,11 @@ incognito or secure fields at all.
 - **Badge on the toolbar** (default **on**). The small incognito sign at the
   end of the toolbar. Off, nothing on the toolbar moves over for it, and the
   mark on the keyboard is the only sign.
+- **Colour behind the keys** (default **off**). On, the board behind the keys
+  takes a colour of its own while incognito is on, so the whole keyboard looks
+  different at a glance. It starts as a see-through deep purple; **Incognito
+  colour**, under it, picks another, transparency included. The keys and their
+  labels keep the theme's colours.
 - **Follow private browsing** is the same setting as above, shown again here
   because this is also where you'd look for it.
 

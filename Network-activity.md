@@ -66,7 +66,7 @@ The **Log** group at the bottom of the screen:
 
 A few parts of the app are other people's code that make their own requests, outside the code that fills this log. They're listed at the bottom of the screen and in full under [Google components](/wasi-master/wmkeyboard/wiki/Network-policy#google-components-and-what-they-report):
 
-- **ML Kit** (not in the F-Droid build) reports usage to Google when you use handwriting, text scan, QR scanning, document scanning, sticker background removal or on-device translation. Its model downloads go through Google's own code too.
+- **ML Kit** (not in the F-Droid build) downloads its models through Google's own code. Its usage reports and its translator's requests to Firebase are blocked, and what the parts that run from Play services send is Play services' request, not the keyboard's. With **Privacy / Google libraries** set to **Off**, ML Kit and those Play services parts don't run.
 - **Play services** downloads fonts by name when a script first needs one.
 - **Play Store builds** ask the Play Store about updates and about the parts of the app it delivers on demand.
 - **Voice typing** with Android's own recognizer is Android's request, not the keyboard's.

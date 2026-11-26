@@ -13,6 +13,7 @@ The keyboard has its own file manager. It opens in a panel over the keys, in the
 - **Pinned** folders as chips. Pin any folder with the pin at the end of its path row, or from its Properties card. Press and hold a chip to take it off.
 - **Recent**: the newest files on the phone, and the folders you opened last.
 - **Added folders**, and **Add a folder** to add another (see below).
+- **Servers and clouds**: your own servers and cloud accounts, such as a Nextcloud, an SFTP server or a Dropbox (see below).
 
 The storage cards, the tiles and Recent need Android's **All files access**, which the Google Play build cannot ask for.
 
@@ -22,6 +23,26 @@ The storage cards, the tiles and Recent need Android's **All files access**, whi
 
 How fast an added folder answers depends on the app behind it. A network share or a cloud folder is read over the network, a folder at a time.
 
+### Servers and clouds
+
+Add a server or a cloud account on the tool's own page, **Tools / Files / Servers and clouds**, or with **Add a server or cloud** under Places, which opens that page. It takes WebDAV (Nextcloud and the others), SFTP, Windows shares (SMB), FTP, S3, NFS, Google Drive, Dropbox, OneDrive, Box, pCloud, Synology, QNAP, MEGA, iCloud Drive and Proton Drive, set up with the same sheet and **Test the connection** button as a backup location.
+
+The page and the [backup locations](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore#automatic-backup) share one list. A location you set up for backups shows here with the same address and sign-in, and one you add here gets no automatic backups unless you tick it on the Automatic backup screen. Removing one from either page removes it from both; nothing on the server is deleted. Git, email, a nearby device and the other profile hold backups rather than folders, so they show only on Backup. The offline build has no internet, so it has no Servers and clouds.
+
+A server opens at the top of what its login reaches rather than at the backup's own folder: an SFTP account's home, a share's root, the whole bucket, the whole Nextcloud account. Dropbox and OneDrive give the app only a folder of its own under Apps, so that folder is what they show.
+
+Everything works there as on the phone: open, preview, send, share, search inside a folder, copy and move both ways, rename, new folder, zip and unzip, delete. A few things work differently, so that nothing gets lost on the way:
+
+- A file going to a server is copied whole to the phone first, uploaded under a hidden temporary name, and given its real name only once its size checks out. If the upload fails or you stop it, the temporary file is removed and nothing under the real name changes.
+- A name already taken is never written over. A copy gets `name (1)`, as on the phone, and **Replace** removes the old file only after the new one has arrived whole.
+- A move deletes the original only after its copy has arrived. A move inside one server is done by the server itself.
+- A file is fetched whole before it opens, since players and PDF pages need to jump around in it. The keyboard keeps up to 512 MB of fetched files and reuses one until the server reports a different size or date.
+- Folders on a server show icons rather than thumbnails, and a preview has no strip of the folder's other pictures, since each picture would be a download. **Import** reads a file on a server only when it is 8 MB or smaller.
+- A delete is permanent, as on the phone, and a folder goes one file at a time. If the server refuses one, the rest stays.
+- Google Drive and MEGA let one folder hold two things with the same name. Both show, each with its own date and size, and each row is its own file: whatever you do to one never touches the other.
+
+The connection to a server stays open while you browse and closes after about a minute and a half of quiet. Changing a location's details in settings closes it at once, so the next look signs in with the new ones.
+
 ## The first time
 
 Without All files access, Places shows **Add a folder**, and in builds that can ask for it, **All of the phone's storage**, which explains the grant before it sends you to Android's switch. On Android 7 to 10 it asks for the storage permission instead. The grant reaches every file in shared storage, because Android has no narrower one for browsing. The keyboard reads only the folders you open and the names you search for. See [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions#the-ones-that-arent-permissions).
@@ -30,7 +51,7 @@ A tool's pick with no grant and no added folder shows a screen of its own: **All
 
 ## Moving around
 
-Folders show as a grid of thumbnails: photos and videos show themselves, and every other file shows an icon in the colour of its kind with its extension as a badge. The view button in the header switches to a list, with each file's size and date. The choice is kept.
+Folders show as a grid of thumbnails. Photos and videos show themselves, a PDF its first page, a song its cover art, an app package its icon, a text or code file its first lines, and a zip or comic book the first picture inside it. Every other file shows an icon in the colour of its kind with its extension as a badge. The view button in the header switches to a list, with each file's size and date. The choice is kept.
 
 The row above the files shows where you are, and any step in it is a tap away. Back returns to the place you came from (a tile, a pinned folder, the folder above), then up a folder, and out of the top back to the keys (or to the tool that asked). A folder you opened before shows at once while the keyboard reads it again. A folder with thousands of files says how many it has read so far. The expand button makes the panel nearly as tall as the screen.
 
@@ -49,16 +70,22 @@ A filter searches on its own, so you can list every PDF from this month without 
 
 ## Opening and previewing a file
 
-In the Files tool, a tap on a file opens it in the app for it, a photo in your gallery app or a video in your player, and Android asks which app when you have not picked one. Turn on **Tap a file to preview it** on the tool's page (**Tools / Files / Tap a file to preview it**) to see it in the keyboard instead:
+In the Files tool, a tap on a file shows it in the keyboard. **Open with** in the preview hands it to another app. To have a tap open the file in its app straight away, a photo in your gallery app or a video in your player, turn off **Tap a file to preview it** on the tool's page (**Tools / Files / Tap a file to preview it**). The keyboard shows:
 
 - Pictures fill the panel. Pinch or double-tap to zoom, and the folder's other pictures and videos run along the bottom.
-- Videos play, and a tap pauses them. Recordings play with their title and artist.
+- Videos wait for a tap to play, with their first frame showing. A tap plays or pauses and brings back the controls, which fade while it plays: drag the bar to jump, and the speaker button turns the sound off or on.
+- Recordings play with their title and artist, and their bar can be tapped or dragged too.
 - Text and code show with line numbers, code in colour. Up to the first 256 KB is shown.
 - PDFs show a page at a time.
 - An app package (APK) shows its icon, name, package name, version and the oldest Android it runs on.
 - A zip shows what it holds, with **Extract here**.
+- A file WM Keyboard can import shows what it holds and what importing it does. That covers its own exports (a theme, a layout, a backup, snippets, a sticker, icon or sound pack, a plugin) and other apps' files it converts: another keyboard's backup, theme or layout, a Keyman package, a Gboard dictionary, a font, a word list.
+
+When you go back from a preview, the list is where you left it, with the last file you looked at in view.
 
 Swipe sideways for the next or previous file. Every preview has the same actions: **Send to chat**, **Type**, **Share**, **Open with** and **Properties** (the i button). Text files also have **Copy text**.
+
+A file WM Keyboard can import also has **Import**, first in the row and under its description. It opens the same import window as opening the file from a file manager, over the app you are in, which asks anything still to ask (a layout's language, a backup's password, which parts of another keyboard's backup to bring over) and then imports it. When the file has another view too, such as a theme's text, **View with** switches between **Import** and **Built-in**.
 
 With the Tap setting off, **Preview** in the selection's ⋮ menu shows the one file you picked.
 
@@ -132,9 +159,10 @@ The Play build has no built-in picker, so these tools open Android's picker ther
 
 The Files tool's page (**Tools / Files**) has:
 
+- **Servers and clouds**, the servers and cloud accounts the tool can open (see [above](#servers-and-clouds)).
 - **Two lists side by side**, off by default.
 - **Show files as a grid**, on by default. Off shows a list.
-- **Tap a file to preview it**, off by default.
+- **Tap a file to preview it**, on by default. Off opens a file in its app.
 - **Thumbnails**, on by default. Off shows an icon for every file, which is quicker on a slow drive or network share.
 - **Folders first**, on by default. Off sorts folders among the files.
 - **Show hidden files**, off by default: names that start with a dot.

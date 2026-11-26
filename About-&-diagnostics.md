@@ -55,6 +55,7 @@ The **App** group, under Community, holds six rows:
 - **What's new** opens the release notes of the version you have installed, on every build. See [Reading what changed](#reading-what-changed).
 - **Show what's new after an update** opens those same notes by themselves the first time the app opens after an update, once per version. A first install doesn't show them. On by default; turn it off to only read them from the row above.
 - **New settings** brings back the bar that walks through the settings the latest update added, with their gold borders, after you've closed it or cleared the borders. On a first install there is nothing to show yet. See [Seeing what an update added](/wasi-master/wmkeyboard/wiki/Settings-AZ#seeing-what-an-update-added).
+- **Skip new settings that are switched off** (Standard, off by default) makes that walk pass over a new setting that another setting is hiding, such as the arrow row's keys while the arrow row is off, instead of showing it greyed out.
 - **Licence** shows "MIT, © 2026 Wasi Master" and opens the app's own MIT licence text in full underneath it, monospaced and horizontally scrollable.
 - **Source code** opens the GitHub repository directly in your browser; unlike the Share rows further down, this one navigates immediately rather than opening a share sheet.
 
@@ -84,10 +85,32 @@ The **Settings app** group sits further down, under Feedback, because its rows a
 - **How many settings to show** is the settings depth: Simple, Standard or Everything. It starts from the setup wizard's answer above. See [Choosing how many settings you see](/wasi-master/wmkeyboard/wiki/Settings-AZ#choosing-how-many-settings-you-see).
 - **Show where settings are hidden** (off by default) puts a **more settings** row at the end of every group the depth left something out of, and shows Home's left-out rows as a closed **More** group.
 - **Show switched-off settings** (off by default) keeps the settings that only appear once another one is on in view all the time. While the setting they depend on is off they are greyed out and do nothing when tapped, though a drag that starts on one still scrolls the page. The same switch covers a setting greyed out because another setting overrides it, such as a size the active theme's own layout pins: with the switch off that row is hidden too, and comes back once the other setting lets it go. A search result or link to such a row still shows it. Together with the depth at **Everything**, every setting is on screen. Rows that are not settings stay out of it: an **Allow** row for a permission you have already given, such as the three under **Tools / Clock**, is gone for good once the permission is in hand, and a list's reorder view only shows while you are reordering.
+- **Top bar buttons** opens a page of switches, one for each quick button that can sit in the bar at the top of every settings page, left of search. See [Top bar buttons](#top-bar-buttons).
 - **Other paths under the path bar** (on by default) is the **Also under** line under a page's path, which names the other ways you have reached that page in this visit. Off gives its line back to the page. Pages opened by the New settings walk-through or a link never add to it.
 - **Help pictures** is how the pictures and clips in a setting's **?** reach the phone: **Ask** (the default) asks the next time you open an explanation that has one, **All at once** downloads the pack for the look you use, **One at a time** fetches each picture as you open it, and **Off** keeps explanations as words. Once any are on the phone, **Downloaded help pictures** under it shows their size and deletes them. See [Seeing what a setting does](/wasi-master/wmkeyboard/wiki/Settings-AZ#seeing-what-a-setting-does).
 - **Short app name** is a switch, off by default. Turn it on and your app drawer and home screen call the app **WMK** instead of **WM Keyboard**, so a narrow launcher grid doesn't cut the name short. See [Changing the name under the icon](#changing-the-name-under-the-icon).
 - **Show in app drawer** is a switch, on by default. Turn it off and the icon leaves your app drawer and home screen, while the keyboard keeps working. See [Hiding the icon](#hiding-the-icon). Android TV doesn't show this row.
+
+### Top bar buttons
+
+**About / Top bar buttons**
+
+Every settings page has search and the favourites star in its top bar. This page adds more buttons beside them, for the things you would otherwise walk back through the menus to reach. Each one is a switch, and only **Search** is on at first, so the bar looks the way it always has until you turn something on. The buttons sit left of search in the order the page lists them:
+
+- **Undo** takes back your last settings change and takes you to it. If you made the change on another page, that page opens with the setting flashed; on the same page the setting just flashes. Touch and hold it for **Undo the last 10 minutes**, **Restore a point** (your saved restore points) and **Change history**.
+- **Redo** puts back what the last undo took back, and goes to it the same way. Once you change something else after an undo, there is nothing left to redo.
+- **Undo the last 10 minutes** takes back every change from the last 10 minutes in one press.
+- **Restore a point** lists your restore points. Picking one asks first, as on the Backup screen.
+- **Change history** opens the list of every change you made, on the Undo and restore points page.
+- **Recent pages** lists the pages you opened lately.
+- **What's new** shows the bar that walks through the settings the latest update added, or puts it away.
+- **Settings home** goes back to the first page in one press. It is not shown on the home page itself.
+- **Force restart** restarts the keyboard, after asking. The keyboard first saves the words it learnt and your clipboard, then stops, and starts fresh the next time you type. The settings app shares its process, so it closes too. If the keyboard is not running, the button says so and does nothing.
+- **Search** is the search button the bar always had. Turn it off to give its room back.
+
+Undo, Redo and the 10-minute undo work from the change history, so they need **Keep a change history** on, under **Data / Backup & restore / Undo and restore points**, which it is unless you turned it off. A greyed-out button has nothing to do right now, and pressing it says so. A change made from the keyboard or while the app was closed has no page to go to, so it is undone where you are.
+
+On a narrow screen a long page title has less room in the collapsed bar with several buttons on.
 
 ### Changing the name under the icon
 
@@ -230,13 +253,13 @@ Android counts memory and processor time for the whole app, not for each feature
 
 - **Memory now** is the total the keyboard uses, the same figure as the system's App info page, split into the kinds Android reports: native memory (where the speech, language and translation models live), the app code's objects, graphics, code and the rest.
 - **Load** says how busy the keyboard judges the phone to be, the state [Adapt to the phone's load](/wasi-master/wmkeyboard/wiki/Power-saving#when-the-phone-is-busy) works from: normal, busy or heavy, with the kind of phone it took this for (low-end, mid-range or high-end) and which readings raised it (dropped frames, heat, low memory, slow suggestions). Tap it for the switch. It reads "Not measured yet" until the keyboard has opened once since the app started.
-- **Loaded models** lists each model in memory right now, such as the local language model, offline voice typing, translation, text scanning, the grammar checker or the glide model, with the size of its file as an estimate of what it holds. **Unload** frees one at once; a language model that is still writing an answer is freed as soon as the answer ends. **Unload everything** frees them all along with decoded icons, thumbnails and open dictionaries. A model loads again the next time you use it, which takes a moment. The sticker generator and search by meaning run in processes of their own and appear with their memory but no button: each unloads its model a few minutes after you last use it. Tap a model to open the settings where you can switch it off or delete its download.
+- **Loaded models** lists each model in memory right now, such as the local language model, offline voice typing, translation, text scanning, the grammar checker or the glide model, with the size of its file as an estimate of what it holds. **Unload** frees one at once; a language model that is still writing an answer is freed as soon as the answer ends. **Unload everything** frees them all along with decoded icons, thumbnails, dynamic stickers and open dictionaries. A model loads again the next time you use it, which takes a moment. The sticker generator and search by meaning run in processes of their own and appear with their memory but no button: each unloads its model a few minutes after you last use it. Tap a model to open the settings where you can switch it off or delete its download.
 - **Processor time** is the closest thing to battery use an app can measure for itself. It's counted per thread and grouped by the thread's name, so work that a model does on threads it named shows under **Models**, drawing under **Drawing**, and so on, each with its share of one core over the last two seconds.
 - **Running now** lists the app's services that Android is running, such as the keyboard and the spell checker.
 - **Caches** shows the cache folders, which Android may clear by itself, with a link to [Storage](#seeing-what-the-app-is-using) to clear them.
 - **Battery** opens the system's battery usage page and links to [Power saving](/wasi-master/wmkeyboard/wiki/Power-saving). With [Shizuku](/wasi-master/wmkeyboard/wiki/App-launcher#shizuku-and-root) allowed for the keyboard, or root turned on in the app launcher's settings, it also shows Android's own estimate of what the keyboard used since the last full charge, in mAh, with its share of what the phone used and the biggest parts, such as processor and Wi-Fi. That figure comes from Android's power model, so it is an estimate too. Tap it to read it again. Without Shizuku, the row in its place walks you through getting it, starting it and allowing the keyboard.
 
-The keyboard already unloads every model by itself when it has been hidden for 2 minutes. Power saving's **Loaded models** switch shortens that to 15 seconds while power saving is on.
+The keyboard already unloads every model by itself when it has been hidden for 2 minutes, along with decoded thumbnails, icons and dynamic stickers. Power saving's **Loaded models** switch shortens that to 15 seconds while power saving is on. The pictures a panel decoded, such as GIF, sticker, gallery and file thumbnails, are let go of about 20 seconds after you close the panel, so typing for the rest of the day does not carry them.
 
 ## Sharing the app
 
@@ -309,7 +332,7 @@ A bug that only shows up in one app's field (Enter sends instead of making a new
 
 ## Options
 
-There are only five switches and two pickers in this whole tree. Everything else is either a display-only row (Version, Dictionaries) or a read-only browser (the licence and diagnostics screens).
+There are only five switches and two pickers in this whole tree, besides the Top bar buttons page. Everything else is either a display-only row (Version, Dictionaries) or a read-only browser (the licence and diagnostics screens).
 
 **About**
 
@@ -317,7 +340,23 @@ There are only five switches and two pickers in this whole tree. Everything else
 |---|---|---|
 | Short app name | Toggle | Off |
 | Show in app drawer | Toggle | On |
+| Skip new settings that are switched off | Toggle | Off |
 | App language | Choice | System default |
+
+**About / Top bar buttons**
+
+| Setting | Control | Default |
+|---|---|---|
+| Undo | Toggle | Off |
+| Redo | Toggle | Off |
+| Undo the last 10 minutes | Toggle | Off |
+| Restore a point | Toggle | Off |
+| Change history | Toggle | Off |
+| Recent pages | Toggle | Off |
+| What's new | Toggle | Off |
+| Settings home | Toggle | Off |
+| Force restart | Toggle | Off |
+| Search | Toggle | On |
 
 **About / Documentation**
 
