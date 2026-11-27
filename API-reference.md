@@ -80,18 +80,26 @@ needs:
   `global`, `nonlocal`, `del`, and `match`/`case` with Python's patterns
 - generators: `yield`, `yield from`, `send`, `throw` and `close`, and generator
   expressions, which run only as far as something asks
-- the walrus `:=`, `...`, `eval` and `exec`, `from module import *`, and
-  `from __future__ import annotations`
+- the walrus `:=`, `...`, `eval`, `exec` and `compile`, `from module import *`,
+  and `from __future__ import annotations`, which keeps annotations as their
+  text
 - `async def`, `await`, `async for` and `async with`, which `asyncio` runs one
-  coroutine at a time (see below)
-- list, dict and set comprehensions, f-strings (`{x=}` too), slicing, slice
-  assignment, unpacking with a starred target (`first, *rest = items`), type
-  annotations (read and ignored)
+  coroutine at a time (see below), and `async for` in a comprehension
+- list, dict and set comprehensions, f-strings (`{x=}` too, and a field that
+  runs over several lines of a triple-quoted f-string), slicing, slice
+  assignment, and unpacking with a starred target (`first, *rest = items`)
+- type annotations: a class's and a module's are evaluated into
+  `__annotations__` where they stand, a function's the first time its
+  `__annotations__` is read, and one naming something not defined yet is kept
+  as its text
 - your own exceptions: `class NotFound(Exception): pass`, and every builtin
-  exception class Python has, `ExceptionGroup` apart
+  exception class Python has, `ExceptionGroup` and `BaseExceptionGroup`
+  included, with `split`, `subgroup` and `add_note` (there is no `except*`)
 - subclasses of `dict`, `list`, `str`, `int`, `float`, `tuple`, `set` and
   `bytes`, with `super()` reaching the type's methods and `__missing__` for a
-  dict subclass
+  dict subclass, and of `property`, `classmethod` and `staticmethod`, whose
+  instances work as the decorator does unless the class gives its own
+  `__get__`
 - integers of any size, as Python's are, with `<<`, `>>` and the other bit
   operators, and `int.from_bytes` and `n.to_bytes` for binary formats
 - complex numbers: `1 + 2j`, `complex("1+2j")`, `z.real`, `z.imag`,
@@ -108,18 +116,22 @@ needs:
   live `obj.__dict__`, in-place methods such as `__iadd__`, and the number
   hooks (`__index__`, `__int__`, `__float__`, `__abs__`, `__round__` and the
   rest) that the builtins and `math` ask
+- what packages use to look at code: a class's `__dict__` and `vars(cls)` are
+  read-only views, `__mro_entries__` and `__orig_bases__`, a module's own
+  `__getattr__`, `__spec__` on every module, and finders in `sys.meta_path`
 
 `hash()` of a number or a tuple is CPython's, so `hash(2)` is 2 and
 `hash(2.5)` is the same on the phone as on a computer.
 
-Not there: `compile`, `open` and `%` formatting of bytes.
+`open` raises `PermissionError` and `input` raises `EOFError`, as there are
+no files and no console to read. `%` formatting of bytes is not there.
 
 **Modules you can import:**
 
 | | |
 |---|---|
 | Built in | `math`, `random`, `time`, `json`, `re`, `sys` |
-| Python's own | `abc`, `argparse`, `array`, `ast`, `asyncio`, `base64`, `binascii`, `bisect`, `builtins`, `calendar`, `cmath`, `codecs`, `collections`, `collections.abc`, `configparser`, `contextlib`, `contextvars`, `copy`, `copyreg`, `csv`, `dataclasses`, `datetime`, `decimal`, `difflib`, `email` and its modules, `enum`, `errno`, `fnmatch`, `fractions`, `functools`, `gzip`, `hashlib`, `heapq`, `hmac`, `html`, `importlib` (with `.util`, `.metadata`, `.resources`), `inspect`, `io`, `ipaddress`, `itertools`, `keyword`, `logging`, `mimetypes`, `numbers`, `operator`, `os.path`, `pickle`, `pprint`, `secrets`, `shlex`, `statistics`, `string`, `struct`, `textwrap`, `token`, `tokenize`, `traceback`, `types`, `typing`, `unicodedata`, `unittest` and `unittest.mock`, `urllib.parse`, `uuid`, `warnings`, `weakref`, `zlib` |
+| Python's own | `abc`, `argparse`, `array`, `ast`, `asyncio`, `atexit`, `base64`, `binascii`, `bisect`, `builtins`, `calendar`, `cmath`, `codecs`, `collections`, `collections.abc`, `colorsys`, `concurrent.futures`, `configparser`, `contextlib`, `contextvars`, `copy`, `copyreg`, `csv`, `dataclasses`, `datetime`, `decimal`, `difflib`, `email` and its modules, `encodings.aliases`, `enum`, `errno`, `fcntl`, `fnmatch`, `fractions`, `functools`, `gc`, `getpass`, `gettext`, `glob`, `gzip`, `hashlib`, `heapq`, `hmac`, `html` with `html.entities` and `html.parser`, `http` with `http.client`, `http.cookies`, `http.cookiejar` and `http.server`, `importlib` (with `.util`, `.metadata`, `.resources`), `inspect`, `io`, `ipaddress`, `itertools`, `keyword`, `linecache`, `locale`, `logging`, `mimetypes`, `mmap`, `multiprocessing`, `ntpath`, `numbers`, `operator`, `optparse`, `os.path` (and `posixpath`), `pathlib`, `pickle`, `platform`, `pprint`, `queue`, `reprlib`, `secrets`, `select`, `selectors`, `shlex`, `shutil`, `signal`, `socket`, `socketserver`, `ssl`, `stat`, `statistics`, `string`, `struct`, `subprocess`, `sysconfig`, `tarfile`, `tempfile`, `textwrap`, `threading` and `_thread`, `timeit`, `token`, `tokenize`, `traceback`, `types`, `typing`, `unicodedata`, `unittest` and `unittest.mock`, `urllib.parse`, `uuid`, `warnings`, `weakref`, `webbrowser`, `xml.dom.minidom`, `xml.etree.ElementTree`, `xml.sax`, `xml.parsers.expat`, `zipfile`, `zlib`, `zoneinfo` |
 | The keyboard's | `wm` and its modules on this page |
 | Yours | every other `.py` file in your plugin: `import helpers` |
 
@@ -127,21 +139,89 @@ Not there: `compile`, `open` and `%` formatting of bytes.
 `month`, `day`, `hour`, `minute`, `second`, `weekday`, `yearday`) and
 `format(pattern, seconds)` with Java date patterns such as
 `"EEE d MMM yyyy"`, and Python's own `localtime`, `gmtime`, `strftime`,
-`strptime`, `mktime`, `asctime`, `perf_counter` and `time_ns`. It has no
-`sleep`: a plugin waits with a timer. `sys` has `version_info` (3.12),
+`strptime`, `mktime`, `asctime`, `perf_counter` and `time_ns`. `sleep(0)`
+returns, but a longer `sleep` raises `RuntimeError`, as the keyboard has to
+keep answering keys: a plugin waits with `plugin.after(seconds, fn)`. `sys`
+has `version_info` (3.13),
 `platform` (`"android"`), `maxsize`, `argv`, `exit`, `getrecursionlimit`,
-`setrecursionlimit`, `float_info`, `int_info`, `hash_info` and
-`set_int_max_str_digits`. `sys.stdout.write`, `print(..., file=sys.stderr)`,
+`setrecursionlimit`, `float_info`, `int_info`, `hash_info`,
+`set_int_max_str_digits`, `getsizeof` (CPython's sizes), `flags` (none set),
+`implementation` (named `"cpython"`), empty `prefix` and `base_prefix`, and
+`modules` and `meta_path`, which imports read: a finder put in `meta_path`
+supplies modules nothing else has, as with CPython's importlib.
+`sys.stdout.write`, `print(..., file=sys.stderr)`,
 `logging` and `warnings` all write to the plugin's log, where `print` goes.
 `os` is only its path functions and an empty `environ`: files go through
-[`wm.storage`](#storage) and [`wm.files`](#files). `unicodedata` has normal
+[`wm.storage`](#storage) and [`wm.files`](#files).
+
+Some modules stand in for what plugins go without, so packages that import
+them still load:
+
+- `threading`, `_thread` and `queue` have one thread. A lock is never held by
+  anyone else, and a `Thread` runs its target when `start()` is called. What
+  would wait for another thread raises `RuntimeError` instead of hanging: a
+  blocking `acquire` of a held lock, or `wait()` with no timeout on an unset
+  event or a condition. A `Timer` never fires.
+- `pathlib` paths join, split and match as on Linux. Asking about the disk
+  answers as for a path that is not there: `exists()` is false and `iterdir()`
+  finds nothing. Reading or writing raises `PermissionError`.
+- `subprocess` has its constants, exceptions and `CompletedProcess`. Starting
+  a program raises `PermissionError`.
+- `shutil` has `get_terminal_size` (80 by 24 unless `COLUMNS` and `LINES` in
+  `os.environ` say otherwise), `copyfileobj` and `ignore_patterns`. Copying,
+  moving and deleting files raise `PermissionError`, and `which` finds
+  nothing.
+- `platform` says Android on a 64-bit ARM phone, running the Python version
+  `sys.version_info` gives. It leaves out who the phone is, so `node()` and
+  `release()` are empty.
+- `zoneinfo` knows only UTC and its aliases. A naive `datetime` is already in
+  the phone's time zone.
+- `gettext` finds no `.mo` files, so `translation(..., fallback=True)` gives
+  the untranslated text; for your own plugin's languages use
+  [`_()`](#translations). `locale` is the C locale.
+- `xml.etree.ElementTree`, `xml.sax` and `xml.parsers.expat` read and write
+  XML, with namespaces. The parser is written in Python, so it hands over a
+  document once all of it has been fed in.
+- `socket`, `ssl`, `select`, `selectors` and `socketserver` have their
+  constants, exceptions and classes, and `socket`'s address helpers
+  (`inet_aton`, `inet_pton`, `htons`) work. Opening a connection or asking
+  the network anything raises `PermissionError`: web requests go through
+  [`wm.http`](#http), or the keyboard's `requests` and `httpx`. `ssl`'s
+  `SSLContext` keeps the settings it is given.
+- `http.client` reads an HTTP response from any file object, and
+  `http.cookies`, `http.cookiejar` and `http.server`'s request handlers work.
+  Their connections and servers raise `PermissionError` when they would
+  open a socket.
+- `concurrent.futures` executors run each call when it is submitted and
+  hand back a finished `Future`, so `map`, `as_completed` and `wait` work.
+  `multiprocessing` has `cpu_count`, locks and queues, and a `Pool` that runs
+  tasks in the plugin; starting a `Process` raises `PermissionError`.
+- `tempfile.TemporaryFile` and `SpooledTemporaryFile` are held in memory.
+  Anything that needs a name on disk raises `PermissionError`.
+- `zipfile` and `tarfile` read and write archives in memory, such as in a
+  `BytesIO` or a file from [`wm.files`](#files).
+- `signal` keeps the handlers it is given, but no signal ever arrives.
+  `glob` finds no files, `gc.collect()` frees nothing more, and `sysconfig`
+  describes an empty installation. `getpass.getpass()` raises `EOFError`,
+  `webbrowser.open()` answers `False`, and `mmap` and `fcntl` raise
+  `PermissionError`.
+- `atexit` keeps its functions, but a plugin never exits the way a program
+  does, so nothing runs them. `linecache` has no lines to give.
+
+`unicodedata` has normal
 forms, categories, digit values and character names. Everything in
 `itertools` hands out one item at a time, as in Python: `count`, `cycle` and
 `repeat` go on without end, and `chain`, `groupby` and `tee` read their input
 only as far as you take from them. `collections.Counter`, `defaultdict` and `OrderedDict` are dict
 subclasses and `namedtuple` and `typing.NamedTuple` make tuple subclasses, as
 in Python, so they go into `json.dumps` and pass `isinstance(x, dict)` or
-`isinstance(p, tuple)`. In `enum`, an `IntEnum`, `StrEnum` or `IntFlag`
+`isinstance(p, tuple)`. `ChainMap`, `UserDict`, `UserList` and `UserString`
+are CPython's. So is `functools`: `lru_cache` keeps the most recently used
+calls (with `cache_info()`), and `partialmethod`, `singledispatch`,
+`singledispatchmethod` and `cached_property` are there. `abc` marks methods
+with `abstractmethod`, or the older `abstractproperty`,
+`abstractclassmethod` and `abstractstaticmethod`, and a class that leaves
+one unwritten can't be instantiated. In `enum`, an `IntEnum`, `StrEnum` or `IntFlag`
 member, or one of `class Color(str, Enum)`, is a value of that type:
 `Color.RED == "red"`, and `json.dumps` writes its value. `Flag` members
 combine with `|`, `&`, `^` and `~`, and `Enum("Animal", "ANT BEE")` makes an
@@ -159,7 +239,8 @@ in memory. `str.encode`, `bytes.decode` and `codecs` know UTF-8 (with or without
 a signature), UTF-16, UTF-32, ASCII, Latin-1, Windows-1252, `unicode_escape`,
 `rot13` and `hex`. `argparse` parses the list you give it; on bad input it
 writes the usage to the log and raises `SystemExit`. `inspect` reads
-signatures and kinds of object but has no source to show, `ast` has only
+signatures (the builtins' too, where CPython has one, such as `len` and
+`sorted`) and kinds of object but has no source to show, `ast` has only
 `literal_eval`, `importlib.import_module` imports by name, and
 `importlib.metadata` finds no installed packages. A `weakref` keeps its object
 alive, since there is no garbage collector to watch it go. `secrets` draws on
@@ -168,8 +249,15 @@ a seed taken once from the system's random source. `uuid` has `uuid1`,
 a random node, as CPython does when it finds none. `io.TextIOWrapper` reads
 and writes text over a `BytesIO`.
 
-`decimal`, `pickle`, `ipaddress` and `tokenize` are CPython's own modules,
-run as they are. `decimal` is the pure-Python one CPython keeps beside its C
+`decimal`, `pickle`, `ipaddress`, `random`, `typing` and `tokenize` are
+CPython's own modules, run as they are. `random` draws from CPython's Mersenne
+Twister, so `random.seed(5)` gives the numbers CPython gives, and has
+`Random`, `gauss` and the other distributions. `typing` is CPython 3.13's, with
+the part CPython writes in C (`TypeVar`, `ParamSpec`, `TypeVarTuple`,
+`Generic`, `TypeAliasType`) written in Python beside it; `typing_extensions`
+and `attrs` run on it. A class's `__bases__` cannot be changed after it is
+made, so a `NamedTuple` that is also `Generic` cannot be subscripted.
+`decimal` is the pure-Python one CPython keeps beside its C
 copy: exact and complete, but slower. A `Decimal` hashes like the int it
 equals, though it is a different dict key from that int. `pickle` turns
 values to bytes and back with `dumps` and `loads`, protocols 0 to 5, and
