@@ -119,19 +119,37 @@ needs:
 - what packages use to look at code: a class's `__dict__` and `vars(cls)` are
   read-only views, `__mro_entries__` and `__orig_bases__`, a module's own
   `__getattr__`, `__spec__` on every module, and finders in `sys.meta_path`
+- exceptions that take attributes (`err.hint = "..."`) and keep them through
+  `raise`, `ImportError(msg, name=..., path=...)`, and a
+  `UnicodeDecodeError` or `UnicodeEncodeError` with its `encoding`,
+  `object`, `start`, `end` and `reason`
+- a name in `__slots__` is a member descriptor on its class, as
+  `attrs` and `dataclasses` read it
 
 `hash()` of a number or a tuple is CPython's, so `hash(2)` is 2 and
 `hash(2.5)` is the same on the phone as on a computer.
 
 `open` raises `PermissionError` and `input` raises `EOFError`, as there are
-no files and no console to read. `%` formatting of bytes is not there.
+no files and no console to read. A module still has a `__file__`, so
+packages can work out paths when they load: `/plugin/` and the module's
+path in your plugin, such as `/plugin/helpers.py`, or `/lib/python3.13/`
+for the standard library. A package's `__path__` is its folder. Bytes take
+`%` formatting as well as text does: `b"%s=%d" % (key, n)` gives bytes.
+Strings cannot hold a lone surrogate such as `"\ud800"`, which stays as its
+six characters of escape, so `surrogateescape` and `surrogatepass` work as
+`strict`.
+
+`json` reads and writes 1,000 levels of nesting. `re` scans a string of any
+length, but a group repeated more than 2,000 times in one match, such as
+`(ab)*` over a long text, goes too deep for it. Past these limits, and past
+the recursion limit, they raise `RecursionError`, which a plugin can catch.
 
 **Modules you can import:**
 
 | | |
 |---|---|
 | Built in | `math`, `random`, `time`, `json`, `re`, `sys` |
-| Python's own | `abc`, `argparse`, `array`, `ast`, `asyncio`, `atexit`, `base64`, `binascii`, `bisect`, `builtins`, `calendar`, `cmath`, `codecs`, `collections`, `collections.abc`, `colorsys`, `concurrent.futures`, `configparser`, `contextlib`, `contextvars`, `copy`, `copyreg`, `csv`, `dataclasses`, `datetime`, `decimal`, `difflib`, `email` and its modules, `encodings.aliases`, `enum`, `errno`, `fcntl`, `fnmatch`, `fractions`, `functools`, `gc`, `getpass`, `gettext`, `glob`, `gzip`, `hashlib`, `heapq`, `hmac`, `html` with `html.entities` and `html.parser`, `http` with `http.client`, `http.cookies`, `http.cookiejar` and `http.server`, `importlib` (with `.util`, `.metadata`, `.resources`), `inspect`, `io`, `ipaddress`, `itertools`, `keyword`, `linecache`, `locale`, `logging`, `mimetypes`, `mmap`, `multiprocessing`, `ntpath`, `numbers`, `operator`, `optparse`, `os.path` (and `posixpath`), `pathlib`, `pickle`, `platform`, `pprint`, `queue`, `reprlib`, `secrets`, `select`, `selectors`, `shlex`, `shutil`, `signal`, `socket`, `socketserver`, `ssl`, `stat`, `statistics`, `string`, `struct`, `subprocess`, `sysconfig`, `tarfile`, `tempfile`, `textwrap`, `threading` and `_thread`, `timeit`, `token`, `tokenize`, `traceback`, `types`, `typing`, `unicodedata`, `unittest` and `unittest.mock`, `urllib.parse`, `uuid`, `warnings`, `weakref`, `webbrowser`, `xml.dom.minidom`, `xml.etree.ElementTree`, `xml.sax`, `xml.parsers.expat`, `zipfile`, `zlib`, `zoneinfo` |
+| Python's own | `abc`, `argparse`, `array`, `ast`, `asyncio` and its modules, `atexit`, `base64`, `binascii`, `bisect`, `builtins`, `calendar`, `cmath`, `codecs`, `collections`, `collections.abc`, `colorsys`, `cProfile`, `concurrent.futures`, `configparser`, `contextlib`, `contextvars`, `copy`, `copyreg`, `csv`, `dataclasses`, `datetime`, `decimal`, `difflib`, `dis` and `opcode`, `email` and its modules, `encodings` with `encodings.aliases` and the codec modules, `enum`, `errno`, `fcntl`, `fnmatch`, `fractions`, `functools`, `gc`, `getopt`, `getpass`, `gettext`, `glob`, `graphlib`, `gzip`, `hashlib`, `heapq`, `hmac`, `html` with `html.entities` and `html.parser`, `http` with `http.client`, `http.cookies`, `http.cookiejar` and `http.server`, `importlib` (with `.util`, `.machinery`, `.abc`, `.metadata`, `.resources`), `inspect`, `io`, `ipaddress`, `itertools`, `keyword`, `linecache`, `locale`, `marshal`, `logging` with `logging.config` and `logging.handlers`, `mimetypes`, `mmap`, `multiprocessing`, `netrc`, `ntpath`, `numbers`, `operator`, `optparse`, `os.path` (and `posixpath`), `pathlib`, `pickle`, `pkgutil`, `platform`, `pprint`, `profile`, `pstats`, `queue`, `reprlib`, `runpy`, `secrets`, `select`, `selectors`, `shlex`, `shutil`, `signal`, `site`, `socket`, `socketserver`, `ssl`, `stat`, `statistics`, `string`, `stringprep`, `struct`, `subprocess`, `sysconfig`, `tarfile`, `tempfile`, `textwrap`, `threading` and `_thread`, `timeit`, `token`, `tokenize`, `tomllib`, `traceback`, `types`, `typing`, `unicodedata`, `unittest` and `unittest.mock`, `urllib.parse`, `uuid`, `warnings`, `wave`, `weakref`, `webbrowser`, `wsgiref`, `xml.dom.minidom`, `xml.etree.ElementTree`, `xml.sax`, `xml.parsers.expat`, `zipfile`, `zipimport`, `zlib`, `zoneinfo` |
 | The keyboard's | `wm` and its modules on this page |
 | Yours | every other `.py` file in your plugin: `import helpers` |
 
@@ -151,8 +169,11 @@ has `version_info` (3.13),
 supplies modules nothing else has, as with CPython's importlib.
 `sys.stdout.write`, `print(..., file=sys.stderr)`,
 `logging` and `warnings` all write to the plugin's log, where `print` goes.
-`os` is only its path functions and an empty `environ`: files go through
-[`wm.storage`](#storage) and [`wm.files`](#files).
+`os` has its path functions, an empty `environ` and what a program asks about
+itself: `getcwd()` is `"/"` and `getuid()` is 0. Its file functions, such as
+`listdir`, `stat` and `rename`, are there for code that names them and raise
+`PermissionError` when called: files go through [`wm.storage`](#storage) and
+[`wm.files`](#files). `walk` finds nothing.
 
 Some modules stand in for what plugins go without, so packages that import
 them still load:
@@ -207,6 +228,21 @@ them still load:
   `PermissionError`.
 - `atexit` keeps its functions, but a plugin never exits the way a program
   does, so nothing runs them. `linecache` has no lines to give.
+- `runpy.run_module()` raises `ImportError` and `run_path()` raises
+  `PermissionError`: a plugin is already the program, with no files to run.
+  `_interpreters` and `_interpqueues`, which anyio checks for, name only the
+  plugin's own interpreter; creating another raises `InterpreterError`.
+- `wave` reads and writes WAV audio in memory, such as in a `BytesIO`.
+- `asyncio` has CPython's protocol, transport and stream classes to
+  subclass, and the submodules packages import them from (`asyncio.events`,
+  `asyncio.protocols`). Opening a connection or a server, or starting a
+  subprocess, raises `PermissionError`.
+- `logging.handlers`' file handlers raise `PermissionError` as they open
+  their file, and its socket, HTTP and mail handlers fail when they reach
+  for the network. `MemoryHandler`, `QueueHandler` and `BufferingHandler` work.
+- `profile` and `cProfile` run what they are given but record no calls, so
+  `pstats` prints empty statistics. `wmpy profile` shows where the time goes
+  on a computer.
 
 `unicodedata` has normal
 forms, categories, digit values and character names. Everything in
@@ -237,20 +273,33 @@ finish, such as an empty `Queue`, raises `RuntimeError`. `unittest` runs
 `seal`. `zlib`, `gzip`, `struct`, `array`, `binascii` and `base64` work on bytes
 in memory. `str.encode`, `bytes.decode` and `codecs` know UTF-8 (with or without
 a signature), UTF-16, UTF-32, ASCII, Latin-1, Windows-1252, `unicode_escape`,
-`rot13` and `hex`. `argparse` parses the list you give it; on bad input it
+`rot13` and `hex`. `dataclasses` has `field`,
+`InitVar`, `KW_ONLY`, `ClassVar` attributes (which are not fields),
+`replace` and `make_dataclass`. `traceback` formats an exception and its
+cause, but frames are not kept, so a traceback shows no call stack and a
+stack summary is empty. `argparse` parses the list you give it; on bad input it
 writes the usage to the log and raises `SystemExit`. `inspect` reads
 signatures (the builtins' too, where CPython has one, such as `len` and
 `sorted`) and kinds of object but has no source to show, `ast` has only
-`literal_eval`, `importlib.import_module` imports by name, and
-`importlib.metadata` finds no installed packages. A `weakref` keeps its object
+`literal_eval`, `importlib.import_module` imports by name,
+`importlib.machinery`'s path finders find nothing and its file loaders
+can't read (`EXTENSION_SUFFIXES` is empty), and `importlib.metadata` finds
+no installed packages. `pkgutil.iter_modules` and `walk_packages` list
+your plugin's modules and the interpreter's, and `pkgutil.get_data` raises
+`FileNotFoundError`. A function has no bytecode, so `dis` finds no
+instructions, though `opcode` has CPython's tables; `marshal` reads and
+writes CPython's format for everything but code objects, a `zipimporter`
+refuses every path, and `site` lists no site-packages. A `weakref` keeps its object
 alive, since there is no garbage collector to watch it go. `secrets` draws on
 a seed taken once from the system's random source. `uuid` has `uuid1`,
 `uuid3`, `uuid4` and `uuid5`; with no hardware address to read, `uuid1` uses
 a random node, as CPython does when it finds none. `io.TextIOWrapper` reads
 and writes text over a `BytesIO`.
 
-`decimal`, `pickle`, `ipaddress`, `random`, `typing` and `tokenize` are
-CPython's own modules, run as they are. `random` draws from CPython's Mersenne
+`decimal`, `pickle`, `ipaddress`, `random`, `typing`, `tokenize`, `logging`,
+`urllib.parse`, `tomllib`, `graphlib`, `getopt` and `wsgiref` are CPython's
+own modules, run as they are. With no frames to look up, a log record names
+no file or line: `%(filename)s` gives `(unknown file)`. `random` draws from CPython's Mersenne
 Twister, so `random.seed(5)` gives the numbers CPython gives, and has
 `Random`, `gauss` and the other distributions. `typing` is CPython 3.13's, with
 the part CPython writes in C (`TypeVar`, `ParamSpec`, `TypeVarTuple`,
@@ -697,7 +746,7 @@ With `then=`, every failure goes to `on_error` instead, if you gave one.
 
 | | |
 |---|---|
-| Archive | 64 files, 4 MB; scripts 256 KB each; assets 512 KB each |
+| Archive | 64 files, 4 MB; `.py` files 1 MB each, at most eight parts deep (`a/b/c/d/e/f/g/h.py`); assets 512 KB each |
 | Widgets | 1,024 per draw, 128K characters of text |
 | Storage | 512 keys, 64 KB a value, 1 MB in all |
 | Network | 1 MB a reply, 15 seconds, 60 requests a minute, 16 hosts |

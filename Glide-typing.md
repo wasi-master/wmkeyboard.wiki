@@ -39,6 +39,8 @@ While you swipe, a comet-style trail follows your finger: thick and opaque at th
 
 Three sliders under the same Gestures group tune it (trail width, how long it lingers, and its opacity). See [Options](#options) for their ranges and defaults.
 
+A theme can dress the trail up further: run it through a set of colours that flow toward your finger, give it a glow, have it shed sparkles and burst where you lift, spread rings out from your touches, and light up each key you glide over. These live in the theme editor's [Glide trail](/wasi-master/wmkeyboard/wiki/Theme-editor#glide-trail) group.
+
 <details>
 <summary><b>Tip</b></summary>
 

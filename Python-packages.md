@@ -45,7 +45,10 @@ For each package, `wmpy pip install`:
    multidict), and the analysis checks that they do. A compiled wheel over
    24 MB is mostly compiled code, so it is refused without downloading it.
    So is a package that only installs a program compiled for computers,
-   such as `ruff` or `uv`: its Python just starts that program.
+   such as `ruff` or `uv`: its Python just starts that program. A few small
+   packages that come only compiled, such as orjson and rpds-py, get the
+   keyboard's [pure-Python stand-in](#stand-ins-for-compiled-packages)
+   instead, with nothing to download.
 3. Checks the download against the SHA-256 that PyPI lists.
 4. Reads its dependencies and installs those the same way. Markers such as
    `python_version < "3.9"` are read as CPython on Linux (aarch64) would read
@@ -103,14 +106,18 @@ line and column.
   missing module imported at the top of a file, syntax the keyboard's parser
   rejects, compiled code, or a file over the limits.
 
-An import inside `try: ... except ImportError:` is noted but does not count,
-since the package already copes without it. Code that never runs in a plugin
+An import inside `try: ... except ImportError:` or
+`with suppress(ImportError):` is noted but does not count, since the package
+already copes without it. Code that never runs in a plugin
 is not checked at all:
 
 - anything under `if TYPE_CHECKING:` or `if __name__ == "__main__":`;
 - a branch for another Python or another system, such as `if PY2:`,
   `if sys.version_info >= (3, 14):`, `if sys.platform == "win32":` or
-  `if hasattr(sys, "pypy_version_info"):`. wmpy also follows such a test
+  `if hasattr(sys, "pypy_version_info"):`. A `hasattr` test on any standard
+  module, such as `hasattr(typing, "TypeForm")`, is asked of the keyboard's
+  Python itself, and an environment variable is unset, since a plugin's
+  `os.environ` starts empty. wmpy also follows such a test
   through a name the package sets, even in another of its modules
   (`from ._compat import WIN`). It follows a switch a package turns off when
   its compiled speedups fail to import, too;
@@ -122,6 +129,21 @@ Where a module is loaded decides how much its problems count. One imported
 only inside functions, or only its tests and command line import, makes only
 that code fail: its problems are warnings. One imported only under
 `except ImportError:` can fail to import and the package goes on without it.
+A public module nothing in the package imports, such as
+`urllib3.contrib.pyopenssl`, loads only if your plugin imports it. Its own
+problems still count, but a package only it imports, one the package does
+not depend on, makes it an add-on for people who have that package: a
+warning. So does a desktop's windows or terminal (`tkinter`, `curses`,
+`readline`, `pty`), as in `tqdm.tk`. A file over the keyboard's limits that nothing loads when the
+package loads is a warning too, since `wmpy pack` leaves out what your code
+never reaches.
+
+`from .base import *` brings in what `base` defines, and wmpy follows it,
+through as many modules as it goes. A module that makes its names as it
+runs, writing to `globals()` or replacing itself in `sys.modules`, may have
+any name. Packages that share a namespace, such as `google.auth` from
+google-auth and `google.cloud.storage` from google-cloud-storage, find each
+other's modules when both are installed.
 
 By default `install` takes only `ok` packages. `--allow-warnings` takes
 `warnings` too, and `--force` takes anything. A package whose dependency was
@@ -140,6 +162,31 @@ package, as Pyodide does for the packages it ships, and say so:
 A patch that no longer fits a new release is skipped, and wmpy says that too.
 The patches live in
 [`native/wm-python-pip/patches`](https://github.com/wasi-master/WMKeyboard/tree/main/native/wm-python-pip/patches).
+
+## Stand-ins for compiled packages
+
+A few small packages ship only as compiled Rust, yet popular packages need
+them: jsonschema needs rpds-py, and many API clients use orjson. For these
+the keyboard keeps a stand-in written in Python, with the same import name
+and the same API. When the release `wmpy pip` or the web editor picks has
+no pure-Python wheel, the stand-in goes in under that release's version,
+and the install says so.
+
+| Package | Imports as | Leaves out |
+|---|---|---|
+| fastuuid | `fastuuid` | |
+| jiter | `jiter` | the string cache: `cache_usage()` is always 0 |
+| orjson | `orjson` | numpy arrays |
+| rpds-py | `rpds` | |
+| uuid-utils | `uuid_utils` | |
+
+Each one passes its project's own test suite, apart from a few error messages
+and the limits plugins run under. A stand-in is slower than the compiled
+package: orjson's `dumps` writes the same bytes, but in Python, not Rust.
+For the few kilobytes a plugin sends, that rarely shows. A release that
+ships a pure-Python wheel is installed as it is. The stand-ins are the
+keyboard's own code, under its MIT licence, and live in
+[`native/wm-python-pip/replacements`](https://github.com/wasi-master/WMKeyboard/tree/main/native/wm-python-pip/replacements).
 
 ## Check before you install
 
@@ -169,7 +216,7 @@ Problems carry a short code. The common ones:
 | `missing-builtin`, `sandbox-builtin` | A builtin the keyboard does not have, or one that raises an error in plugins when called: `open` (no file system), `input` (no terminal). Only naming one, as in `prompt = input`, is fine. |
 | `missing-name` | `from x import y` where `x` has no `y`. |
 | `c-extension`, `c-source`, `needs-build` | Compiled code, its sources, or a source archive that would have to be built. |
-| `file-too-big`, `too-deep`, `module-name` | A file the keyboard refuses: over 256 KB, more than four folders deep, or a path that is not a module name. |
+| `file-too-big`, `too-deep`, `module-name` | A file the keyboard refuses: over 1 MB, deeper than `a/b/c/d/e/f/g/h.py`, or a path that is not a module name. An error when the package loads it, a warning when it does not. |
 | `multiple-inheritance`, `metaclass`, `big-int` | Python the parser takes but the interpreter runs differently or not at all. |
 
 ## Keep track
@@ -179,7 +226,10 @@ wmpy pip list
 wmpy pip why six
 wmpy pip update
 wmpy pip update humanize
+wmpy pip update humanize --latest
 wmpy pip remove tabulate
+wmpy pip verify
+wmpy pip sync
 ```
 
 - `list` shows every vendored package with its version, verdict, size,
@@ -187,10 +237,24 @@ wmpy pip remove tabulate
 - `why` says why a package is there: you installed it, or another package
   needs it.
 - `update` moves packages to their newest releases and analyses them again.
-  With a name it updates that package alone.
+  With a name it updates that package alone. It stays inside what you asked
+  for: a package installed as `"python-dateutil>=2.8,<3"` moves to the newest
+  2.x. `--latest` takes the newest release anyway, and from then on the lock
+  asks for the bare name.
 - `remove` takes a package out: its files, its licences and its line in
   `wmpy.lock`. It refuses a package another one needs, unless you add
   `--force`, and tells you when a dependency is no longer needed by anything.
+- `verify` checks each vendored file against the SHA-256 the lock keeps of
+  it, and exits with 1 when a file is missing or was changed by hand. Run it
+  in CI to catch a package edited in place.
+- `sync` puts back what `verify` finds, downloading the locked versions
+  again; `--all` downloads every package. A lock written by an older wmpy
+  keeps no SHA-256s, and `sync` records them when every file is there.
+
+`list`, `why`, `remove`, `verify` and `sync` take `--json`, and `install`
+takes `-r requirements.txt` (more than once, too) for the packages a list
+names. Options lines in such a list, such as `--index-url`, are refused,
+since wmpy installs from PyPI only.
 
 ## wmpy.lock
 
@@ -206,8 +270,10 @@ and writes the same file.
       "version": "4.17.0",
       "roots": ["humanize"],
       "files": ["humanize/__init__.py", "humanize/number.py", "licenses/humanize/LICENCE"],
+      "requested": "humanize>=4",
       "source": "https://files.pythonhosted.org/packages/.../humanize-4.17.0-py3-none-any.whl",
       "sha256": "02d08995...",
+      "hashes": {"humanize/__init__.py": "5b0f2e81...", "humanize/number.py": "c19a7d04..."},
       "license": "MIT",
       "requires": [],
       "verdict": "ok",
@@ -219,7 +285,10 @@ and writes the same file.
 
 Keys are package names in PyPI's normalized form (`python-dateutil`).
 `roots` are the top-level modules the package adds, and `requires` the
-normalized names of the packages it needs. `wmpy pack` leaves `wmpy.lock`
+normalized names of the packages it needs. `requested` is what you typed, for
+a package you installed by name, and `update` keeps to it; a package that is
+there only because another needs it has none. `sha256` is the wheel's, and
+`hashes` each file's, which `verify` checks. `wmpy pack` leaves `wmpy.lock`
 out of the `.wmplugin`. Keep it with your plugin's source.
 
 ## Licences
@@ -239,8 +308,11 @@ The keyboard refuses a plugin over these limits:
 |---|---|
 | Files in the `.wmplugin` | 64, `plugin.json` and licence files included |
 | All files together | 4 MB |
-| One `.py` file | 256 KB |
-| Module paths | four parts at most: `a/b/c/d.py` |
+| One `.py` file | 1 MB |
+| Module paths | eight parts at most: `a/b/c/d/e/f/g/h.py` |
+
+Keyboards up to 0.6.8rc1 took 256 KB and four parts (`a/b/c/d.py`), and
+refuse a plugin with a larger or deeper file.
 
 Packages add up fast. `install` and `update` count the files after each run
 and warn when the plugin is over. `wmpy pack` usually brings it back under,
@@ -286,8 +358,9 @@ The [plugin editor](/wasi-master/wmkeyboard/wiki/addons/new?type=plugin) can add
 **Check** downloads each package from PyPI in your browser and compares it
 with the sha256 PyPI lists. It runs the same check as `wmpy pip`, and shows
 the verdict and the lines that won't run before it adds anything. Only
-pure-Python wheels work here. For a package that comes only as source, try
-`wmpy pip install` on a computer.
+pure-Python wheels work here, and the keyboard's
+[stand-ins](#stand-ins-for-compiled-packages) for compiled packages. For a
+package that comes only as source, try `wmpy pip install` on a computer.
 
 The editor writes the same files and the same `wmpy.lock` as `wmpy pip`, so a
 plugin can move between the web editor and `wmpy` freely. **Remove** keeps
