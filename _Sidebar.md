@@ -228,6 +228,7 @@
   * [Vocabulary](/wasi-master/wmkeyboard/wiki/Vocabulary)
   * [WM Calendar](/wasi-master/wmkeyboard/wiki/WM-Calendar)
   * [WM Chroma](/wasi-master/wmkeyboard/wiki/WM-Chroma)
+  * [WM Notes](/wasi-master/wmkeyboard/wiki/WM-Notes)
   * [WM Pass](/wasi-master/wmkeyboard/wiki/WM-Pass)
   * [WM Translate](/wasi-master/wmkeyboard/wiki/WM-Translate)
   * [Resize the keyboard](/wasi-master/wmkeyboard/wiki/Resize-the-keyboard)
