@@ -27,6 +27,12 @@ Translations are separate, small downloads per pack and language. The languages 
 
 **Tools / Vocabulary / Browse words** lists every word across your installed packs, searched by word or definition. Chips filter it to one pack or to all of them, and to All, New, Learning or Learnt; tap a word for its card, and a check mark shows the ones you have learnt.
 
+### Publishing your flashcards
+
+An imported pack has an **Export** button beside its switch, which saves it as a `.wmvocab.json` file. Any pack that isn't one of the built-in downloads has one. A pack made from Anki, Quizlet or a spreadsheet is marked as English, so for words in another language, open the file in the web store's [vocabulary builder](/wasi-master/wmkeyboard/wiki/addons/new/?type=vocabulary) first and change its **Language id** (`es` for Spanish). You can also add where the words came from there, under **Attribution**, then download the `.wmvocab.json` again.
+
+The [community repository](/wasi-master/wmkeyboard/wiki/Sharing-with-everyone) doesn't take vocabulary packs, but your own GitHub repository can. Copy the [sample repository](https://github.com/wasi-master/wmkeyboard-addon-repository), put the files in it, and list each one in its `wmkeyboard-repo.json` with the type `vocabulary`, its `langId` and a `license`. [Addon repository format](/wasi-master/wmkeyboard/wiki/Addon-repository-format) has every field. Anyone can then add your repository's address under Addons. Only publish words and definitions you wrote, or ones their licence lets you share: a deck made from a textbook, a course or someone else's shared deck may need its author's permission.
+
 ## The nudge
 
 The chip appears once you have typed the whole word, stays through the space or full stop after it, and goes away when you start the next word. It only ever offers; nothing is changed until you tap or hold.
