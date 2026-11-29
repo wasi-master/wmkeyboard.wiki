@@ -238,6 +238,7 @@ The repeat interval is two sliders, because delete and space are held for opposi
 | Setting | Control | Options / range | Default |
 |---|---|---|---|
 | Press and hold hints | Toggle | On / Off | On |
+| Repeated hint with Shift on | Choice | Hide it / Show the next one / Keep it | Hide it |
 | All accents on press and hold | Toggle | On / Off | Off |
 | No accents on press and hold | Toggle | On / Off | Off |
 | Top row press and hold | Segmented | Auto / Digits / Symbols / None | Auto |
@@ -257,6 +258,8 @@ The repeat interval is two sliders, because delete and space are held for opposi
 
 
 **Press and hold hints** puts a small corner label on each key, previewing its first press-and-hold character. The Enter key's corner glyph in chat and search fields (the line break or the app's action, whichever the key isn't doing, see [Enter key](/wasi-master/wmkeyboard/wiki/Typing#enter-key)) follows it too, so turning it off clears that corner as well.
+
+**Repeated hint with Shift on** is for keys whose hold starts with the character they type with Shift, such as a Thai key with ฎ on Shift and ฎ first in its popup. With Shift on, the key shows that character and its corner used to show it again. **Hide it**, the default, leaves the corner empty until Shift goes off. **Show the next one** puts the next press-and-hold character there, or nothing when the key has no other. [Swiping down for the hint](/wasi-master/wmkeyboard/wiki/Gestures#swiping-down-on-a-key-for-its-hint) then types the character in the corner, but a plain press and hold still types the first one. **Keep it** shows the character twice. A hint that differs from the character on the key never changes. A layout can make its own choice, in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) or with `shiftCornerHintMode` in its JSON, and that beats this row.
 
 **All accents on press and hold** adds the complete accent set to every Latin letter's popup, on top of whatever the layout already lists. Letters only.
 

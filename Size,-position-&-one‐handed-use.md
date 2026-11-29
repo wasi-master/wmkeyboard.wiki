@@ -156,6 +156,8 @@ Pin the **One-handed** tool to your toolbar and tapping it toggles one-handed on
 
 **Split keyboard** divides every row down the middle with a gap between the halves, so your thumbs travel less on a wide screen. It's most useful on tablets, foldables, and phones turned to landscape. It's off by default, and turning it on reveals two more controls. **Split gap** runs from 5% to 60% of the keyboard's width, default 12%; a bigger gap pushes the halves further toward the edges but narrows each key. By default the spacebar splits between the two halves along with everything else. Turn off **Split the spacebar** to keep it as one key that runs across the gap, so both thumbs land on it where they meet; the rest of the bottom row stays in its halves. Like one-handed mode, split is global rather than tied to a screen shape. You can also [stretch two fingers apart](/wasi-master/wmkeyboard/wiki/Gestures#pinch-and-stretch) on the keys to split it and pinch them together to merge it again. On a [honeycomb layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#honeycomb-layouts) each row is cut on one of its own cell edges instead of at its exact middle, so each half stays a honeycomb.
 
+**Left half width** and **Right half width** size each half on its own, from 40% to 100% of the room the split gap leaves it. A narrower half stays at its own edge of the screen with narrower keys, and the gap takes the room it gives up, so the other half doesn't move. Use them when one thumb reaches less far than the other, which on an unfolded phone is often the hand that also holds it. Both are 100% by default, two halves of the same width. A spacebar kept whole across the gap grows to fill it. [Honeycomb](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#honeycomb-layouts) keyboards keep their halves at full width, since their keys have to stay one size to fit together.
+
 **See-through gap**, off by default, opens the gap up. The app behind shows between the two halves, and a tap there goes to the app, the way a tap above the keyboard does, so on a tablet the middle of the screen stays usable while you type. The suggestion strip, the toolbar and the other rows over the keys split around it too, so the gap runs from the top of the keyboard to the bottom: the suggestions and the spread-out toolbar buttons fall either side of it, never half on each. An open panel has no gap and still runs the whole width. A spacebar kept whole across the gap stays a key. The floating keyboard keeps a solid gap.
 
 **Split only on wide screens** is the second one, off by default. Split is a single global switch, so turning it on in landscape leaves the keyboard split after you rotate back, where half a phone-width keyboard is close to unusable. Turn this on and the split only happens in landscape or on an unfolded screen. Portrait on an ordinary phone stays whole, and so does the [floating keyboard](#floating-the-keyboard) on any screen.
@@ -180,7 +182,7 @@ With either one on, two sliders appear: **Floating keyboard width**, 240dp to 50
 
 **Handle bar position** puts the handle bar **Under the keys**, the default, where your thumb already is, or **Above the keys**. The handle bar carries three controls, left to right:
 
-- **Dock button**, a fullscreen icon that returns the keyboard to its normal, docked position.
+- **Dock button**, a fullscreen icon that returns the keyboard to its normal, docked position. One tap by default. If you keep hitting it by accident, set **Dock button** to **Tap twice**, where the first tap lights the button and shows "Tap again to dock", and a second tap within three seconds docks it. With **Press and hold**, a tap only shows "Hold to dock".
 - **Drag pill**. Dragging anywhere across the middle of the handle bar moves the panel, not just the small pill drawn there. Its position is saved as a fraction of the free space around it rather than as a pixel coordinate, so it survives rotation. By default that's centered horizontally and pinned to the bottom of the available space. The panel stays where you let go of it.
 - **Resize grip**, drawn as two short diagonal lines rather than a diagonal-arrows icon, deliberately, so it doesn't read as another fullscreen button. Dragging it resizes width and height together, and width tracks your finger directly. With the bar under the keys, drag down to make the panel taller and up to shrink it. With the bar above the keys it runs the other way: drag up to grow the panel and down to shrink it. The panel's top-left corner stays put while you resize, so the panel grows and shrinks from there instead of wandering across the screen.
 
@@ -262,10 +264,13 @@ Two Quick Settings tiles cover the same ground with no notification and no permi
 | Split keyboard | Off |
 | Split only on wide screens | Off |
 | Split gap | 12% |
+| Left half width | 100% |
+| Right half width | 100% |
 | Split the spacebar | On |
 | Floating keyboard | Off |
 | Floating keyboard width | 320 dp |
 | Floating keyboard height | 100% |
+| Dock button | Tap |
 | Keep the keyboard on screen | Off |
 
 Related but not part of this settings screen: **Key label font size** lives under [Appearance settings](/wasi-master/wmkeyboard/wiki/Appearance). The **Number row** toggle itself, as opposed to its height slider above, lives in its own group at the top of this same Layout & size screen.
