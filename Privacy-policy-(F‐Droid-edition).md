@@ -1,4 +1,4 @@
-**Effective 26 November 2026.** This policy covers the WM Keyboard Android app
+**Effective 29 November 2026.** This policy covers the WM Keyboard Android app
 (`com.wasimaster.wmkeyboard`) as built and distributed by F-Droid, and this
 documentation site. WM Keyboard is written and published by Wasi Master, an
 individual developer.
@@ -120,7 +120,8 @@ builds minus the rows that need code this build does not have.
 | GIF and sticker search | your query | KLIPY, GIPHY |
 | Dictionary | one word | `kaikki.org`, `en.wiktionary.org`, `api.dictionaryapi.dev`, `api.urbandictionary.com` if you turn it on, in the order you set |
 | Synonyms, from the word menu | one word | `api.datamuse.com`, `kaikki.org`, `api.dictionaryapi.dev`, in the order you set |
-| Encyclopedia | your query | Wikipedia |
+| Encyclopedia | your query. Nothing, when it is searched for in your offline files | Wikipedia |
+| On this day in the calendar, off by default | the date you open and the language | Wikipedia |
 | Weather | a location you entered; with **Weather on events** on, the places of your calendar events | Open-Meteo |
 | Currency and crypto rates | nothing identifying | currency-api (`cdn.jsdelivr.net`) and Frankfurter, or ExchangeRate-API, Coinbase or CoinGecko if you pick one |
 | Photo backgrounds | your search terms | Unsplash, Pexels |

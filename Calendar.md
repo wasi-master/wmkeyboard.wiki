@@ -37,9 +37,24 @@ Holidays don't need calendar access. Until you grant it, they show beside the **
 
 The dates come with the app and nothing is downloaded. They cover 2025 to 2035 in this version, and newer versions add years and changes in the law. A country can stop earlier where the dates aren't known yet, as Sri Lanka's do after 2026, and the **Country** row says how far they go. Ukraine has none, because its public holidays are suspended under martial law. Holidays of a single state, province or region aren't included. Names are in English, or in the country's own language when that's your phone's language.
 
-**May be a day off** marks a date worked out from a religious or lunar calendar: Easter and the days that follow it, and Islamic, Hebrew, Hindu, Buddhist and Chinese dates. These are calculated in advance. Where you live, the day can fall earlier or later, for example after a local moon sighting. The **Hijri day adjustment** doesn't move them.
+**May be a day off** means the date was worked out from a religious or lunar calendar. That covers Easter and the days that follow it, as well as holidays set by the Islamic, Hebrew, Hindu, Buddhist or Chinese calendar. These are calculated in advance. Where you live, the day can fall earlier or later, for example after a local moon sighting. The **Hijri day adjustment** doesn't move them.
 
 The data is built from the open-source [holidays](https://github.com/vacanza/holidays) package, which is under the MIT license.
+
+## On this day
+
+Turn on **On this day** (see [Options](#options)) and a button with that name joins the selected day: beside the date on **Month** and **Day**, and under the open day in the **Agenda**. Press it to see what happened on that day in other years, newest first. The arrows at the top move to the day before or after, and the calendar moves with you. The back arrow returns to the view you came from.
+
+Press an event to open its buttons:
+
+- **Insert as text** types the date, the year, what happened and a link to the page it comes from.
+- A button for each Wikipedia article the event is about, up to four, opens it in your browser.
+
+The events come from Wikipedia's own "On this day" feed. It shows the short list that the editors of that Wikipedia picked for the day. If there is no such list, it shows the events from the article about the day. 14 Wikipedias have the feed: Arabic, Bosnian, Chinese, Czech, English, French, German, Italian, Portuguese, Russian, Spanish, Swedish, Turkish and Ukrainian. The keyboard reads the one in your phone's language, or English if your language isn't on that list. **Language of the events** picks another.
+
+Nothing is fetched until you press the button, or an arrow once it's open. Each new day usually downloads 30 KB or less, and only the date and the language are sent. A day you've opened is kept on your phone for 30 days and opens without a connection. While [data saving](/wasi-master/wmkeyboard/wiki/Privacy-‐-Data-saver) is on, the keyboard asks with **Go ahead** before it fetches a new day, once each time you open the calendar. In [incognito](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields) it fetches and keeps nothing new, but days you opened before still show.
+
+The text is written by Wikipedia's editors and is under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license. The line at the bottom links to the page it comes from and to the license. If you share an event, keep the link with it.
 
 ## Weather on events
 
@@ -189,6 +204,13 @@ Under **Holidays** (see [Holidays](#holidays)):
 - **Country**: shown while holidays are on. It starts as your phone's region, from the same signals as the other region defaults, and says up to which year there are dates. Press it to search for another country, or to go back to **Your phone's region**.
 - **Religious and optional days**: on by default, and shown while holidays are on. Off, only public holidays show.
 
+Under **On this day** (see [On this day](#on-this-day)), which the offline build leaves out:
+
+- **On this day**: off by default.
+- **Language of the events**: shown while it's on. **Phone language**, with the language it comes out as, or one of the 14 that have a list for each day.
+
+On F-Droid, the address of the feed is here too, under **On this day, in the calendar**.
+
 Under **New events**:
 
 - **Save events**: **In the keyboard** (the default) writes new events straight into your calendar. **In the calendar app** makes Save open your calendar app's editor with the event filled in, for you to save there; it also makes the "Add to calendar" [selection action](/wasi-master/wmkeyboard/wiki/Smart-‐-Selection-actions) go to the calendar app. Changing and deleting events always happens in the keyboard.
@@ -228,5 +250,5 @@ The calendar and the clock are the **Calendar and clock** bundle on [Extensions]
 - Calendar isn't pinned to the toolbar out of the box, and it's only in the "show me everything" starter set that setup lands, not the minimal or the recommended one. Pick either of those two simpler answers and Calendar starts switched off, so you'll want to turn it on yourself under Settings → Tools.
 - Reopening Calendar from the toolbar while the panel is already open closes it, same as most other panel tools.
 - **The region defaults are a guess, and only ever a starting one.** They come from the same permission-free signals as [suggested languages](/wasi-master/wmkeyboard/wiki/Languages-overview#suggested-languages): the SIM's country, then the network's, then your locale's region. Those are consulted only until you pick something. Once you have, your pick is what sticks, wherever the phone travels.
-- With **Weather on events** off and no invitation published, nothing about the Calendar tool touches the network. With the weather on, it sends Open-Meteo the places of the events you look at and the coordinates it found for them, never their titles, times, notes or guests. **Invite online** sends only to the Mobilizon instance or Pretix server you set up, and only when you press **Sign in**, **Check**, **Post as** or **Publish**: the invitation's title, description, times, place and visibility (and on Pretix its number of places), never the event's guests or reminders. Each request is listed under [Network activity](/wasi-master/wmkeyboard/wiki/Network-activity) as Calendar invitations. Your calendar account syncs the events you add or change the way it always does. See [network policy](/wasi-master/wmkeyboard/wiki/Network-policy) for what the keyboard itself sends.
+- With **Weather on events** and **On this day** off and no invitation published, nothing about the Calendar tool touches the network. **On this day** sends Wikipedia the date you opened and the language, as [On this day](#on-this-day) describes. Each request is listed under [Network activity](/wasi-master/wmkeyboard/wiki/Network-activity) as On this day in the calendar, without the date. With the weather on, it sends Open-Meteo the places of the events you look at and the coordinates it found for them, never their titles, times, notes or guests. **Invite online** sends only to the Mobilizon instance or Pretix server you set up, and only when you press **Sign in**, **Check**, **Post as** or **Publish**: the invitation's title, description, times, place and visibility (and on Pretix its number of places), never the event's guests or reminders. Each request is listed under [Network activity](/wasi-master/wmkeyboard/wiki/Network-activity) as Calendar invitations. Your calendar account syncs the events you add or change the way it always does. See [network policy](/wasi-master/wmkeyboard/wiki/Network-policy) for what the keyboard itself sends.
 - An invitation is a copy. Changing or deleting the event in your calendar afterwards doesn't change the page; do that on Mobilizon or Pretix.
