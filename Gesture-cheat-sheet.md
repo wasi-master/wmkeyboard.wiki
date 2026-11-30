@@ -45,7 +45,7 @@ Tap, hold-to-repeat, and the delete swipe are one state machine on ⌫, so a dra
 | Lift after dragging left | Backspace | Deletes everything the swipe highlighted | (same) |
 | Drag right mid-swipe | Backspace | Re-anchors instead of undeleting, so the next leftward word costs full travel again | Show what you will delete (Off) |
 | Lift after dragging left | Backspace | Leaves the highlighted text selected instead of deleting it; the next Backspace deletes it | Swipe selects instead of deleting (Off) |
-| Hold still | Either delete key | Repeats a whole word per tick instead of a character, at the word interval | Holding delete clears words · Word delete interval (Off · 140 ms) |
+| Hold still | Either delete key | Repeats a whole word per tick instead of a character, at the word interval, after taking letters first for as long as you set | Holding delete clears words · Letters before words · Word delete interval (Off · 0 ms · 140 ms) |
 | Tap | Forward delete | Deletes the character after the cursor, with its marks and any emoji parts | None |
 | Drag right past a small slop | Forward delete | Cancels the repeat and takes a word or a character after the cursor per step | Swipe on forward delete · Swipe deletes (On · Words) |
 | Drag left mid-swipe | Forward delete | Gives back one step of the highlight per step of travel | Show what you will delete (On) |
@@ -187,7 +187,7 @@ A grab-bag of drags that live on their own feature pages, linked below each row.
 | Long-press a favourited emoji, then tap Reorder favourites | Emoji picker, anywhere an emoji is drawn | Opens the drag-to-reorder list (needs two or more favourites) | None |
 | Drag a row in that list | The reorder list | Moves the favourite, saved on confirm | None |
 | Long-press a KLIPY/GIPHY result | [Stickers panel](/wasi-master/wmkeyboard/wiki/Stickers) | Opens an action sheet: save to each of your packs (or "Save to a new pack" if you have none), Copy, Report | None |
-| Long-press a GIF result | [GIF panel](/wasi-master/wmkeyboard/wiki/GIFs#long-pressing-a-result) | Opens the same sheet with Add to favourites (or Remove from favourites), Copy and Report. Saving to a pack is sticker-only | None |
+| Long-press a GIF result | [GIF panel](/wasi-master/wmkeyboard/wiki/GIFs#long-pressing-a-result) | Opens the same sheet with Add to favourites (or Remove from favourites), Copy and Report, plus Add to offline GIFs (or Remove from offline GIFs) for a Wikimedia Commons GIF. Saving to a sticker pack is sticker-only | None |
 | Hold a sticker in the sticker tray, then slide | [Stickers as you type](/wasi-master/wmkeyboard/wiki/Stickers#stickers-as-you-type) | Shows the sticker large above the keyboard, and each one you slide over in turn. Lifting closes it and sends nothing | Hold to see them bigger (On) |
 | Swipe a card left or right | [Clipboard panel](/wasi-master/wmkeyboard/wiki/Clipboard-manager) | Deletes it once the drag passes 40% of the card's width. No confirmation, but an Undo bar offers it back for five seconds | Swipe to delete (On) |
 | Swipe the Undo bar left or right | Clipboard panel | Puts the bar away at once, and the delete is final | None |
@@ -250,6 +250,7 @@ Every default on this page, gathered in one place. "Where" is the settings scree
 | Swipe on forward delete | Typing → Delete keys | On |
 | Shift + Backspace deletes forward | Key press → Delete keys | Off |
 | Holding delete clears words | Key press → Timing | Off |
+| Letters before words | Key press → Timing | 0 ms (0–5000 ms) |
 | Word delete interval | Key press → Timing | 140 ms (60–500 ms) |
 | Volume keys move the cursor | Typing → Volume keys | Off |
 | Release the keys while audio plays | Typing → Volume keys | On |

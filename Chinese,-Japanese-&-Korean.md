@@ -86,6 +86,8 @@ Yale and Cantonese Pinyin are Jyutping's dictionary under another spelling, so t
 
 For Pinyin typists who want fewer keystrokes, Double Pinyin encodes every syllable as exactly two keys (one for the initial, one for the final), which the composer expands to full Pinyin before segmenting as usual. Five real schemes are available: Microsoft, Sogou (identical key table to Microsoft), Xiaohe (小鹤), Ziranma, and Pinyin++. Turning one on replaces the syllable-typing rules on the Pinyin and ClearFlow Pinyin layouts. It isn't a separate keyboard, because the keys stay the same.
 
+Since 0.6.8 **Backspace deletes a whole syllable** can take both keys of a syllable at once. It's off by default, and the switch appears under the scheme list while a scheme is on. With Xiaohe, Backspace turns `nihc` (nihao) into `ni`. A syllable with only its first key typed loses that key alone, so `nih` becomes `ni` too. Put the cursor [inside the reading](#the-candidate-bar) and the syllable before it goes, or the one it's in the middle of. Apostrophes go with their syllable. A `v` number and the strokes after a backtick still lose one key at a time, and it works with your own scheme as well.
+
 ### Your own scheme
 
 Pick **Custom** in the scheme list, or open **Custom Double Pinyin scheme** below it, to set every key yourself:
@@ -382,7 +384,9 @@ Every candidate you pick from the strip or the grid is remembered against the re
 
 In Pinyin it learns three more things:
 
-- **Phrases you build.** When you commit one buffer in two or more picks, say 我的 and then 妈妈 for `wodemama`, the whole thing is learned as one phrase, so next time it's offered whole, and `wdmm` finds it too. Only short ones are kept, up to four syllables (or six single characters), and none where the word pairs already join every piece to the next.
+- **Phrases you build.** When you commit one buffer in two or more picks, say 我的 and then 妈妈 for `wdmm`, the whole thing is learned as one phrase, so next time it's offered whole. Since 0.6.8 the picks don't have to come from one buffer. You can type more onto what the first pick left, or start a new reading straight after it: 轻小说 from `qingxiaoshuo`, then 机翻 from `jifan`, makes 轻小说机翻. A space, a punctuation mark or other text in between ends the phrase. So does moving the cursor, deleting text, changing field, or turning learning off for a while.
+
+  Only short ones are kept: up to four characters, or up to six when it's two words or all single characters. Anything longer is a sentence you won't type again. A phrase the keyboard would already put first for the same keys isn't stored, so ordinary text doesn't fill your history. Before 0.6.8 it also left out any phrase whose words are common neighbours, even when it offered something else.
 - **What you write after what.** Each pick is remembered as following the word before it, whether that was the pick before or the Chinese text in front of the cursor. Those pairs help decide between readings (`ta` after 她说 leans to 她) and come first in [what comes next](#what-comes-next-联想).
 - **The text before the cursor.** The first word of a new reading is ranked as following whatever Chinese is already written before it, using the word pairs pack and your own pairs. After a space, a punctuation mark or Latin text, the reading starts a new sentence.
 
@@ -423,6 +427,7 @@ Opening a Chinese, Cantonese, or Japanese entry from the Languages screen shows 
 | Fuzzy Pinyin | Off | Chinese only |
 | The eleven fuzzy pairs, one row each | All on | Chinese only, shown while Fuzzy Pinyin is on |
 | Double Pinyin scheme | Off (full Pinyin) | Chinese only |
+| Backspace deletes a whole syllable | Off | Chinese only, shown while a Double Pinyin scheme is on |
 | Custom Double Pinyin scheme | Empty | Chinese only, used when the scheme above is Custom |
 
 **Backspace takes a whole kana** changes what Backspace does to a romaji reading that isn't converted yet. Off, it takes back the last letter you typed, so こんにちは becomes こんにちh, which is how Google Japanese Input works. On, it takes the whole last kana with every letter that spelled it, so こんにちは becomes こんにち and がっこ becomes がっ. A letter still waiting for its vowel goes on its own.
