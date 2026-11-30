@@ -9,11 +9,34 @@ The gear takes the text it answered out of your message on its way into the tool
 
 Type an expression like `12*8` and the strip offers `96` as a tappable chip. It recognizes `+ - * / × ÷ − ^ % ( )`, `√`, `π`, and `e`, along with implicit multiplication (`2π`, `3(4+1)`). A plain division counts on its own, so `1/2` offers `0.5`. Tap the chip and the result replaces what you typed. Type `=` yourself and the answer is appended instead, leaving your sum in place, so `12*4=` becomes `12*4=48`. The chip's second part types it the other way: after `12*8` it reads `=96` and gives `12*8=96`, and after a typed `=` it leaves only the answer.
 
+To get each answer on a chip of its own, turn on [Two chips for a sum](#two-chips-for-a-sum).
+
 Permutations and combinations use the shorthand a calculator keypad uses: `5p3` offers `60` and `4c2` offers `6`. Both letters have to sit tight between two digits, so `page 5 c 2` stays a sentence.
 
 A few things deliberately don't trigger a chip. A bare number on its own isn't a sum, and `100%` on its own reads as "percent" rather than a sum to evaluate. Numbers inside a link or a path aren't sums either: the end of `nature.com/articles/d41586-026-03638-3` looks like a subtraction, but a word that starts with a web address, a domain, or letters before a `/` is left alone. A sum typed as its own word after a link still gets its chip. A `%` with arithmetic around it does count, and reads as it does in the [Calculator](/wasi-master/wmkeyboard/wiki/Utility-tools#doing-the-math): `100+20%` offers `120`. Named functions and word-operators like `sin`, `sqrt`, `log`, or `mod` never show up as an inline chip either. Apart from `p` and `c`, the symbol scanner only looks for digits, operators, and the two symbols `π`/`e`. Letters that name units are the exception, covered in [Sums with units](#sums-with-units) below; anything else with letters works only by opening the Calculator tool itself.
 
+A plain sum with a comma in a number doesn't get a chip either, because the comma could separate thousands or mark a decimal. `1,000+5`, `1,5+2` and `1,000*2+3` show no sum chip, even with an `=` after them. Other marks count when they clearly split a number: the Arabic decimal and thousands marks (`٫` and `٬`), and an apostrophe, an underscore, a narrow space, or an Arabic or full-width comma before a group of three digits, as in `1'000+5`. An ordinary space only counts when the number has a group that starts with a zero, as in `1 000+5`. Otherwise, the digits after it could start a new sum, so `60 500+5` still offers `505` for `500+5`. Lists with a space after the comma (`3, 5+2`) and values in an open function (`max(3,5+2`) still get a chip. A sum of its own after one of these numbers does too: after `1,000+5 3+4`, the chip answers `3+4`. For a sum like this, type the numbers without separators. Numbat can still read commas between thousands in [sums with units](#sums-with-units), such as `1,500 m + 2 km`.
+
 Some arithmetic gets written as a sentence, though, and a second scanner catches three shapes of it: a share of an amount (`15% of 200`, `15% on 200`, `15% tip on 4500`), a discount (`20% off 1500`, `20% off of 1500`), and a bill split (`split 4500 between 3`, `split 4500 3 ways`, `4500 split 3 ways`; `among` and `by` work as well as `between`, and `people`, `persons` or `friends` as well as `ways`). Each one produces an ordinary calc chip, and the gear opens the Calculator on the equivalent sum.
+
+### Two chips for a sum
+
+**Typing / Smart chips / Two chips for a sum**
+
+The usual chip shows the sum, `2+4 → 6`, with a smaller `=6` part beside it. Turn on **Two chips for a sum** (Advanced, off by default) and you get two chips that leave the sum out, followed by the button that opens the Calculator:
+
+- `=6` adds the answer after the sum, so `2+4` becomes `2+4=6`. It only adds text. A sum with spaces gets them around the `=` too: `2 + 4` becomes `2 + 4 = 6`, and a space you typed after the sum stays, so `2+4` and a space becomes `2+4 = 6`. If you already typed the `=`, the chip reads `6` and adds only that.
+- `→6` replaces the sum with the answer, along with any spaces after it and an `=` you typed.
+
+Where the strip reads from the right, as it does for Arabic, Hebrew and Urdu unless you turn that off, `=6` is on the right and the arrow becomes `←`. A screen reader says "Add =6" and "Replace with 6". A narrow strip leaves out the Calculator button. A long answer is shortened to two decimals with a `~` in front, then drawn smaller, then cut off, but a tap always types all of it.
+
+Both chips check the text before they type. If the sum in front of the cursor has changed, the cursor has moved to other text, something is selected, or the app won't let the keyboard read the box, nothing is typed and the chips go away. `=6` also types nothing when an `=` comes next, or when the text after the cursor would carry on the sum, as `5` would after `2+4`. Backspace and the app's undo work the same way as they do after the usual chip.
+
+Percentages inside a sum (`100+20%`) and [sums with units](#sums-with-units) get two chips too. These keep the usual one:
+
+- Sums in a number field, because the operators aren't in the field and there's nothing to add the answer to.
+- Sums written as a sentence, such as `15% of 200`, along with currencies, plain unit conversions and dates. None of these have the `=` part on the usual chip either.
+- A sum that's only the end of a longer one, such as the `5*2` in `x + 5*2`. The two chips leave the sum out, so you couldn't tell that only part of it was worked out. The same goes for a value inside a function's brackets, such as the `5+2` in `max(3,5+2`.
 
 ### Sums with units
 
@@ -231,6 +254,7 @@ Each detector has guards against the shapes of text that look like a trigger but
 
 - **Smart chips**: the master switch, default **on**. Turn it off and all thirteen chip families below go at once.
 - **Calculate as you type**: default **on**.
+- **Two chips for a sum**: default **off**. An advanced setting, only shown while Calculate as you type is on. See [Two chips for a sum](#two-chips-for-a-sum).
 - **Convert currencies**: default **on**.
 - **Convert units**: default **on**.
 - **Tool keywords**: default **on**.
@@ -266,6 +290,7 @@ A few related settings live under each tool instead:
 ## Details & edge cases
 
 - A chip won't reconsider text it just inserted. After you tap one, the strip mutes until you edit the field again, so converting 150 USD to Taka doesn't immediately offer to convert the Taka amount right back.
+- Chips that put an answer in place of what you typed stop showing for it once you press Enter. That covers sums, conversions, long numbers, colour codes and dates. Chips that only open a tool still show, and so does the next line from your notes. A keyword chip still shows too, and takes out the line break along with the word. A suggested word from Vocabulary replaces only the word and keeps what comes after it, including the line break.
 - Smart chips step aside for secure fields, fields that ask for no suggestions, any open panel, and CJK-style conversion composing, since a chip would otherwise steal the space a pinyin reading needs for its own candidates. A reading that spells a tool's keyword still offers that tool, as a chip behind all the candidates with an arrow after its name, unless **Shortcuts while converting** is off.
 - **Chips on the far side**, under Typing › Automatic corrections, moves the chips that share the strip with the words to the end of the strip, where a right thumb reaches them: a one-time code, a copied clip, a keyword, and the chip that joins two words or fixes an earlier one. The words stay in their order beside them. A sum or a date fills the strip either way.
 - On a conversion layout, every chip comes back once the reading is committed, so `12*4` answers on Pinyin as it does on English. A wide chip (a sum, a date, a conversion) covers the next words until you carry on typing. Every tool's keywords include Chinese, Japanese and Korean words, but only for a language you have turned on: someone typing only English and Bangla sees and triggers the English ones alone, and turning on Japanese, say, adds that language's words to every tool. Words you typed into a tool's keyword list yourself stay as you wrote them. A Chinese or Japanese keyword counts at the end of a longer run of text, so 我的笔记 offers Notes.
