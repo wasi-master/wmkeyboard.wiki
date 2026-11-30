@@ -447,9 +447,10 @@ Every control after the first shows the material's own value until you change it
 
 | Setting | Control | Default |
 |---|---|---|
-| Picture on the keys | Toggle; cuts the background image across the keys, needs an image set under Board, [details](/wasi-master/wmkeyboard/wiki/Image-backgrounds#picture-on-the-keys) | Off |
+| Theme picture | Opens **Select a background**; puts the picture you select on the keys. It's the same picture as **Background image** under Board | None |
+| Picture on the keys | Toggle; cuts the background image across the keys, needs an image, [details](/wasi-master/wmkeyboard/wiki/Image-backgrounds#picture-on-the-keys) | Off |
 
-Until 0.6.8 this switch sat under **Image blur** in the Board section.
+Until 0.6.8 **Picture on the keys** sat under **Image blur** in the Board section.
 
 ### Moving background
 

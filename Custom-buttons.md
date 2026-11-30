@@ -32,6 +32,7 @@ The same page is linked from **Appearance / Toolbar**. You can have up to 24 but
 - Split keyboard
 - Incognito
 - Dark keyboard: on picks the Dark [theme mode](/wasi-master/wmkeyboard/wiki/Theming-overview), off picks Light. A day and night theme pair still decides over it.
+- Plain letters (since 0.6.8): [copies in fancy fonts are kept as plain letters](/wasi-master/wmkeyboard/wiki/Clipboard-manager#tidying-copies-with-rules). Turn it off before you copy letters you want to keep as they are, and on again afterwards.
 
 A tap writes the same setting its row in Settings writes, so the two always agree. If a [mode](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) sets one of these itself, the mode's value is what the keyboard uses, and the button shows that. Hold a switch to open its own row in Settings, with the settings that go with it.
 
