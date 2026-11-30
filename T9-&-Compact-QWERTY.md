@@ -7,6 +7,8 @@ A third, **One-row QWERTY**, puts the whole alphabet on a single row, so the key
 
 None of them starts enabled. Turn them on under **Languages & layouts / English**, where they sit with English's other layouts alongside Dvorak and Colemak. T9 also comes in 315 more languages, each listed under its own language: see [T9 in other languages](#t9-in-other-languages).
 
+Chinese has its own two, because their keys spell pinyin rather than words: [T9 Pinyin and 14-key Pinyin](/wasi-master/wmkeyboard/wiki/Chinese,-Japanese-&-Korean#14-key-pinyin), which has QWERTY's letters two to a key.
+
 
 
 ## Why other keyboards can't do this

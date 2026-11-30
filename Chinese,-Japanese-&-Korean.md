@@ -5,7 +5,7 @@ Chinese and Japanese aren't typed directly: you type a *reading* (pinyin, bopomo
 
 ## Two different input flows
 
-**Conversion input methods** (Pinyin, ClearFlow Pinyin, T9 Pinyin, Zhuyin, Cangjie, Cangjie Quick, Stroke for Chinese; Jyutping, Yale and Cantonese Pinyin for Cantonese; Romaji, Godan, Flick, Kana JIS and 50 keys for Japanese) hold what you type in a composing buffer and replace the entire suggestion strip with ranked character/word candidates. Nothing commits until you pick a candidate, press space, or otherwise flush the buffer.
+**Conversion input methods** (Pinyin, ClearFlow Pinyin, T9 Pinyin, 14-key Pinyin, Zhuyin, Cangjie, Cangjie Quick, Stroke for Chinese; Jyutping, Yale and Cantonese Pinyin for Cantonese; Romaji, Godan, Flick, Kana JIS and 50 keys for Japanese) hold what you type in a composing buffer and replace the entire suggestion strip with ranked character/word candidates. Nothing commits until you pick a candidate, press space, or otherwise flush the buffer.
 
 **Korean** types the other way. `HangulComposer` composes jamo directly into syllable blocks (ㄱ + ㅏ + ㄴ → 간) with no reading step and no candidate list. There's nothing to convert unless you want Hanja, which [the Korean options](#hanja) can add to the strip. Five keymaps ship: the standard two-set (두벌식) grid, where one key is ㄱ whether it starts or ends a syllable and the composer decides by position, the two three-set (세벌식) grids, 390 and Final, whose keys say for themselves whether they are an initial or a final, and the two 12-key pads, 천지인 (Cheonjiin) and 나랏글 (Naratgeul). On a three-set grid a tense initial is typed by pressing the plain one twice (ᄀ ᄀ → ㄲ), and a vowel after a final never pulls that final into the next syllable. Syllables build the same way in the keyboard's own text boxes, such as the emoji, GIF and clipboard searches, Find and replace, and the AI prompt: backspace there takes back the last jamo rather than the whole block. The same goes for the other keyboards that build letters from keys, Vietnamese Telex and VNI and Khipro. Korean typing gets the ordinary word-suggestion and autocorrect strip instead, backed by a real downloadable dictionary (see [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries)). Since 0.6.8 old Hangul composes too. Put obsolete jamo such as ㆍ, ㅿ, ㆁ, ㆆ or ㅸ on a layout, as compatibility letters (U+3165 to U+318E) or as conjoining jamo from the old-Hangul ranges, and they join syllables like the modern ones: ㅎ ㆍ ㄴ gives ᄒᆞᆫ, ㆍ ㅣ gives ᆡ, ㆍ ㆍ gives ᆢ. On the 천지인 and Moakey pads ㆍ is only ever a stroke of a modern vowel. Unicode has no precomposed blocks for these, so such a syllable is written as its run of conjoining jamo, and the app you type into needs a font with old-Hangul support (Noto Sans CJK has it) to draw it as one block. The syllables around it stay ordinary precomposed ones. If you've used a Chinese or Japanese IME before, don't expect Korean to work the same way. It's a direct phonetic keyboard.
 
@@ -35,7 +35,7 @@ Selecting Korean text can offer **Fix spacing**, which corrects the spaces betwe
 
 ## Chinese input schemes
 
-Chinese carries ten typing layouts. Adding it from the language catalogue turns on Pinyin alone, and the other nine are a tap away on Chinese's own screen:
+Chinese carries eleven typing layouts. Adding it from the language catalogue turns on Pinyin alone, and the other ten are a tap away on Chinese's own screen:
 
 
 
@@ -44,6 +44,7 @@ Chinese carries ten typing layouts. Adding it from the language catalogue turns 
 | Pinyin | Romanized syllables (`ni`, `hao`) | Prefix: a multi-syllable buffer offers the whole phrase plus its leading syllables |
 | ClearFlow Pinyin | The same syllables on the [ClearFlow](/wasi-master/wmkeyboard/wiki/Languages-overview) grid | Prefix |
 | T9 Pinyin | Same syllables on a 9-key/T9 grid (`ABC`/`DEF`/`GHI`…) | Prefix |
+| [14-key Pinyin](#14-key-pinyin) (14键) | Same syllables on QWERTY with two letters to a key (`QW`/`ER`/`TY`…) | Prefix |
 | Zhuyin (Bopomofo) | ㄅㄆㄇㄈ… symbols, with four dedicated tone-mark keys (ˇˋˊ˙). Can also convert on [Chewing](#the-chewing-engine) | Prefix |
 | 12-key Zhuyin | The same symbols on ten keys of three or four each. The tone key only ends a syllable, since the dictionary has no tones | Prefix |
 | Cangjie (倉頡) | Up to five radical keys, a–y, each printed as its radical glyph | Whole buffer: one code run is one character |
@@ -52,13 +53,13 @@ Chinese carries ten typing layouts. Adding it from the language catalogue turns 
 | Stroke (笔画) | Five stroke-class keys (一丨丿丶乙) plus a `＊` wildcard for an uncertain stroke | Whole buffer |
 | 12-key stroke | The same strokes on a phone keypad, with 通 as the wildcard | Whole buffer |
 
-Pinyin, T9 Pinyin, and Zhuyin are all prefix-commit: type `nihao` and the strip offers 你好 first, then leading-syllable candidates like 你 alone. Tapping one consumes only the part of the buffer it covers and re-converts the rest, so you don't have to clear the buffer between characters. Cangjie, Cangjie Quick, and Stroke are the opposite: shape and stroke codes map to exactly one character each, so a commit always consumes everything you've typed.
+Pinyin, T9 Pinyin, 14-key Pinyin, and Zhuyin are all prefix-commit: type `nihao` and the strip offers 你好 first, then leading-syllable candidates like 你 alone. Tapping one consumes only the part of the buffer it covers and re-converts the rest, so you don't have to clear the buffer between characters. Cangjie, Cangjie Quick, and Stroke are the opposite: shape and stroke codes map to exactly one character each, so a commit always consumes everything you've typed.
 
 Each letter on the Pinyin layout carries a digit or symbol on long-press, shown in its corner as on the English layout: the digits on the top row, then `@ # ¥ % & - + ( )` across the middle row and `* " ' : ; ! ?` across the bottom one. With the number row on, the top row's corners stay empty, since its digits are already above it. To give a key other alternates, open the layout in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) and change that key's **Press and hold** list.
 
 Wubi's letters are grouped by the first stroke of the roots on them: 一 on g f d s a, 丨 on h j k l m, 丿 on t r e w q, 丶 on y u i o p and 乙 on n b v c x. A code spells a phrase as well as a character: `khlg` offers 中国 and `wyth` offers 信息. An exact code comes first, then whatever starts with it, commonest first. A fifth key starts the next code, so `wythkhlg` offers 信息, and picking it leaves `khlg` converting. The table is Wubi 86 only; a Wubi 98 code spells something else. Like Cangjie and Stroke, Wubi does not learn from your picks.
 
-Zhuyin, 12-key Zhuyin and T9 Pinyin don't need their own dictionary. They reuse the Pinyin pack and translate each segmented syllable to its pinyin spelling. Cangjie and Cangjie Quick share one radical-code table. Stroke and Jyutping (below) each have their own pack.
+Zhuyin, 12-key Zhuyin, T9 Pinyin and 14-key Pinyin don't need their own dictionary. They reuse the Pinyin pack and translate what you type to its pinyin spelling. Cangjie and Cangjie Quick share one radical-code table. Stroke and Jyutping (below) each have their own pack.
 
 The Pinyin pack has no tones, so before 0.6.8 a tone typed on Zhuyin changed nothing: ㄒㄧ with the first tone listed 系 (xì) ahead of 吸 (xī), and 吸血鬼 came out as 系血鬼. Since 0.6.8 the tone after each syllable ranks the candidates. Characters that can be read with that tone come first, and the rest stay on the list behind them, since Taiwan reads some characters with a different tone than the mainland. The space bar after a finished syllable is its first tone, as on Taiwan's Zhuyin keyboards, and shows as ˉ in the reading; a second space converts. The tones come from Rime's terra_pinyin table, bundled with the app.
 
@@ -67,6 +68,26 @@ The Pinyin pack has no tones, so before 0.6.8 a tone typed on Zhuyin changed not
 **Digits on a 9-key pad.** The pad's keys send digits for the composer to read as letter groups, so the keys drawn as plain digits, the [number row](/wasi-master/wmkeyboard/wiki/Layout-&-size) above the pad among them, type the digit itself on T9 Pinyin and 12-key Zhuyin (since 0.6.8). A reading in progress is put in first.
 
 **ClearFlow Pinyin** is Pinyin with the letters where ClearFlow puts them: the commonest ones in the middle, and tall keys down both sides. It reads the same Pinyin dictionary and takes the same settings, so Jianpin, Fuzzy Pinyin, Double Pinyin and swiping all work on it. Shift's tall key is '词 here, as on the Pinyin layout, and the top corners type ！ and ？. One thing stays QWERTY: [a missed key](#a-missed-key) is repaired from the keys beside it on a QWERTY board, so a slip on this grid is less often caught.
+
+### 14-key Pinyin
+
+**14-key Pinyin (14键)**, new in 0.6.8, is QWERTY with two letters on each key, so the keys are about twice as wide. L and M have a key to themselves. It's off until you turn it on:
+
+**Languages & layouts / Chinese**
+
+Press each key once, whichever of its letters you want. The keyboard works out the letters and the characters together. BN UI GH AS OP offers 你好, and the text you're typing shows `ni'hao`, with a `'` where one syllable ends. BN UI alone is also `bu`, so 不 is on the strip too. Shared keys mean more guesses, so you'll pick from the strip a bit more often than on the Pinyin layout. On 3,000 test sentences the first candidate was the whole sentence 42% of the time, against 54% on the Pinyin layout.
+
+There are two ways to settle what you meant:
+
+- **Hold a key** and pick a letter, and that press is that letter only. The hold has a digit or symbol first, then the letters.
+- **Pick a syllable** from the column on the left. It works [the same way as on T9 Pinyin](#chinese-input-schemes): pick one and the column moves on to the next. Delete takes back the pick before it deletes the keys under it. Between words the column has punctuation.
+
+Most of what works on the Pinyin layout works here: Fuzzy Pinyin, Traditional output, `'` for a boundary, predictions, the candidate menu, and moving the cursor [inside the reading](#the-candidate-bar) to fix a key. Enter types the letters you see. The two layouts also share one [learning history](#learning-from-your-picks), so a word you pick on one moves up on both. On a physical keyboard each letter is exact. Two settings work a little differently:
+
+- **Double Pinyin.** Two presses are one syllable, and they offer every syllable your scheme types with either letter of each key. With Xiaohe, BN UI GH CV (`nihc`) offers 你好. Your own scheme works too. With a scheme on, the first candidate was the whole sentence about 33% of the time, against 53% on the Pinyin layout.
+- **Jianpin.** Initials work for words of up to six characters. QW M offers 我们 and ZX GH ER M offers 中国人民. Each press could be an initial of many more syllables, so short abbreviations are harder to get right. Among the first twelve candidates you'll find a common two-character word from its initials about 60% of the time, against 91% on the Pinyin layout. For four characters it's 97%. A reading holds eight initials at most. The rest waits until you pick something.
+
+These stay on the Pinyin layout because they need exact letters: [date and number shortcuts](#dates-and-numbers), [narrowing by strokes](#narrowing-the-list-by-strokes), [repairing a missed key](#a-missed-key) and English words on the strip. 14-key Pinyin always converts on the built-in engine, even with [RIME](#the-rime-engine) picked for Chinese. To change the keys, copy the layout in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) and keep its typing method, **Pinyin on shared keys (14键)**.
 
 ### Cantonese: Jyutping, Yale and Cantonese Pinyin
 
@@ -84,7 +105,7 @@ Yale and Cantonese Pinyin are Jyutping's dictionary under another spelling, so t
 
 ## Double Pinyin
 
-For Pinyin typists who want fewer keystrokes, Double Pinyin encodes every syllable as exactly two keys (one for the initial, one for the final), which the composer expands to full Pinyin before segmenting as usual. Five real schemes are available: Microsoft, Sogou (identical key table to Microsoft), Xiaohe (小鹤), Ziranma, and Pinyin++. Turning one on replaces the syllable-typing rules on the Pinyin and ClearFlow Pinyin layouts. It isn't a separate keyboard, because the keys stay the same.
+For Pinyin typists who want fewer keystrokes, Double Pinyin encodes every syllable as exactly two keys (one for the initial, one for the final), which the composer expands to full Pinyin before segmenting as usual. Five real schemes are available: Microsoft, Sogou (identical key table to Microsoft), Xiaohe (小鹤), Ziranma, and Pinyin++. Turning one on replaces the syllable-typing rules on the Pinyin, ClearFlow Pinyin and [14-key Pinyin](#14-key-pinyin) layouts. It isn't a separate keyboard, because the keys stay the same.
 
 Since 0.6.8 **Backspace deletes a whole syllable** can take both keys of a syllable at once. It's off by default, and the switch appears under the scheme list while a scheme is on. With Xiaohe, Backspace turns `nihc` (nihao) into `ni`. A syllable with only its first key typed loses that key alone, so `nih` becomes `ni` too. Put the cursor [inside the reading](#the-candidate-bar) and the syllable before it goes, or the one it's in the middle of. Apostrophes go with their syllable. A `v` number and the strokes after a backtick still lose one key at a time, and it works with your own scheme as well.
 
@@ -392,7 +413,7 @@ In Pinyin it learns three more things:
 
 Nothing you taught it stays forever if you stop using it. After every 3,000 picks or so, each count that hasn't been used in that time is halved, and a count of one goes. A word you pick every day never fades, and one you picked a few times last year stops outranking it.
 
-Learning is scoped separately per reading system (pinyin, T9 Pinyin, zhuyin, Cantonese, and Japanese kana readings each keep their own history, with the three Cantonese spellings sharing one), because the same word can be spelled several different ways depending on which Chinese scheme you're using. Cangjie, Cangjie Quick, and Stroke don't participate in learning at all: their radical and stroke codes map deterministically to one character, so there's no ambiguity to learn from.
+Learning is scoped separately per reading system (pinyin, T9 Pinyin, zhuyin, Cantonese, and Japanese kana readings each keep their own history, with 14-key Pinyin sharing Pinyin's, and the three Cantonese spellings sharing one), because the same word can be spelled several different ways depending on which Chinese scheme you're using. Cangjie, Cangjie Quick, and Stroke don't participate in learning at all: their radical and stroke codes map deterministically to one character, so there's no ambiguity to learn from.
 
 This history is governed by the same setting as ordinary word learning:
 
@@ -446,7 +467,7 @@ You don't have to know that in advance. Adding Chinese, Cantonese or Japanese pu
 
 | Language | Pack | Approx. size | Coverage |
 |---|---|---|---|
-| Chinese | Pinyin (also covers Zhuyin & T9 Pinyin) | ~2.6 MB | ~121k entries, CC-CEDICT-derived |
+| Chinese | Pinyin (also covers Zhuyin, T9 Pinyin & 14-key Pinyin) | ~2.6 MB | ~121k entries, CC-CEDICT-derived |
 | Chinese | Chinese word pairs (comes with Pinyin, for [ranking whole readings](#everyday-pairings)) | ~11 MB | ~85k words, 700k pairs |
 | Chinese | Stroke | ~450 KB | Stroke-order table |
 | Chinese | Cangjie (also covers Cangjie Quick) | ~350 KB | ~29k characters |
@@ -496,6 +517,21 @@ Sogou's own `.scel` cell dictionaries import directly too, from Custom dictionar
 fcitx5's `.dict` is compiled, and the keyboard can't read it: it is libime's binary dictionary. Look for the Rime file or the `.scel` files in the same release, or convert the project's source text instead.
 
 Each file can be at most 32 MB. That rules out the whole-corpus builds, such as [fcitx5-pinyin-sougou-dict](https://github.com/blackteahamburger/fcitx5-pinyin-sougou-dict), whose `sougou.dict.yaml` is over 400 MB: the import refuses it, and splitting it wouldn't help, because the keyboard reads every list into memory when it builds the Chinese table. That project's release also carries `sougou_dict.tar.gz`, the raw Sogou cell dictionaries it was built from. Unpack it and import the `.scel` files for the topics you actually type, such as computing, place names or medicine. A few thematic lists of a few megabytes each give most of the benefit and load fast.
+
+### Words in your personal dictionary
+
+Since 0.6.8 a Chinese word in your [personal dictionary](/wasi-master/wmkeyboard/wiki/Personal-dictionary) can be typed by its pinyin. Add 李明浩 and `liminghao` offers it, and so do Double Pinyin, Jianpin and the 9-key pad. It needs the Pinyin dictionary, which is where the readings come from.
+
+You don't type a reading for the word. The keyboard cuts it into words the Pinyin dictionary has and takes theirs: 重庆银行家 is read *chongqing yinhang jia*, though 重 on its own is usually *zhong* and 行 is usually *xing*. A character that isn't part of a longer word there is offered under each of its common readings. So are the characters of those longer words, further down the list, because a name such as 张长大 can look like 张 and 长大. A word gets six readings at most. If the dictionary lacks one of its characters, it can't be typed this way, and a surname's unusual reading may be missing. For those, import a [word list](#your-own-word-lists) with the reading on each line. A word the Pinyin dictionary already has stays where it ranks there.
+
+- Words of 2 to 10 Chinese characters count, up to 500 of them. Words you added by hand come first, then the ones with the highest weight.
+- A word filed under Chinese or under **All languages** is offered. One filed under another language isn't.
+- [Blocked words](/wasi-master/wmkeyboard/wiki/Suggestion-blacklist) and offensive words the keyboard hides stay hidden here too. A word you didn't add by hand has to reach **Learn a word after** first.
+- A word written in Traditional characters needs **Traditional characters** on, and comes out as you wrote it.
+
+Picking one of these words, or a sentence that contains one, isn't added to what the keyboard learns from your picks. Remove the word from your personal dictionary and it's no longer offered, starting with the next reading or the one after it. **Earlier** in a [candidate's menu](#earlier-later-never) moves one of these words up a step instead of counting it as picked.
+
+These words work with the built-in engine, not with RIME, and don't reach Zhuyin or the Cantonese layouts.
 
 ## The RIME engine
 
@@ -614,5 +650,5 @@ Chewing needs two downloads before it takes over, and the group lists them as th
 - **A Japanese word-list download exists but does nothing for typing.** Japanese has its own entry in the ordinary downloadable-dictionary catalog (see [Downloadable dictionaries](/wasi-master/wmkeyboard/wiki/Downloadable-dictionaries)), but because Japanese is a conversion input method, the regular suggestion engine never runs for it. That download currently has no effect on any of the three Japanese layouts. Korean's word list, by contrast, is fully active, since Korean isn't a conversion method.
 - **The Traditional/region toggles show on the Japanese screen but are inert there.** `JapaneseComposer` never applies the Han-variant conversion, so leave those settings alone if you're a Japanese-only typist. They were placed above the Chinese-specific options rather than gated per-language, but they have nothing to act on for Japanese.
 - **Cangjie Quick needs the same dictionary as full Cangjie.** With only one key typed, Quick behaves like an ordinary prefix search, since the "last" radical isn't known yet. The second key turns it into a first-and-last shape match, which usually narrows to a handful of candidates.
-- **The candidate depth differs by scheme.** Pinyin, Zhuyin, T9 Pinyin, Jyutping, and Japanese all rank up to 100 deep in the expanded grid. Cangjie and Stroke cap at 24, because they look candidates up from a fixed code table rather than a ranked lattice.
+- **The candidate depth differs by scheme.** Pinyin, Zhuyin, T9 Pinyin, 14-key Pinyin, Jyutping, and Japanese all rank up to 100 deep in the expanded grid. Cangjie and Stroke cap at 24, because they look candidates up from a fixed code table rather than a ranked lattice.
 - **There's no "lock" or "pin" on a candidate.** Once you commit one, it only affects future ranking through the learning history above. There's no separate pinning feature to hold a candidate in place.

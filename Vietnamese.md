@@ -37,6 +37,16 @@ The tone key can go anywhere after the vowels, and it doesn't have to be last. `
 
 A mark key doesn't have to come straight after its letter either. `dod` is đo, `tono` is tôn, and `nuocsw` is nước: the key looks back for the letter it names, as long as the word it makes could still be Vietnamese. `hello` has no such letter and stays as it is. If the word goes on to a second syllable, the letter comes back: `Mana` shows Mân, and by the end `Manager` is Manager and `banana` is banana. A word with a tone on it, or with a capital that starts a second word (`TayaNinh`), keeps its mark.
 
+### Old and new style tones
+
+Vietnamese has two ways to write the tone of a word that ends in oa, oe or uy. The new style puts it on the last vowel, as in hoà, khoẻ and thuý, and that's what the keyboard writes. Since 0.6.8 you can have the old style, hòa, khỏe and thúy, instead:
+
+**Languages & layouts / Tiếng Việt · Vietnamese / Tone marks / Old-style tone marks**
+
+It applies to Telex and VNI and to the suggestions. Only those three endings differ: hoàn, ngoài and quý are the same in both, and the tone moves when the ending changes. In the old style, `hoaf` is hòa, and one more `n` makes it hoàn.
+
+You don't need a word list in your own style. hoà and hòa count as one word, whichever way the list or your personal dictionary has it, and only the one you write is suggested. A word that's already in your text keeps its style when you [go back into it](#going-back-into-a-word). Contact names stay as you saved them.
+
 ### Taking a mark back
 
 Press the same key again and the mark comes off and the letter goes in instead. `hass` is has, `aaa` is aa, and `oww` is ow. It works the same when the key marked a letter further back: `tama` is tâm, and one more `a` makes it tama. `dodd` is dod, and `metee` is mete. For a tone there's also `z`, which removes the tone and types nothing. With no tone to remove, `z` is just a z.
@@ -101,12 +111,39 @@ Backspace takes off the last letter you can see, not the last key you pressed. `
 
 ## Going back into a word
 
-Put the cursor at the end of a Vietnamese word you already typed and you can carry on typing it. A tone key typed there marks that word rather than being added as a letter, so coming back to the end of `chao` and typing `f` gives chào. This needs a word list on the device (the same condition as for any other language), and it only kicks in for a word the keys could have typed. A word with marks Telex or VNI can't produce is left alone.
+Put the cursor at the end of a Vietnamese word you already typed and you can carry on typing it. A tone key typed there marks that word rather than being added as a letter, so coming back to the end of `chao` and typing `f` gives chào. This needs a word list on the device (the same condition as for any other language), and it only kicks in for a word the keys could have typed. A word with marks Telex or VNI can't produce is left alone. That includes a tone on the wrong vowel, such as hòan, but not the [other tone style](#old-and-new-style-tones).
+
+## Fixing a slip
+
+Since 0.6.8, autocorrect puts right a Vietnamese word that can't be spelled the way you typed it. It works in Telex and VNI and needs only autocorrect and the Vietnamese word list. There's nothing else to turn on.
+
+A slip is a word with at least one mark on it that isn't a Vietnamese syllable, though every part of it is one Vietnamese uses. The keyboard goes back to the keys you pressed and tries each one as a key next to it on your layout, as an extra key, and swapped with its neighbour. It also tries adding a missed letter, spelling `g`, `gh`, `ng` and `ngh` the way the vowel needs, and a tone the ending can take. Only real syllables that are in your word list or that you've taught the keyboard count.
+
+| You type | It shows | Space gives |
+|---|---|---|
+| `oonh` | ônh | ông |
+| `cufnh` | cùnh | cùng |
+| `ngieeng` | ngiêng | nghiêng |
+| `gees` | gế | ghế |
+| `lafc` | làc | là |
+| `dduongf` | đuòng | đường |
+
+The likeliest word has to lead by the margin in [Autocorrect confidence](/wasi-master/wmkeyboard/wiki/Autocorrect), counting how common each word is, how small the mistake is, where your taps landed and the words before. When two are close, the best one is offered on the strip at most. Everything else about autocorrect still applies, including one backspace to undo it, your own words, contacts, **Never suggest** and the fixes you've taught it.
+
+These are left as you typed them:
+
+- Words with no marks. Those belong to [the setting below](#filling-in-what-you-left-out).
+- Real syllables, even ones the list has never seen.
+- Chat spellings such as `fải` and `khôg`, and abbreviations such as đc, đt and đkm.
+- Words with đ and no other mark, such as `đuong`, because some people write only that one.
+- Keys that spell a listed word in another language you type. English `dies` comes out of Telex as díe, so a Vietnamese word is only offered for it.
+
+Telex can still garble an English word into something that looks like a slip, and the fix will be a Vietnamese word. Only a few of the commonest English words come out that way, such as next (nẽt) and gift (gìt). A backspace undoes it, and [Only toning real syllables](#only-toning-real-syllables) prevents most of them.
 
 ## Filling in what you left out
 
 **Languages & layouts / Tiếng Việt · Vietnamese / Tone marks / Fill in left-out marks**
 
-Off by default, because lots of people type Vietnamese without marks on purpose. Turn it on, with autocorrect on and the Vietnamese word list downloaded, and a word typed without its marks gets them back when the list has only one way to read it. `tieng` becomes tiếng, `khong` becomes không, `duong` becomes đường, and `ngieeng` becomes nghiêng. One backspace takes the correction back and leaves the word as you typed it.
+Off by default, because lots of people type Vietnamese without marks on purpose. Turn it on, with autocorrect on and the Vietnamese word list downloaded, and a word typed without its marks gets them back when the list has only one way to read it. `tieng` becomes tiếng, `khong` becomes không, and `duong` becomes đường. One backspace takes the correction back and leaves the word as you typed it.
 
 Two things it never does. A word the list already knows is never changed, so a real word with the wrong tone stays as typed. And a spelling with several readings is left alone: `toan` could be toàn, toán or toản, so the keyboard doesn't pick one.

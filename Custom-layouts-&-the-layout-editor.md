@@ -1,5 +1,5 @@
 
-A layout is the key grid itself: which key sits where, what it types, what its long-press alternates are. WM Keyboard ships 3,853 of them, and every one is editable: rearrange a few keys, add a Ctrl key for a terminal app, or build a language layout from scratch, then share the result as a file.
+A layout is the key grid itself: which key sits where, what it types, what its long-press alternates are. WM Keyboard ships 3,854 of them, and every one is editable: rearrange a few keys, add a Ctrl key for a terminal app, or build a language layout from scratch, then share the result as a file.
 
 
 
@@ -251,6 +251,8 @@ Rules also suit layouts that put a base shape and its dots on separate keys: a r
 "Edit as JSON" at the bottom of the grid editor opens the layout as text, for anything the grid editor has no control for: clipboard actions, or pasting in a grid you built elsewhere.
 
 The layout's **name**, its **language** and its **typing method** used to live here too. All three are rows in the grid editor now, so a duplicate can be renamed and re-languaged without touching the JSON. To type one language on another language's layout, QWERTZ for English say, there's a shorter way: **Use a layout from another language** on that language's screen under [Languages](/wasi-master/wmkeyboard/wiki/Languages-overview) does the copy and the language change in one pick, and it lists your own layouts too. A layout has one language, so changing it here moves the layout; to use one of your layouts in two languages, copy it to the second one that way. The language picker is the same searchable registry dialog the foreign-layout import uses, and the language is what picks the dictionary, autocorrect, script rules, dictation and shift behaviour for the grid. Typing method defaults to *follow the language*, which is right for almost every layout. Override it only when one language has both a phonetic and a direct grid.
+
+**Pinyin on shared keys (14键)** is a typing method for Chinese, new in 0.6.8. Use it on a grid where a key stands for two or more letters, set under **Letters this key stands for**. One press can be any of them, and the keyboard works out the pinyin and the characters together. A letter you pick from a key's hold, or swipe to as a flick, is that letter only. Keys with one letter work as usual. Add the **Scrolling list** action to get a column of syllables to pick from.
 
 
 
