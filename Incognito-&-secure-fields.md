@@ -109,10 +109,16 @@ With it on and incognito active:
   panel's buttons, the Copy, Cut and Paste tools, the selection bar,
   hold-C and hold-X, and the on-screen
   Ctrl key with C or X.
-  The Copy buttons in the password generator,
-  the scanners, the AI chat, plugins and KDE Connect do the same. The
-  keyboard reads the selection and keeps it in memory. Nothing is written to
-  the system clipboard.
+  The keyboard reads the selection and keeps it in memory. Nothing is written
+  to the system clipboard.
+- **So do the Copy buttons in the keyboard's tools and panels**, including a
+  part of a clip, links from the [Send files](/wasi-master/wmkeyboard/wiki/Send-files) tool, and tools
+  opened outside the keyboard. If you tap **Copy link** on a Send notification
+  before the keyboard has started, the link isn't copied. A message asks you
+  to open the keyboard and try again. In 0.6.8rc2 and earlier, some of these
+  buttons still used the system clipboard: Files (0.6.8rc2 only), Kaomoji, Music,
+  the shared board, Send links outside the Send files panel, parts of a clip, and
+  tools opened outside the keyboard.
 - **Copy and cut need the whole selection.** Some apps give the keyboard less
   text than you selected. If the keyboard can't be sure it has all of it, a
   message says so, nothing is kept, and a cut deletes nothing.
@@ -131,10 +137,13 @@ in incognito, turn on **Keep the keyboard's copies private** under
 
 It only reaches what the keyboard does. The long-press menu of the app you're
 typing in still copies and pastes through the system clipboard, because the
-keyboard isn't involved there. Two fallbacks also still use the system
-clipboard: an image or file that the field wouldn't accept, which is put there
-so you can paste it by hand, and text arriving from a paired computer over
-KDE Connect.
+keyboard isn't involved there. These still use the system clipboard too:
+
+- pictures and files, whether you copied them or the field wouldn't accept
+  them, because only text can be kept private
+- text arriving from a paired computer over KDE Connect
+- the app's own screens, such as settings, AI chat history and the notes
+  screen, apart from links in Send files
 
 <details>
 <summary><b>What incognito leaves alone</b></summary>
