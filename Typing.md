@@ -164,7 +164,7 @@ What the strip suggests is set here; how it looks (the text size, the spacing be
 | Ask before saving new words | Toggle | Off | always |
 | Remember a new word after | Slider, 1–10 ("Straight away" at 1) | 3 | Ask before saving new words off |
 | Suggestions in every field | Toggle | On | always |
-| Suggestion strip always visible | Toggle | Off | Suggestions on |
+| Suggestion strip always visible | Toggle | Off | Suggestions on. Greyed out where it makes no difference: while the toolbar is on, that's under **A button** and **On a swipe**, and under **Always** unless **Suggestion strip** and **Hide the strip until there are words** are both on |
 | Best suggestion in the middle | Toggle | On | always |
 | Shorten long words | In the middle / At the end | In the middle | Scroll the suggestions off |
 | Suggest contact names | Toggle | Off | always (requests Contacts permission) |
@@ -533,7 +533,7 @@ Two groups of its own, Flicks and Other swipes, followed by the groups of gestur
 | Show flick arms on keys | Toggle | On | always |
 | Flick popup | Toggle | On | always |
 | Tap a swipe-only key to see its swipes | Toggle | Off | always |
-| Flick distance | Slider, 8–48 dp | 22 dp | always |
+| Flick distance | Slider, 8–48 dp; also scales how short Swipe down to type the hint and Swipe up for a capital can be (22 dp is half the key's height) | 22 dp | always |
 | Flick reach | Slider, 80–200% of the key's diagonal | 141% | Glide typing on |
 | A flick onto a letter glides a word | Toggle | Off | Glide typing on |
 | Swipe to add 's | Choice: Off / Comma / Full stop / Apostrophe key | Off | always |
@@ -549,6 +549,7 @@ Two groups of its own, Flicks and Other swipes, followed by the groups of gestur
 | Shake the phone | Action picker (any key action) | Nothing | always |
 | One-finger swipes | Toggle | Off; does nothing while glide typing is on, so turning it on then asks to turn glide typing off | always |
 | Swipe up / down / left / right | Action picker (any key action) | Shift / Hide the keyboard / Delete a word / Next language | One-finger swipes on |
+| One-finger swipe distance | Slider, 40–96 dp | 64 dp | One-finger swipes on (Advanced) |
 | Reset one-finger swipes | Action | | One-finger swipes on and a swipe has been changed |
 | Chords with ?123 | Toggle | On | always |
 | ?123 + a key | Action picker (any key action) | ?123 + L: Next language | Chords with ?123 on |
