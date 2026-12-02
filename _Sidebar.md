@@ -61,6 +61,7 @@
   * [Editors](/wasi-master/wmkeyboard/wiki/Editors)
   * [Examples](/wasi-master/wmkeyboard/wiki/Examples)
   * [Classic tutorial (API 4)](/wasi-master/wmkeyboard/wiki/Classic-tutorial-(API-4))
+  * [Converting files](/wasi-master/wmkeyboard/wiki/Converting-files)
   * [Drawing the panel](/wasi-master/wmkeyboard/wiki/Drawing-the-panel)
   * [Showing files](/wasi-master/wmkeyboard/wiki/Showing-files)
   * [The internet and AI](/wasi-master/wmkeyboard/wiki/The-internet-and-AI)

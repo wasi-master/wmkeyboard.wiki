@@ -78,11 +78,8 @@ Unknown fields are ignored, so future versions can add fields without breaking o
 <details>
 <summary><b>The published schema lags the format</b></summary>
 
-The schema's `type` enum does not list `vocabulary` yet, so a schema validator
-rejects an entry that uses it. `requires` is not described either, though it
-passes because the schema allows extra keys. The app accepts both. Fix the
-schema upstream before reading a validator failure on those two as a real
-problem with your manifest.
+The schema does not describe `requires` yet. It passes anyway, because the
+schema allows extra keys, and the app reads it.
 
 </details>
 
