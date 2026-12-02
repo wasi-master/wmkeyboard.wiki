@@ -16,7 +16,7 @@ WM Notes can reach the keyboard's notes in two ways:
 
 What crosses when sharing is on:
 
-- Every note the keyboard holds, archived and trashed ones included, with its tags, pins and dates. Locked notes go along too: the lock hides a note on the keyboard's screen and behind the fingerprint in the settings app, but it is not a lock on the text, and WM Notes needs every note to tell an edit from a delete. The pictures and drawings in the notes are passed one at a time as WM Notes asks for them.
+- Every note the keyboard holds, archived and trashed ones included, with its tags, pins and dates. Locked notes go along too, with their text: the keyboard stores a locked note's text encrypted with a key only this phone has, and opens it for WM Notes, which needs every note to tell an edit from a delete. A locked note this phone can't open goes with no text. The pictures and drawings in the notes are passed one at a time as WM Notes asks for them.
 - The [AI provider list](/wasi-master/wmkeyboard/wiki/AI-tools), the same way [WM Calendar](/wasi-master/wmkeyboard/wiki/WM-Calendar#sharing-the-ai-setup) gets it: the providers that are on and set up, the one in use first, each with its key, address and model. The model that runs on the phone stays here.
 - The keyboard's [text reader](/wasi-master/wmkeyboard/wiki/Scanner-(OCR,-QR,-documents)) for pictures WM Notes lends from its own files, read on the phone as for WM Calendar. An online reader is never asked, and nothing is downloaded for it.
 - The settings app's accent colour, light or dark choice, and the nine tag colours, so WM Notes can look the same.

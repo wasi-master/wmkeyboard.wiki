@@ -108,6 +108,7 @@ Reached from the Typing hub and from the bottom of Automatic corrections. Three 
 | Space before French punctuation | Toggle | On | always |
 | Space between CJK and Latin letters | Toggle | Off | always |
 | Space after a suggestion | Toggle | On | always |
+| Wait for the next key in address bars | Toggle | Off | Space after a suggestion on |
 | Wrap the selection with brackets | Toggle | On | always |
 | Close brackets for me | Toggle | Off | always |
 | Your own pairs | Text | Empty | Close brackets for me on |
@@ -126,7 +127,7 @@ Reached from the Typing hub and from the bottom of Automatic corrections. Three 
 
 **Hide the underline under the word being typed** sits in its own Word being typed group. The app you type in normally underlines the word the keyboard can still change, such as an Avro word before it turns into Bengali; with this on that word shows as plain text, the way Gboard shows it. Nothing else about typing changes. Chrome, web views and some code editors draw their own underline anyway, and a Japanese conversion keeps its segment underline.
 
-**Double space** is one choice: Two spaces, Full stop, Tab or Undo. Undo types no second space and sends the same undo as the toolbar's Undo tool, so it works in apps that support undo and does nothing in ones that don't; the first space stays for the app's undo to take with the rest of your typing. The **Double space speed** slider only appears while it is Full stop, Tab or Undo, and with Undo it shows at every settings depth, since keeping two spaces typed on purpose apart from an undo comes down to that speed. **Space after a suggestion** lives in this group even though it governs the suggestion strip, not autocorrect. That's where the app's own settings screen files it, so that's where it is here. Each language also has its own switch on its page in Languages & layouts, and Bangla's is off out of the box, so its endings can follow a pick straight away. While any language's switch is off, this row's description names those languages, so a Bangla pick without a space no longer looks like the row being ignored.
+**Double space** is one choice: Two spaces, Full stop, Tab or Undo. Undo types no second space and sends the same undo as the toolbar's Undo tool, so it works in apps that support undo and does nothing in ones that don't; the first space stays for the app's undo to take with the rest of your typing. The **Double space speed** slider only appears while it is Full stop, Tab or Undo, and with Undo it shows at every settings depth, since keeping two spaces typed on purpose apart from an undo comes down to that speed. **Space after a suggestion** lives in this group even though it governs the suggestion strip, not autocorrect. That's where the app's own settings screen files it, so that's where it is here. Each language also has its own switch on its page in Languages & layouts, and Bangla's is off out of the box, so its endings can follow a pick straight away. While any language's switch is off, this row's description names those languages, so a Bangla pick without a space no longer looks like the row being ignored. **Wait for the next key in address bars** (Advanced, off) holds that space back in a browser's address bar until you type a letter or a digit or pick another word, and leaves it out before a full stop or any other mark, so the words you picked can still become a web address. In 0.6.8rc2 and earlier the space always goes in at once.
 
 Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction) covers Space after a suggestion, and [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) and [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) cover selection-wrap and shift-recase.
 
@@ -316,6 +317,7 @@ Two gestures take a floating word. **Flick up to pick** reads a straight, mostly
 | Next line goes in | Choice: On its own line / On the same line / As in the note | On its own line | Lines from your notes on |
 | Also end a line at | Text | Empty | Lines from your notes on |
 | More line options | Multi-choice: Read clips too / Pick the line / One word is enough / 8 characters are enough | None | Lines from your notes on (advanced) |
+| Also in incognito | Toggle | Off | Read clips too picked (advanced) |
 | Repeated text | Toggle | On | Smart chips on |
 | Chip after this many repeats | Stepper: 2–6 | 3 | Repeated text on |
 | Keep the text when a chip opens its tool | Toggle | Off | Smart chips on |
@@ -369,6 +371,7 @@ Gestures is a hub of three pages. Its own list is three rows: **Glide typing**, 
 | Pause after a one-letter word | Slider, 100–1500 ms | The shorter of the swiped-word and tapped-word pauses | Two-thumb typing on and All thumbs up |
 | Take the space back | Slider, 0–3000 ms ("Off" at 0) | Twice the swiped-word pause (700 ms) | Two-thumb typing on and All thumbs up |
 | Show the pause on the strip | Toggle | On | Two-thumb typing on and All thumbs up |
+| End Pinyin words at the pause | Toggle | Off | Two-thumb typing on and All thumbs up or Last thumb lifts |
 | Two-thumb Backspace | Choice: Current behavior / Undo input step / Trim the word's end / Retype word / Delete character | Undo input step | Two-thumb typing on |
 | Delete auto-space first | Toggle | Off | Two-thumb typing on; used when Two-thumb Backspace is not Current behavior |
 | Undo Take the space back first | Toggle | Off | Two-thumb typing on; used when Two-thumb Backspace is not Current behavior, with All thumbs up and Take the space back above Off |
@@ -455,7 +458,7 @@ A fold further down the Glide typing page, closed until you open it. Every row i
 | Wiggle to mark a letter | Toggle | Off | always |
 | Wiggle strength | Slider, 10%–100% | 50% | Wiggle to mark a letter on |
 | Biggest wiggle that counts | Slider, 0.2×–0.9× | 0.50× | Wiggle to mark a letter on |
-| Shapes kept per word | Slider, 1–20 | 3 | Learn my swipe style on |
+| Shapes kept per word | Slider, 1–20 | 5 | Learn my swipe style on |
 
 The first three decide which words a stroke may be read as at all, and **Error radius by language** lists the languages that set their own on their page in Languages. The rest decide how a stroke marks a letter, which shape alone cannot: a pause on the key or a rub back and forth over it says the letter is in the word, and a small circle on it says the letter is written twice. Every value is in key widths except the pause, which is a multiple of your own speed in that same stroke, and the wiggle's strength, which is a percentage of a full stop. The last row is a count: how many of your own shapes [Learn my swipe style](/wasi-master/wmkeyboard/wiki/Glide-typing#what-a-swipe-teaches) keeps for one word.
 
