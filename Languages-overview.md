@@ -94,12 +94,15 @@ them, so the Arabic board has ض at the left end of its top row and backspace on
 the right whatever the phone is set to. The suggestion strip still runs
 right-to-left while you type a right-to-left script.
 
-On a right-to-left board the bracket keys draw the glyph your text will show.
-Right-to-left text flips paired brackets, so the opening bracket reads as `)`,
-and the key that types it is drawn as `)` too. The same goes for `[ ]`,
-`{ }`, `< >` and `« »`, in the corner hints and the hold popups as well. The
-characters typed are the standard ones, so an opening bracket stays an opening
-bracket when the text is copied anywhere else.
+On a right-to-left board the bracket keys look the way they do on any other
+keyboard, `(` on the left and `)` on the right, and each one types the glyph it
+shows. Right-to-left text flips paired brackets, so the key drawn `(` types the
+character that right-to-left text draws as `(`, the same as Gboard. Pick a
+bracket by how you want it to look: to open a bracket in Persian or Arabic, use
+the key drawn `)`. The same goes for `[ ]`, `{ }`, `< >` and `« »`, in the
+corner hints and the hold popups as well. What lands in the text is the
+standard opening or closing bracket, so it still reads right when the text is
+copied anywhere else.
 
 The 48 are Arabic, Bengali, Bulgarian, Catalan, Chinese, Croatian, Czech,
 Danish, Dutch, Estonian, Finnish, French, German, Greek, Gujarati, Hebrew,
@@ -159,6 +162,8 @@ WM Keyboard ships 4,175 layouts in total, in six groups. On a television every o
 Every letter layout carries the same alternates as QWERTY: a digit on each key of the top letter row, 1 to 0, and a symbol on the keys of the two rows below, shown in the key's corner and typed by a press and hold. On Russian, Ukrainian, Greek, Hebrew, Arabic, Korean, Hindi and Bangla that puts the digit ahead of the letters already on the hold, so ё sits on е behind the 5. AZERTY's lower rows differ in a few places for French: c holds `ç` first, d holds `€` before `$`, and French's symbols page has `€` on the currency key. Layouts whose author placed digits somewhere else are left as they were, and so are the [Keyman layouts](/wasi-master/wmkeyboard/wiki/Keyman-layouts), the Chinese and Japanese layouts and Vietnamese VNI, where a digit means something else to the keyboard. Layouts you make yourself get only the alternates you give them.
 
 4,119 more are bundled as individual layout files, one per language or variant that isn't among those 21. English has QWERTZ among them, the German grid with Y and Z swapped, for anyone whose hands learned German keyboards but who types in English. It also has three [honeycombs](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#honeycomb-layouts), whose keys are hexagons in interlocking rows: Hex QWERTY; Hex ABC, the alphabet in order on eight big cells a row; and Hex large, five rows of the same big cells with the letters near their QWERTY places and a space key on each side of the middle. **QWERTY corner swipes (Unexpected Keyboard)** is that keyboard's QWERTY, with the digits and symbols on swipes to each key's corners. Bosnian and Croatian open on QWERTZ too, the grid keyboards are sold with there, with the plain QWERTY version still on the shelf. Portuguese has **QWERTY sem Ç** next to its usual QWERTY: the same grid without the ç key, so the second row is the plain a to l. Holding c types ç, and the vowels hold their accents in the order Brazilian Portuguese uses them most: á, ã, â, à on a, ó, õ, ô on o. Spanish has **QWERTY sin Ñ** and **Dvorak sin Ñ**. Every letter is where English QWERTY and Dvorak have it, and there's no ñ key. Holding n offers ñ first. Each vowel's hold has its Spanish accent straight after the digit or symbol, with ü after ú on u. ¡ and ¿ are on holds too.
+
+English's Dvorak is laid out the way Gboard draws it. ' , . open the top row, so the bottom row has no second comma and full stop: q sits between ?123 and the 🌐 key, and z between the spacebar and Enter, with the full stop's punctuation on its hold. Holding a top-row key types its digit while the number row is off, and the symbol Gboard puts there (`%` `\` `|` `=` `[` `]` `<` `>` `{` `}`) once the number row is showing. The shift row holds the same symbols as Gboard's, from `*` on j to `?` on v. Spanish's Dvorak sin Ñ has the same shape.
 
 85 of them are [Thumb-Key and MessagEase grids](/wasi-master/wmkeyboard/wiki/Gestures#thumb-key-and-messagease-grids), nine big keys with letters on their swipes, filed under 50 languages, some of them boards for two or three languages at once (English and German, Portuguese and English). **Português (Thumb-Key)** is under Portuguese. A board for English and another language is under the other one, whose letters it adds: **Italiano + English (Thumb-Key)** is under Italian.
 

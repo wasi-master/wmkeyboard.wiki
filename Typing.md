@@ -109,6 +109,7 @@ Reached from the Typing hub and from the bottom of Automatic corrections. Three 
 | Space between CJK and Latin letters | Toggle | Off | always |
 | Space after a suggestion | Toggle | On | always |
 | Wait for the next key in address bars | Toggle | Off | Space after a suggestion on |
+| Wait for the next key before a space | Toggle | Off | Space after a suggestion or Space after a glided word on |
 | Wrap the selection with brackets | Toggle | On | always |
 | Close brackets for me | Toggle | Off | always |
 | Your own pairs | Text | Empty | Close brackets for me on |
@@ -127,7 +128,7 @@ Reached from the Typing hub and from the bottom of Automatic corrections. Three 
 
 **Hide the underline under the word being typed** sits in its own Word being typed group. The app you type in normally underlines the word the keyboard can still change, such as an Avro word before it turns into Bengali; with this on that word shows as plain text, the way Gboard shows it. Nothing else about typing changes. Chrome, web views and some code editors draw their own underline anyway, and a Japanese conversion keeps its segment underline.
 
-**Double space** is one choice: Two spaces, Full stop, Tab or Undo. Undo types no second space and sends the same undo as the toolbar's Undo tool, so it works in apps that support undo and does nothing in ones that don't; the first space stays for the app's undo to take with the rest of your typing. The **Double space speed** slider only appears while it is Full stop, Tab or Undo, and with Undo it shows at every settings depth, since keeping two spaces typed on purpose apart from an undo comes down to that speed. **Space after a suggestion** lives in this group even though it governs the suggestion strip, not autocorrect. That's where the app's own settings screen files it, so that's where it is here. Each language also has its own switch on its page in Languages & layouts, and Bangla's is off out of the box, so its endings can follow a pick straight away. While any language's switch is off, this row's description names those languages, so a Bangla pick without a space no longer looks like the row being ignored. **Wait for the next key in address bars** (Advanced, off) holds that space back in a browser's address bar until you type a letter or a digit or pick another word, and leaves it out before a full stop or any other mark, so the words you picked can still become a web address. In 0.6.8rc2 and earlier the space always goes in at once.
+**Double space** is one choice: Two spaces, Full stop, Tab or Undo. Undo types no second space and sends the same undo as the toolbar's Undo tool, so it works in apps that support undo and does nothing in ones that don't; the first space stays for the app's undo to take with the rest of your typing. The **Double space speed** slider only appears while it is Full stop, Tab or Undo, and with Undo it shows at every settings depth, since keeping two spaces typed on purpose apart from an undo comes down to that speed. **Space after a suggestion** lives in this group even though it governs the suggestion strip, not autocorrect. That's where the app's own settings screen files it, so that's where it is here. Each language also has its own switch on its page in Languages & layouts, and Bangla's is off out of the box, so its endings can follow a pick straight away. While any language's switch is off, this row's description names those languages, so a Bangla pick without a space no longer looks like the row being ignored. **Wait for the next key in address bars** (Advanced, off) holds that space back in a browser's address bar until you type a letter or a digit or pick another word, and leaves it out before a full stop or any other mark, so the words you picked can still become a web address. In 0.6.8rc2 and earlier the space always goes in at once. **Wait for the next key before a space** (Advanced, off, since 0.6.8) does the same in every text field, for a glided word as well as a picked one, so nothing is left trailing at the end of what you type.
 
 Full writeup: [Suggestions & prediction](/wasi-master/wmkeyboard/wiki/Suggestions-&-prediction) covers Space after a suggestion, and [Gestures](/wasi-master/wmkeyboard/wiki/Gestures) and [Text editing](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) cover selection-wrap and shift-recase.
 
@@ -405,6 +406,7 @@ Gestures is a hub of three pages. Its own list is three rows: **Glide typing**, 
 | Color the word a lift will type | Choice: Never / When sure / Any early word / Always | When sure | Glide typing on and swipe mode is Type words |
 | Where the color shows | Choice: Strip / Strip and pill / Strip, pill and keys | Strip and pill | Glide typing on and swipe mode is Type words |
 | Space after a glided word | Toggle | On | Glide typing on and swipe mode is Type words |
+| Space before a glided word | Toggle | On | Glide typing on and swipe mode is Type words. Since 0.6.8 |
 | Backspace removes a glided word | Toggle | On | Glide typing on and swipe mode is Type words |
 | Apostrophe in a glide | Choice: Off / Comma / Full stop / Spacebar / Apostrophe key | Off | Glide typing on and swipe mode is Type words |
 | Swipe start distance | Slider, 0.5×–4× | 2.0× | Glide typing on |
@@ -502,7 +504,8 @@ Three groups: Swipes, Press and hold, and What the spacebar shows.
 | Cursor magnifier | Toggle | On | either swipe slot above is Cursor |
 | Swipe down to hide the keyboard | Toggle | Off | always (this is the spacebar's swipe, see note below) |
 | Arrows on the spacebar | Toggle | On | either swipe slot above is Language |
-| Keep the new language on screen | Slider, Off–1000 ms, steps of 50 | 500 ms | either swipe slot above is Language |
+| Keep the new language on screen | Slider, Off–1000 ms, steps of 50 (Off also hides the swipe's preview) | 500 ms | either swipe slot above is Language |
+| Swipes loop round the languages | Toggle | On | either swipe slot above is Language |
 | Spacebar long press keys | Text field | Blank (the hold opens the language picker) | always |
 | Language picker shape | Choice: List / Carousel | List | always |
 | Picker for more than four layouts | Toggle | On | always |
