@@ -280,6 +280,8 @@ Since 0.6.8 a hold can take letters first. **Letters before words** (0&nbsp;ms b
 
 Word clearing gets its own speed, **Word delete interval** (140&nbsp;ms by default, adjustable 60–500&nbsp;ms), which only appears while the setting is on. It is deliberately slower than **Delete repeat interval**: at the letter speed of 50&nbsp;ms a held key would empty a paragraph before you could lift your finger.
 
+**Speed up a held delete** (off by default, 2× to 5×, under Key press / Timing) makes a long hold faster than a short one. The hold starts at its usual interval, letters or words, and gets steadily faster over its first two seconds until it repeats that many times as often. A quick hold to fix a typo is hardly touched, and a long one clears a page much sooner. A delete-line arm keeps its own pace.
+
 The words come off exactly as a swipe step takes them, so the whitespace next to the cursor goes with the word beyond it, and a run of punctuation counts as a word of its own. Holding still stops on its own once there is nothing left to delete.
 
 ## Deleting forward with ⌦
@@ -347,6 +349,8 @@ A few rules keep the drag from firing when you didn't mean it:
 - Lift on a key that only moves the keyboard around, such as the ABC key now sitting where you started, Shift, the emoji key or the globe, and nothing is typed. Sliding back to where you began is how you cancel.
 - An ABC key on the letters layer has no other layer to show, so a drag off it does nothing at all.
 - If you held the key long enough to open its own popup first (a ?123 key with alternates of its own), that popup keeps your finger and the layer stays where it is.
+
+**Drag from ?123 and ABC** (on by default, under **Key press**, since 0.6.9) turns the drag off for anyone who sets it off by accident. Off, a drag from ?123 or ABC does nothing: a press that drifts a little is still a tap and switches layer, and one that slides well off the key is cancelled. Holding ?123 for its [chords](#chords-with-123) or the number pad works either way, and so do flick arms you gave the key yourself.
 
 ## Swiping with several fingers
 
@@ -554,6 +558,7 @@ A printable table of every gesture on one page lives at [Gesture cheat sheet](/w
 | Holding delete clears words | Off |
 | Letters before words | 0&nbsp;ms (0–5000&nbsp;ms) |
 | Word delete interval | 140&nbsp;ms (60–500&nbsp;ms) |
+| Speed up a held delete | Off (2×–5×) |
 | Volume keys move the cursor | Off |
 | Release the keys while audio plays | On |
 | Multi-finger swipes | On |

@@ -122,6 +122,10 @@ The history tab doesn't reorder while you tap through it. What you pick shows up
 
 Long-press any emoji to star it as a favourite from the same popup used for skin tones: the star toggle sits right above the variant grid. Once you have two or more favourites, a **Reorder favourites** row appears in that popup too, opening a drag-to-reorder list so you can put your most-used ones first.
 
+**Emoji / Emoji panel / Favourites tab**
+
+Off by default. Turn it on and your favourites move out of the history tab into a **Favourites** tab of their own, just before it, in the order you gave them. The history tab then shows only what you used, recent or most used, without the starred ones in front. The tab is there once you have a favourite, and with **One long list** on it's a section of the list. Its icon can be changed like any other tab's.
+
 
 
 Long-pressing a cell on the history tab specifically also offers **Remove from recents**, for pulling a one-off emoji back out without waiting for it to age off the list. For clearing the whole list at once:
