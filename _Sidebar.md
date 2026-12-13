@@ -197,6 +197,7 @@
   * [Camera tool](/wasi-master/wmkeyboard/wiki/Camera-tool)
   * [Gallery](/wasi-master/wmkeyboard/wiki/Gallery)
   * [Translate](/wasi-master/wmkeyboard/wiki/Translate)
+  * [Browser](/wasi-master/wmkeyboard/wiki/Browser)
   * [Search, Wikipedia & dictionary](/wasi-master/wmkeyboard/wiki/Search,-Wikipedia-&-dictionary)
   * [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls)
   * [AI chat](/wasi-master/wmkeyboard/wiki/AI-chat)

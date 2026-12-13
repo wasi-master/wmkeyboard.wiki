@@ -55,7 +55,7 @@ free.
 | Exchange rates | the rate table for the currency chip and converter. Allowed by default: a few hundred bytes, cached for hours |
 | Add-on updates | re-reading add-on repositories to find new versions |
 
-**Started by you** (all three answers; allowed by default, the same rule as Android's own Data Saver, which restricts background data and lets what you tap for through; only the two that can move real data ask):
+**Started by you** (all three answers; allowed by default, the same rule as Android's own Data Saver, which restricts background data and lets what you tap for through; only the ones that can move real data ask):
 
 | Feature | What it asks about |
 |---|---|
@@ -66,6 +66,7 @@ free.
 | Cloud AI | chat (on the keyboard and in the app), the [Settings assistant](/wasi-master/wmkeyboard/wiki/AI-chat#the-settings-assistant), AI actions, [AI-tidied dictation](/wasi-master/wmkeyboard/wiki/Voice-typing#tidying-dictation-with-ai) and the [sticker generator's online engines](/wasi-master/wmkeyboard/wiki/Sticker-generator#engines) that run on a provider's servers. For the sticker generator, a second press of **Generate** is the yes, and at **Turn off** only the phone's model draws. Asked first, the chat's **Retry** and the assistant's next question are the yes; clearing the assistant's chat in between takes that back, so its next question is asked about again. Held or asked, a dictated phrase stays as heard. Allowed by default: small payloads, and the roaming trigger is the place to say no. On-device models are never held, because reaching them costs nothing |
 | Online grammar check | [Grammar check](/wasi-master/wmkeyboard/wiki/Grammar-check#checkers-harper-and-languagetool) sending the text to a LanguageTool server, a few kilobytes after each pause in typing. Allowed by default. The one row here with only **Allow** and **Turn off**: a check runs on every pause, so there is no single moment to ask. Turned off, Harper still checks English on the phone, and the panel says why other languages wait |
 | Speed test | a run of the [Internet speed test](/wasi-master/wmkeyboard/wiki/Internet-speed-test), which moves tens to hundreds of megabytes on purpose. Asks by default: the panel says how many megabytes a run is likely to cost, and **Run anyway** is the yes |
+| Browser | every page opened in the [Browser](/wasi-master/wmkeyboard/wiki/Browser) tool, with its pictures and video. Asks by default, once and not for each page: the panel says why it waits, and **Use mobile data** is the yes |
 | Transcription server | voice typing that sends each phrase to your [transcription server](/wasi-master/wmkeyboard/wiki/Transcription-server) or to [Gemini Transcribe](/wasi-master/wmkeyboard/wiki/Voice-typing#gemini-voice-typing), about 75 KB for every 30 seconds of speech, compressed as Opus (just under a megabyte to a server that reads only WAV, or before the compression library has been fetched). Allowed by default. At **Ask each time** the voice panel explains, and pressing the microphone again is the yes |
 
 Your own [Immich server](/wasi-master/wmkeyboard/wiki/Gallery#your-immich-server) isn't in either table either, but from 0.6.8 data saving turns on its [off-Wi-Fi rules](/wasi-master/wmkeyboard/wiki/Gallery#saving-data-off-wi-fi): only thumbnails already on the phone, previews instead of originals unless you pick Original, and no videos or uploads until data saving is off or you're on Wi-Fi.
@@ -80,7 +81,7 @@ The calendar's [On this day](/wasi-master/wmkeyboard/wiki/Calendar#on-this-day) 
 
 | Tool | Set to | Uses instead |
 |---|---|---|
-| Voice typing | a [transcription server](/wasi-master/wmkeyboard/wiki/Transcription-server) or [Gemini Transcribe](/wasi-master/wmkeyboard/wiki/Voice-typing#gemini-voice-typing) | a [Whisper model](/wasi-master/wmkeyboard/wiki/Offline-voice-(Whisper)) for the language you type in, or else your phone's own voice typing. A phrase already recorded when the server fails is transcribed by the Whisper model, so it is not lost |
+| Voice typing | a [transcription server](/wasi-master/wmkeyboard/wiki/Transcription-server) or [Gemini Transcribe](/wasi-master/wmkeyboard/wiki/Voice-typing#gemini-voice-typing) | a downloaded model for the language you type in, or else your phone's own voice typing. [On-device engine to fall back on](/wasi-master/wmkeyboard/wiki/Voice-typing#staying-on-the-phone-offline-or-in-incognito) picks which engine. A phrase already recorded when the server fails is transcribed on the phone, so it is not lost |
 | AI actions | a cloud provider or a server | your [on-device model](/wasi-master/wmkeyboard/wiki/AI-tools#local-models) |
 | Translate | the Online engine | the [on-device languages](/wasi-master/wmkeyboard/wiki/Translate) you downloaded |
 

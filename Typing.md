@@ -93,8 +93,10 @@ Reached from the Typing hub and from the bottom of Automatic corrections. Three 
 | --- | --- | --- | --- |
 | Automatic capital letters | Toggle | On | always |
 | Capitalize every word | Toggle | Off | Automatic capital letters on |
+| Capitalize the parts of a word | Toggle | Off | Capitalize every word on |
 | Capitals in every field | Toggle | Off | Automatic capital letters on |
 | Capitals by app | List of apps: Sentence capitals only / No automatic capitals | Empty | Automatic capital letters on |
+| Keep Caps Lock after sending | Toggle | Off | always |
 | Shift changes the case of the selection | Toggle | On | always |
 | Shift changes the case of the word before the cursor | Toggle | Off | Shift changes the case of the selection on |
 | Shift changes the case of the word around the cursor | Toggle | Off | Shift changes the case of the selection on |
@@ -538,6 +540,7 @@ Two groups of its own, Flicks and Other swipes, followed by the groups of gestur
 | Swipe down to type the hint | Toggle | Off | always |
 | Swipe up for a capital | Toggle | Off | always |
 | Show flick arms on keys | Toggle | On | always |
+| Divided keys on honeycomb layouts | Toggle | Off | always; grey while Show flick arms on keys is off |
 | Flick popup | Toggle | On | always |
 | Tap a swipe-only key to see its swipes | Toggle | Off | always |
 | Flick distance | Slider, 8–48 dp; also scales how short Swipe down to type the hint and Swipe up for a capital can be (22 dp is half the key's height) | 22 dp | always |
@@ -555,7 +558,8 @@ Two groups of its own, Flicks and Other swipes, followed by the groups of gestur
 | Reset pinch actions | Action | | Pinch and stretch on and a gesture has been changed |
 | Shake the phone | Action picker (any key action) | Nothing | always |
 | One-finger swipes | Toggle | Off; does nothing while glide typing is on, so turning it on then asks to turn glide typing off | always |
-| Swipe up / down / left / right | Action picker (any key action) | Shift / Hide the keyboard / Delete a word / Next language | One-finger swipes on |
+| Swipe left to delete as you go | Off / Characters / Words | Off | One-finger swipes on |
+| Swipe up / down / left / right | Action picker (any key action) | Shift / Hide the keyboard / Delete a word / Next language | One-finger swipes on; left and right only while Swipe left to delete as you go is Off |
 | One-finger swipe distance | Slider, 24–96 dp | 64 dp | One-finger swipes on (Advanced) |
 | Reset one-finger swipes | Action | | One-finger swipes on and a swipe has been changed |
 | Chords with ?123 | Toggle | On | always |
@@ -625,6 +629,8 @@ Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#volume-keys-as-a-
 | F-keys press the toolbar | Choice: Off / In pick mode / Always | In pick mode | always |
 | macOS shortcuts | Toggle | Off | always |
 | Ctrl+Space changes the language | Toggle | On | always |
+| Physical keyboard layout | Choice: Set on the phone / Portuguese (Portugal) | Set on the phone | always |
+| Letter keys follow the on-screen layout | Toggle | Off | always |
 | Show the keyboard for shortcuts | Toggle | On | always |
 
 **Arrow keys move over the keys** puts a ring on the keyboard itself, so a television remote can type: the arrows move it and the centre button presses what it is on. It reaches the suggestion strip and the toolbar as well as the keys, and holding the centre button opens the ringed key's long-press alternates. A television turns it on for itself; everywhere else it starts off, because the arrow keys belong to the app's text field. See [Android TV and Google TV](/wasi-master/wmkeyboard/wiki/Android-TV-and-Google-TV).

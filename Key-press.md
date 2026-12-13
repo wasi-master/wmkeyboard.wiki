@@ -52,7 +52,7 @@ Two of the per-event rows are odd ones out. **Click on key repeat** has nothing 
 | Installed sound packs *(Sound pack only)* | List + import | up to 20 installed packs | Nothing installed |
 | Key release sound *(Sound pack only, and only for a pack that has key-up recordings)* | Toggle | On / Off | On |
 | A pack per layout *(Sound pack only, with 2+ layouts enabled and a pack installed)* | List of layouts | Any installed pack, or "Same as the pack above" | Every layout follows the selected pack |
-| Sound volume | Slider | 5%–200% | 50% |
+| Sound volume | Slider | 1%–200% | 50% |
 | Pitch variation *(while Key sound is on)* | Slider | Off, ±1%–±20% | Off |
 
 Seven chips, not six. Click and Standard come from the device's own system sound pack; Pop, Thock and Chime are synthesized in-app and sound identical on every device. The last two both name something you've installed rather than a fixed waveform, so each reveals its own list when you pick it. Each also selects the first thing in that list as you tap the chip, so the keyboard changes sound straight away rather than clicking until you make a second choice. With nothing installed yet, the chip still selects: the list it reveals is where you install one.
@@ -157,7 +157,7 @@ A leftward drag on ⌫ deletes more than the one character a press does, and **S
 
 **Swipe on forward delete** gives ⌦ the same drag pointed the other way: rightward, over the text after the cursor. It has its own on/off switch and then borrows every other row above, so the two delete keys cannot end up tuned differently. No built-in layout carries a ⌦ key; add one in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor). Full writeup: [Gestures](/wasi-master/wmkeyboard/wiki/Gestures#deleting-more-than-a-character-with-backspace). This group moved here from the [Typing](/wasi-master/wmkeyboard/wiki/Typing) screen: what a key does under a swipe is a key-press matter.
 
-**Shift + Backspace deletes forward** (since 0.6.8) turns a ⌫ pressed after you tap Shift into a forward delete: a tap takes the character after the cursor, and a hold keeps deleting forward until you lift. The press uses the Shift up, so the next ⌫ goes back as usual. Only a Shift you tapped counts; caps lock, and the capital the keyboard turns on at the start of a sentence, leave ⌫ alone.
+**Shift + Backspace deletes forward** (since 0.6.8) turns a ⌫ pressed after you tap Shift into a forward delete: a tap takes the character after the cursor, and a hold keeps deleting forward until you lift. The press uses the Shift up, so the next ⌫ goes back as usual. With Shift held down by another finger, every ⌫ goes forward until you let go of it. Only a Shift you pressed counts; caps lock, and the capital the keyboard turns on at the start of a sentence, leave ⌫ alone.
 
 **Backspace as a key press on web pages** sends ⌫ to a text box on a web page, in a browser or inside an app, the way a physical keyboard sends it instead of deleting the text directly. Code editors on a page, such as Violentmonkey's script editor, only delete when they see that key press and put back text deleted any other way. The browser then decides how much one press removes. A language set to delete whole conjuncts keeps the direct delete. Turn it off if backspace misbehaves on a site.
 

@@ -525,7 +525,9 @@ https only, 15 seconds, 1 MB, 60 requests a minute, nothing while Data saver
 is on. Requests carry the User-Agent
 `WMKeyboard-Plugin <id>/<pluginVersion> (+https://wmkeyboard.pages.dev)`. With the risky `network.local`, the server the user typed into a `host`
 setting may also be on the local network, over http or https
-([Permissions](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions#networklocal)).
+([Permissions](/wasi-master/wmkeyboard/wiki/Plugins-‐-Permissions#networklocal)). The keyboard brings that
+server's cookies back to it while the panel is open; `headers` never has its
+`set-cookie`, and no other host is sent a cookie.
 [Guide](/wasi-master/wmkeyboard/wiki/The-internet-and-AI).
 
 ## ai

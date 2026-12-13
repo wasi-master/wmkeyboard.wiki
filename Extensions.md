@@ -47,6 +47,7 @@ Nothing is deleted. Notes, packs, scores, pairings and keys are all still on the
 | Send files | `SEND_FILES` | Sending files to other devices, and the history |
 | Smart home | `SMART_HOME` | Lights, switches and scenes from the keyboard |
 | TV remote | `REMOTE` | The [Remote](/wasi-master/wmkeyboard/wiki/TV-remote) tool: a TV controlled by infrared or over Wi-Fi |
+| Browser | `BROWSER` | The [Browser](/wasi-master/wmkeyboard/wiki/Browser) tool: web pages in the keyboard's panel or a floating box |
 
 A bundle that switches more than one thing names them under its row, for example **App launcher** covers the app launcher tool and split-screen pairs.
 

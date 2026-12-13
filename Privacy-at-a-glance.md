@@ -15,7 +15,7 @@ Play's own in-app update check is the other non-tool request, and it exists only
 
 A fresh install asks for no permissions at all. Each one belongs to a single optional feature: microphone to voice input, camera to the camera tool, and so on. The app asks for it the first time you use that feature, and it explains itself before Android's prompt appears. There's an inventory of the lot at **Privacy / Permissions**, where you can see what's granted and hand something back. The full list, along with what refusing does, is on [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions).
 
-If somebody else picks up your unlocked phone, the [App lock](/wasi-master/wmkeyboard/wiki/App-lock) at **Privacy / App lock** is what stands in their way: your fingerprint, or a PIN, password or pattern set in the app, in front of the settings screens and the delete buttons you pick. Be clear about its limits, because they are the point of this page. It hides screens inside the settings app and encrypts nothing, so an export file, the Android backup, USB debugging and a rooted phone all still read the same data.
+If somebody else picks up your unlocked phone, the [App lock](/wasi-master/wmkeyboard/wiki/App-lock) at **Privacy / App lock** is what stands in their way: your fingerprint, or a PIN, password or pattern set in the app, in front of the settings screens, the delete buttons and the keyboard's tools you pick, such as the clipboard or your notes. Be clear about its limits, because they are the point of this page. It hides screens and tools and encrypts nothing, so an export file, the Android backup, USB debugging and a rooted phone all still read the same data.
 
 <details>
 <summary><b>The in-app caption gets you most of the way</b></summary>
@@ -39,7 +39,8 @@ Every one of these is a distinct, optional tool. Most fetch only while you have 
 | Currency converter | `open.er-api.com`, falling back to `api.frankfurter.dev` (F-Droid edition: currency-api on `cdn.jsdelivr.net`, then Frankfurter) | No |
 | Cryptocurrency prices | `api.coinbase.com`, falling back to `cdn.jsdelivr.net` (F-Droid edition: `cdn.jsdelivr.net` alone) | No |
 | GIF & sticker search | KLIPY and/or GIPHY | Yes |
-| Web & image search | Brave Search, Tavily with your own key, Mwmbl, Wiby, Marginalia Search or Wikipedia if you add them, and the Built-in search, which asks Mwmbl, Marginalia Search, Wikipedia and Wiby (Wikimedia Commons for pictures) | Yes |
+| Web & image search | Brave Search, Tavily with your own key, Mwmbl, Wiby, Marginalia Search or Wikipedia if you add them, and the Built-in search, which asks Mwmbl, Marginalia Search, Wikipedia and Wiby (Wikimedia Commons for pictures, or Openverse when Commons doesn't answer) | Yes |
+| Browser | the sites you open, and the servers their pages load from | No |
 | Photo backgrounds | Unsplash and/or Pexels | Yes |
 | AI writing tools | Anthropic, OpenAI, Gemini, Grok (xAI), DeepSeek, Brave, any other OpenAI-compatible service you name, or a self-hosted Ollama/LM Studio server on your own network | Yes (bring your own key) |
 
@@ -84,7 +85,7 @@ Whether any particular build of the app ships with a working built-in key for Tr
 
 The Privacy screen has these groups, each documented in full on its own page. What the keyboard learns from your typing is set under **Typing / Suggestions / Learning on this device**, beside the personal dictionary, and Android's own backup under **Data / Backup & restore / Android backup**; both lived on this screen before 0.6.6. See [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device) and [Backup & restore](/wasi-master/wmkeyboard/wiki/Privacy-‐-Backup-&-restore).
 
-- **Permissions and the lock** (an unnamed group at the top, holding two rows). The first opens the inventory of everything the keyboard can reach, and what it currently holds. See [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions) and, field by field, [Permissions settings](/wasi-master/wmkeyboard/wiki/Reference-‐-Permissions). The second opens the **App lock**, which puts your fingerprint, or a PIN, password or pattern set in the app, in front of the settings screens and delete buttons you choose. It is off until you turn it on, and turning it on or off both ask for a check. See [App lock](/wasi-master/wmkeyboard/wiki/App-lock).
+- **Permissions and the lock** (an unnamed group at the top, holding two rows). The first opens the inventory of everything the keyboard can reach, and what it currently holds. See [Permissions](/wasi-master/wmkeyboard/wiki/Privacy-‐-Permissions) and, field by field, [Permissions settings](/wasi-master/wmkeyboard/wiki/Reference-‐-Permissions). The second opens the **App lock**, which puts your fingerprint, or a PIN, password or pattern set in the app, in front of the settings screens, delete buttons and keyboard tools you choose. It is off until you turn it on, and turning it on or off both ask for a check. See [App lock](/wasi-master/wmkeyboard/wiki/App-lock).
 - **Incognito** holds incognito mode and private-browsing detection. See [Incognito & secure fields](/wasi-master/wmkeyboard/wiki/Incognito-&-secure-fields).
 - **Your data** holds one row, **Learned words**, whose delete button sits behind a confirmation. See [Your data on device](/wasi-master/wmkeyboard/wiki/Your-data-on-device#clearing-whats-stored).
 

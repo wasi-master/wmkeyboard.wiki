@@ -135,6 +135,10 @@ Some keys carry more than one character. A tap types the one in the middle; a sh
 
 Each key draws its arms small, in the hint colour, at the edge or corner you swipe towards, so you can see what a swipe will type before you make it. **Show flick arms on keys** turns that drawing off, which leaves the face to the centre character the way the kana pad looked before. A layer can differ: in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor), **Show flick arms here** on a layer with flick keys (or on the Numpad's panel editor) shows or hides them for that layer alone, so the number pad can keep its arms while the kana pad goes without. Once your finger moves towards an arm, or rests on the key for a quarter of a second, a **Flick popup** over the key shows the centre and every arm in a 3×3 cross, with the one your finger is heading for lit. A quick tap types the centre without it popping up; turn it off if the arms on the face are enough and you'd rather nothing covered the keys around it. The arm lights up with a short buzz the moment it is chosen.
 
+**Typing / Gestures / Divided keys on honeycomb layouts**
+
+On a [honeycomb layout](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#honeycomb-layouts), **Divided keys on honeycomb layouts** draws a key with a flick up in two halves instead, the way Typewise draws its punctuation keys. What the flick types is in the top half, and the key's own character is in the bottom half, which is shaded. Its other arms and its corner hint stay small. Only the drawing changes: a tap still types the bottom character and a swipe up the top one. It's off by default and needs **Show flick arms on keys**.
+
 **Flick distance** is how far the finger has to travel from where it landed before the press reads as a flick rather than a tap, 22&nbsp;dp by default. Past that, the swipe's direction picks the nearest arm the key actually has, so a key with only four edge arms still has the generous quarter-circle each of them always had, a key with all eight gets a 45° sector for each, and a swipe towards an edge or corner that carries nothing types the centre character, as a drifting tap always did. The same slider sets how short [Swipe down to type the hint](#swiping-down-on-a-key-for-its-hint) and [Swipe up for a capital](#swiping-up-on-a-letter-for-its-capital) can be, as a share of the key's height: half of it at 22&nbsp;dp.
 
 Two more things a flick key does, both borrowed from FlickBoard and Thumb-Key. Swipe out to a letter and back again to where you started, and the swipe types that letter's capital: `q` from a swipe up-left on `o`, `Q` from the same swipe brought more than halfway back. That only applies to an arm that has a capital of its own (or a **with Shift** form set in the editor); on a kana arm, an action arm or an arm whose shift changes nothing, coming back to the centre cancels to a plain tap, exactly as before. And a held flick key still opens its press-and-hold alternates, since the hold only starts once the finger has stayed inside the flick distance.
@@ -290,7 +294,7 @@ The words come off exactly as a swipe step takes them, so the whitespace next to
 
 ⌦ is not on any built-in typing layout. Add one to a row, to a key's press-and-hold alternates, or to the [text-editing pad](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools) in the [layout editor](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor), and it gets the same three gestures backspace has, each pointed the other way: a press deletes the character *after* the cursor, a hold repeats, and **Swipe on forward delete** (on by default) lets a rightward drag take whole words or characters ahead of the cursor.
 
-Without a ⌦ key, turn on **Shift + Backspace deletes forward** (off by default, since 0.6.8) under Key press › Delete keys. Then tap Shift and press ⌫, and it deletes the character after the cursor instead; hold it and it goes on deleting forward. The Shift is used up by that press. Caps lock and a capital the keyboard turned on by itself don't count, so ⌫ only turns round when you asked for it.
+Without a ⌦ key, turn on **Shift + Backspace deletes forward** (off by default, since 0.6.8) under Key press › Delete keys. Then tap Shift and press ⌫, and it deletes the character after the cursor instead; hold it and it goes on deleting forward. The Shift is used up by that press. You can also hold Shift down with one finger and use ⌫ with another: each tap or hold deletes forward until you let go of Shift. Caps lock and a capital the keyboard turned on by itself don't count, so ⌫ only turns round when you asked for it.
 
 The finger travels the way the deletion travels, which is the only difference in the gesture. Everything that shapes it is shared with backspace rather than doubled: **Swipe deletes**, **Show what you will delete**, **Word delete distance** and **Character delete distance** all govern both keys, so tuning the pull on one tunes it on the other. **Holding delete clears words** covers ⌦ too, clearing the words after the cursor.
 
@@ -433,9 +437,17 @@ A swipe has to be clearly a swipe before it takes the touch, so ordinary typing 
 - Only one finger is down. A second finger makes it typing, or a [multi-finger swipe](#swiping-with-several-fingers).
 - A key with [flick arms](#flick-keys) or [swipes of its own](#swipes-on-keys) keeps them; a swipe off it is never a board swipe.
 
-**One-finger swipe distance** goes from 24 to 96&nbsp;dp. It's an Advanced setting and only appears while **One-finger swipes** is on. Lower it for shorter swipes, or raise it if taps that slide turn into swipes. How low you can go depends on how much your finger slides when you type fast. A key types its letter if you lift up to half a key outside it, and a key is about 36&nbsp;dp wide on a phone 360&nbsp;dp wide:
+### Swipe left to delete, right to put back
 
-- **At 64&nbsp;dp**, a sideways slide that would type its letter never becomes a swipe on a phone held upright.
+**Swipe left to delete as you go** turns the left and right swipes into one gesture, like the one in TypeWise. It's off out of the box. Pick **Characters** or **Words**, then swipe left from any letter: text goes for as long as your finger keeps moving left. Move back to the right and it returns, one piece at a time. You can also lift your finger and swipe right later. That works until you press a key, move the cursor or go to another field.
+
+Each step is as long as a step of the [Backspace swipe](#deleting-more-than-a-character-with-backspace), so the two distances under **Key press › Delete keys** set the pace here too. While this is on, **Swipe left** and **Swipe right** have no action of their own and their rows are hidden. Up and down still run theirs, and the space bar still moves the cursor. In a password box the swipe deletes but can't put anything back.
+
+### How far a swipe goes
+
+**One-finger swipe distance** goes from 24 to 96&nbsp;dp. It's an Advanced setting and only appears while **One-finger swipes** is on. Lower it for shorter swipes, or raise it if taps that slide turn into swipes. How low you can go depends on how much your finger slides when you type fast. A key types its letter if you lift up to half a key outside it (a whole key to the side when the touch was very quick), and a key is about 36&nbsp;dp wide on a phone 360&nbsp;dp wide:
+
+- **At 64&nbsp;dp**, a sideways slide that would type its letter almost never becomes a swipe on a phone held upright.
 - **At 40&nbsp;dp**, a tap that lands in the middle of a key and slides sideways still types on phones up to 400&nbsp;dp wide. One that lands near one side of a key and slides right across it can become a swipe.
 - **Below 40&nbsp;dp**, more taps that slide become swipes. At 24&nbsp;dp, a tap that slides about two thirds of a key on that phone can be a swipe without leaving its key. If letters go missing while you type, raise it.
 
@@ -537,6 +549,7 @@ A printable table of every gesture on one page lives at [Gesture cheat sheet](/w
 | Swipe down to type the hint | Off |
 | Swipe up for a capital | Off |
 | Show flick arms on keys | On |
+| Divided keys on honeycomb layouts | Off |
 | Flick popup | On |
 | Tap a swipe-only key to see its swipes | Off |
 | Flick distance | 22&nbsp;dp (8–48&nbsp;dp) |
@@ -569,6 +582,7 @@ A printable table of every gesture on one page lives at [Gesture cheat sheet](/w
 | Shake the phone | Nothing |
 | One-finger swipes *(glide typing off only)* | Off |
 | Swipe up / down / left / right | Shift / Hide the keyboard / Delete a word / Next language |
+| Swipe left to delete as you go | Off |
 | One-finger swipe distance | 64&nbsp;dp (24–96&nbsp;dp) |
 | Chords with ?123 | On |
 | ?123 + L | Next language |
