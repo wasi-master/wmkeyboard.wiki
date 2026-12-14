@@ -119,6 +119,12 @@ Press and hold a file or folder to start a selection; taps then pick and unpick.
 
 The ⋮ menu has **Rename**, **Duplicate**, **Unzip** for a zip, **Convert…** when a plugin converts files, **Preview**, **Open with**, **Properties**, **Copy path** and, for a folder, **Pin to Places**.
 
+### Dragging files into a folder
+
+Files you have picked can be dragged where they should go. Press and hold one of them and slide: a label under your finger says how many you are carrying, and changes to **Move to** with the folder's name when you are over a folder. Let go there to move them in. Let go anywhere else and nothing moves. The list scrolls when you near its edge. A hold on a file that is not picked yet still picks everything you slide over, as above.
+
+With [two lists open](#two-lists-side-by-side), you can also hold a file and slide straight out of its list into the other one. Let go on a folder there, or on any other spot to use the folder that list has open. A drag always moves; use **Copy to** for a copy.
+
 When a name is already taken where you copy or move to, the keyboard asks: **Skip**, **Replace** or **Keep both** (which adds a number to the new one's name). **Same answer for all of them** is on at first; turn it off to answer for each name. Replace removes the old file only once the new one has arrived whole.
 
 Unzip makes a new folder named after the zip beside it, so nothing already there is touched. An entry in a zip that would land outside that folder is skipped.
@@ -145,7 +151,15 @@ Press and hold the path to select part of it. A folder added through Android's f
 
 ## Two lists side by side
 
-The two-column button in the header splits the panel into two lists, each with its own folder and its own path row. The one with the coloured outline is the one you are working in; touch the other to switch, and the swap button trades them. With two lists, **Copy** and **Move** become **Copy to** and **Move to** the other list's folder, and do it at once. The choice is remembered.
+The two-column button in the header splits the panel into two lists, each with its own folder and its own path row. The one with the coloured outline is the one you are working in; touch the other to switch, and the swap button trades them. With two lists, **Copy** and **Move** become **Copy to** and **Move to** the other list's folder, and do it at once. While files are picked in one list, a tap on a folder in the other opens it, so you can find the place they should go. You can also [drag them across](#dragging-files-into-a-folder). The choice is remembered.
+
+## In a floating box or full screen
+
+New in 0.6.9. Files has the pop-out button of the [tools that float](/wasi-master/wmkeyboard/wiki/The-toolbar#tools-in-a-floating-box): it moves the manager out of the keyboard into a box over the app, with the folder, the picked files and the preview you had open, so a video or a PDF can stay up while you type. The box's arrows bring it back into the keyboard the same way. **Open in a floating box** on the tool's page makes that its tap.
+
+**Open outside the keyboard** on the same page opens Files full screen, as an app of its own, and a home screen icon or an entry in the app list does too. The grid fits as many files in a row as there is room for. Android's Back goes up through the folders and then closes it. A file you open in its own app brings you back to the same place.
+
+Neither has a field to send into while the keyboard is down, so **Send** copies the files to the clipboard there and the names, paths and text you would type are copied as well. There is one file manager: if a tool in the keyboard asks for a file while Files is in a box, the box closes for that pick.
 
 ## Picking for a tool
 

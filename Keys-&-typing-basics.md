@@ -7,7 +7,7 @@ Every key does more than the letter printed on it. A tap commits that letter. A 
 
 
 
-While you hold a key, its character floats in a bubble above your finger. That bubble is the **key popup**, and it lets you confirm what you hit before you let go. It's on by default, and by default it grows upward out of the pressed key instead of hovering above it with a gap (the **Popup on key** toggle). Even a fast tap leaves it up for at least 140&nbsp;ms after you release, so a quick press still flashes something readable. On number, phone and date/time keypads it stays hidden by default, a numeric PIN field included. Echoing each digit large enough to read over your shoulder is not much of a favor. The **Popup on number pads** toggle brings it back on those keypads if you want it there. A key with a [flick](/wasi-master/wmkeyboard/wiki/Gestures#flick-keys) or a [swipe](/wasi-master/wmkeyboard/wiki/Gestures#swipes-on-keys) on it shows the bubble too, until you swipe or hold long enough to bring up its cross of directions.
+While you hold a key, its character floats in a bubble above your finger. That bubble is the **key popup**, and it lets you confirm what you hit before you let go. It's on by default, and by default it grows upward out of the pressed key instead of hovering above it with a gap (the **Popup grows out of the key** toggle). Even a fast tap leaves it up for at least 140&nbsp;ms after you release, so a quick press still flashes something readable. On number, phone and date/time keypads it stays hidden by default, a numeric PIN field included. Echoing each digit large enough to read over your shoulder is not much of a favor. The **Popup on number pads** toggle brings it back on those keypads if you want it there. A key with a [flick](/wasi-master/wmkeyboard/wiki/Gestures#flick-keys) or a [swipe](/wasi-master/wmkeyboard/wiki/Gestures#swipes-on-keys) on it shows the bubble too, until you swipe or hold long enough to bring up its cross of directions.
 
 
 
@@ -17,7 +17,7 @@ The symbol pages hold more than they print. On the second page, `•` holds `◦
 
 With the number row off, the characters it would have added to the symbol pages move onto the holds of the keys beneath them, so nothing goes missing. On the first page the digits hold `= \ < > [ ] { } | ~` first, one each from 1 to 0 (hold `3` for `<`, `4` for `>`). On the second page (also with **Number row in symbols** off) the top row holds the arrows and comparison signs `← → ↑ ↓ ± ∞ ≈ ≠ ≤ ≥` after its own holds, so `~` holds `←` and `π` holds `Π` and then `∞`.
 
-With Shift on or caps lock locked, the popup and the corner hint show capitals: holding `e` offers È É Ê Ë, and the one you pick is typed as a capital. Digits and symbols stay as they are. If the corner would repeat the character Shift has put on the key, it stays empty until Shift goes off. [Repeated hint with Shift on](/wasi-master/wmkeyboard/wiki/Key-press#press-and-hold-shortcuts) can show the next hold character there, or keep the repeat.
+With Shift on or caps lock locked, the popup and the corner hint show capitals: holding `e` offers È É Ê Ë, and the one you pick is typed as a capital. Digits and symbols stay as they are. If the corner would repeat the character Shift has put on the key, it stays empty until Shift goes off. [Repeated hint with Shift on](/wasi-master/wmkeyboard/wiki/Key-press#press-and-hold-shortcuts) can show the next hold character there, or keep the repeat. On a layout where Shift puts another letter on the key, [Corner hint source](/wasi-master/wmkeyboard/wiki/Key-press#press-and-hold-shortcuts) can print that letter in the corner instead.
 
 On a right-to-left language (Arabic, Persian, Urdu, Hebrew), the corner hint and the popup draw a bracket the way it will look in your text. Right-to-left text flips `(` into `)`, `<` into `>`, and the same for `[ ]`, `{ }` and `« »`, so a key that types `(` shows `)`, which is what lands on the screen. Only the drawing changes; the key types the same character it always did.
 
@@ -70,7 +70,9 @@ Sending the message ends it: once Enter sends it, or the app empties the box aft
 
 **Capitalize the parts of a word** appears under it once it is on, and is off by default. With it, Shift also comes on after a mark inside a word, so "well-known", "and/or" and "file_name" come out as "Well-Known", "And/Or" and "File_Name", typed or dictated. The marks are the hyphen and the dashes, `_`, `/`, `\`, `&` and `+`, each with a letter or a digit right before it. The dash of a list or the slashes of `https://` have none, so they change nothing.
 
-Some apps never say that a field wants capitals, so sentences there start in lower case. **Capitals in every field**, beside it, gives every text field sentence capitals whether the app asked or not. It is off by default. Email addresses, web addresses, passwords and search filters still keep their lower case.
+Some apps never say that a field wants capitals, so sentences there start in lower case. **Capitals in every field**, beside it, gives every text field sentence capitals whether the app asked or not. It is off by default. Email addresses, web addresses and passwords still keep their lower case. Search boxes get their capital too; before 0.6.9 the ones an app marks as a filter, such as YouTube's, didn't.
+
+The capitals of names and of words such as NASA, Monday and *I* are a separate thing. They come from [Capitals from the word list](/wasi-master/wmkeyboard/wiki/Autocorrect), under **Typing / Automatic corrections / Capitals from the word list**, and turning automatic capital letters or autocorrect off leaves them on.
 
 Other apps go the opposite way and ask for a capital on every word, so Shift comes back on after each space. **Capitals by app**, below the capitals switches, overrules an app you add there. Set to **Sentence capitals only**, the app gets a capital at the start of a sentence and nowhere else, whatever its fields ask for. Set to **No automatic capitals**, Shift never comes on by itself in that app, and the suggestions, glided words and corrections there come in small letters as well: names, "i" and the first word of a message included. A capital you type yourself stays, and so do the capitals of a word you turned **Keep these capitals** on for. A [keyboard mode](/wasi-master/wmkeyboard/wiki/Modes-&-the-symbol-row) with **Automatic capitals** off does the same wherever it is on. Tap an app in the list to switch between the two.
 
@@ -178,7 +180,7 @@ A press of ⌫ takes one character as it appears on screen, which is not always 
 | Setting | Default |
 | --- | --- |
 | Key popup | On |
-| Popup on key | On |
+| Popup grows out of the key | On |
 | Popup on number pads | Off |
 | Minimum / maximum popup duration | 140&nbsp;ms / 750&nbsp;ms |
 | Popup font size | ×1.00 |
@@ -201,6 +203,7 @@ A press of ⌫ takes one character as it appears on screen, which is not always 
 | Space repeat interval | 100&nbsp;ms (20–200&nbsp;ms) |
 | Caps lock double press | 350&nbsp;ms (150–600&nbsp;ms) |
 | Press and hold hints | On |
+| Corner hint source | Press and hold |
 | Repeated hint with Shift on | Hide it |
 | All accents on press and hold | Off |
 | No accents on press and hold | Off |

@@ -1,6 +1,8 @@
 
 Hindi ships five layouts. **हिन्दी** is the standard InScript keymap and it's what you get when you add Hindi. **Hindi phonetic** is a QWERTY grid that turns romanized Hindi into Devanagari as you type, so `kaise ho` commits कैसे हो. **हिन्दी वर्णमाला** puts the letters themselves on the keys, four pages of them, with the vowel signs and half forms on press and hold. **Remington (GAIL)** is the typewriter layout. **Hindi Flick A (Gboard)** is a phone-pad board where a key types another letter when you flick it upward. This page is mostly about the phonetic one, because it's the one with moving parts.
 
+On the InScript board a press and hold follows what the key types. With Shift off, the vowel keys hold more vowel signs, such as ॅ and ॆ on े. With Shift on they hold whole vowels: ऍ, ऎ and ॲ on ए. To change either list, see [Alternates with Shift on](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor) in the layout editor.
+
 ## Turning it on
 
 **Languages & layouts / हिन्दी · Hindi / Layouts / Hindi phonetic**
