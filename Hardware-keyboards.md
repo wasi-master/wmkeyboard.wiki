@@ -227,7 +227,7 @@ Typing Chinese or Japanese, the candidate strip comes up on its own while a read
 | Letter keys follow the on-screen layout | Off |
 | Show the keyboard for shortcuts | On |
 
-**Show the keyboard for shortcuts** covers the case where a physical keyboard is attached and there's no reason for the on-screen keyboard to be up. Press a shortcut that opens a tool and the keyboard comes up anyway, because the tool needs somewhere to draw. It hides again once you close the tool.
+**Show the keyboard for shortcuts** covers the case where a physical keyboard is attached and there's no reason for the on-screen keyboard to be up. Press a shortcut that opens a tool and the keyboard comes up anyway, because the tool needs somewhere to draw. It hides again once you close the tool. Up to 0.6.9 this failed on phones and tablets that keep the keyboard window down while a physical keyboard is attached, Samsung's among them: a shortcut for a tool with a panel, such as Ctrl+1 or the leader then A, seemed to do nothing, while tools without a panel worked. From the next version after 0.6.9 the keyboard asks for its window too. The suggestion strip and its chips need that window too; the setting below keeps it up.
 
 A related setting lives elsewhere. **Appearance / Toolbar / Only the toolbar with a hardware keyboard** hides the key grid entirely, leaving just the suggestion strip and toolbar, whenever a physical keyboard is attached. You're typing on the physical keys anyway. It's off by default.
 
