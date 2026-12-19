@@ -178,7 +178,7 @@ This screen takes settings back to how they were, without a file. It has three g
 
 An undo says how many settings it put back, with a **Redo** button on the bar at the bottom of the screen. The undo is in the history too, so it can be taken back later from there.
 
-Every settings page has its own undo too. Once you change something on a page, a history button appears in its top bar. It puts the page back the way it was when you opened it, taking back each change made while the page was in front, and offers **Redo** the same way. Going to a page further in and coming back still counts as the same visit. Changes made somewhere else, such as on another page or while the app is in the background, are left alone. For an undo and redo that work from any page and take you to the setting they changed, turn them on under [About › Top bar buttons](/wasi-master/wmkeyboard/wiki/About-&-diagnostics#top-bar-buttons).
+Every settings page has its own undo too. Once you change something on a page, a history button appears in its top bar. To never see it, turn off **About / Top bar buttons / Undo on each page**. It puts the page back the way it was when you opened it, taking back each change made while the page was in front, and offers **Redo** the same way. Going to a page further in and coming back still counts as the same visit. Changes made somewhere else, such as on another page or while the app is in the background, are left alone. For an undo and redo that work from any page and take you to the setting they changed, turn them on under [About › Top bar buttons](/wasi-master/wmkeyboard/wiki/About-&-diagnostics#top-bar-buttons).
 
 The history catches a change wherever it was made: on a settings screen, from the keyboard's own toggles, by an import, or by resetting all settings. Changes to the same setting within about 2 seconds count as one, so dragging a slider or typing a name is one step back. It keeps 30 days and at most 400 changes, on this phone only. It never goes into an export, a backup or a sync file.
 
@@ -203,7 +203,7 @@ Very long values are left out of the history but not out of restore points. Thes
 | Setting | Subtitle | Default |
 |---|---|---|
 | Settings | Every keyboard setting | On |
-| Include API keys *(shown only while Settings is on)* | The keys for translate, GIF, search and AI | Off |
+| Include API keys *(shown only while Settings is on)* | The keys for translate, GIF, search and AI, your backup locations with their passwords and sign-ins, and your locked notes | Off |
 | Themes | Your custom themes | On |
 | Dictionary | The words the keyboard learned from you | Off |
 | Clipboard | The saved clipboard history | Off |
@@ -236,6 +236,7 @@ Sticker packs and icon packs default off because their images make the file larg
 | Result | Message |
 |---|---|
 | Wrote successfully, Settings on with Include API keys on | "The app exported the backup with your API keys in it. Keep that file as safe as a password." |
+| Wrote successfully, Settings on with Include API keys off, and you have backup locations | "The app exported the backup. Your backup locations are not in it, because they hold passwords and sign-ins. To take them along, turn on Include API keys under What goes in an export and export again." |
 | Wrote successfully, otherwise | "The app exported the backup." |
 | Wrote, but word lists or vocabulary were too large to include | "The app wrote `<file>`. It left out `<parts>`, because the backup was too large." |
 | Couldn't write the file | "The app could not write that file." |

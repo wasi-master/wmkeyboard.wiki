@@ -55,7 +55,7 @@ The **App** group, under Community, holds six rows:
 
 - **Version** shows the build, build type and store channel as its subtitle ("Standard build (release · Play Store)", "Standard build (release · F-Droid)", or "Offline build (release)" for the GitHub build with no internet permission), with the build number after "code," and the version name as the row's trailing value. A second line names the commit the build was made from and that commit's date ("Commit ca9cd11053 · 2026-11-14"), so a screenshot of the row says exactly which source a bug report is about. Builds made without git, such as from a source tarball, leave that line out. Tap the row to copy all of it, ready to paste into a bug report: the version, the edition, build type and store, the build number, the commit and its date, always in English. Android 13 and later confirm the copy themselves, and older versions show a message. Tap it seven times in a row and you get [the hidden mini game](/wasi-master/wmkeyboard/wiki/Easter-eggs#find-the-hidden-mini-game), with a toast counting you down from the fourth tap.
 - **What's new** opens the release notes of the version you have installed, on every build. See [Reading what changed](#reading-what-changed).
-- **Show what's new after an update** opens those same notes by themselves the first time the app opens after an update, once per version. A first install doesn't show them. On by default; turn it off to only read them from the row above.
+- **Show what's new after an update** opens those same notes by themselves the first time the app opens after an update, once per version. A first install doesn't show them. If you open the app from the "Updated to" notification instead, the notes it opens are that once. On by default; turn it off to only read them from the row above.
 - **New settings** brings back the bar that walks through the settings the latest update added, with their gold borders, after you've closed it or cleared the borders. On a first install there is nothing to show yet. See [Seeing what an update added](/wasi-master/wmkeyboard/wiki/Settings-AZ#seeing-what-an-update-added).
 - **Skip new settings that are switched off** (Standard, off by default) makes that walk pass over a new setting that another setting is hiding, such as the arrow row's keys while the arrow row is off, instead of showing it greyed out.
 - **Licence** shows "MIT, © 2026 Wasi Master" and opens the app's own MIT licence text in full underneath it, monospaced and horizontally scrollable.
@@ -109,6 +109,8 @@ Every settings page has search and the favourites star in its top bar. This page
 - **Settings home** goes back to the first page in one press. It is not shown on the home page itself.
 - **Force restart** restarts the keyboard, after asking. The keyboard first saves the words it learnt and your clipboard, then stops, and starts fresh the next time you type. The settings app shares its process, so it closes too. If the keyboard is not running, the button says so and does nothing.
 - **Search** is the search button the bar always had. Turn it off to give its room back.
+
+Under the list, **Undo on each page** (on by default) is a different kind of button. Once you change something on a settings page, a history button appears in that page's top bar, beside the star, and puts the page back the way it was when you opened it. It only shows after a change, and only for that page, which is why it can turn up even with every switch above off. Turn **Undo on each page** off and it never appears. Your changes are still kept in the change history either way. See [Undo and restore points](/wasi-master/wmkeyboard/wiki/Reference-‐-Backup-&-restore#undo-and-restore-points).
 
 Undo, Redo and the 10-minute undo work from the change history, so they need **Keep a change history** on, under **Data / Backup & restore / Undo and restore points**, which it is unless you turned it off. A greyed-out button has nothing to do right now, and pressing it says so. A change made from the keyboard or while the app was closed has no page to go to, so it is undone where you are.
 
@@ -371,6 +373,7 @@ There are only five switches and two pickers in this whole tree, besides the Top
 | Settings home | Toggle | Off |
 | Force restart | Toggle | Off |
 | Search | Toggle | On |
+| Undo on each page | Toggle | On |
 
 **About / Documentation**
 
