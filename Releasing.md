@@ -356,7 +356,10 @@ release first has each settings screen and row, and commits
 `src/data/settings-since.json` back to `main`. The `/open/` page, the link
 builder and the settings chips show that as "Added in version …". Until the
 workflow finishes, what the new tag shipped still reads **Not released yet**
-on the site. Pull `main` before you push again.
+on the site. The same run gives every new screen and row a short-link code
+with `scripts/extract-link-codes.mjs`, appended to
+`app/src/main/link-codes.txt`, which the next build bundles. Pull `main`
+before you push again.
 
 ### Pre-releases
 
