@@ -28,7 +28,7 @@ The swap only touches the bottom row on purpose. A Dvorak layout has real `.` an
 
 
 
-The five numeric-pad field kinds each get their own 4-column keypad. Digits are arranged phone-pad style, 1-2-3 on top rather than 7-8-9 like a calculator, with 0 sitting under the 8 and enter anchoring the bottom-right. Delete takes the top-right corner on four of the five. The Number pad swaps it down a row and puts space on top, since deleting is the frequent correction while typing a figure. A keypad's space key is marked ␣, the open box keycaps use for a space, since a key a quarter of the pad wide has no room for the language name the spacebar shows. The remaining keys are tailored to what that field type needs:
+The five numeric-pad field kinds each get their own 4-column keypad. Digits are arranged phone-pad style, 1-2-3 on top rather than 7-8-9 like a calculator, with 0 sitting under the 8 and enter anchoring the bottom-right. Delete takes the top-right corner on four of the five. The Number pad swaps it down a row and puts space on top, since deleting is the frequent correction while typing a figure. A keypad's space key is marked ␣, the open box keycaps use for a space, since a key a quarter of the pad wide has no room for the language name the spacebar shows. In a PIN or number password field, [Shuffle the digits](/wasi-master/wmkeyboard/wiki/Text-editing-&-cursor-tools#numpad-layout) under **Tools / Numpad / Options** can put the digits in a new order each time, against anyone watching. The remaining keys are tailored to what that field type needs:
 
 | Field kind | Right column | Bottom-left | Bottom-right | Notes |
 | --- | --- | --- | --- | --- |

@@ -44,7 +44,7 @@ A few more long-press behaviors live under the same **Press and hold shortcuts**
 - **Press and hold enter for emoji** (off by default) puts an emoji entry at the front of the Enter key's popup, so a hold and release opens the emoji panel. Where Enter shows Send or Search, the line break stays in the popup next to it.
 - **Currency keys** lets you reorder or replace the glyphs the $ key's popup offers (৳ € £ ¥ ₹ ₿ by default). Type them space-separated, with the one you use most first.
 
-On the ?123 page of a language with a currency of its own, that key shows the language's currency instead of $, the way Gboard does: ₹ on Hindi and the other Indian languages, ৳ on Bangla, € on German or French, ₽ on Russian, and so on. $ moves to the front of its popup, and your **Currency keys** follow it. A layout that draws its own symbols page keeps whatever it put there.
+On the ?123 page of a language with a currency of its own, that key shows the language's currency instead of $, the way Gboard does: ₹ on Hindi and the other Indian languages, ৳ on Bangla, € on German or French, ₽ on Russian, and so on. $ moves to the front of its popup, and your **Currency keys** follow it. A layout that draws its own symbols page keeps whatever it put there. QWERTY's page is the shared one every layout borrows, so it changes too.
 
 English, Spanish and Portuguese are written across several currencies, so they go by where your phone is: its SIM, then its network, its time zone and its languages. English shows £ in Britain, € in Ireland and ₹ in India, and stays on $ anywhere the keyboard has no answer for. Portuguese shows R$ in Brazil and € everywhere else. Spanish shows the currency of the Spanish-speaking country you're in, and € outside them.
 
@@ -71,6 +71,8 @@ Sending the message ends it: once Enter sends it, or the app empties the box aft
 **Capitalize the parts of a word** appears under it once it is on, and is off by default. With it, Shift also comes on after a mark inside a word, so "well-known", "and/or" and "file_name" come out as "Well-Known", "And/Or" and "File_Name", typed or dictated. The marks are the hyphen and the dashes, `_`, `/`, `\`, `&` and `+`, each with a letter or a digit right before it. The dash of a list or the slashes of `https://` have none, so they change nothing. To choose the marks yourself, edit **Marks that start a part** under it (Advanced). A mark you add, such as `|`, `` ` ``, `•`, `<` or `>`, turns Shift on wherever it stands, and digits you add capitalize the letter after a number, so `4k` becomes `4K`. Clear the box to go back to the built-in marks.
 
 In 0.6.9, with **Wait for the next key before a space** on, a word after a picked or glided one could start in lower case even with **Capitalize every word** on, since its space was still waiting. Shift now counts that space as already there.
+
+Until 0.6.10 an app that was slow to answer the keyboard, such as a long page in a browser, could also turn Shift back off right after it came on: while the keyboard waits out an app that has stopped answering, it reads every question about capitals as "no capital". It now leaves Shift as it is until the app answers again.
 
 Some apps never say that a field wants capitals, so sentences there start in lower case. **Capitals in every field**, beside it, gives every text field sentence capitals whether the app asked or not. It is off by default. Email addresses, web addresses and passwords still keep their lower case. Search boxes get their capital too; before 0.6.9 the ones an app marks as a filter, such as YouTube's, didn't.
 
@@ -185,7 +187,7 @@ A press of ⌫ takes one character as it appears on screen, which is not always 
 | Key popup | On |
 | Popup grows out of the key | On |
 | Popup on number pads | Off |
-| Minimum / maximum popup duration | 140&nbsp;ms / 750&nbsp;ms |
+| Minimum / maximum preview duration | 140&nbsp;ms / 750&nbsp;ms |
 | Popup font size | ×1.00 |
 | Popup height | 110&nbsp;dp |
 | Alternate key size | ×1.00 (×0.70–×3.20) |

@@ -197,6 +197,7 @@ See [Frosted glass](/wasi-master/wmkeyboard/wiki/Frosted-glass).
 |---|---|---|
 | Key shape | Row → picker grid: None / Rounded / Square / Pill / Cut / Squircle / Arch / Leaf / Slanted / Hexagon / Scalloped / Ticket / Circle, then the Material shapes: Cookie / Sun / Flower / Clover / Oval / Semicircle / Triangle / Arrow / Fan / Diamond / Clamshell / Pentagon / Gem / Very sunny / 4-, 6-, 7- and 9-sided cookie / 8-leaf clover / Burst / Soft burst / Boom / Soft boom / Puffy / Puffy diamond / Ghost / Pixel circle / Pixel triangle / Bun / Heart | Rounded |
 | Honeycomb grid | Toggle; draws every layout as a [honeycomb](/wasi-master/wmkeyboard/wiki/Custom-layouts-&-the-layout-editor#honeycomb-layouts) while this theme is on | Off |
+| Plain bottom row | Toggle, shown while Honeycomb grid is on; keeps the bottom row (Symbols, comma, Space, period, Enter) in the theme's key shape | Off |
 | Pointed honeycomb corners | Toggle; keeps the hexagons of any honeycomb pointed instead of rounding them by the corner radius | Off |
 | Letter keys | Color, alpha | `#303338` |
 | Key gradient | [Gradient](#gradients), off by default | Off |
@@ -484,8 +485,9 @@ A still picture under reduce motion or power saving. The splashes, from Paint sp
 |---|---|---|---|
 | Pattern | Choice | None / Steady / Breathe / Wave / Sweep / Twinkle / Heartbeat / Pressed key / Ripple / Echo / Splash / Cross / Rain | None |
 | Light on | Choice | Key faces / Key edges / Behind the keys / Filled key / Two-tone fill / Glitter | Behind the keys |
-| Colour choice | Choice | Light colour / Bright, each press / Pastel, each press | Light colour |
+| Colour choice | Choice | Light colour / Bright, each press / Pastel, each press / Sky / Candy / Ocean / Peach / Spring / Festival / Dusk / Lagoon / Your own colours | Light colour |
 | Light colour | Colour, or Auto | Any | The accent |
+| Light colour 1 to 4 | Colour, Add a colour | Up to four colours | The set's colours. Only shown for a set of colours |
 | Brightness | Slider | 0–100% | 60% |
 | Glow size | Slider | 0–24 dp | 8 dp |
 | Speed | Slider | 0.25–4× | 1× |

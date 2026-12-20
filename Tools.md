@@ -46,16 +46,16 @@ Tools are grouped by what they do, in this order. Each group starts folded shut,
 
 | Group | Tools |
 |---|---|
-| Panels | Emoji, Clipboard, Snippets, Notes, To-do list, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect, Smart home, Send files, Files, Music ID, WM Chroma, Remote |
+| Panels | Emoji, Kaomoji, Clipboard, Snippets, Notes, To-do list, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Camera, Gallery, Dictionary, Vocabulary, Learn from text, Find & replace, Grammar check, App launcher, Media controls, KDE Connect, Smart home, Send files, Files, Music ID, WM Chroma, Remote |
 | Scanners | Text scan (OCR), QR & barcode scanner, Document scanner |
 | Online tools | Translate, GIFs, Stickers, Web search, Image search, Browser, Wikipedia, Currency converter, Internet speed test, AI writing tools, AI reply |
 | Create and convert | Special symbols, Calculator, Unit converter, QR code generator, Password generator, Text repeat, Read back, Typing speed test |
 | Keyboard modes | Keyboard modes, One-handed mode, Split keyboard, Floating keyboard, Keep on screen, Resize |
 | Cursor | The twelve one-tap cursor moves, Selection mode, plus Hide keyboard |
-| Quick actions | Undo, Redo, Copy, Cut, Paste, Autocorrect, Selection actions, English words, Switch language, Fancy text, Secondary layout, Incognito, Privacy shade, Show or hide suggestions, Sound & haptics, Themes, Power saving, Settings shortcut, Statistics, Resources |
+| Quick actions | Undo, Redo, Copy, Cut, Paste, Autocorrect, Selection actions, English words, Switch language, Next layout, Fancy text, Secondary layout, Incognito, Privacy shade, Show or hide suggestions, Sound & haptics, Themes, Power saving, Settings shortcut, Statistics, Resources |
 | Utilities | Flashlight, Screenshot, Compass, Bubble level, Calendar, Clock, Weather, Location, Moon phase, Plugins |
 
-Panels is the longest group by far. If twenty rows are too many to scan, turn on **Split the Panels group**, the switch just above the groups. It's off by default. On, Panels gives way to two groups in the same place: **Writing** holds Emoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Dictionary, Vocabulary, Learn from text, Find & replace and Grammar check, and **Connect and media** holds Camera, Gallery, App launcher, Media controls, Music ID, KDE Connect, Send files, Files, WM Chroma and Remote. Each of the two remembers whether you left it open, separately from Panels. The switch only changes this screen: the tool pickers elsewhere in settings, such as the floating button's, keep the one Panels group.
+Panels is the longest group by far. If twenty rows are too many to scan, turn on **Split the Panels group**, the switch just above the groups. It's off by default. On, Panels gives way to two groups in the same place: **Writing** holds Emoji, Kaomoji, Clipboard, Snippets, Notes, Text editing, Trackpad, Numpad, Handwriting, Voice typing, Dictionary, Vocabulary, Learn from text, Find & replace and Grammar check, and **Connect and media** holds Camera, Gallery, App launcher, Media controls, Music ID, KDE Connect, Send files, Files, WM Chroma and Remote. Each of the two remembers whether you left it open, separately from Panels. The switch only changes this screen: the tool pickers elsewhere in settings, such as the floating button's, keep the one Panels group.
 
 The two AI tools are also on the Home screen's **AI** row, next to the chat and the history. Their switches there and here are the same switch.
 
@@ -158,6 +158,7 @@ Every tool is documented somewhere outside this reference page, so use this tabl
 | [Media controls](/wasi-master/wmkeyboard/wiki/Media-controls) | Media controls |
 | [Calendar](/wasi-master/wmkeyboard/wiki/Calendar) | Calendar |
 | [Emoji picker](/wasi-master/wmkeyboard/wiki/Emoji-picker-&-search) | Emoji |
+| [Kaomoji](/wasi-master/wmkeyboard/wiki/Kaomoji-&-text-art#a-button-for-kaomoji) | Kaomoji |
 | [GIFs](/wasi-master/wmkeyboard/wiki/GIFs) | GIFs |
 | [Stickers](/wasi-master/wmkeyboard/wiki/Stickers) | Stickers |
 | [Plugins overview](/wasi-master/wmkeyboard/wiki/WM-Keyboard-plugins) | Plugins |
